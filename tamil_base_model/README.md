@@ -33,9 +33,8 @@ no model, tokenizer or data with them.
    sizes; 32,000 is chosen, in `tokenizer/bpe_32000/` (see Status, 25 and 26 Nov 2026).
 4. **Pre-train** the base model on Hopper. Done: eight runs; the 24-layer run H is chosen as
    the base model (see Status, 26 and 29 Nov 2026).
-5. **Test** it: validation loss, context use, copying a text from the prompt. In progress:
-   `scripts/test_model.py` measures the chosen model once on the held-out test split (see
-   Status, 29 Nov 2026).
+5. **Test** it: validation loss, context use, copying a text from the prompt. Done: test loss
+   3.675 on the held-out test split (see Status, 29 Nov 2026).
 
 ## Status
 
@@ -209,7 +208,26 @@ no model, tokenizer or data with them.
     model the way a user would, measures the validation split again to confirm it is the
     model measured during training, then measures the test split (1,852,468 tokens, never
     read until now) and writes text after test openings. It refuses to run twice on the same
-    model. Submitted for run H as job 4050232; results to be added here.
+    model.
+  - Test result of run H (job 4050232, `runs/h_24L_wd08_lr1e3_ep24/test.json`). The
+    validation loss measured again on the saved model is 3.7905, the same as during training.
+
+    | Split | Documents | Tokens | Loss | Perplexity | Bits per character | 1 token of context | 8 | 32 | 128 | 960 | Passage after its own document | Passage after a copy of itself |
+    |---|---|---|---|---|---|---|---|---|---|---|---|---|
+    | Validation | 127 | 2,053,586 | 3.791 | 44.3 | 1.116 | 4.361 | 4.178 | 3.995 | 3.847 | 3.773 | 3.773 | 1.904 |
+    | Test | 99 | 1,852,468 | 3.675 | 39.4 | 1.099 | 4.242 | 4.036 | 3.853 | 3.690 | 3.597 | 3.634 | 1.845 |
+
+    The test loss is 0.12 below the validation loss. The two splits hold different documents
+    (99 and 127), so this is a difference between the texts, not a gain; what it shows is
+    that the model was not fitted to the validation split. The context and copy tests give
+    the same picture on both splits: the loss falls by 0.64 from 1 to 960 tokens of context,
+    and by 1.79 when the passage is a copy of the text before it.
+  - Text after eight test openings (`runs/h_24L_wd08_lr1e3_ep24/test_samples.txt`), read by
+    hand: the Tamil is grammatical and keeps the style of the opening (verse with glosses,
+    a book's front matter and preface, news reports). The facts are invented (a news item
+    about Sachin Tendulkar continues with a player from Colombia). Three of the eight samples
+    fall into repeating one phrase, and a few words are malformed. This is what was expected
+    from 95 million words: fluent Tamil, unreliable facts.
 
 ## Not decided yet
 
