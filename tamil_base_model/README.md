@@ -31,9 +31,11 @@ no model, tokenizer or data with them.
    95.3 million Tamil words in `data/final/` on Hopper (see Status, 25 Nov 2026).
 3. **Train a Tamil-only tokenizer** on the filtered text. Done: trained at six vocabulary
    sizes; 32,000 is chosen, in `tokenizer/bpe_32000/` (see Status, 25 and 26 Nov 2026).
-4. **Pre-train** the base model on Hopper. In progress: four runs done, three more queued (see
-   Status, 26 Nov 2026).
-5. **Test** it: validation loss, context use, copying a text from the prompt.
+4. **Pre-train** the base model on Hopper. Done: eight runs; the 24-layer run H is chosen as
+   the base model (see Status, 26 and 29 Nov 2026).
+5. **Test** it: validation loss, context use, copying a text from the prompt. In progress:
+   `scripts/test_model.py` measures the chosen model once on the held-out test split (see
+   Status, 29 Nov 2026).
 
 ## Status
 
@@ -176,12 +178,47 @@ no model, tokenizer or data with them.
   - The stronger weight decay, higher learning rate and longer training were taken from a
     literature search on training at 100 to 200 million tokens (arXiv 2509.14786 and others).
     The papers were not checked by hand; the comparison above is the check.
+- 29 Nov 2026: pre-training finished; run H is the base model.
+  - Four more runs, all with run B's settings (weight decay 0.8, learning rate 1e-3, context
+    1,024). E and F train the 12-layer model longer. G and H use 24 layers (251.1 million
+    parameters; 16 windows per forward pass and 4 passes per step, so a step is still 65,536
+    tokens; about 66,000 tokens per second, 23.6 GB of GPU memory).
+
+    | Run | Layers | Epochs | Validation loss | Perplexity | Bits per character | Training loss | Loss on a repeated passage | Hours |
+    |---|---|---|---|---|---|---|---|---|
+    | B `b_wd08_lr1e3_ep16` (from above) | 12 | 16 | 3.947 | 51.8 | 1.162 | 3.336 | 2.34 | 6.7 |
+    | E `e_wd08_lr1e3_ep24` | 12 | 24 | 3.940 | 51.4 | 1.160 | 3.282 | 2.24 | 10.1 |
+    | F `f_wd08_lr1e3_ep32` | 12 | 32 | 3.925 (lowest 3.923 at epoch 31.0) | 50.6 | 1.155 | 3.273 | 2.25 | 13.5 |
+    | G `g_24L_wd08_lr1e3_ep16` | 24 | 16 | 3.795 | 44.5 | 1.117 | 3.040 | 1.79 | 12.5 |
+    | H `h_24L_wd08_lr1e3_ep24` | 24 | 24 | 3.791 | 44.3 | 1.116 | 2.979 | 1.90 | 18.8 |
+
+  - Depth gives the only large gain: 24 layers lower the validation loss by 0.15 at the same
+    settings (B to G). Longer training gives little: 0.02 from 16 to 32 epochs with 12 layers,
+    and 0.004 from 16 to 24 epochs with 24 layers, while the training loss keeps falling (the
+    distance between training and validation loss grows from 0.75 in G to 0.81 in H). More
+    epochs on this corpus are not worth their GPU time.
+  - G and H are equal within the noise of the measurements. H has the lowest validation loss
+    and is chosen as the base model: `models/h_24L_wd08_lr1e3_ep24/best` on Hopper (its best
+    step is its last step, so `best` and `final` are the same model). The loss on a repeated
+    passage moves by about 0.15 between evaluations of the same run, so the difference
+    between G (1.79) and H (1.90) there is not a result.
+  - The model still does not copy fully: the loss on a repeated passage is about 1.9, and
+    full copying would be near zero. This matters for the instruction stage, where answers
+    are to be taken from a supplied passage.
+  - Final test: `scripts/test_model.py` (run with `scripts/test_model.slurm`) loads the saved
+    model the way a user would, measures the validation split again to confirm it is the
+    model measured during training, then measures the test split (1,852,468 tokens, never
+    read until now) and writes text after test openings. It refuses to run twice on the same
+    model. Submitted for run H as job 4050232; results to be added here.
 
 ## Not decided yet
 
 - The goal: a research model, or one that should answer questions well. This sets how much
   data is needed.
-- Model size: 12 layers or larger, after runs E to G. (Decided: vocabulary 32,000, context 1,024.)
+- Model size is no longer open: 24 layers, 251.1 million parameters, vocabulary 32,000,
+  context 1,024 (run H, 29 Nov 2026).
+- The instruction stage: where Tamil instruction data that is not machine-translated comes
+  from.
 - The exact row filter is no longer open: the cleaners keep a paragraph when at least 90% of
   its words are in Tamil script (`scripts/textutil.py`, `is_tamil`).
 - Advisor agreement and Hopper compute for the pre-training run.
@@ -191,7 +228,7 @@ no model, tokenizer or data with them.
 | Folder | Content |
 |---|---|
 | `survey/` | `final_list.md` is the final list of sources; `exclusions/` holds the items to drop; `strict_shortlist.md` is the full survey result (`dataset_shortlist.md` is the earlier, looser list); `probe.py` samples a Hugging Face dataset and measures how much of it is Tamil script |
-| `scripts/` | download, OCR, cleaning and duplicate-removal scripts (`build_corpus.slurm` rebuilds `data/final/`); `tokenizer.slurm` makes the split and trains and compares the tokenizers; `prepare_tokens.py` and `pretrain.py` (with their `.slurm` files) make the token files and pre-train the model |
+| `scripts/` | download, OCR, cleaning and duplicate-removal scripts (`build_corpus.slurm` rebuilds `data/final/`); `tokenizer.slurm` makes the split and trains and compares the tokenizers; `prepare_tokens.py` and `pretrain.py` (with their `.slurm` files) make the token files and pre-train the model; `test_model.py` runs the final test on the chosen model |
 | `data/`, `models/` | downloaded text and model weights; kept on the laptop and Hopper only, not in git |
 | `tokenizer/`, `logs/` | the six Tamil tokenizers (`bpe_<size>/`), their comparison and the character count; logs |
 | `runs/` | per pre-training run: settings (`run.json`), training log, evaluations (`eval.tsv`) and text samples; the weights are on Hopper in `models/<run>/` |
