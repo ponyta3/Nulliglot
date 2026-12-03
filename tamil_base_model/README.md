@@ -240,6 +240,13 @@ no model, tokenizer or data with them.
   `pgopalan/tamil-base-251m` (weights, config, tokenizer and `model_card.md` as its README).
   The corpus (`dataset_card.md`, `scripts/make_hf_dataset.py`) is built on the laptop in
   `data/hf_dataset/` and is not uploaded.
+- 3 Dec 2026: instruction data, first part. Survey in `survey/instruction_data.md`. For
+  questions without a passage the source is the Tamil part of the Aya human-annotated dataset
+  (Apache 2.0). `scripts/aya_prepare.py` cleans it by rule (14,133 rows to 10,191); then every
+  row was read and 1,576 were dropped, 1,189 of them because they read as machine-translated
+  (`survey/exclusions/aya_flagged_rows.tsv`). 8,615 question and answer pairs are left
+  (`data/instruct/aya/final.jsonl`). Template tasks built from the strict corpus are allowed
+  for the passage part (the passage is real text, only the instruction line is fixed).
 
 ## Not decided yet
 

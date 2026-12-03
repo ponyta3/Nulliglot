@@ -1,0 +1,1578 @@
+# Rows of the Aya Tamil candidates (scripts/aya_prepare.py) judged unfit when all 10,201 were read by Claude, 3 Dec 2026.
+# id = row number in the source file; code: MT machine-translated, MT? possibly, MISMATCH answer does not fit, OTHERDATA template over another dataset, JUNK.
+71	MT	Translated English snippet; "on this date", miles/km literal phrasing
+79	MT	Literal translation of English ecology definition, stiff chained clauses
+175	MT?	Translated news snippet joined to unrelated Wikipedia text
+402	MT?	Stock market explanation in translationese with transliterated "network"
+446	MT	Carbon cycle Q and A in literal English-order translationese
+780	MT	Renewable energy Q and A, literal translation ("environment friendly alternative")
+859	MT?	Translated science MCQ; "kingdom" rendered literally, English template wording
+957	MISMATCH	Answer narrates Carr's book, does not list notebooks
+1003	OTHERDATA	Template topic classification over a news headline
+1061	MT	Summarise-paragraph task on clustering, machine-translated instruction data
+1098	MT	WikiHow-style boxing text, garbled literal translation
+1304	MISMATCH	Answer describes department structure, not educational progress
+1332	OTHERDATA	Continue-the-passage template over news article; answer starts mid-word
+1539	MT	Dark matter Q and A in literal translationese
+1605	MT	Translated reading comprehension about "Sam", generic non-Indian content
+1643	MT?	Translated news text, awkward clause joining with "மற்றும்"
+1658	MT	Simplified English explanation of Periyar translated literally
+1733	OTHERDATA	News article to headline generation template
+1761	MT?	Minamata definition in literal translated syntax
+1808	OTHERDATA	Continue-the-passage template over translated Wikipedia text
+2120	MT	Calendar answer machine-translated; "inline" transliterated, incoherent sentences
+2171	OTHERDATA	Wikipedia passage with extracted answer span, no real question
+2323	MISMATCH	Question is sentence fragment, answer is its continuation
+2503	MT	Workplace scenario Q and A translated from English
+2527	MT?	Bharat Ratna opening sentences literal translation of English
+2679	MT?	Seismic network sentence is literal English rendering
+2927	MT?	Supreme Court description in stiff translated syntax
+3192	MT	Urbanisation Q and A, literal translation; "அவர்கள்" for cities
+3273	MT?	National anthem snippet reads as translated English
+3318	MT?	"Causes" rendered literally; translated English snippet
+3371	MT	Translated reading comprehension about "Lily", non-Indian content
+3733	MT	Garbled machine translation of "Stand by Me" trivia
+4325	MT	Fundamental rights sentence is literal word-order translation
+4444	MT?	Kiwi description first sentences literal translation of English
+4950	MT	Literal English syntax; "named after capital (now ruined)" rendered word for word
+4992	MT	Inflation answer in translationese; "eroding purchasing power" literal
+5025	MT?	Stiff literal definition of atom, likely translated
+5183	OTHERDATA	Continue-the-passage template over Wikipedia text
+5193	OTHERDATA	Continue-the-passage template over Wikipedia biography
+5225	MT?	Biography sentence reads like translated English Wikipedia
+5227	MT?	Tirukkural description partly literal translation style
+5533	MT?	Answer "from land revenue" is literal fragment, likely translated quiz
+5679	MT?	Translated instruction template; explanation text unrelated and stiff
+5817	MT	Translated English QA about Packers; "generate an answer" template
+5901	MT?	Quiz question with literal English word order
+5992	MT	Translated paraphrase-detection pair (Avena brevis)
+6018	OTHERDATA	Question built from news article; answer is news text
+6054	MT	Literal English syntax: "his way to prove power"
+6247	MT?	Stiff literal sentence about Guinness trophy
+6376	MT	"Ganges called Ganga in India"; literal translated encyclopedia text
+6425	MT	Translated paraphrase-detection pair about Russian town
+6479	MT	Translated English biography; "most famous for winning", "athlete"
+6520	MT	Machine-translated encyclopedia entry on Alexander, broken syntax
+6534	MT	Generic sustainability Q&A in translationese
+6560	MISMATCH	Question is a sentence fragment; answer continues it
+6622	MT?	K2 description with literal English sentence structure
+6645	OTHERDATA	Wikipedia passage template; answer is bare fragment
+6736	OTHERDATA	Continue-the-passage template over Wikipedia footballer text
+6956	OTHERDATA	Expand-this-content template over Wikipedia text
+6972	MT?	Generic bland answer in stiff translated-style Tamil
+7012	OTHERDATA	Continue-the-passage template over Wikipedia Gandhi text
+7073	OTHERDATA	Continue-the-passage template over Wikipedia history text
+7271	MT?	Long literal sentence, "popularly known as" structure
+7568	MT	Literal translation: "governing document", "British Raj" sentence
+7713	MT	Literal English syntax about Svalbard seed vault ownership
+7863	MISMATCH	Answer is a cut table fragment, not a count
+7908	MT	Translationese; pronoun misuse, "diversity and inclusion" literal
+8041	MT	"Established a bridge" literal mistranslation of bridgehead
+8078	MT	Translated English biography with literal structure
+8329	OTHERDATA	Continue-the-passage template over BBC news article
+8330	OTHERDATA	Continue-the-passage template over Wikipedia history text
+8399	MT	Animals called "they"; literal "according to scientists" syntax
+8402	MT	Translated English reading-comprehension passage about a film
+8413	MT	Machine-translated encyclopedia text on Thailand; does not answer directly
+8482	OTHERDATA	Complete-this-passage template over Wikipedia text
+8533	MT?	Opening sentences literal ("movement was non-violent, hugged")
+8578	MT	Literal translated list of WWI causes, broken syntax
+8586	MT	ELISA explanation unintelligible without mapping back to English
+8659	MISMATCH	Question is an incomplete fragment
+8789	MT	Literal English syntax: "like Manchester in United Kingdom"
+8945	MT	Translated English history text on jizya
+9113	MT	Termite queen as "she"; literal broken sentences
+9349	MT?	Animation principles text with literal translated terms
+9524	MT	Translated paraphrase-detection pair, nonsensical Tamil
+9700	MT	Literal UN-day description; "designated", "proactive" calques
+9763	MISMATCH	Answer is a repeated fragment of the question
+9899	OTHERDATA	Question built from news article; answer is news text
+9937	MT?	Generic templated LLM-style answer, empty content
+10029	MT?	Stiff translated quiz explanation about Alamgirpur
+10100	MT	Literal translated syntax, stray "(படம் 5)" figure reference
+10197	MT?	Health bullets with translated phrasing, "சிறந்த மூலமாகும்"
+10204	MT	Literal English relative-clause syntax, duplicated verb
+10394	MT	Definition in English word order, "இது ... அதில்" chain
+10439	OTHERDATA	Wikipedia passage without question, extracted answer span
+10564	MT	"சிகிச்சை விருப்பங்களில் பின்வருவன அடங்கும்", literal treatment list
+10583	OTHERDATA	Passage-continuation template; translated Armenian Wikipedia text
+10793	MISMATCH	Question is passage only; instruction sits in answer
+10962	MT?	Question and answer phrased in English order
+11005	MT	Transliterated biology terms, "இரண்டும் ஆகும்" translationese
+11063	MT?	Clauses joined with "மற்றும்", "ஒன்றிய பகுதி" literal
+11401	MT	Translated "what is the question for this answer" template
+11422	MISMATCH	Asks for Periyar quotes, answer is biography
+11428	MT?	Stiff translated statistics sentences about silk production
+11546	MT?	Generic templated LLM-style answer, empty content
+11667	MT?	Generic templated LLM-style answer, empty content
+11712	MT	Literal "அழகி மற்றும் மிருகம்", "தி" transliterated article
+11745	OTHERDATA	Wikipedia passage continuation template, no question
+12495	MISMATCH	Answer is incomplete fragment, does not list items asked
+12528	MT	English-syntax economics explanation, "இது ... பின்வருமாறு"
+12600	OTHERDATA	Passage-continuation template; translated archaeology text
+12618	MT?	Translated-sounding email usage text with American survey
+12758	MT	Mistranslated "epitomized", transliterated "தி லாஸ்ட் சப்பர்"
+12834	MT	Galaxy explanation in literal English syntax
+12841	MT	Literal manometer definition, sentence only maps to English
+12952	OTHERDATA	Wikipedia passage continuation template, no question
+12969	MT?	Transliterated company terms in stiff translated sentence
+13088	MT	Garbled translated history, chained "ஆனால்" clauses
+13090	OTHERDATA	Passage statement continued by answer, no question
+13185	MT	Translated passage-to-question template; answer is a question
+13420	MT	Literal translation about tomato etymology, English-based
+13530	MT?	Quote reads like literal translation, pronoun mismatch
+13614	MT	LLM-style story in translationese, literal English imagery
+13696	OTHERDATA	Wikipedia passage continuation template, no question
+13842	MT	Ozone definition literal English syntax with "மற்றும்"
+13956	MT	"உயரடுக்கு குழுவில் நுழைந்துள்ளது" literal English idiom
+13964	MT?	Generic templated LLM-style answer, empty content
+13993	MT?	Garbled translated phrasing about literacy year
+14015	MT	Literal health article translation, "ஆதாரங்களில் ஒன்றாக இருப்பது"
+14074	MT?	Generic templated LLM-style answer, unnatural last sentence
+14292	OTHERDATA	Wikipedia passage continuation template, no question
+14389	MT	Garbled back-transliterated grammar terms, clearly machine output
+14676	MT	Answer drifts into literally translated rocket history text
+14876	MT	Literal translationese, "heat-trapping" rendered word for word
+14902	MT?	Malaria explanation reads like translated health article
+14949	MISMATCH	Question is a passage fragment, answer continues it
+15082	MISMATCH	Question is a passage fragment, answer continues it
+15392	MT	Giraffe answer in garbled literal translation
+15534	MT?	Stiff translated phrasing about population share
+15580	MT?	Electric eel habitat text reads translated
+15604	MT?	Generic benefits list in translated style
+15679	MT	LLM-style renewable energy answer in translated syntax
+15721	MT?	Translated-style appositive and parenthetical reign note
+16131	MT	Translated reading-comprehension passage on climate change
+16184	MT	Garbled translation of English TV trivia question
+16258	MT	Translated sports news, "shuttler" transliterated
+16404	MISMATCH	Question is a passage fragment, answer continues it
+16502	MT?	Honey composition sentence in translated syntax
+16541	MISMATCH	Question is a passage fragment, answer continues it
+16585	MT	Garbled translation of English TV trivia question
+16590	MT	Explanation in translationese about abolition day
+16717	MT?	Cricket answer with translated pronoun style
+16811	MT	Machine-translated story continuation, literal imagery
+17043	MT	Translated list of diseases with transliterated terms
+17065	MT	"Cold medicines" and stimulant rendered literally
+17194	MISMATCH	Question is a passage fragment, not a question
+17251	MT	Translated Gupta coin text, "Chandragupta I" literal
+17552	MT	Geological "depression" mistranslated as weather low pressure
+17820	MT	Translated news about donkey fair, broken syntax
+18098	MT	"Scholarship" mistranslated as stipend; translated syntax
+18119	MT	"Great Indian desert", "partly located" literal translation
+18126	MT?	Current-affairs explanation in translated style
+18235	MT	Translated template asking for context; translated Apollo passage
+18243	MT	Translated Babur biography with English clause order
+18440	MT	Machine-translated advice question and LLM-style answer
+18449	JUNK	Clickbait blog teaser about secrets of Shiva avatars
+18515	MISMATCH	Question is two unrelated fragments merged
+18621	MISMATCH	Statement as question; answer on unrelated topic
+18828	MT?	Wrong bird then translated encyclopedia-style sentences
+19286	MT?	Article 356 answer in translated phrasing
+19503	MT	Livestock text literal translation, "farms or farms"
+19564	MT	Translated ozone question and LLM-style answer
+19596	MT	Translated question; answer "one mile wide" does not fit
+19642	MT	Machine-translated recipe, "red kidney beans" literal, nonsense phrases
+19962	OTHERDATA	News article passage with continuation as answer
+20105	MT	Kiwi bird answer in literal translation
+20118	MT	Japan seismic answer translated, repeated word
+20272	OTHERDATA	continue-the-article template over news text; answer is fragment
+20432	MT?	stiff translated-style description of Babbage
+20491	MT	translationese; answer also does not address the question
+20640	MT	circular economy LLM-style answer in literal translated syntax
+20647	MT	literal English syntax; "first person" rendered word for word
+20943	JUNK	meaningless question wording; unintelligible term
+21123	OTHERDATA	Wikipedia passage continuation; question is not a question
+21346	MT?	purushartha description reads like literal translation
+21397	MT?	translated-style text; does not state the date
+21429	MT	literal "then called" rendering; English clause order
+21441	MT?	explanation has transliterated terms and stiff translated syntax
+21602	MT	e-waste answer in nominalised translationese
+21679	OTHERDATA	paraphrase-detection template over machine-translated Wikipedia sentences
+21759	MT	"positive impact on stomach", "green tea tea" literal translation
+22085	MT?	explanation reads like translated current-affairs English
+22208	MT	literal English syntax; "concentrated" mistranslated as paying attention
+22585	OTHERDATA	continue-the-passage template; machine-translated Wikipedia text
+22627	OTHERDATA	paraphrase-detection template over machine-translated Wikipedia sentences
+22835	MT	transliterated anatomy terms with English word order
+22944	MT?	reasoning item; "follows" rendered literally
+23126	MT	broken literal rendering of "38th parallel, popular name"
+23135	MT?	meditation text with translated phrasing
+23194	JUNK	meaningless question wording; unintelligible term
+23495	MT	garbled translated biography of Theophrastus
+23571	MT	geoengineering LLM-style answer in translated syntax
+23796	MT	single long sentence in English order, literal wording
+23810	MT?	stiff phrasing, seems back-translated textbook answer
+23828	MT	"macronutrients" transliterated; sentence only parses as English
+23853	MISMATCH	question is not a question; answer repeats it
+23980	MT?	English news style "Chatterjee, 43" rendered literally
+23985	MT	"volley" and "draughts" mistranslated literally; translated syntax
+24168	MT	"iconic", "grassroots", "resonated" rendered word for word
+24174	MISMATCH	vague question; answer is unrelated passage on classroom climate
+24255	OTHERDATA	write-context-for-question template; machine-translated passage
+24280	MT	translated text; mixes in unrelated Cyndi Lauper biography
+24486	OTHERDATA	Wikipedia passage with extracted answer span
+24581	MT	garbled machine-translated biography of Leeuwenhoek
+24759	MT?	"four boxes" for compartments; transliterated terms
+24775	MT	literal English syntax about llamas
+24885	OTHERDATA	passage continuation; answer is a sentence fragment
+25226	MT	"diglossic" and "script" rendered literally; translated syntax
+25560	MT	Translated "Sam" story passage with stiff translationese answer
+25710	MT?	Stacked translated-style questions; answer has literal English syntax
+25803	MT?	Answer second half reads like literal translation from English
+25831	MISMATCH	Question is passage fragment; answer just continues it
+25841	MT	Stray "தி" article; literal translated sentences about turtle
+25852	MT?	Opening sentences on hypertension history read as translation
+25893	MT	Daisy duck story in translationese, generic foreign content
+25910	MISMATCH	Question is passage fragment; answer continues the passage
+26219	MT	Hippocampus text literal translation, transliterated terms, stiff syntax
+26266	MT?	Stiff numbered SAARC facts, likely translated
+26453	MISMATCH	Question is a statement, not a question
+26619	MT	Lotus Sutra text literal translation of English Wikipedia
+26764	MISMATCH	Question is empty "fill in" with no content
+27228	MT	Jaundice explanation in literal translated syntax
+27521	MT	Tamil script description translated from English source
+27532	MT	Literal translation of English sentence on diglossia
+27828	MISMATCH	Question is sentence fragment; answer continues mid-word
+27945	MT	Lily/Eliza treasure story in translationese
+28210	MT	Olympic motto answer literal translation, "மனித ஆவி", "கடன் வாங்கினார்"
+28861	MISMATCH	Question is passage fragment; answer continues it
+29151	MT	Prism explanation literal translation with English sentence structure
+29156	MT?	Forbidden City text partly translated, "இம்பீரியல் நகரத்தில்"
+29242	MT	Translated paraphrase-pair task with Latin "Catawba"
+29249	MT	Fish scales text literal translation, "இலவச விளிம்புகளில்"
+29339	OTHERDATA	Continue-this-sentence template over Wikipedia text
+29525	MT	Translated context-generation template about prime numbers
+29561	MISMATCH	Answer is unrelated personal anecdote, does not answer question
+29614	MISMATCH	Passage with no question; answer is extracted span
+29705	MT	Translated "Sam" artist passage and answer
+29720	MT	Summarise template over machine-translated English Wikipedia India text
+29802	MT	LLM-style climate answer in translated syntax
+29880	JUNK	Clickbait recipe blog headline as question, promotional intro
+30106	MISMATCH	Question is Wikipedia passage fragment; answer continues it
+30253	MT	Literal translation, "அரபு வம்சாவளியைச் சேர்ந்தது, பதவி அல்லது பதவி"
+30273	MT	Circular economy LLM-style answer in translationese
+30345	MT?	Cardamom answer contains garbled translated sentence "அன்பான ஆலை"
+30424	MT	Grand Canyon road trip, translated LLM-style narrative
+30513	MT?	"குரோமோசோம்கள் ஜோடியாக வருகின்றன" reads as literal translation
+30525	OTHERDATA	Continue-this-passage template over Wikipedia text
+30564	MT	Stray "தி கிரேட்-அக்பர்", literal translated biography sentences
+30704	MT?	Odd literal question and answer, translated White House Executive Chef
+30930	MT	Answer is machine-translated English Wikipedia with garbled photo caption
+31279	MT?	Literal 'bounded by' construction, translated-sounding geography text
+31364	MT	Literal 'trade winds' rendering, stiff translated explanation
+31387	MT	Literal translation: Lazenby's 'tenure as Bond' sentence
+31436	MT	Word-for-word translation: fossorial, 'digger', naked mole-rats
+31474	MT?	English date order and 'with participation of' literal syntax
+31573	MT	'New master of Delhi' transliterated, literal English syntax
+31592	MT	Translated medical text, 'attacks severity and frequency'; wrong disease
+31883	MT	Literal translation of social insects text, nonsensical pronouns
+32037	MISMATCH	Question is a sentence fragment; answer continues passage
+32049	MT	LLM-style e-waste answer in translated nominal syntax
+32213	OTHERDATA	Wikipedia passage as question, answer is continuation
+32451	MT	Fabricated quote with LLM explanation in translationese
+32505	MT	Translated physics explanation, 'correct answer:' and literal syntax
+32529	MT	Ladybird text literally translated: 'wing cases', 'reflex bleed'
+32698	MT?	Tourism blurb with literal English superlative structure
+32750	MT	Broken literal translation about common ancestor of apes
+32762	MT	LLM-style listed answer in translated syntax
+32927	MT	Translated service tax text, 'replaced by GST', 'nominal 5%'
+33004	MT?	Literal passive 'derived from' sentence about kyat
+33412	OTHERDATA	Machine-translated Wikipedia passage with extracted answer span
+33538	MT	Garbled translated text on secondary education; does not answer
+34031	MT	Baghdad text literally translated, 'House of Wisdom' transliterated
+34374	MT	Adam Smith answer word-for-word translated, 'title is attributed'
+34918	MT	LLM-style question and answer in translationese
+34954	MT	Translated NLI template with step-by-step reasoning prompt
+35217	MT	Translated paraphrase template, nonsensical 'lentil people' sentences
+35244	MT	Answer is translated disambiguation list; does not address task
+35605	OTHERDATA	Template: identify subject and complete given passage
+35715	MT?	Kohima text likely translated from English Wikipedia
+36009	MT	Letter translated; English idiom "keep an eye on weather" literal
+36040	MT	Translated story prompt; "friendship Olympics", "talent showcase" literal
+36369	MT?	Project Tiger answer reads like translated English
+36512	MT?	"Recorded history" phrasing looks translated
+36549	MT?	Stamp answer literal; "country of origin" rendered word for word
+36609	MT?	Partly stiff translated sentences about mansab origin
+36716	MISMATCH	Question is a passage fragment; answer continues it
+36754	OTHERDATA	Wikipedia passage with extracted answer span, no question
+36820	OTHERDATA	Template: write article from news headline
+36991	OTHERDATA	Wikipedia passage with extracted answer span, no question
+37302	OTHERDATA	BBC news passage continuation template
+37508	MT?	Garbled translated question about Red Fort and mosque
+37575	MT?	Current-affairs explanation in translated style
+37594	MT?	Question has English relative-clause word order
+37623	OTHERDATA	Wikipedia passage continuation template
+37675	OTHERDATA	Wikipedia passage continuation template
+37706	MT	Veins rendered as nerves; "your heart" literal translation
+37753	OTHERDATA	Translated paraphrase-pair template (sentence 1 / sentence 2)
+37790	MT	Peace day answer literal translation of English Wikipedia
+37845	MT?	Second half on UN aims reads translated
+37976	MT?	Midway explanation with literal translated phrasing
+38201	MT	Coimbatore textile sentences are literal translationese
+38605	MT	King cobra answer LLM-style translated English
+38866	MT	Story about "Max" in translationese
+38891	MT	Diglossia sentence translated literally, ungrammatical
+38954	OTHERDATA	Translated passage-to-question template about Obama
+39179	OTHERDATA	Translated paraphrase-pair template (sentence 1 / sentence 2)
+39276	MT?	Translated-sounding answer, cut off mid-sentence
+39302	MT	Chained "which" clauses; wrong ordinal; translated English
+39466	MT	"Immediate vicinity" literal; translated explanatory answer
+39474	MT	Graphene answer translated English, transliterated terms
+39600	MT	Minamata disease answer literal translation
+39694	MT	Translated; "script" transliterated, diglossia rendered literally
+39748	MT	Lily and Eliza treasure story in translationese
+39815	MT	Translated multi-hop question about American rock album
+40029	MISMATCH	Answer describes Daulat Rao Scindia, not the battle
+40067	MT	Opening on cultural elements literal translation of English
+40218	MT	Amir Khusrau answer unintelligible literal translation
+40415	MT	Evolution definition in translated syntax
+40437	MT	Hiroshima day answer literal translated English
+40470	MT?	"Indian classical composer" phrasing looks translated
+40511	OTHERDATA	Wikipedia passage with extracted answer span, no question
+40519	MISMATCH	Asks about good film; answer describes Disney animation
+40564	MISMATCH	Answer defines law, never names who said quote
+40659	MT	Red Fort answer literal translation of English
+40772	MISMATCH	Question is not a question; unrelated saying as answer
+40866	MT	"Dutch navigator" transliterated; passive English syntax
+40896	MT?	Opening sentences translated; "native to Andes" rendered literally
+40921	MISMATCH	Question is a single name; answer is passage fragment
+41099	OTHERDATA	Wikipedia passage with extracted answer span
+41156	MT?	opening definition reads like translated English, then Wikipedia text
+41287	MT	translated workplace scenario about Mark, stiff literal syntax
+41376	MT?	literal "because it is one of the oldest" phrasing
+41613	MT	English apposition and word order rendered literally
+41680	MT?	"first recorded use of paper money" rendered literally
+41765	MT?	literal rendering of "only Chief of Air Staff" sentence
+41925	MISMATCH	fill-in blank needing a missing story; unanswerable alone
+42010	MISMATCH	question is a translated passage, answer an unrelated fragment
+42084	OTHERDATA	Wikipedia passage with extracted answer span
+42186	MT?	second half follows English sentence structure literally
+42232	MT	LLM-style sustainability answer in translated syntax
+42362	MT?	biography in literal translated phrasing ("advanced launcher technologies")
+42609	MT?	"best known for winning" structure translated literally
+42618	MT	machine-translated passage QA template, "passage" mistranslated
+42671	MT?	English relative-clause structure rendered literally
+42692	MT	machine-translated passage QA about a Russian city
+42792	MT?	explanatory sentences after quote read as translated
+42838	MT	translated management scenario, LLM-style answer, literal syntax
+42901	MT	machine-translated paraphrase-detection template with identical sentences
+43007	OTHERDATA	news article with headline as answer
+43187	OTHERDATA	news article text used as answer to headline-derived question
+43205	MT?	definitions follow English syntax literally
+43382	MT?	"first person to hold office" phrasing reads translated
+43676	MT	translated exam-site answer, "key points" rendered literally
+43937	MT	translated experiment instructions, literal English syntax
+44045	MT	literal translation with mistranslated term and English conjunction structure
+44129	MT?	"branch of biology dealing with" rendered literally
+44420	OTHERDATA	continue-the-passage template over Wikipedia text; answer a fragment
+44485	MT	"first imperial ruler", "Chandragupta I" literal English structure
+44500	MT	measles vaccine history in literal translated English syntax
+44536	MT	bees referred to with human pronoun; literal English syntax
+45002	MT?	"world's first animal cloned from adult cell" literal order
+45037	MT	"depends on many factors including" translated word for word
+45049	OTHERDATA	classification template over news text
+45094	MT	"unlike many capitals", "purposely built" rendered literally
+45327	MT	literal translation; "Compatible Time-Sharing System" translated word for word
+45458	OTHERDATA	continue-the-passage fragment; question is not a question
+45629	MT	garbled machine-translated biography of Adam Smith
+45830	MT	transliterated "diffraction", English coordinate structure kept
+45910	MT	garbled literal translation of English text on Tamil culture
+46011	MT	quote garbled by literal machine translation
+46156	MT	"for short" mistranslated as "in a short time"
+46355	OTHERDATA	continue-the-passage template over Wikipedia-style text
+46595	MT?	Stiff repeated transliterated phrasing, English-order sentence
+46601	OTHERDATA	Wikipedia passage with extracted answer span, no question
+46972	MT	Literal English health-blog phrasing, "classic combination"
+47166	MT?	Blog filler then literal translated definition of silk
+47234	MT	"Found its roots" idiom rendered word for word
+47351	MT	Literal translated geography explanation, unnatural syntax
+47428	MT	Translated encyclopedia text, "original name", literal relative clauses
+47616	MT	Literal expansion of English acronym, stiff translated syntax
+47838	MT	Translated NASA text, "on this date", miles with conversions
+48013	MISMATCH	Answer describes Balakot strikes, not the 14 February event
+48279	MT	Machine-translated legal text, "Article" rendered as essay
+48312	MT	"Blacksmith" mistranslated as black man; literal syntax
+48385	MT	"Fabricated on a chip" literal; transliterated terms
+48561	MT?	Wikipedia opening followed by translated travel-guide sentences
+48571	MT?	Opening sentences literal translation of English gene definition
+48922	OTHERDATA	Classification template over a news sentence
+49094	MT	Literal translated definition, English clause order
+49456	OTHERDATA	Wikipedia passage continuation, question is cut passage
+49489	MT?	Explanation part reads as translated encyclopedia text
+49505	MISMATCH	Lincoln biography does not answer best-selling book question
+49510	MT?	Biography instead of quotes; "popularly known as" translationese
+49582	MT	"Hold their breath" rendered literally, broken syntax
+49626	MT	Translated marsupial text, literal "in terms of population"
+49645	OTHERDATA	Wikipedia passage continuation, question is cut passage
+49680	MT	"One of the most intelligent creatures on the planet" literal
+49682	MT	Literal translated livestock description, "short herbs"
+49777	MT	LLM-style summary with "Certainly, here is" in translationese
+49931	MT	Riddle explanation literal translation with "you" constructions
+50045	MT?	Stiff translated definition, odd "external hardware"
+50302	MT?	Long English-order sentence, transliterated scheme name
+50356	MT	Literal medical translation, transliterated dose and suspension
+50501	MT	LLM-style translated answer on sustainable agriculture
+50668	MT	Translated encyclopedia text, "not a distinct species" literal
+50670	OTHERDATA	Wikipedia passage continuation, question is cut passage
+51266	MISMATCH	Answer is garbled verse fragment, no option chosen
+51281	OTHERDATA	Wikipedia passage continuation, question is cut sentence
+51286	MT	"First and only ... and" English structure rendered literally
+51452	MISMATCH	Answer is about silencer inventor, not the gun
+51555	MT	Literal translation, "Calcutta session", dangling fragment at end
+51602	MT?	First sentence literal translation of English definition
+51869	MT?	English-order sentence with "3.5 billion fans" phrasing
+52000	MT	"Madras Presidency (present-day Tamil Nadu)" translated Wikipedia sentence
+52004	MT?	Generic repetitive LLM-like answer, odd passive
+52019	MT	Translated story about Eliza and Lily, translationese
+52421	MT?	Repetitive stiff generated answer, faulty passive, "மற்றும்" clause linking
+52441	MT?	Second part reads as literal translation ("அதன் சொந்த கொடி")
+52462	MT?	Transliterated "சூப்பர் கிளாஸ்", English-style "ஒரு ... என்பது" definition
+52818	MT	Literal translation; broken agent-verb agreement, "சட்டவிரோதமாக்கியது"
+52887	MT?	Stiff translated definition with "மற்றும்" joining predicates
+52929	MISMATCH	Question is only a fragment "2004 ஆம் ஆண்டில்"; passage continuation
+52978	MT	Literal translation: "வார்த்தையை காந்தி கண்டுபிடித்தார்", "அவரைப் பொறுத்தவரை"
+53252	MT?	Translated-style sentence with English comma-year order
+53401	MT	"ஜீரோ ஹவர்" transliterated; long English-ordered relative clause
+53405	MT	"கங்கை எழுகிறது" literal for "Ganga rises"
+53452	MT?	Translated-style explanatory answer about solar project
+53507	MT	Machine-translated Wikipedia; "பயனற்றதாக மாற்றப்பட்டது மற்றும்"
+53648	MT?	Opening definition garbled literal translation before Wikipedia text
+53725	MT	Literal "அல்லது ... என்றும் அழைக்கப்படுகிறது, இது" English syntax
+53940	MT?	"Veins" mistranslated as நரம்புகள் in opening sentence
+53974	MT	"பிளாக்பக்", "கரும்புலிகளின் இயற்கையான மக்கள்தொகை" mistranslations
+54099	MT	Translationese essay; "மறுபுறம்", "ஒருங்கிணைந்த பகுதியாகும் மற்றும்"
+54239	MT?	Opening sentences follow English order ("பதிவு செய்யப்பட்ட வரலாற்றைக் கொண்டு")
+54271	MT?	Generic generated answer, stiff translated phrasing
+54311	MT?	Literal "பாரம்பரியமாக வில்லோ மரத்தில் இருந்து" phrasing
+54329	MT	Note is literal translation of English Wikipedia text
+54364	MT?	Garbled name "கெளரங்க சீர்" for Aurangzeb, translated question
+54476	OTHERDATA	Template: generate question for passage; translated James Dean text
+54594	MT	Translationese story and moral; "நேர்மறையான மாற்றம்", "அடிக்கோடிட்டுக் காட்டுகிறது"
+54605	MT	Explanation literal: "நிரந்தர அமைப்பு மற்றும் கலைக்கப்படுவதற்கு உட்பட்டது அல்ல"
+55158	MT	Translated story about Charles, subway violinist; literal proverb
+55292	MT	Translated starfish story; "அவர்களையெல்லாம்" for starfish
+55302	MT?	Literal "உண்மையான நுண்ணோக்கியை ... முதல் மனிதர்" phrasing
+55377	MISMATCH	Passage continuation; no question, answer is a fragment
+55620	MISMATCH	Question is not a question; answer repeats it punctuated
+55764	MT	Literal translation: "பொக்கிஷமாகும்", "கண்டுபிடிக்கப்பட்டது மற்றும் ... அறிவிக்கப்பட்டது"
+55830	MISMATCH	No actual question, only translated answer options
+55859	MT?	Opening sentences translated-style, "உத்தியோகபூர்வ மொழியாகும், மேலும்"
+56160	MT	Literal translation with transliterated "டோஸ்", "சஸ்பென்ஷன்", English clause order
+56340	MISMATCH	Question is a statement with no instruction; answer paraphrases
+56567	MT	"Element" as உறுப்பு; "உங்கள் உடலின்" literal English
+56763	MT	Literal English structure with ", மேலும் ... இதுவாகும்"
+57040	MT	Translationese: "நியமிக்கப்பட்ட வருடாந்திர சர்வதேச தினமாகும்"
+57206	MT?	Translated quiz; garbled options "மீயுஸ்/மோ", "கோடோபெர்கள்"
+57236	MT	"கங்கை எழுகிறது" literal for "Ganga rises"
+57365	MT?	Generated paraphrase, "விதிகளின் தொகுப்பு போன்றது", "முக்கியமான விஷயங்கள்"
+57559	MT	Machine-translated Wikipedia; broken case, "மேம்படுத்தப்பட்டது"
+57585	MT	Literal translation; "அது கொண்டு வர வேண்டிய கற்றல் வகை"
+57714	MT	Translated question and answer; "காலநிலை வடிவங்கள்", "லேசானதாக ஆக்குகிறது"
+57756	MT	Translated ethics question with LLM-style translated answer
+57826	MT?	Stiff translated lines, "பெரியார் பெயரிடப்பட்டது"
+57882	MT?	Long English-ordered sentence, "பிரபலமாக அழைக்கப்படும்"
+57927	MT	Literal English order: "அவரது கிராமமான ... அவர் அதைப் பெற்றார்"
+58201	MT	Opening sentence literal translation with "ஆகஸ்ட் ஆஃபர்"
+58294	MISMATCH	Not a question; answer is continuation fragment of Wikipedia passage
+58356	MT	Garbled translated chromosome text, incoherent literal syntax
+58500	MT	Explanation is literal translation; galaxy etymology sentence nonsensical
+58520	OTHERDATA	Wikipedia passage with extracted span; no real question
+58533	OTHERDATA	Wikipedia passage with extracted answer span; no question
+58767	MT?	Biography sentences follow English relative-clause order
+58873	MT?	Fax etymology passage reads like literal English translation
+59046	MT	Stiff literal translation of dispersion explanation
+59333	OTHERDATA	Wikipedia passage with extracted answer span; no question
+59419	MT	Cricketer biography translated literally from English Wikipedia
+59619	MT	Seed vault description in literal English noun-chain syntax
+59684	MT	Literal translation: alliances "fought" construction unnatural
+59754	MISMATCH	Scrambled sentence posed as riddle; answer is not a riddle answer
+59810	MT	Translated news sentence; answer contradicts itself
+60125	MT	Sanctuary defined as "a facility"; literal English syntax
+60287	OTHERDATA	Continue-this-passage template over Wikipedia text
+60464	MISMATCH	Passage split mid-sentence; no question, answer is continuation
+60488	MT	LLM-style beach story in word-for-word translationese
+60654	MT?	Explanation mirrors English Wikipedia phrasing
+60734	MT	Ganga explanation literal; "rising in Himalayas" mistranslated
+60743	MT	Butterfly stroke description is unintelligible literal translation
+60784	MT	Reptile text mistranslated: amphibians as waterfalls, live young
+61081	MISMATCH	Answer about Fleming and lysozyme, not beri-beri
+61183	MT?	Red Fort explanation resembles translated English sentence
+61495	MT	"Notable as elephant reserve" literal English construction
+61560	MT	English riddles translated; bank-branches pun fails in Tamil
+61589	MT?	Awkward poem with coined calques for parenthood, fatherhood
+61594	MT?	Etymology passage with mistranslated dictionary name, stiff syntax
+61668	MT	Translated paraphrase-detection template with foreign content
+61759	MISMATCH	Not a question; answer is teacher activity note plus poem
+61932	OTHERDATA	Wikipedia sentence with extracted span including wiki markup
+62006	MT	Northern flicker text; "native to" rendered as belonging to
+62019	MT	Uropygial gland text is transliterated English in literal syntax
+62069	MT	Commonwealth Day text literal translation of English Wikipedia
+62117	MT	Translated English Wikipedia sentence "has historically been, still is"
+62188	MT	Chemical "element" mistranslated as organ
+62189	MT?	Question phrased in translated English style
+62212	MT?	Dash-structured sentence mirrors English phrasing
+62360	MT	Generic Lily and Eliza story in translationese
+62432	MT	Vibrio cholerae description transliterated and literally translated
+62487	MISMATCH	Question broken: subject term missing
+62502	MT	First-past-the-post rendered literally; "body dissolved" mistranslation
+62509	MISMATCH	Sentence fragment question; answer continues Wikipedia passage
+62721	MT	Polio vaccine sentences in literal English order
+62723	OTHERDATA	Passage sentence with extracted span; not a question
+62879	MT?	Awkward "Paris, France, city commonly referred" phrasing
+63140	MT	Kolff text literal: "path to creating kidney began"
+63310	MT	Literal translation with leftover source byline text
+63352	MISMATCH	Wikipedia passage with no question; answer is continuation
+63614	MT	Literal translation: "thirty-second flight", stiff English-mapped syntax about PSLV
+63848	MT	"Bard of Bengal", Nobel citation rendered word for word
+63909	OTHERDATA	Paraphrase-detection template over machine-translated sentence pairs
+63976	OTHERDATA	Wikipedia passage with extracted answer span
+64129	MT?	"Empty your stomach quickly"; listicle in translated phrasing
+64150	MT?	"Largest jute exporter" phrasing; stiff, possibly translated
+64519	MT	Generic "Charlie" cat story in translationese
+64531	MT	LLM-style greenhouse explanation in translated syntax
+64669	MT	"Animals are wild or domestic" literal English syntax
+64702	MT	Transliterated "spinnerets", "spider silk"; literal translation
+65015	MISMATCH	Answer is a story passage, does not name the minister
+65150	OTHERDATA	Template: generate news article from headline and summary
+65528	MT	LLM book-idea list with transliterated English, translated syntax
+65709	MT?	Garbled Red Cross sentence, likely translated from English
+65789	MISMATCH	Question is a story passage; answer is its continuation fragment
+65842	OTHERDATA	Wikipedia sentence continuation template; not a question
+66084	MT	Literal translation of English Wikipedia sentence on World Cup
+66260	MT?	Poets article in stiff English-derived syntax, foreign examples
+66327	MT	"Title goes to three scientists"; translated promotional web text
+66459	MT?	"Income tax system we have today" English-mapped sentence
+66574	OTHERDATA	Wikipedia sentence continuation template; not a question
+67314	MT	Machine-translated passage QA; "பிறப்புஃ" artifact, "soccer title"
+67712	MT	"Simple script" transliterated; literal English sentence structure
+67957	OTHERDATA	Wikipedia sentence continuation template; not a question
+68314	MT?	"Mughal court" mistranslated as law court in question
+68360	OTHERDATA	Paraphrase-detection template over machine-translated sentence pairs
+68652	MT	Nonsensical literal translation about film releases and screens
+68874	MT	Generic "Sam" story passage in translationese
+68886	MT	Literal translation of English Wikipedia Ambedkar lead sentence
+68988	MT?	Brown rice benefits; "natural oils", stiff translated phrasing
+68994	OTHERDATA	Wikipedia passage with extracted answer span
+69055	MT?	Question is translated LLM statement; answer has translationese
+69083	MT	Scheme names literally rendered: Project Tiger, special purpose vehicle, fly ash
+69110	OTHERDATA	Continue-this-passage template over Wikipedia text
+69138	OTHERDATA	Passage continuation template over Wikipedia text
+69200	MT	Meaningless garbled question and answer about Earth's age
+69320	MT	Stray transliterated "The", scrambled word order
+69397	MT?	Stiff literal phrasing, "has a history preceding 300 BC"
+69424	OTHERDATA	Continue-the-sentence template over Wikipedia text
+69427	MT?	Short foreign-topic fact, likely translated QA dataset
+69430	MT?	"Chief architect" literal, stiff legal sentence
+69466	MT	Paraphrase-detection template with garbled translated sentences
+69549	MT	Literal English syntax, "long and varied history"
+69559	OTHERDATA	Wikipedia passage with extracted span, no question
+69609	MT?	Stiff "is located in and surrounded by" phrasing
+69645	MT?	Generic LLM-style answer with translated connectives
+69992	MISMATCH	Wound question answered with sunscreen and skin care advice
+70066	MISMATCH	Question broken, subject term missing
+70163	MT	Literal "fertilizer runoff", "negatively affected" translationese
+70585	OTHERDATA	Sentiment classification template
+70586	OTHERDATA	Sentence fragment continuation, no question
+70730	MT?	Explanation in translated press-release style
+70738	MT?	Sciatic nerve question, translated QA style
+71220	MT?	Awkward literal phrasing, sentence left unfinished
+71524	MT	"Summit" mistranslated as conference; literal "five treasures of snow"
+71542	MISMATCH	Answer does not say who discovered Tamil
+71750	MT?	Translated study report, "simulation", "archival search" literal
+71867	MT	"Famously attracted", "make India her home" literal English
+71980	MT?	Bland generated answer, odd literal sentences
+72022	MT	Ladybird text; "wing cases" literal, transliterated terms
+72089	MT?	Partly literal phrasing, "a dorsal (upper) part"
+72259	MT	Generated story in translationese, continuation task
+72366	MISMATCH	Statement fragment continued, no question; translated style
+72466	MT	"Cold medicines", decongestant mistranslated, literal syntax
+72509	MT	Literal English syntax about bee communication
+72696	MT	"Rhetoric", "greatest ruler and one of" literal
+72759	OTHERDATA	Expand-this-text template over Wikipedia passage
+72925	MT?	Bland generated answer, stiff phrasing
+72959	MT	"Islamic polities" mistranslated, literal English syntax
+73022	MT?	Explanation in translated current-affairs style
+73024	MT?	Literal "richest district", "has a landmass bordered by"
+73357	MT	CEO crisis scenario, LLM answer in translated syntax
+73384	OTHERDATA	Wikipedia passage with extracted span, no question
+73734	MT	Literal semicolon syntax, "each with maximum eleven players
+73973	MISMATCH	Answer is Bible devotional on Job, not a story for proverb
+74105	MISMATCH	Question is a cut passage, answer just continues it
+74148	MT?	Stiff literal phrasing about first Indian American judge
+74320	MT	Literal English syntax, "including ... " list construction
+74447	MT?	Stiff phrasing "control the state machinery directly"
+74474	MT?	Literal phrasing, "relations have been rising since 2012"
+74568	MT	Translationese; "marsupials", "in terms of species and population"
+74669	OTHERDATA	Wikipedia passage with "what is described" template
+74918	MT?	Opening sentences literal; "belongs to Peruvian-Bolivian Andes species"
+74929	MT?	Second half literal; sanctuary "is a facility"
+75177	MT?	Stiff census-style sentences, likely translated
+75230	MT?	Garbled literal phrasing about literacy year and Kerala
+75261	OTHERDATA	Wikipedia passage continuation, question is not a question
+75273	MT	Snails called "they"; estivation mistranslated as "evaluation"
+75298	MISMATCH	Answer gives degrees then unrelated Japan cat island news
+75486	MT	"Depression" mistranslated as weather low-pressure zone; literal syntax
+75543	MT?	Explanation sentences read as literal translation
+75636	MT?	"X is the peak, which is located in" construction
+75670	MT	"Elite group" rendered literally; English clause order
+75872	OTHERDATA	Translated passage with question and extracted answer span
+75974	MT	"Terracing" mistranslated as rooftop terrace; repeated phrase
+75996	MT	"On record" rendered literally; Northern Flicker sentence
+76155	MT?	Quote rendered word for word, unnatural Tamil
+76176	MT?	Literal "annual celebration of Commonwealth nations" phrasing
+76324	MT	Second sentence only parses as English structure
+76413	MT?	"Apart from being political centre" literal construction
+76493	MT	Transliterated terms, literal English clause order
+76511	MT?	Fax etymology passage reads as translated text
+76609	MT?	First sentence literal with garbled "c. 380-c. 415 CE"
+76686	MT	Ecology definition in literal translated syntax
+76827	MT	LLM-style essay in translationese; "virtual town square"
+76869	MT	"Ghost crabs", "predators" rendered literally; English syntax
+76947	MT	Glycogen sentence literal with transliterated terms
+77060	MT?	Literal sentence "created the Vellore Nayak"
+77083	MT	Garbled translated headline text, does not answer clearly
+77322	MT	"Known for his philanthropic activities" literal translation
+77403	OTHERDATA	Wikipedia passage with extracted answer span, no question
+77407	MT?	Question prompt in translationese over Wikipedia passage
+77420	MT	Base pairs mistranslated as "sites"; literal syntax
+77506	MT?	Explanation sentences read as literal translation
+77634	MT	Literal "but rhinoviruses are the most common type"
+77696	MT	LLM-style answer, "challenges and progress" translationese
+77725	MT	Radioactive iodine therapy text in literal English order
+77729	MT?	"Have you ever seen" opener, translated explanatory style
+77928	OTHERDATA	Continue-the-sentence template over Wikipedia text
+77965	OTHERDATA	Wikipedia passage with extracted span, no question
+77972	MT	Couplets mistranslated as "pairs"; chapters as "adhyayam"
+77998	OTHERDATA	Wikipedia passage continuation, question is not a question
+78185	OTHERDATA	Wikipedia sentence continuation, question is not a question
+78418	MT	Translated paraphrase-detection item about ship Myles C. Fox
+78434	MT?	Literal phrasing "urged Indians to celebrate as Independence Day"
+78510	MT?	"Famous for its erotic sculptures" rendered literally
+78555	MT?	Context-free translated question about US army branches
+78601	OTHERDATA	Wikipedia passage continuation, translated-style source text
+78679	JUNK	Nonsense answer naming a nonexistent river
+78735	MT	Stiff translated health text, literal English phrasing
+78806	MT?	Translated-sounding encyclopedic text on evolutionary psychology
+78865	MT?	Enron answer reads like translated English text
+79340	OTHERDATA	Wikipedia passage continuation, question is not a question
+79764	MT	Explanation is garbled machine translation of English Wikipedia
+79785	MT?	Definition of family reads as literal translation
+79987	MT?	Literal rendering of State Emblem of India sentence
+80082	OTHERDATA	Complete the paragraph template over Wikipedia text
+80857	MT	Translated sentiment classification prompt and answer
+80974	MT	LLM-style translated answer with English syntax
+81085	MT	Translated basalt versus granite text, literal phrasing, repeated
+81131	MT	Translated LLM gift suggestions, unnatural literal Tamil
+81199	MT	Literal translation of English text on underwater photography
+81241	OTHERDATA	Wikipedia passage with extracted answer span
+81248	MT	Physics definition in literal translated syntax
+81541	OTHERDATA	Sentence category classification template
+81623	MT?	Himalaya answer reads like translated English
+81822	MT?	Literal translation style in World Book Day answer
+82037	OTHERDATA	Wikipedia sentence with extracted answer span
+82331	MT?	Translated-sounding answer about turtle sanctuary
+82406	MISMATCH	Question is a statement; answer is unrelated passage
+82512	MT	Explanation is literal translation of English Wikipedia
+82521	MT	Literal translation, e.g. Olympic appearance rendered word for word
+82560	MT	Literal translation of English description of Sun Yat-sen
+82728	MT?	Generic LLM-style answer, vague and stiff
+82739	MT	Translated nonsensical instruction and literal answer
+82799	MT	Machine-translated definition of computer scientist
+83152	MISMATCH	Broken sentence fragment split as question and answer
+83193	MT?	Explanation partly literal translation of English Wikipedia
+83434	OTHERDATA	Wikipedia passage continuation, no question
+83477	OTHERDATA	Wikipedia passage with extracted answer span
+83519	MT?	Translated-sounding sentence on religions in Tamil Nadu
+83664	OTHERDATA	Continue the news article template
+83715	MT	Literal translation of HIV genome description
+83888	MT?	Anthem explanation reads like translated English
+84115	MT?	Generic LLM-style answer, vague and stiff
+84191	MT?	Gastrin answer in literal translated phrasing
+84354	MISMATCH	question is just a state name; answer unrelated
+84416	MISMATCH	garbled question, meaningless as written
+85248	MT?	explanation reads like literal translation from English
+85564	MT	garbled translated sentence about electrocytes
+85679	OTHERDATA	complete-the-passage template over Wikipedia text
+85683	MT	literal translationese: "citizen friendly and sustainable"
+85788	MT	hemolymph explanation in English syntax with "மற்றும்" clause joining
+85890	OTHERDATA	Wikipedia passage with extracted span, no question
+85941	MT?	health article phrasing looks translated
+86018	MT	bowhead whale text, literal English word order
+86225	MT	translated biography, "backbone of trajectory simulations"
+86279	OTHERDATA	continue-the-passage template over Wikipedia text
+86308	MISMATCH	essay requested; answer is fragment describing a book
+86562	MT	LLM-style story and moral in translationese
+87054	MT	"native to Peruvian-Bolivian Andes" rendered literally
+87306	MT	gastritis symptoms, literal translated syntax
+87347	MT?	definition phrased like translated English
+87382	MT	ant colony text translated literally; answer also over-explains
+87593	MT	Sam and Emily passage, translationese
+87625	JUNK	meaningless question and answer
+87678	OTHERDATA	classify news sentence template
+87840	MT	translated text about hearing; also does not answer
+88047	MT?	"for literary and educational purposes" translated phrasing
+88069	MT	hands-on learning styles text, translationese
+88080	MT	Lily and Eliza passage, translationese
+88107	MT	eusocial bees sentence translated literally
+88183	MT?	explanation reads like literal translation from English
+88207	MT	"dropped pin" translated literally as abandoned thorn
+88225	MT?	"tenure lasted several decades" translated phrasing
+88244	MT	incoherent machine-translated text, nonsensical
+88845	OTHERDATA	continue-the-passage template over Wikipedia text
+89023	MT	LLM-style advice on stray dogs in translationese
+89129	MT?	explanation sentence in translated syntax
+89351	MT	octopus Q&A, LLM-style translated text
+89403	OTHERDATA	continue-the-passage template; passage also translationese
+89647	MT	"treatment options include the following" literal translation
+89722	MT	Rajya Sabha text translated literally from English
+90066	MT	transliterated English animal names, literal list syntax
+90154	MT	literal translation; transliterated stomach terms, broken grammar
+90283	MT	explanation is literal translation of English Wikipedia
+90563	OTHERDATA	continue-this-passage template over Wikipedia text
+90642	MT	translated inclusion story and moral, LLM-style translationese
+90647	MT	literal translation of English Wikipedia on Tamil script
+90667	MT?	stiff translated-style explanation points
+90740	MT?	MCQ wording looks translated from English
+91399	MT	symptom list literally translated, "your chest" phrasing
+91451	MT	literal translation with km2 and square miles
+91561	MT?	note on happiness reads like translated text
+91782	MISMATCH	story continuation; question is not a question
+91814	MT	iodine explanation in literal translated syntax
+91880	MT	Pippin puppy story, generic translationese
+92012	MT	translated cat vision text; does not answer question
+92249	OTHERDATA	translated Wikipedia passage with extracted answer span
+92307	MISMATCH	story continuation; question is not a question
+92552	OTHERDATA	Wikipedia passage with extracted answer sentence
+92766	MT	literal translation of English Wikipedia sentence
+92852	MT	second half translationese: "speaking of the queen", pheromones
+93187	MT	LLM-style answer in translated syntax
+93342	MT	tantalum explanation literally translated
+93375	MT?	definition appears translated from English encyclopedia
+93633	MT?	question is translated-style prompt; answer natural
+93964	MT	broken literal translation about Thar desert
+93994	OTHERDATA	paraphrase-detection template over translated sentences
+94398	OTHERDATA	continue-this-passage template over Wikipedia text
+94678	MT	literal translation of English Red Fort text
+94786	MT	Sam and Emily passage, translationese
+94939	MT	lens definition literally translated; wrong lens type
+95160	JUNK	Meaningless garbled essay on seasons
+95295	MT?	Recipe wording stiff, possibly generated or translated
+95366	MISMATCH	Asked for quotation, answer is biography
+95478	MT	Copernicus passage with literal English syntax, epicycles
+95497	MT	Environment essay in translationese, eco-friendly industrialisation
+95577	MT?	Terse translated-style answer about light boats
+95645	MISMATCH	Question is passage sentence, answer its continuation
+95995	MT	World Cup description with literal English word order
+96058	OTHERDATA	Template: which event is this text about
+96190	OTHERDATA	English template instruction over Wikipedia passage
+96321	MT?	Literal "constitutional body and its term" phrasing
+96781	OTHERDATA	Continue-this-passage template over Wikipedia text
+96999	MT	Sam and Emily passage in translationese
+97028	MT	Robert Bruce story in stiff translated syntax
+97049	MT	Literal English syntax about Mahmud of Ghazni
+97064	MT	Translated study report, Arizona university word counts
+97139	OTHERDATA	Headline to news article template
+97156	MT?	Literal phrasing about Orchha capital
+97195	MT	Manjul Bhargava bio translated word for word
+97370	MT	"Legends", "founding fathers" rendered literally
+97448	OTHERDATA	Wikipedia passage with templated instruction
+97467	MISMATCH	Question is a statement, answer unrelated fragment
+97610	MT	Sam and Emily passage in translationese
+97618	MISMATCH	Question is a fragment, answer continues passage
+97687	MT	Livestock essay, "farms or ranches" duplicated literally
+97713	MT	Commonwealth Day text, "marked by Anglican service" literal
+98216	MT	Davis Cup sentence, "defeated on clay" literal
+98235	MISMATCH	Question is sentence fragment, answer continues it
+98363	MT	"Multi-religious rock-cut cave complex" rendered literally
+98545	MT?	Generic repetitive generated-style answer
+98812	MT	Shadow properties in literal translated syntax
+98842	MT?	Aristotle bio with English-order sentence fragments
+99037	OTHERDATA	Template rewriting loanwords in news text
+99104	MT	"It proposes that ecosystems..." literal English syntax
+99201	OTHERDATA	Passage continuation of Wikipedia text
+99274	MT	Pongal description in translationese, dangling reference
+99410	OTHERDATA	News article text answering headline question
+99426	MT?	Literal "is known as father of" phrasing
+99447	MT?	Stiff literal sentence about Bharatanatyam
+99484	MT	Adheenam text translated, "as of 1987" literal
+99521	OTHERDATA	Wikipedia passage with extracted answer span
+99583	MT	Romeo and Juliet analysis in LLM translationese
+99841	MT	Disease list transliterated from English
+99881	MT?	English-order sentence about real name
+99943	MT	Harijan passage with literal English constructions
+100042	MT	Garbled translated question, Moti Masjid as "Modi"
+100164	MT?	Last sentence unintelligible literal translation
+100261	MT	Pet dog essay, "man's best friend" literal
+100375	OTHERDATA	Complete-the-passage template over Wikipedia text
+100881	MT?	stiff translated phrasing about linguistic groups
+100928	MT	LLM-style translationese about Sunday holding special place in hearts
+100940	MT	translated multiple-choice prompt, garbled instruction word
+101019	OTHERDATA	template over news article about Karunanidhi condolence
+101200	MT	translated paraphrase task; surname White rendered as colour
+101313	MT?	generic LLM-style answer in stiff Tamil
+101736	MT?	literal 'third and first woman prime minister' phrasing
+101888	MT	LLM-style explanatory answer in translated syntax
+101889	MT	translated extraction prompt on FA Cup, broken answer
+102100	MT	literal translation: 'edition', 'ancestor', garbled sentences
+102417	OTHERDATA	headline-to-article template over news text
+102541	OTHERDATA	continue-the-passage template over Wikipedia text
+102576	MT	translated passage about Sam, translationese
+102580	OTHERDATA	continue-the-passage template over Wikipedia text
+102698	MT?	Wikipedia-like text with literal translated phrasing
+103099	MT?	second sentence garbled literal translation
+103114	OTHERDATA	Wikipedia passage with extracted answer span
+103170	OTHERDATA	Wikipedia passage with extracted span, no question
+103325	MISMATCH	question is not a question or instruction
+103399	MT	transliterated English terms, 'navigator', 'of Cyzicus', stiff syntax
+103425	OTHERDATA	complete-the-passage template over Wikipedia text, English instruction
+103551	MT?	literal translated sentence structure about Hailey National Park
+103554	MT	mistranslations: 'purple blood cells', 'through the frame'
+103569	MT	literal translation, 'OMRI', 'technical government'
+103596	MT?	English riddles rendered literally into Tamil
+103597	MT	long literal translated sentence, 'global holiday'
+103707	MT	translated passage about Sam, translationese
+103774	OTHERDATA	continue-the-passage template over Wikipedia text
+103891	MT	translated passage QA; 'Passage' mistranslated, literal answer
+103900	MT	machine-translated wikiHow summary about Shelties
+104333	MT?	awkward literal structure listing committee members
+104334	MT	literal translation, 'designed to build awareness'
+104498	MT?	explanation sentences in translated word order
+104583	MT	translated 'key points', contradictory literal sentences
+104723	MISMATCH	question depends on missing picture; answer unrelated word list
+104827	MT?	transliterated book title, translated relative clause
+104856	MT	translationese about Siddha, 'method of this medicine'
+104958	MT	garbled literal translation about names of Singapore
+105215	MT	translated inverted prompt; answer is a question
+105487	MISMATCH	answer describes Canada, not the 38th parallel
+105533	MT?	literal phrasing 'at 60 kilometres of the Ganges'
+105611	MT?	stiff translated physics explanation, ungrammatical ending
+105971	MT	Translationese story about calf "Penny" with generic moral answer
+106150	MT?	Second sentence reads like literal translation from English
+106214	MT	Physics definition in literal English word order
+106282	MT	"Cashmere" rendered as Kashmir; literal translated sentence, does not answer
+106738	MT?	Translated-style sentences with "மற்றும்" joining verb phrases
+106967	MT?	Literal rendering of "most people are born with 12 pairs"
+107017	OTHERDATA	Reverse template: statement given, answer is a question
+107070	MT	Literal translation; "ஆளும் ஆவணமாக" for governing document
+107144	MT	Machine-translated version of textbook dialogue, stiff mixed registers
+107157	MT	Translated passage about "Lily" with reading comprehension template
+107425	MT	Bungee jumping passage, literal translationese
+107431	MT	Stiff translated sentences on 1971 war
+107449	MT?	Literal translated syntax in last sentence
+107571	OTHERDATA	Wikipedia passage with extracted answer span, no question
+107583	OTHERDATA	Continue-the-passage template over Wikipedia text
+107686	MT	Literal translated computer terms, list without Tamil syntax
+107907	MISMATCH	Question is a phrase, not a question or instruction
+108030	MISMATCH	Broken row; question contains answer, answer repeats question
+108088	OTHERDATA	Template "which event does this text describe" over Wikipedia
+108166	MT	LLM-style renewable energy answer in translated syntax
+108215	MT	Herodotus answer literal translation; "விரிவான கணக்கை" for account
+108582	OTHERDATA	Continue-the-passage template over Wikipedia text
+108688	MT?	Sentence reads translated; "குடியரசு நிர்வகிக்கப்படுகிறது"
+108982	MT	Literal translation; "தொழில்துறை மேலாதிக்கத்தால்", unnatural first sentence
+109000	MT	Translated history of hypertension, literal syntax
+109025	MT	Project manager "John" scenario, LLM-style translated answer
+109053	MT	Translated paraphrase-detection pair, garbled sentence
+109205	OTHERDATA	Continue-the-passage template over Wikipedia text
+109377	MT?	Explanation sentence in translated syntax
+109487	OTHERDATA	Elaborate-on-passage template; answer is Wikipedia continuation fragment
+109537	MT?	Translated-sounding description of gallery
+109594	MT?	Riddle answer followed by translated-sounding promotional chili text
+109774	MT	Summarise template on translated clustering text
+109789	MT	Literal translation; "our grandparents", "கடல் துருவல்"
+109890	MT	"By far" rendered literally as "இதுவரை"
+110081	OTHERDATA	Wikipedia passage with extracted answer span, no question
+110208	MT?	First sentence literal translation with transliterated "நேவிகேட்டர்"
+110359	MT	Summarise template on translated clustering text
+110377	MT	"Ideally" as "வெறுமனே"; "your eggs" literal translation
+110393	OTHERDATA	Sentence-completion template over Wikipedia text
+110420	MT	Literal translation about Kolff; "பாதை தொடங்கியது"
+110538	MT	Translated typhoid description; "உணவு விஷத்தை"
+110610	MT	Translated paraphrase-detection pair with medical terms
+110640	MT	LLM-style economics answer in translated syntax
+110686	MT	"Falls under the realm of ornithology" rendered literally
+110739	MT	Translated paraphrase-detection pair
+110806	MISMATCH	Fill-in task without content; answer defines dictionary
+110932	MT?	Second half literal translation of haemoglobin description
+110969	MISMATCH	Garbled template question; unrelated repeated answer
+110983	MT	Citizenship answer in garbled translated syntax
+111037	MT	LLM-style list of Newton questions in translationese
+111233	MT	literal "during his pleasure", "this office"; English syntax
+111277	MT?	"middle ear ... stapes" rendered literally, transliterated term
+111301	MT?	reads as translated English Wikipedia sentence structure
+111441	MISMATCH	question refers to "he" with no context given
+111595	MT	LLM essay in translationese, "on the one hand" style
+111714	MT?	stiff "notable as" phrasing, translated encyclopedia text
+111768	OTHERDATA	Wikipedia passage continuation, no question asked
+112010	JUNK	incoherent, meaningless generated Tamil about Tamil Thai Vazhthu
+112550	OTHERDATA	Wikipedia passage with extracted answer span, no question
+112590	OTHERDATA	"complete the passage" template over Wikipedia text
+112604	MT?	English word order, "total reserves about ... billion tonnes"
+112645	MT	transliterated "duck-billed platypus", "spiny anteater", English syntax
+112652	MT	Lily/Eliza story passage in translationese
+112717	MT	LLM-style translated answer, "served as their capital" literal
+112727	OTHERDATA	Wikipedia sentence continuation template
+112825	MT	literal translation of English Wikipedia, "contextual modernism" rendered word-for-word
+113101	MT?	translated-style question and first sentence, rest looks native
+113133	MT	LLM answer on renewable energy in translated syntax
+113164	MT?	transliterated "fluorinated gases (F-gases)" list
+113279	MT	LLM answer on plastic pollution, broken translated syntax
+113420	MT	garbled translated answer about Oahu, broken fragments
+113573	MISMATCH	question is only a phrase, not a real question
+113904	MT	"bases" mistranslated as "floors/platforms"; English syntax
+114041	MT?	transliterated disease list in English order
+114075	MT	translated essay, "see headings below", duplicated word renderings
+114177	MT	"Original Calcutta General Advertiser" translated word for word
+114202	MT	literal English syntax, "often praised for calm nature"
+114360	OTHERDATA	Wikipedia passage continuation template, foreign biography
+114477	MT	English clause order, "known for her work" literal
+114490	MT	"farms or ranches" both rendered same word; translationese
+114589	OTHERDATA	Wikipedia passage continuation template
+114705	OTHERDATA	Wikipedia sentence continuation template
+115055	MT?	"recorded history", "living languages" rendered literally
+115192	MT	broken literal translation about human evolution
+115388	MT?	stiff literal rendering of English Supreme Court description
+115472	MT?	mistransliterated "Naujawan" as "nascent"; passive English order
+115485	MT	"armed with clear evidence" translated literally; LLM advice
+115538	MT?	"love of reading, publishing and copyright" literal phrasing
+115577	MISMATCH	question is a statement; answer unrelated fragment
+115602	MT	"Complaint Street" LLM answer in translationese
+115620	MT	"The Histories", "inquiries" literal; translated English syntax
+115778	OTHERDATA	sentence continuation template; translated Wikipedia text
+115809	OTHERDATA	"what is this passage about" template over passage
+116008	MISMATCH	Question is a statement; answer just continues the Wikipedia passage
+116234	MT	Translationese story about Nina; stiff literal moral summary
+116620	MT?	Translated-style instruction and list answer, short
+116788	MISMATCH	Question broken, subject missing before "என்றால் என்ன"
+116825	MT	Riddle answer followed by literally translated coconut encyclopedia text
+116934	MT?	Explanation about Academy awards reads translated
+116956	MT	"Flight" rendered as விமானம்; literal translated ISRO text
+117055	MT	Translated LLM-style ocean currents answer, literal syntax
+117418	MISMATCH	Answer is textbook fragment on stomach wall, not answering
+117470	OTHERDATA	Wikipedia passage with extracted answer span, no question
+117478	OTHERDATA	Wikipedia passage with extracted answer span, no question
+117479	MISMATCH	Question is only a title, not a question
+117528	MT	Literal translation of English fluid dynamics history text
+117572	MT?	Transliterated English sports sentence, translated word order
+117632	MT?	Opening sentences literal translation of English definition
+117730	MT	"Caste-specific differences", "eusocial" literal machine translation
+117822	MT	"Week to week Urdu paper" literal machine translation
+118234	MT?	Opening sentences read as translated English geography text
+118264	OTHERDATA	English template prompt over Wikipedia passage, extracted span
+118332	MT	Medical text translated; pernicious anemia rendered literally
+118732	MT?	"How many months make a century" literal phrasing
+119040	MISMATCH	Question is only a heading, not a question
+119074	MT	"Incredibly, first surface photograph" literal translated sentences
+119463	MT	Translationese passage about Sam with literal answer
+119487	MT	Literal translation of English Pasteur rabies sentence
+119510	MT?	Garbled translated sentences about Project Tiger
+119957	MT?	Translated-style text citing American workplace email study
+120016	MT	Literal translated statistics text, "on the other end"
+120445	MT	Apiculture definition machine translated, transliterated terms
+120517	MT?	Translated Wikipedia-style sentence, "origin of dance form"
+120725	MT	Translated LLM-style income inequality question and answer
+120842	MT	Potato "own home", tautological literal translation
+120846	MT	Literal translation of English Wikipedia Tyagaraja lead
+120890	MT	Reversed question/answer ERISA template in translationese
+121007	MT	Wetland text mistranslated; "kidney of earth", "they can remove"
+121019	MT?	"First person for scientific purpose" literal phrasing
+121629	OTHERDATA	Wikipedia sentence with extracted answer span, no question
+121821	MT	Termite queen text in literal machine translation
+121838	MT?	Health advice with translated second-person stiff phrasing
+122031	MT?	Odd garbled quote; "statement of Kambar" phrasing unnatural
+122097	MISMATCH	Question is a Wikipedia passage, not a question
+122162	MT?	Antibody definition in literal translated syntax
+122305	MT	Teacher scenario prompt, LLM-style answer in translationese
+122398	MT	Eukaryotic cell explanation literally translated from English
+122774	OTHERDATA	Wikipedia passage with continuation sentence as answer
+122823	MT	Passage about Sam, translated comprehension template
+123023	MISMATCH	Question lacks subject; answer starts mid-word fragment
+123046	MT?	Molecule definition with stiff literal word order
+123385	MISMATCH	Question is only a topic; answer starts mid-passage
+123625	MT?	Garbled sentence "by Tagore and in Bengali"
+123788	MT	Translated fiction fragment, no question, one-word answer
+123824	MT	Environment essay in translationese, "on the other hand"
+123979	MISMATCH	Answer merely repeats the question sentence
+124160	OTHERDATA	Wikipedia passage continuation template
+124469	OTHERDATA	Wikipedia passage continuation template
+124581	MT	Translated multi-hop question, garbled Korean singer prompt
+124754	MISMATCH	Asked to write letter; answer is Wikipedia text on letters
+124768	MT?	Garbled sentence about FIFA and Kuwait
+124876	MT	Demand and supply explanation in translated syntax
+125410	MT	Translated paraphrase-detection template about Russian river
+125610	MT?	Contact lens answer with transliterated terms, translated feel
+125754	OTHERDATA	Continue-this-news-article template
+125768	MT?	Literal "maximum disciples/sermons" phrasing
+125893	MT?	Stock market explanation stiff, translated wording
+125976	MT	Translated Wikipedia sentence; answer is a question
+126135	MT	Wikipedia passage; answer machine-translated Malta text
+126141	MT	Butterfly stroke explanation, garbled literal translation
+126345	OTHERDATA	Wikipedia passage with extracted span, no question
+126433	MT	Kushan empire text literally translated from English
+126532	MT?	Judge biography sentences in translated syntax
+126615	MT	LLM-style science day report in translationese
+126772	JUNK	Meaningless garbled text about acne
+126913	MT	Ocean acidification answer, LLM-style translated syntax
+126934	MT	Jallianwala explanation translated, "also spelled" artifact
+127247	MT	Manas park text translated, animal names transliterated literally
+127296	MT	Buddha biography in translated syntax; no quotation given
+127325	MT	"Extremists or extremists" translation artifact
+127331	MT?	Panipat answer reads like translated English Wikipedia
+127338	MT?	"Mughal court chronicles" rendered literally as law court
+127345	MT	Translated multi-hop question about Korean film
+127622	MT	Translationese passage about Lily with comprehension question
+127732	MT?	Translated-looking quiz question, unusual rendering of Jehovah's Witnesses
+127864	MT	LLM-style urbanisation essay in translated syntax
+128045	MT?	Generated nonsense answer, invented animal name, unnatural usage
+128429	MISMATCH	Question is sentence fragment; answer continues passage
+128731	MT?	Literal English-style question and answer phrasing
+128820	MISMATCH	Question is passage fragment; answer completes sentence
+128872	MT	Machine-translated paraphrase pair about bridge card game
+129024	MT	LLM-style indigenous land management essay, translated syntax
+129582	MT	Environment essay in literal translated Tamil
+129715	JUNK	Answer followed by garbled OCR text
+129863	MT?	Babur answer reads like translated English prose
+130135	MT	Translated science multiple-choice, literal wording
+130289	MT	Translationese story about calf named Benny
+130767	MISMATCH	Answer passage does not answer the multiple-choice question
+130987	OTHERDATA	Continue-the-passage template over translated Wikipedia text
+131164	MISMATCH	Answer about language families, not the poem lines asked
+131211	MT?	Stiff translated syntax about Tirumalai Nayak capital
+131305	MT?	Generated nonsense answer, invented bird name, unnatural usage
+131390	MT	Literal translated legal text on judges' salaries
+131445	MT	Translated ISRO vision text, literal constructions
+131496	OTHERDATA	Wikipedia passage with its heading as answer
+131884	MT?	Translated quiz phrasing, Palk Strait rendered literally
+131914	MT?	Broken translated sentence about Bohr model
+132002	MT	Translationese passage about Lily and Eliza
+132076	MT?	Repetitive generated-style definition of gravity
+132108	MT?	Template instruction; answer in translated Wikipedia style
+132191	MT	Literal "founding fathers" rendering; English word order question
+132344	OTHERDATA	Wikipedia passage with extracted span, no question
+132500	MT?	Translated-style answer, also does not match question
+132534	MT	LLM-style climate change essay in translated syntax
+132561	MISMATCH	Question lacks instruction; answer repeats it with punctuation
+132714	MT	Superpowers mistranslated; superhero analogy in translationese
+133100	MISMATCH	Question is fragment; answer continues the sentence
+133244	MT?	Question corrupted by stray translated phrase
+133252	MISMATCH	Answer is generic Tamil Nadu intro, not art forms
+133335	MT	Literal translated optics explanation, broken final clause
+133390	MT?	Translated current-affairs answer, awkward comparison phrasing
+133634	MT	Garbled translated question about Broadway Wicked witch; translationese answer
+133762	MT?	Stiff literal UN-day description, "health of planet" phrasing
+133885	MT?	Answer ends in literal translation, "new master of Delhi"
+133944	MT	Transliterated "ruminant", "four boxes" literal for compartments
+134359	OTHERDATA	Wikipedia passage with extracted answer span, no question
+134477	MT?	Generic LLM-style answer, last sentence nonsensical
+134531	MT	Literal translation, "fort of Red Fort", stiff date phrasing
+134967	MT	Translationese; "these prairie dogs", "your body's furnace thermostat"
+135331	MISMATCH	Question is not a question; answer unrelated fragment
+135353	MT	Translated antonym definition, circular sentences, stray English word
+135395	MT	Translated Wikipedia; "between India and India" garbled sentence
+135645	MT	Literal "medical doctor" doubling, translated news sentence
+135717	MT?	Stiff translated answer, "viceroy or Nayak"
+135953	MT?	Translated WHO-style list, does not answer directly
+136045	MT	Translated passage-generation template about Roman religion
+136115	MT	Translated English paraphrase pair about Thomas Jefferson
+136181	MT	Literal passive "was achieved by", "low temperature work"
+136433	MT?	Literal "nicknamed" phrasing with feet conversion
+136569	MT?	Second half translated Wikipedia with citation marker and transliterations
+136602	MT?	Generic LLM-style listing answer on Tamil Nadu culture
+136698	MT	Translated medical text, broken sentences about globulin
+137044	OTHERDATA	Wikipedia passage with extracted answer span, no question
+137058	MT	Translated Emily and Sam passage, "push his boundaries"
+137276	MT	Translationese LLM answer about African elephants
+137316	MT	Translated question template, "original Hairspray film"
+137408	MT	Translated English paraphrase pair about Buenos Aires
+137593	MT	Translated LLM story, "forest bathed in light" literal
+137799	MT?	Broken literal sentence about Attari flag dimensions
+137950	MT?	Stiff translated sentences about largest cell
+137966	MT?	Stiff generic answer on learning experience, translated feel
+138073	MT?	Generic repetitive LLM-style answer on Tamil Nadu scenery
+138246	MT	Translated text on Art of Conversation, literal idioms
+138373	MT	Literal "400 years old", "120 years error"
+138433	MISMATCH	Question is only a title; answer is quiz list
+138477	MT?	Literal "respectively", stiff translated sentence on Hiroshima
+138755	OTHERDATA	Topic classification template over a text passage
+138937	MT	Garbled translated question about Beauty and the Beast
+139002	OTHERDATA	Wikipedia passage continuation; question is not a question
+139248	MT	Literal medical translation, "lung conditions prevent or treat"
+139286	OTHERDATA	Wikipedia sentence continuation; question is not a question
+139454	MISMATCH	asks for a letter; answer is encyclopedia definition of letters
+139654	OTHERDATA	Wikipedia passage with extracted answer span
+140300	MT?	stiff literal definition of teacher-centred teaching
+140683	MT	transliterated biology terms, "Animalia kingdom" rendered literally
+140691	OTHERDATA	context passage plus extracted answer span template
+141026	MT	literal translated definition of mayor, unnatural syntax
+141225	MT	translationese about Eratosthenes, literal English phrasing
+141266	MT	translated LLM scenario about employee Mark
+141348	MISMATCH	passage as question, answer is a question (reversed)
+141376	MT	translated Chernobyl text, English word order
+141661	MT	translated biography, literal English phrasing
+141667	MISMATCH	question is a date fragment; answer continues passage
+141878	MT	translated English Wikipedia text on thirteen colonies
+141934	MT	"Article" mistranslated as essay; literal syntax
+142146	MISMATCH	passage continuation, question is not a question
+142341	MT?	first sentence literal translation of English passive
+142607	MT	"née" transliterated; literal translated biography
+142666	MISMATCH	passage continuation, question is not a question
+142671	MT	translated English multi-hop question about Packers, MetLife Stadium
+142957	MT	translated English multi-hop question about rock bands
+142986	MT?	English appositive structure in answer sentence
+143208	MT?	translated Wikipedia style about Babur burial
+143353	MISMATCH	passage continuation, question is not a question
+143389	MT	"bear's breeches family" translated literally, broken syntax
+143398	MT	translated film trivia with literal English connectors
+143435	OTHERDATA	classification template over a news sentence
+143583	MISMATCH	passage continuation, question is not a question
+143687	MISMATCH	passage continuation, question is not a question
+143690	MISMATCH	question is a date fragment; answer continues passage
+143753	MISMATCH	passage continuation, question is not a question
+144019	MT	translated English encyclopedia entry on hippocampus
+144325	OTHERDATA	news article with summary sentence as answer
+144339	MT?	synthetic options, literal explanation with spelled-out numbers
+144384	MT?	translated Wikipedia description of Moti Masjid
+144520	MT	English riddles translated word for word
+144785	MT?	stiff translated text on Tamil culture, broken grammar
+144811	MISMATCH	machine-translated passage continuation, not a question
+145017	MT?	baseball explanation in literal English sentence structure
+145037	MT	translated intro on Buddha, "path of salvation rediscovered"
+145259	MT	Translated English Wikipedia passage with summarise template
+145337	OTHERDATA	Wikipedia sentence as question, extracted answer span
+145369	MT	Literal translated syntax about Kalashnikov rifle family
+145445	OTHERDATA	Continue-the-passage template over Wikipedia text
+145668	MISMATCH	Truncated instruction, garbled answer sentence
+145751	OTHERDATA	Continue-the-passage template over Wikipedia text
+145771	MT	Transliterated apiculture, literal English sentence structure
+146012	MT?	LLM-style list answer with translated phrasing
+146090	OTHERDATA	Continue-the-passage template over Wikipedia text
+146307	MT	Stiff literal translation about Bharathiyar
+146323	MT?	Translated-sounding sentence, does not answer how many
+146461	MT	Translated text with stray figure reference
+146716	OTHERDATA	Wikipedia passage with extracted answer span
+146963	MT	Literal translation describing dandiya dance
+147186	MT	Translated context-generation template about video compression
+147357	MT	Literal translation, compound eyes rendered word for word
+147624	MT	English idioms rendered literally about Sister Nivedita
+147823	MT?	Stiff translated definition of photosynthesis
+147907	MT	Garbled literal translation about midnight sun
+148074	MT	Translated Wikipedia text on Svalbard seed vault
+148128	MT	Translated multi-hop question template, Korean film
+148289	OTHERDATA	Continue-the-passage template over Wikipedia text
+148303	MT	LLM-style translated answer on overfishing
+148760	MT	Question and answer in English word order
+148796	MT	Literal translation about Hugo Grotius
+149023	MT	Mass rendered literally, translated ostrich sentence
+149036	MT?	Ungrammatical question, empty generic generated answer
+149112	MT	Long literal English-structured sentence about Janaki Ammal
+149221	MT	Literal translation describing August Offer
+149312	MT	Translated LLM-style report, unnatural phrasing
+149334	MISMATCH	Question text garbled, not a coherent question
+149435	MT	PETA name translated word for word
+149448	MT	Literal translation with circa rendered as letter
+149539	MT	Stiff translated sentences on iodine deficiency
+149629	MT	Translated paraphrase-detection template with foreign names
+149767	MT	Literal translated sentences, repeated phrases
+149790	MT	Literal rendering of Olympic appearance
+149859	MT?	Space shuttle rendered literally, template question
+149998	MT	Translated step-by-step guide, unnatural phrasing
+150072	MT	Translated story and moral, translationese
+150301	MT	Blood vessels rendered as utensils, literal translation
+150443	MT	Translated reading-comprehension passage about French estate
+150879	MT?	Stiff translated sentences on Chipko movement
+150918	MT?	Translated-sounding biography, religious title rendered literally
+151091	MT?	Insulin answer in stiff translated relative-clause syntax
+151373	OTHERDATA	Wikipedia cricket passage with extracted answer span
+151787	MT?	LLM-style generic explanatory answer, list-like translated tone
+151846	MT	Translated English QA template about Harmon Killebrew, broken Tamil
+151874	MT	Juno elephant story, "swift kick" transliterated, translationese
+151886	MT	Minamata answer literal English syntax, transliterated methylmercury
+152143	MT	Janaki Ammal biography literal translation, fragment sentence
+152231	MT	Bharat Ratna answer, "civilian" transliterated, English clause order
+152295	MT	Moti Masjid answer literally translated from English Wikipedia
+152513	MT	Copernicus answer with English relative-clause calque
+152529	MT	Caldwell answer; "Dravidian umbrella" rendered word for word
+152613	MT	Mule answer literal translation, "mare" transliterated
+152693	OTHERDATA	Question is passage fragment; answer continues Wikipedia text
+152814	MT	Snake removal advice in LLM-style translated syntax
+152849	MT	Rajya Sabha explanation in garbled translated sentences
+152862	MISMATCH	Question is a single word; answer unrelated
+152935	MT?	Ambedkar biography part reads as translated English
+152989	MT	Translated English text on Tamil history; does not answer
+153019	MT?	LLM-style answer, second half in translated syntax
+153049	MT	Charaka answer literal translation, incoherent dates
+153081	MT	Prism definition in chained literal English clauses
+153262	MT	Emily and Sam passage, translationese, non-Indian generic story
+153297	MT	Definition of life translated literally from English
+153387	OTHERDATA	Question is sentence fragment; answer continues Wikipedia text
+153546	MT	Dictionary definition of experience translated word for word
+153759	MT	Neighbour waste advice in LLM-style translated syntax
+153797	MT	Ice cream answer; "state" mistranslated as province
+153849	MT	Minamata answer literal English syntax, transliterated methylmercury
+153905	MT	Tiger reserve answer; "key points" calque, garbled translation
+154002	MT	Warm-blooded explanation in literal translated syntax, mismatched
+154034	MT?	Deputy prime minister answer partly in translated syntax
+154060	MT	Pollinator answer translated; fertilising mistranslated as manuring
+154205	MT?	Fa-Hien answer with English-like sentence structure
+154619	MT	Helium liquefaction answer in garbled literal translation
+154635	MT	Air pollution answer; "suspended in air" calque
+154711	MT?	Round table conference answer with English date and clause order
+154888	MT?	Gastrin answer short, reads like translated definition
+154936	MT	Atom and molecule text literally translated; does not answer
+154960	OTHERDATA	Wikipedia passage cut mid-sentence; answer continues it
+155067	OTHERDATA	Question is sentence fragment; answer continues Wikipedia text
+155214	MT?	Question phrasing reads translated from English
+155223	MT?	Translated option-picking template and stiff answer sentence
+155238	MT	Yellow journalism explanation literal translation from English
+155427	MT	Tiger reserve answer; "key points" calque, garbled translation
+155554	OTHERDATA	Wikipedia passage as question; answer continues it
+155576	MT?	President's rule answer in English-like syntax
+155602	MT	Diamond answer; allotrope, lattice transliterated, literal syntax
+155731	OTHERDATA	Question is sentence fragment; answer continues Wikipedia text
+155814	MT	HDFC merger news garbled literal translation
+155875	OTHERDATA	Wikipedia passage cut mid-sentence; answer continues it
+155968	OTHERDATA	Wikipedia passage without question; answer is extracted span
+155976	MT	Chennai description literally translated, garbled phrases
+156049	MT?	LLM-style answer; economy "driven by" calque
+156151	MT?	Military exercise news in translated-sounding syntax
+156172	MT	LLM-style circular economy answer in literal translated syntax
+156394	MT	"Conference of the Parties" rendered literally as political parties
+156477	MT?	Stiff "remembered for his role" translated snippet
+156774	MISMATCH	Question is cut passage; answer is its continuation
+156778	MT?	Translated snippet; does not directly state answer
+156964	MISMATCH	Asks for quotes; answer is garbled movement description
+157130	OTHERDATA	Wikipedia passage with extracted span, no question
+157233	MT?	Awkward translated definition of environmental studies
+157359	MT	"in full" rendered literally as "முழு"
+157468	MT	"is a facility" literal; translated sanctuary definition
+157616	MT	Translated snippet with stray punctuation, literal syntax
+157645	MT	Translated snippet with dangling "Indian National Congress" fragment
+157696	MT?	Stiff translated definition of shadow
+157748	MT?	Translated snippet; does not name the river
+157888	MT	Transliterated ruminant terms, "four boxes" literal
+158100	MT	Animals called "அவர்கள்"; literal English word order
+158115	MT?	"free and fair", "permanent and autonomous" literal phrasing
+158171	MT	"Ebola free" translated as "எபோலா இலவசம்"
+158259	MT	Literal translated news snippet on hydrogen bomb
+158790	MT?	Garbled name "ஷெர்ஷா சுர்வாஸ் ரூபாய்", translation artifact
+159172	MISMATCH	Irrelevant temple sentence plus nonsensical invented answer
+159281	MT	"உச்ச நீதிமன்றமான உச்ச நீதிமன்றம்" literal translated snippet
+159438	MT	LLM-style listed answer in translated syntax
+159845	MT	Translated UN text, broken literal sentences
+160024	MT	Back-translated; Tamil names garbled (ஊபுரிகுடி கிடார், அகநானூது)
+160163	MISMATCH	Question is cut passage; answer is its continuation
+160448	MT?	Translated snippet, contradicts chosen option
+160452	MT?	Translated snippet with literal passive construction
+160944	OTHERDATA	Reverse question-generation template over translated article
+161047	MT	LLM-style renewable energy answer in translated syntax
+161132	MISMATCH	Question is cut passage; answer is its continuation
+161159	MT?	Transliterated "Kolar Gold Fields", literal relative clause
+161195	MT	Stray article "தி", broken literal sentences
+161293	MT?	Literal "மற்றும்" chained translated snippet
+161317	MT	LLM explanation, "முதல்-நபர் ஒருமை" literal grammar terms
+161467	OTHERDATA	Wikipedia passage with extracted span, no question
+161488	MT	"elite group of nuclear nations" literal translation
+161704	MT	Arizona fun-facts translationese, "tapestry" as திரைச்சீலை
+162238	MT	LLM-style business negotiation answer in translated syntax
+162490	MT?	"in response to female infanticide" literal rendering
+162493	MT	Transliterated ship name, dangling "பெருங்கடல்" fragment
+162778	MT?	Machine-generated answer containing Devanagari word, wrong facts
+163189	MT	English term kept, "இரட்டை ஹெலிக்ஸ்", translated snippet syntax
+163232	MT	Translated snippet about Neanderthal flute, literal "மற்றும்" clause joining
+163360	OTHERDATA	Wikipedia passage with extracted answer span, no question
+163381	MT	Translated news snippet, "முதல் இருப்பை", transliterated terms
+163543	MT	Literal "ஏனெனில்" fragment sentence mapped from English
+163580	MT?	Stiff translated encyclopedia text on fax etymology
+163735	MT	"தலைப்பு ... விஞ்ஞானிகளுக்கு செல்கிறது" literal English rendering
+163738	OTHERDATA	Passage continuation template, answer is one word fragment
+163802	MT?	First sentence reads as translated snippet, date garbled
+163837	OTHERDATA	Passage continuation template, question is not a question
+163920	MT?	Translated current-affairs text, transliterated terms, answer inconsistent
+164200	MT	Translated medical text, "தீங்கு விளைவிக்கும் இரத்த சோகை" literal
+164279	MT	"மாற்றப்படும் அல்லது மாற்றப்படும்" duplicated literal translation
+164296	MT?	Transliterated "பிளாட்டிஹெல்மின்த்" snippet, likely translated
+164306	MT	LLM-style generic answer in translated syntax
+164356	MT	Translated snippet, "யுனைடெட் கிங்டம்", "ஆகியவை அடங்கும்" structure
+164383	MT	Translated physics answer, "சரியான பதில்", literal terms
+164671	MT	"வாத்துகள் மற்றும் வாத்துகளையும் ஆதரிக்கின்றன" literal translation
+164777	MT	"தரையில் விதைகளிலிருந்து" mistranslates ground seeds
+165244	OTHERDATA	Passage continuation template, question is a fragment
+165262	MISMATCH	Answer does not fit question; translated dataset template
+165538	MT?	Stiff passive snippet about kotwal, likely translated
+165784	MT	Translated snippet, "புரோட்டிஸ்டுகள் மற்றும் பாக்டீரியா இரண்டையும்"
+165817	MT?	Passive translated-snippet style about diphtheria
+166045	MT?	LLM-style list, "அர்ப்பணிக்கப்பட்ட", ungrammatical opening
+166121	OTHERDATA	Wikipedia passage continuation template, no question
+166372	MT	"அனிமாலியா இராச்சியத்தில்", "கூலோமேட் மற்றும் டிரிப்ளோபிளாஸ்டிக்" translationese
+166382	MT?	Stiff translated explanation of Deccan etymology
+166388	MT	"திட்டப் புலி", "சிறப்பு நோக்க வாகனம்" literal scheme names
+166509	MT	Generic "James" story in translationese
+166668	MT	Translated snippet, "சுற்றுச்சூழல் காரணங்களில் ஈடுபட்டுள்ள"
+166708	MT	Translated snippet about laparoscopy, literal phrasing
+166721	MT	Show title translated word for word, English word order
+166832	MT	Translated definition, "நனவான நிகழ்வுகளைக் குறிக்கிறது, மேலும் குறிப்பாக"
+166848	MT	"தொழிலாளர்கள் மற்றும் தொழிலாளர்களின்" duplicated literal translation
+166923	OTHERDATA	Translated Wikipedia passage with extracted answer span
+167081	MT	Translated coral text, "கிளர்ச்சியான நீரில்", transliterated terms
+167158	MT	Translated amoeba question and answer, nonsensical literal wording
+167537	MT	Translated snippet, "பிரசங்கத்தின் பெரும்பகுதியை ... வழங்கினார், அங்கு அவர்"
+167800	OTHERDATA	Passage continuation template, no question
+167835	OTHERDATA	Wikipedia passage continuation template, no question
+167849	OTHERDATA	Wikipedia passage continuation, question is not a question
+167922	MT	LLM-style comparison in translated syntax
+167948	OTHERDATA	News article text with continuation, no question
+167971	MT	"Sam and Sally" seed story in translationese
+168204	MT	"பாரம்பரியமாக", "கணக்கை உருவாக்கிய" literal English rendering
+168558	OTHERDATA	Wikipedia passage with extracted answer span, no question
+168619	OTHERDATA	Wikipedia passage continuation template, no question
+168653	MISMATCH	Answer quotes poem line instead of choosing word split
+168776	MT?	stiff "மற்றும்" clause chaining, literal award phrasing
+169061	OTHERDATA	Wikipedia passage as question with extracted answer span
+169075	MT	"founding fathers" rendered literally, English word order
+169108	MT?	literal copula sentences, repetitive translated phrasing
+169315	MT	LLM-style answer, "drivers" literal, translated syntax
+169356	MISMATCH	news fragment, does not name the test
+169949	MISMATCH	question is a topic; answer starts mid-passage
+170060	MT	translated anatomy text, also does not answer question
+170232	MT	Andy ant and Gus grasshopper story, translationese
+170264	MT?	literal "பாய்கிறது மற்றும்" structure, colon list
+170378	OTHERDATA	Wikipedia sentence split as passage continuation
+170405	MT	Andy ant and Gus grasshopper story, translationese
+170437	MT?	Texas French settlers question, literal translated phrasing
+170646	MISMATCH	question is a fragment, not a question
+170723	MT?	translated Wikipedia list, "கில்டுகள்", unfinished sentence
+170782	MT	Sam story, generic non-Indian content in translationese
+170812	MISMATCH	clickbait article headline as question, not an instruction
+170902	JUNK	clickbait recipe blog headline and promotional intro
+171082	OTHERDATA	Wikipedia passage with extracted answer span
+171178	MT?	literal phrasing about tundra, autonomy sentence garbled
+171267	MT	Sam story, translationese passage and answer
+171478	MT?	stiff translated sentence joined with "மற்றும்"
+171514	MT?	"efficient controlled heat radiator system" literal rendering
+171645	MT?	transliterated terms, literal translated syntax
+171703	OTHERDATA	news article passage with extracted quote as answer
+171724	MISMATCH	question is a statement; answer repeats it
+171865	MT?	literal "இயக்கம் மற்றும் ... கருதப்படுகிறது" translated structure
+171968	MT	explanatory translationese, "பெரியார் நம்புகிறார்", LLM style
+172069	MT	translated paraphrase-detection template about Romanian rivers
+172138	MT?	"remembered for his role" literal rendering
+172153	MT?	"institutional hardware", literal translated scheme description
+172397	OTHERDATA	Wikipedia passage continuation with fragment answer
+172435	MT	transliterated bird names, "home to", "designated Ramsar site"
+172661	MT	garbled literal translation about midnight sun
+172825	MT	LLM-style data privacy answer in translated syntax
+172885	OTHERDATA	news passage with extracted answer span, no question
+172905	MT	translated encyclopedia entry, "பாக்.", literal parentheticals
+173257	MT?	biographical tail literal: "சுதந்திர ஆர்வலர்", "பலமொழியாளர்"
+173370	MT	"billion-litre idea", broken translated sentence
+173601	MT?	Spam-classification prompt; "100 ஆயிரம் டாலர்" literal rendering
+173697	MISMATCH	Question is only a year fragment; answer continues passage
+173717	MT	Literal English word order: who plays evil doctor
+173988	MT	"Boy Meets World" title translated literally; English syntax
+174134	OTHERDATA	Template: write context containing answer; Wikipedia passage
+174185	MT?	"Key points" style translated explanation, stiff syntax
+174220	MT	Broken translated syntax about globulin test
+174576	MT?	Literal translated sentences about bat echolocation
+174629	MT?	Stiff translated biography sentence with "மற்றும் ... ஆவார், அவர்"
+174736	MT	Translated news text, "ஐகேவின் வருகை", English structure
+174853	MT?	"First effective polio vaccine" literal rendering
+175036	MISMATCH	Question is a statement, not a question; passage continuation
+175129	MT?	"மத்திய சக்திகள்", literal translated sentence structure
+175268	MT?	Translated biography line with transliterated nickname
+175779	MT	LLM-style explanation in translationese about memory
+175822	MT	"இதுவரை" for "by far"; literal translation
+175849	MISMATCH	Answer is only an introductory fragment, no content
+175920	MT	"legends" rendered புராணக்கதைகள்; "ஸ்தாபக பிதாக்கள்" literal
+176006	MT?	Translated sentence about Enron approaching government
+176252	MT?	Literal "Part XIII of Versailles treaty" phrasing
+176349	MISMATCH	Question is a sentence fragment; answer continues it
+176851	MT	LLM-style beach story in word-for-word translationese
+177256	MT	Translated paraphrase-detection template sentences
+177266	JUNK	Meaningless invented words and incoherent claims
+177484	MT?	Stiff translated opening sentence about Champaran
+177565	MT	"c." rendered "சி."; literal encyclopedic translation
+177629	MT	Literal translation about cat field of vision
+177668	MISMATCH	Question is a broken fragment; answer continues passage
+177741	MT?	Opening sentence reads as literal translation
+177919	MT?	Unnatural translated sentence about textile economy
+178484	OTHERDATA	Passage-plus-question template; translated Wikipedia text
+178989	MT	Translated colostrum sentence; question-generation template
+179132	OTHERDATA	Wikipedia passage with extracted answer span, no question
+179168	MT	LLM-style translated question list on electromagnetic radiation
+179397	MT	literal translationese; "we call it goal" phrasing
+179428	MT?	stiff phrasing, "civil space programme" rendered literally
+179653	OTHERDATA	passage-continuation template over Wikipedia text
+179799	MT?	"Indira Point" rendered literally; stiff contrast sentence
+179952	MT	translated biography; odd literal wording; no quote shown
+180097	MT	"these organs vote simultaneously but separately" literal translation
+180204	MT	"key points" boilerplate, literal translated explanation
+180339	MT	refraction text in translationese; "bending power" transliterated
+180736	MT	"first-past-the-post", "body dissolved" literally translated
+180820	MT	translated explanation; unnatural syntax
+180850	MT?	"heptathlete" transliterated; stiff short sentences
+180904	MT	ant colony explanation in literal translated syntax
+180925	OTHERDATA	Wikipedia passage with extracted answer span; no question
+181054	MT?	"assembly buildings" literal rendering of building classes
+181349	MT	LLM-style answer; "over-extraction" literal translation
+181527	MT?	Tamil book titles garbled as if back-transliterated
+181580	OTHERDATA	news article generated from headline template
+181725	MT	"origin of this phrase" literal translation, stiff syntax
+181831	MT	nonsensical machine-translated story fragment; no question
+181861	MT	translated US trivia about Florida county sheriff
+181933	MT?	convoluted definition that maps back to English
+182019	MT	"Chandragupta II"; English clause order with "மேலும்"
+182390	MT	"heat radiator" literal; translated physiology sentence
+182495	MT	"known to bite late night" literal translation
+182976	MT	programming definition literally translated; "classes" as school classes
+183152	MT	LLM-style answer; "drivers" literal; translated syntax
+183181	MT	translationese question and answer about Avvaiyar
+183317	MT	"interesting facts" ostrich text in literal translation
+183451	MT	translated US soap-opera trivia; stray "தி" article
+183508	OTHERDATA	passage-continuation template over Wikipedia text
+183839	OTHERDATA	Wikipedia passage with extracted answer span; no question
+183990	OTHERDATA	Wikipedia passage with extracted answer span; no question
+184093	MT	"undisputed father"; literal English sentence structure
+184127	MT	pericardium description transliterated and literally translated
+184143	MT	"Dutch navigator" transliterated; passive English syntax
+184163	MT	LLM-style wetlands answer in translated syntax
+184205	MT	"ground seeds" mistranslated as floor; literal syntax
+184321	MT	"On Floating Bodies" transliterated; translated syntax
+184489	MT	"physical currency" mistranslated as body currency
+184849	MT	quote machine-translated; "automatic lathe", stiff wording
+184881	MT	dialysis text with literal "your kidneys" phrasing
+184985	MT?	"this period saw many dynasties" English idiom
+185162	MT	essay in translationese; "see headings below" boilerplate
+185193	MT?	generic LLM-style answer with repeated stiff passive
+185278	MT	spider web text literally translated; "Cretaceous amber"
+185580	MT?	"unique mixture" phrasing; translated-looking definition
+185747	MT	American Revolution text in literal translation
+185913	MT?	Translationese Wikipedia text; does not directly answer India date
+186427	MT?	Stiff translated-style sentence with transliterated company name
+186549	MT	English-style rhetorical opening, literal translated syntax
+186626	MT	Microbial flora rendered as plants; vertebrates mistranslated
+186644	MT?	Stiff translated explanation about LGBTQ+ rights
+186808	OTHERDATA	Headline-to-article template over BBC news text
+186843	MT?	Marginalized sections rendered literally; translated feel
+187261	MT	Primary drivers literal; farms, ranches duplicated; translationese
+187399	MT?	Translated-style sentence structure about Himalaya ranges
+187430	MISMATCH	Question is only a title; answer is textbook fragment
+187485	MT	Literal garbled translation of English news sentence
+187515	MT?	Literal definition, combination rendered as mixture
+187521	MT?	Second half translated encyclopedia text on fertilizers
+187625	MT	Operate rendered as surgery; literal English syntax
+187663	MT?	Second part stiff translated syntax with 1850CE
+187865	MT	Literal translated sentence on fundamental rights
+188073	MT?	Translated-style definition, repeated Indian
+188169	MT	Garbled literal translation about air force overhaul
+188263	MT?	Translated Wikipedia sentence with relative clause chain
+188264	MT	Translationese: fundamental thread, field driven by dependence
+188359	MT?	Polymath transliterated; translated bio sentence
+188398	MT?	Translated-style relative clauses about SAARC
+188520	MISMATCH	Passage without question; answer is extracted span
+188532	MT	LLM-style answer in translated syntax
+188867	MT	Cartoon strip literal; transliterated illustrator, translated syntax
+189300	MT?	Generic essay with translated-sounding definitions
+189584	MT	Melt in your mouth rendered literally
+189780	MT	Athlete mistranslated; most famous for literal
+189820	MT	Transliterated bird names, home to literal
+189981	MT	Poet laureate mistranslated; literal English syntax
+190074	MT	Translated medical text with literal syntax
+190099	MT?	Literal definition with article-like oru
+190136	OTHERDATA	Wikipedia passage with extracted span, no question
+190199	MT?	Lion Capital mistranslated as capital city
+190297	MT?	Often said construction; translated feel
+190320	MT	Cases and outbreaks mistranslated literally
+190665	MT	Generated story and moral in translationese
+190681	MT	Also spelled rendered literally; translated Wikipedia
+190706	MT?	Period saw dynasties literal idiom
+190771	MT	Rich history literal; translated syntax
+190985	MISMATCH	Question is sentence fragment; answer continues passage
+191066	MT	Translated bio with chained relative clauses
+191226	MT	Best seller literal; translated English syntax
+191428	MT	Generated story moral; honesty and honesty duplicate
+191546	MT	LLM-style carbon footprint answer in translated syntax
+191550	MISMATCH	Question is sentence fragment; answer continues passage
+191577	MISMATCH	Question is sentence fragment; answer continues it
+191877	MT	Literal translated description of Pongal
+191906	MT?	Later part translated facts, sulfur planet wording
+192083	MT?	Cellular functions phrase; translated explanation
+192105	MT?	Literal translated list of computer components
+192269	MISMATCH	Question is a single word, not a question
+192274	MT	Pets as wonderful companions; literal translationese
+192518	MT?	First sentence translated; marginalized sections literal
+192875	MT	literal "credited with discovery" phrasing, stiff English word order
+193040	MT?	stiff translated-sounding sentence about Pitman shorthand
+193132	MT	transliterated atrium/ventricle, literal English syntax
+193428	MISMATCH	question is a sentence fragment, answer continues passage
+193629	MT	literal translated sentences about paper industry capacity
+193879	MT?	literal computer terms, list in translated syntax
+194122	MT	literal translation; "correct answer" stamp explanation
+194139	MISMATCH	answer is garbled letter fragments
+194140	MT	translated tax text, English word order
+194346	MT?	cross-country skiing rendered literally
+194540	MT	literal translated explanation, unnatural syntax
+194718	MT	translated sentence, broken date, stiff syntax
+194733	MT	night blindness, "circulating form" rendered literally
+194796	MT	literal Newton's law translation, "body at rest"
+194821	MT	translated paper mill text, literal "capacity"
+195209	MT?	question literal "how many months make up a century"
+195299	MT	translated reading passage about Lily, translationese
+195548	MT	literal "charged on consolidated fund" translation
+195594	MISMATCH	answer carries own options, unrelated temple text
+195643	MISMATCH	question is not a question, just a phrase
+195771	MT	translated report, "monumental event proved" literal phrasing
+195829	OTHERDATA	Wikipedia passage continuation template
+195873	MT	translated story about Sam, translationese
+195955	MT	translated manager scenario about Sarah, literal syntax
+195956	MT	literal "milk produced by hippo females"
+195988	MT	machine-translated paraphrase-pair template
+196080	MT?	news text with translated-sounding phrasing, transliterated convoy
+196105	MT	translated medical text, "your bloodstream" literal
+196303	MISMATCH	answer merely repeats the question
+196671	MT?	first sentences literal translation of English
+196854	OTHERDATA	Wikipedia passage with extracted answer, no question
+196956	MT	translated multi-hop question, unnatural Tamil
+197013	MT	translated pet descriptions, literal English phrasing
+197021	MT	translated typhoid text, literal syntax
+197131	OTHERDATA	Wikipedia passage continuation template
+197206	MT?	odd unnatural sentences about consonants
+197401	MT	literal "(all Buddhist)" translated cave description
+197460	MT	TV show title translated word for word
+197592	OTHERDATA	headline generation for news text
+197977	MT	machine-translated paraphrase pair, Latin names, broken syntax
+198075	OTHERDATA	Wikipedia passage with extracted span, no question
+198089	MT	translated academic abstract, heavy translationese
+198172	MT	"நடுத்தர காதில்" literal middle ear; English relative-clause syntax
+198187	MT?	LLM-style list answer; rivers "flow in Bay of Bengal" stiffly
+198825	MT?	Stiff translated syntax about SAARC secretariat and foreign service
+199086	MISMATCH	Question depends on missing pictures; answer is bare word list
+199195	MT	Question is a statement; "தாக்குதலின் காட்சியாக" literal scene of assault
+199214	MT?	Stiff physics explanation; ungrammatical "ஒளிக்கற்றை பிரிக்கும்"
+199215	MT	August Offer; English clause order, dangling fragment in parentheses
+199233	OTHERDATA	Continue-the-news-article template; answer starts mid-word
+199247	MT	"திட்ட புலிகளால் நிர்வகிக்கப்படுகின்றன" literal Project Tiger rendering
+199312	MT	"ஒரு மருத்துவ நிலை, இது உங்கள்" literal English health text
+199314	MT	Baseball definition in literal English relative-clause order
+199325	MT	"முக்கிய இயக்கிகள்" key drivers; translated question and answer
+199378	MT	Herodotus bio; "விரிவான கணக்கை எழுதியதற்காக அறியப்படுகிறார்" literal
+199499	MT	"மருத்துவ மருத்துவர்", "தனது கதையைச் சொன்னார்"; broken translated sentences
+199911	MT	Literal news translation; nonsensical "பெருகிவரும் பெருந்தீமையை" for glut
+200130	MT	Garbled translated bicycle definition, repeated "சைக்கிள் ஓட்டுபவர்"
+200252	OTHERDATA	Wikipedia passage with extracted answer span "2002"
+200302	MISMATCH	Answer is broken passage fragment, does not explain the uprising
+200457	MT	"அனைத்து சுற்று வளர்ச்சிக்கு", "நிலத்தின் அடிப்படை சட்டம்" literal English
+200509	MT?	LLM-style generic sectioned answer with factual muddle
+200536	MT	"இலக்கங்கள்" for digits, "பிற்சேர்க்கை எலும்பு அமைப்பு" literal
+200815	MT	"பாத்திரங்கள் இல்லை" for blood vessels; hemolymph translated literally
+201064	MT	"கங்கை நதி அல்லது கங்கை நதி" Ganga/Ganges duplicate translation
+201125	MT	Euclid answer in translationese; "போஸ்டுலேட்டுகளைப்" transliterated
+201137	MT	Literal English geography sentence; "நாடு ... பிரிக்கப்பட்டு" order
+201196	MT?	Explanation reads like translated English tribe description
+201470	MT	"எபோலா இலவசம்" for Ebola-free
+201586	MT	"பின்பற்றுபவர் அல்லது பின்பற்றுபவர்", "ஆழமாகப் பாதிக்கப்பட்டு" literal
+201949	MISMATCH	Question is a Wikipedia sentence start, answer its continuation
+202054	JUNK	Clickbait recipe headline and promotional blog text
+202076	MT	"பண்ணைகள் அல்லது பண்ணைகளில்", fiber as "நார்ச்சத்து"; literal translation
+202313	MT?	Explanation of COP conferences in stiff translated syntax
+202347	MT	Rohit story in translationese; "தெரிவிக்கத் தேர்ந்தெடுத்தார்"
