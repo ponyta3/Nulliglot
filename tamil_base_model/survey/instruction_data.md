@@ -101,6 +101,7 @@ machine-translated are dropped.
 - Passage tasks are built by `scripts/make_passage_tasks.py`: 39,135 training rows, 1,840
   validation rows and 1,831 test rows over nine tasks (see the README, 3 Dec 2026).
 
-## Open
-
-- IndicQA: train on it, test on it, or split it by passage?
+- IndicQA is a test only, never training (3 Dec 2026): its passages are Tamil Wikipedia
+  text, where machine-translated articles cannot be ruled out, and training on it would
+  remove the only human-written test of a free question about a passage. 1,164 questions are
+  used (`data/instruct/set/test_indicqa.jsonl`).

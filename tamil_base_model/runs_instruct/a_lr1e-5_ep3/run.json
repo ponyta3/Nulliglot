@@ -1,0 +1,48 @@
+{
+ "settings": {
+  "set_dir": "/scratch/pgopalan/tamil_base_model/data/instruct/set",
+  "base_model_dir": "/scratch/pgopalan/tamil_base_model/models/h_24L_wd08_lr1e3_ep24/best",
+  "out_dir": "/scratch/pgopalan/tamil_base_model/models_instruct/a_lr1e-5_ep3",
+  "epochs": 3,
+  "batch_tokens": 16384,
+  "lr": 1e-05,
+  "min_lr_ratio": 0.1,
+  "warmup_ratio": 0.05,
+  "weight_decay": 0.1,
+  "beta2": 0.95,
+  "clip": 1.0,
+  "context": 1024,
+  "evals_per_epoch": 2,
+  "gen_per_task": 60,
+  "samples": 12,
+  "max_steps": 0,
+  "limit_rows": 0,
+  "seed": 1,
+  "device": "auto"
+ },
+ "parameters": 251106048,
+ "device": "cuda",
+ "gpu": "NVIDIA A100-SXM4-40GB",
+ "train_rows": 47248,
+ "train_rows_dropped_too_long": 0,
+ "train_tokens": 7733397,
+ "train_answer_tokens": 1905443,
+ "val_rows": {
+  "aya": 244,
+  "passage": 1840
+ },
+ "generated_rows": 520,
+ "steps_per_epoch": [
+  478,
+  478,
+  478
+ ],
+ "total_steps": 1434,
+ "warmup_steps": 71,
+ "prompt_format": "<|begin_of_text|><|user|>{instruction}\\n\\n{input}<|assistant|>{output}<|end_of_text|>",
+ "versions": {
+  "torch": "2.15.0+cu132",
+  "transformers": "5.22.2",
+  "python": "3.11.7"
+ }
+}

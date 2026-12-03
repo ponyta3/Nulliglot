@@ -259,8 +259,85 @@ no model, tokenizer or data with them.
   - Only sentences that can be cut without doubt are used as answers (rules at the top of the
     script). Checked on all rows: every answer sentence occurs exactly once in its passage. A
     second run writes the same files.
-  - The Tamil instruction wordings were written by Claude and still have to be checked by a
-    Tamil speaker.
+  - The Tamil instruction wordings were written by Claude and read by the user, a Tamil
+    speaker, on 3 Dec 2026: accepted as they are.
+- **3 Dec 2026: instruction set put together.** `scripts/make_instruct_set.py` writes
+  `data/instruct/set/`:
+
+  | File | Rows | Questions without a passage (Aya) | Passage tasks |
+  |---|---|---|---|
+  | `train.jsonl` | 47,248 | 8,113 (514,000 answer words) | 39,135 (551,000 answer words) |
+  | `val.jsonl` | 2,084 | 244 | 1,840 |
+  | `test.jsonl` | 2,089 | 258 | 1,831 |
+  | `test_indicqa.jsonl` | 1,164 | | IndicQA, test only |
+
+  - Aya questions are split by a hash of the question (94/3/3), so no validation or test
+    question is in training. Passage rows keep the document split of the base model.
+  - Nothing is repeated or weighted: counted in answer words the two kinds are about equal.
+  - IndicQA (`ai4bharat/IndicQA`, CC BY 4.0) is used as a test only. Its passages are Tamil
+    Wikipedia text, so it is kept out of training.
+- **3 Dec 2026: instruction model fine-tuned, five runs.** `scripts/finetune_instruct.py`
+  (`finetune_instruct.slurm`), from base model H. All weights are trained, the loss is counted
+  on the answer only, 3 epochs (1,434 steps), about 13 minutes per run on one A100. The prompt
+  is `<|begin_of_text|><|user|>{instruction}\n\n{input}<|assistant|>{output}<|end_of_text|>`;
+  the two markers are token ids 3 and 4, which the tokenizer had kept free. Only the peak
+  learning rate differs between the runs. Validation rows, each run at its best checkpoint
+  (lowest `val_loss`, the mean of the two losses):
+
+  | Run | Learning rate | Best at epoch | val_loss | Aya loss | Passage loss | Passage tasks exact |
+  |---|---|---|---|---|---|---|
+  | `a_lr1e-5_ep3` | 1e-5 | 2 | 1.5615 | 3.062 | 0.061 | 86.0% |
+  | `a_lr2e-5_ep3` | 2e-5 | 2 | 1.5205 | 2.991 | 0.050 | 89.0% |
+  | `a_lr5e-5_ep3` | 5e-5 | 2 | 1.5187 | 2.984 | 0.053 | 87.9% |
+  | `a_lr1e-4_ep3` | 1e-4 | 2 | 1.6031 | 3.144 | 0.063 | 85.0% |
+  | `a_lr2e-4_ep3` | 2e-4 | 3 | 1.7865 | 3.496 | 0.077 | 84.6% |
+
+  - "Passage tasks exact" is the mean over the eight tasks with one right answer, 60
+    validation rows each, generated greedily.
+  - 5e-5 and 2e-5 are equal within what 244 Aya validation rows can show; lower and higher
+    rates are worse. In the four lower-rate runs the Aya loss rises again in the third epoch.
+  - **Chosen: `a_lr5e-5_ep3`, checkpoint after 2 epochs** (lowest `val_loss`). At that
+    checkpoint six tasks are 92 to 100% exact; "last three words" is 53% and "sentence that
+    contains a given word" 77%. Headline word overlap (F1) is 0.25.
+  - Answers to 12 validation questions without a passage were read by Claude
+    (`runs_instruct/a_lr5e-5_ep3/samples.txt`): fluent Tamil, on the topic and in the form
+    asked for (an essay with headings, one option of a multiple choice); of 8 questions with
+    one right answer 1 was answered correctly; some answers repeat a phrase.
+  - Settings, logs, evaluations and samples of every run are in `runs_instruct/<run>/`; the
+    weights are on Hopper in `models_instruct/<run>/best/`.
+- **3 Dec 2026: final test of the instruction model.** `scripts/test_instruct.py`
+  (`test_instruct.slurm`), run once on `a_lr5e-5_ep3` (checkpoint after 2 epochs), on rows the
+  model never saw. The test files were not opened before. All answers are generated greedily.
+  Results and every generated answer are in `runs_instruct/a_lr5e-5_ep3/test/`.
+
+  | Passage task (test documents) | Rows | Exactly right |
+  |---|---|---|
+  | Copy the passage | 200 | 94.5% |
+  | First sentence | 200 | 99.0% |
+  | Last sentence | 200 | 93.5% |
+  | First three words | 100 | 96.0% |
+  | Last three words | 100 | 51.0% |
+  | Sentence that contains a given word | 500 | 91.6% |
+  | Sentence after a given sentence | 250 | 94.4% |
+  | Sentence before a given sentence | 250 | 86.8% |
+  | Mean of the eight tasks | | 88.4% |
+  | All 1,800 rows | 1,800 | 90.7% |
+
+  - Headline for a news text (31 rows): word overlap (F1) 0.39. Loss per answer token on all
+    1,831 passage rows: 0.041.
+  - Questions without a passage (258 Aya rows): loss per answer token 3.12 (validation: 2.98).
+    Of the 87 questions whose expected answer has at most 5 words, the generated answer
+    contains the expected answer in 12 (13.8%). The count is loose in both directions: a right
+    answer in other words is missed, and a multiple-choice answer that lists several options
+    is counted. So the model knows few facts, as expected from 95 million words.
+  - IndicQA (1,164 free questions about a Wikipedia passage, a task the model was not trained
+    on): exact match 0%, word F1 0.03, the generated answer contains an expected answer in
+    12.6%, and only 3.6% of the generated answers are a piece of the passage. Read by Claude,
+    12 answers: the model does not pick the answer out of the passage; it writes a sentence or
+    more on the topic of the question (median 15 words), often repeating the question.
+  - What this means: goal 1 (answer from a passage) is reached for the fixed tasks the model
+    was trained on, and not for a free question about a passage. Goal 2 (a relevant answer
+    without a passage) is reached in form and topic, not in facts.
 
 ## Not decided yet
 
@@ -271,8 +348,8 @@ no model, tokenizer or data with them.
   (3 Dec 2026).
 - Model size is no longer open: 24 layers, 251.1 million parameters, vocabulary 32,000,
   context 1,024 (run H, 29 Nov 2026).
-- The instruction stage: where Tamil instruction data that is not machine-translated comes
-  from.
+- The instruction data is no longer open: Aya after every row was read, and passage tasks
+  built from the strict corpus (3 Dec 2026).
 - The exact row filter is no longer open: the cleaners keep a paragraph when at least 90% of
   its words are in Tamil script (`scripts/textutil.py`, `is_tamil`).
 - Advisor agreement and Hopper compute for the pre-training run.
@@ -282,7 +359,8 @@ no model, tokenizer or data with them.
 | Folder | Content |
 |---|---|
 | `survey/` | `final_list.md` is the final list of sources; `exclusions/` holds the items to drop; `strict_shortlist.md` is the full survey result (`dataset_shortlist.md` is the earlier, looser list); `probe.py` samples a Hugging Face dataset and measures how much of it is Tamil script |
-| `scripts/` | `aya_prepare.py` and `make_passage_tasks.py` build the instruction data; download, OCR, cleaning and duplicate-removal scripts (`build_corpus.slurm` rebuilds `data/final/`); `tokenizer.slurm` makes the split and trains and compares the tokenizers; `prepare_tokens.py` and `pretrain.py` (with their `.slurm` files) make the token files and pre-train the model; `test_model.py` runs the final test on the chosen model |
+| `scripts/` | `aya_prepare.py`, `make_passage_tasks.py` and `make_instruct_set.py` build the instruction data; `finetune_instruct.py` trains the instruction model and `test_instruct.py` runs its final test; download, OCR, cleaning and duplicate-removal scripts (`build_corpus.slurm` rebuilds `data/final/`); `tokenizer.slurm` makes the split and trains and compares the tokenizers; `prepare_tokens.py` and `pretrain.py` (with their `.slurm` files) make the token files and pre-train the model; `test_model.py` runs the final test on the chosen model |
 | `data/`, `models/` | downloaded text and model weights; kept on the laptop and Hopper only, not in git |
 | `tokenizer/`, `logs/` | the six Tamil tokenizers (`bpe_<size>/`), their comparison and the character count; logs |
+| `runs_instruct/` | per fine-tuning run of the instruction model: the same kind of files; the weights are on Hopper in `models_instruct/<run>/best/` |
 | `runs/` | per pre-training run: settings (`run.json`), training log, evaluations (`eval.tsv`) and text samples; the weights are on Hopper in `models/<run>/` |

@@ -16,8 +16,9 @@ Every row has: id, kind (aya or passage), task, instruction, input (empty for ay
   passage tasks have many rows with short answers; counted in answer words the two are close
   (see STATS.tsv), so neither is repeated.
 - test_indicqa.jsonl is a test only, never training: the Tamil part of IndicQA
-  (`ai4bharat/IndicQA`, CC BY 4.0), questions written by people about Wikipedia passages, the
-  1,277 questions whose answer is in the passage. It is kept out of training because its
+  (`ai4bharat/IndicQA`, CC BY 4.0), questions written by people about Wikipedia passages. Of the
+  1,277 questions with an answer, 1,164 are kept: 29 have no answer that is found in the
+  passage as written, and 84 do not fit the model with their passage. It is kept out of training because its
   passages are Tamil Wikipedia text, where machine-translated articles cannot be ruled out.
   It measures what the template tasks cannot: a free question about a passage. Each row has
   the instruction "read the passage and answer this question: ...", the passage as input, and
