@@ -247,6 +247,20 @@ no model, tokenizer or data with them.
   (`survey/exclusions/aya_flagged_rows.tsv`). 8,615 question and answer pairs are left
   (`data/instruct/aya/final.jsonl`). Template tasks built from the strict corpus are allowed
   for the passage part (the passage is real text, only the instruction line is fixed).
+- 3 Dec 2026: instruction data, second part: passage tasks (`scripts/make_passage_tasks.py`,
+  output in `data/instruct/passage/`, run on the laptop in under a minute).
+  - Nine tasks whose answer is in the passage: copy the passage; its first or last sentence;
+    its first or last three words; the sentence that holds a given word; the sentence after
+    or before a given sentence; and, for Wikinews, the headline of a news item. Each task has
+    two fixed Tamil instruction wordings.
+  - Rows: 39,135 for training from 9,083 training documents, 1,840 for validation from 110
+    validation documents, 1,831 for the test from 86 test documents (the split of the base
+    model). Passages have 54 words at the median and up to about 200.
+  - Only sentences that can be cut without doubt are used as answers (rules at the top of the
+    script). Checked on all rows: every answer sentence occurs exactly once in its passage. A
+    second run writes the same files.
+  - The Tamil instruction wordings were written by Claude and still have to be checked by a
+    Tamil speaker.
 
 ## Not decided yet
 
@@ -268,7 +282,7 @@ no model, tokenizer or data with them.
 | Folder | Content |
 |---|---|
 | `survey/` | `final_list.md` is the final list of sources; `exclusions/` holds the items to drop; `strict_shortlist.md` is the full survey result (`dataset_shortlist.md` is the earlier, looser list); `probe.py` samples a Hugging Face dataset and measures how much of it is Tamil script |
-| `scripts/` | download, OCR, cleaning and duplicate-removal scripts (`build_corpus.slurm` rebuilds `data/final/`); `tokenizer.slurm` makes the split and trains and compares the tokenizers; `prepare_tokens.py` and `pretrain.py` (with their `.slurm` files) make the token files and pre-train the model; `test_model.py` runs the final test on the chosen model |
+| `scripts/` | `aya_prepare.py` and `make_passage_tasks.py` build the instruction data; download, OCR, cleaning and duplicate-removal scripts (`build_corpus.slurm` rebuilds `data/final/`); `tokenizer.slurm` makes the split and trains and compares the tokenizers; `prepare_tokens.py` and `pretrain.py` (with their `.slurm` files) make the token files and pre-train the model; `test_model.py` runs the final test on the chosen model |
 | `data/`, `models/` | downloaded text and model weights; kept on the laptop and Hopper only, not in git |
 | `tokenizer/`, `logs/` | the six Tamil tokenizers (`bpe_<size>/`), their comparison and the character count; logs |
 | `runs/` | per pre-training run: settings (`run.json`), training log, evaluations (`eval.tsv`) and text samples; the weights are on Hopper in `models/<run>/` |
