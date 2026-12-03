@@ -1,0 +1,288 @@
+{
+ "args": {
+  "model": "iamshnoo/bul_100m",
+  "system": [
+   "phase2b=adapters/phase2b_lora/best",
+   "phase3=adapters/phase3_lora/best"
+  ],
+  "out": "adapters/perplexity_eval_2026-12-03.json",
+  "max_len": 512,
+  "device": "auto"
+ },
+ "results": {
+  "base": {
+   "plain": {
+    "alpaca_answers": {
+     "texts": 125,
+     "tokens": 28614,
+     "ppl": 34.96911884407641,
+     "loss": 3.5544653532764503
+    },
+    "passages": {
+     "texts": 230,
+     "tokens": 13463,
+     "ppl": 32.74821892039232,
+     "loss": 3.4888485764922335
+    },
+    "written": {
+     "texts": 30,
+     "tokens": 1165,
+     "ppl": 28.48235936523423,
+     "loss": 3.3492849259929085
+    }
+   },
+   "repeat": {
+    "passages": {
+     "tokens": 13463,
+     "ppl_second_copy": 29.191808733011968,
+     "loss": 3.3738881470782878
+    },
+    "written": {
+     "tokens": 1165,
+     "ppl_second_copy": 27.42662892729686,
+     "loss": 3.3115144001056196
+    }
+   }
+  },
+  "phase2b": {
+   "plain": {
+    "alpaca_answers": {
+     "texts": 125,
+     "tokens": 28614,
+     "ppl": 240.2826144111603,
+     "loss": 5.481815790608468
+    },
+    "passages": {
+     "texts": 230,
+     "tokens": 13463,
+     "ppl": 295.97295379907206,
+     "loss": 5.690268077848925
+    },
+    "written": {
+     "texts": 30,
+     "tokens": 1165,
+     "ppl": 596.8238871392549,
+     "loss": 6.391622073455942
+    }
+   },
+   "repeat": {
+    "passages": {
+     "tokens": 13463,
+     "ppl_second_copy": 1.984675030136687,
+     "loss": 0.6854551879592665
+    },
+    "written": {
+     "tokens": 1165,
+     "ppl_second_copy": 2.7806511414513957,
+     "loss": 1.0226851238201615
+    }
+   },
+   "tasks": {
+    "copy": {
+     "ppl_own": 1.585505214197872,
+     "ppl_wrong": 586.0794083693418
+    },
+    "first_sentence": {
+     "ppl_own": 1.5420889245213212,
+     "ppl_wrong": 444.3679355885193
+    },
+    "last_sentence": {
+     "ppl_own": 2.2421303169893894,
+     "ppl_wrong": 492.52595030378416
+    },
+    "first_words": {
+     "ppl_own": 1.3643944751902435,
+     "ppl_wrong": 536.2520028402515
+    },
+    "last_words": {
+     "ppl_own": 4.016200691174084,
+     "ppl_wrong": 307.4734188410317
+    },
+    "second_sentence": {
+     "ppl_own": 1.9725715976020515,
+     "ppl_wrong": 385.58649877438575
+    },
+    "first_word": {
+     "ppl_own": 1.2308990253728633,
+     "ppl_wrong": 185.4845053816745
+    },
+    "last_word": {
+     "ppl_own": 6.841913965780027,
+     "ppl_wrong": 35.70179409393129
+    },
+    "sentence_with_word": {
+     "ppl_own": 2.2065929331155085,
+     "ppl_wrong": 418.4079720051654
+    },
+    "word_after": {
+     "ppl_own": 20.779937018819084,
+     "ppl_wrong": 39.1528436378356
+    },
+    "word_before": {
+     "ppl_own": 8.026995995992351,
+     "ppl_wrong": 24.902754584347583
+    },
+    "replace_word": {
+     "ppl_own": 2.1969802569937387,
+     "ppl_wrong": 379.35452129435237
+    },
+    "delete_word": {
+     "ppl_own": 2.2212879458655332,
+     "ppl_wrong": 401.9159055411712
+    },
+    "delete_first_sentence": {
+     "ppl_own": 2.009899807025641,
+     "ppl_wrong": 546.2180891082406
+    },
+    "delete_last_sentence": {
+     "ppl_own": 1.615974155779503,
+     "ppl_wrong": 451.9816406870816
+    },
+    "reverse_sentences": {
+     "ppl_own": 2.4229117056726777,
+     "ppl_wrong": 401.2676866309298
+    },
+    "copy_inline": {
+     "ppl_own": 1.6256866105034478,
+     "ppl_wrong": 620.4262397689498
+    },
+    "first_word_inline": {
+     "ppl_own": 1.3312137886455682,
+     "ppl_wrong": 162.66163548621205
+    },
+    "word_after_inline": {
+     "ppl_own": 18.483863193511013,
+     "ppl_wrong": 41.9416739629132
+    },
+    "replace_inline": {
+     "ppl_own": 2.3387836610153134,
+     "ppl_wrong": 416.1681324926266
+    },
+    "ALL": {
+     "ppl_own": 2.067322281560163,
+     "ppl_wrong": 427.57930371652463
+    }
+   }
+  },
+  "phase3": {
+   "plain": {
+    "alpaca_answers": {
+     "texts": 125,
+     "tokens": 28614,
+     "ppl": 19.442680260328117,
+     "loss": 2.967470663002288
+    },
+    "passages": {
+     "texts": 230,
+     "tokens": 13463,
+     "ppl": 27.70243083745425,
+     "loss": 3.3215201652077466
+    },
+    "written": {
+     "texts": 30,
+     "tokens": 1165,
+     "ppl": 60.292946410728305,
+     "loss": 4.0992151219445745
+    }
+   },
+   "repeat": {
+    "passages": {
+     "tokens": 13463,
+     "ppl_second_copy": 5.11034448441256,
+     "loss": 1.6312668157227723
+    },
+    "written": {
+     "tokens": 1165,
+     "ppl_second_copy": 7.637789676834162,
+     "loss": 2.0331082520055155
+    }
+   },
+   "tasks": {
+    "copy": {
+     "ppl_own": 2.0192252377512756,
+     "ppl_wrong": 69.77530905436825
+    },
+    "first_sentence": {
+     "ppl_own": 1.8553679962857437,
+     "ppl_wrong": 52.37176772248885
+    },
+    "last_sentence": {
+     "ppl_own": 3.1085782596158458,
+     "ppl_wrong": 75.74299147950781
+    },
+    "first_words": {
+     "ppl_own": 1.8756564926629016,
+     "ppl_wrong": 102.27238400397947
+    },
+    "last_words": {
+     "ppl_own": 6.073050646965762,
+     "ppl_wrong": 83.82852604668666
+    },
+    "second_sentence": {
+     "ppl_own": 2.783745545009961,
+     "ppl_wrong": 54.925496483379995
+    },
+    "first_word": {
+     "ppl_own": 1.414575242546518,
+     "ppl_wrong": 59.42580418759409
+    },
+    "last_word": {
+     "ppl_own": 10.2233431279415,
+     "ppl_wrong": 26.435818678056144
+    },
+    "sentence_with_word": {
+     "ppl_own": 2.7111092925004616,
+     "ppl_wrong": 63.25640658996931
+    },
+    "word_after": {
+     "ppl_own": 21.73823708237518,
+     "ppl_wrong": 41.931738303087954
+    },
+    "word_before": {
+     "ppl_own": 8.736181409338672,
+     "ppl_wrong": 18.26004902883327
+    },
+    "replace_word": {
+     "ppl_own": 2.8182418107243543,
+     "ppl_wrong": 93.8002681296831
+    },
+    "delete_word": {
+     "ppl_own": 2.6992087080391074,
+     "ppl_wrong": 78.83028260195428
+    },
+    "delete_first_sentence": {
+     "ppl_own": 2.7906492147259927,
+     "ppl_wrong": 62.06163468944213
+    },
+    "delete_last_sentence": {
+     "ppl_own": 1.9912563864956772,
+     "ppl_wrong": 55.99722702749811
+    },
+    "reverse_sentences": {
+     "ppl_own": 3.198828051378863,
+     "ppl_wrong": 44.83583208950729
+    },
+    "copy_inline": {
+     "ppl_own": 2.0341304596514154,
+     "ppl_wrong": 81.0907554609735
+    },
+    "first_word_inline": {
+     "ppl_own": 1.4930347707320675,
+     "ppl_wrong": 58.67562240152959
+    },
+    "word_after_inline": {
+     "ppl_own": 30.807727561982503,
+     "ppl_wrong": 54.886694208867006
+    },
+    "replace_inline": {
+     "ppl_own": 2.9782548750656512,
+     "ppl_wrong": 98.73957927139756
+    },
+    "ALL": {
+     "ppl_own": 2.655070406593371,
+     "ppl_wrong": 69.48097772048163
+    }
+   }
+  }
+ }
+}

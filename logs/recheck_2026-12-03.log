@@ -1,0 +1,166 @@
+=== phase2b_lora tasks
+W1203 10:52:54.578000 9434 .venv/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/111 [00:00<?, ?it/s]Loading weights:   1%|          | 1/111 [00:00<00:11,  9.70it/s]Loading weights: 100%|██████████| 111/111 [00:00<00:00, 1063.98it/s]
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+task                        n   exact  overlap  as_copy  stopped
+copy                       30   0.333    0.814    1.000    1.000
+first_sentence             30   0.633    0.830    0.481    1.000
+last_sentence              30   0.300    0.478    0.520    1.000
+first_words                30   0.633    0.879    0.256    1.000
+last_words                 30   0.100    0.570    0.272    1.000
+second_sentence            30   0.167    0.253    0.472    1.000
+first_word                 30   0.900    0.900    0.099    1.000
+last_word                  30   0.233    0.233    0.099    1.000
+sentence_with_word         30   0.233    0.364    0.536    1.000
+word_after                 30   0.067    0.067    0.099    1.000
+word_before                30   0.033    0.033    0.099    1.000
+replace_word               30   0.000    0.730    0.947    1.000
+delete_word                30   0.000    0.739    0.973    1.000
+delete_first_sentence      30   0.000    0.272    0.801    1.000
+delete_last_sentence       30   0.033    0.576    0.774    1.000
+reverse_sentences          30   0.000    0.521    1.000    1.000
+copy_inline                30   0.367    0.802    0.938    0.967
+first_word_inline          30   0.800    0.800    0.074    1.000
+word_after_inline          30   0.067    0.067    0.072    1.000
+replace_inline             30   0.000    0.657    0.850    1.000
+ALL                       600   0.245    0.529    0.518    0.998
+
+saved 600 rows to adapters/phase2b_lora/recheck_2026-12-03/test_tasks_eval.json
+=== phase2b_lora stage_b extraction
+W1203 10:53:48.363000 9506 .venv/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/111 [00:00<?, ?it/s]Loading weights: 100%|██████████| 111/111 [00:00<00:00, 6348.33it/s]
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+task                        n   exact  overlap  as_copy  stopped
+last_sentence              41   0.415    0.675    0.588    1.000
+first_words                60   0.633    0.873    0.282    1.000
+first_sentence             45   0.422    0.611    0.559    0.978
+last_words                 54   0.111    0.600    0.291    1.000
+ALL                       200   0.400    0.700    0.410    0.995
+
+saved 200 rows to adapters/phase2b_lora/recheck_2026-12-03/test_other_eval.json
+=== phase2b_lora copy
+W1203 10:54:08.345000 9524 .venv/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/111 [00:00<?, ?it/s]Loading weights: 100%|██████████| 111/111 [00:00<00:00, 6437.34it/s]
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+base {
+ "n": 100,
+ "stopped": 0.0,
+ "cyrillic_only": 1.0,
+ "empty": 0.0,
+ "avg_tokens": 200.0,
+ "overlap_true": 0.06404972528329919,
+ "overlap_wrong": 0.07932523287358106,
+ "loss_true": 3.6121897034187183,
+ "loss_wrong": 3.6440031736377096,
+ "loss_gap": 0.03181347021899139
+}
+Loading weights:   0%|          | 0/111 [00:00<?, ?it/s]Loading weights: 100%|██████████| 111/111 [00:00<00:00, 3524.71it/s]
+adapter {
+ "n": 100,
+ "stopped": 1.0,
+ "cyrillic_only": 0.83,
+ "empty": 0.0,
+ "avg_tokens": 59.97,
+ "overlap_true": 0.8900532118531459,
+ "overlap_wrong": 0.09614284970899173,
+ "loss_true": 0.1823753395119662,
+ "loss_wrong": 6.057259767027573,
+ "loss_gap": 5.874884427515607
+}
+
+metric                base    adapter
+n                 100.0000   100.0000
+stopped             0.0000     1.0000
+cyrillic_only       1.0000     0.8300
+empty               0.0000     0.0000
+avg_tokens        200.0000    59.9700
+overlap_true        0.0640     0.8901
+overlap_wrong       0.0793     0.0961
+loss_true           3.6122     0.1824
+loss_wrong          3.6440     6.0573
+loss_gap            0.0318     5.8749
+
+saved 100 rows with both generations to adapters/phase2b_lora/recheck_2026-12-03/test_copy_eval.json
+=== phase3_lora tasks
+W1203 10:55:29.444000 9656 .venv/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/111 [00:00<?, ?it/s]Loading weights: 100%|██████████| 111/111 [00:00<00:00, 6552.12it/s]
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+task                        n   exact  overlap  as_copy  stopped
+copy                       30   0.067    0.576    1.000    1.000
+first_sentence             30   0.367    0.685    0.481    1.000
+last_sentence              30   0.067    0.300    0.520    1.000
+first_words                30   0.433    0.761    0.256    1.000
+last_words                 30   0.067    0.414    0.272    1.000
+second_sentence            30   0.000    0.225    0.472    1.000
+first_word                 30   0.867    0.922    0.099    1.000
+last_word                  30   0.000    0.000    0.099    1.000
+sentence_with_word         30   0.133    0.371    0.536    1.000
+word_after                 30   0.067    0.067    0.099    1.000
+word_before                30   0.033    0.100    0.099    1.000
+replace_word               30   0.000    0.581    0.947    0.967
+delete_word                30   0.000    0.567    0.973    1.000
+delete_first_sentence      30   0.000    0.217    0.801    1.000
+delete_last_sentence       30   0.000    0.568    0.774    1.000
+reverse_sentences          30   0.000    0.444    1.000    1.000
+copy_inline                30   0.100    0.645    0.938    1.000
+first_word_inline          30   0.833    0.833    0.074    1.000
+word_after_inline          30   0.067    0.076    0.072    1.000
+replace_inline             30   0.000    0.475    0.850    0.967
+ALL                       600   0.155    0.441    0.518    0.997
+
+saved 600 rows to adapters/phase3_lora/recheck_2026-12-03/test_tasks_eval.json
+=== phase3_lora stage_b extraction
+W1203 10:57:29.799000 9760 .venv/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/111 [00:00<?, ?it/s]Loading weights: 100%|██████████| 111/111 [00:00<00:00, 6341.42it/s]
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+task                        n   exact  overlap  as_copy  stopped
+last_sentence              41   0.024    0.411    0.588    1.000
+first_words                60   0.483    0.816    0.282    1.000
+first_sentence             45   0.178    0.506    0.559    1.000
+last_words                 54   0.037    0.222    0.291    1.000
+ALL                       200   0.200    0.503    0.410    1.000
+
+saved 200 rows to adapters/phase3_lora/recheck_2026-12-03/test_other_eval.json
+=== phase3_lora copy
+W1203 10:57:59.294000 9813 .venv/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/111 [00:00<?, ?it/s]Loading weights: 100%|██████████| 111/111 [00:00<00:00, 6333.82it/s]
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+base {
+ "n": 100,
+ "stopped": 0.0,
+ "cyrillic_only": 1.0,
+ "empty": 0.0,
+ "avg_tokens": 200.0,
+ "overlap_true": 0.06404972528329919,
+ "overlap_wrong": 0.07932523287358106,
+ "loss_true": 3.6121897034187183,
+ "loss_wrong": 3.6440031736377096,
+ "loss_gap": 0.03181347021899139
+}
+Loading weights:   0%|          | 0/111 [00:00<?, ?it/s]Loading weights: 100%|██████████| 111/111 [00:00<00:00, 3617.55it/s]
+adapter {
+ "n": 100,
+ "stopped": 1.0,
+ "cyrillic_only": 0.87,
+ "empty": 0.0,
+ "avg_tokens": 55.31,
+ "overlap_true": 0.7047353784178441,
+ "overlap_wrong": 0.08998409223939502,
+ "loss_true": 0.38243223136916515,
+ "loss_wrong": 3.962301119007743,
+ "loss_gap": 3.5798688876385776
+}
+
+metric                base    adapter
+n                 100.0000   100.0000
+stopped             0.0000     1.0000
+cyrillic_only       1.0000     0.8700
+empty               0.0000     0.0000
+avg_tokens        200.0000    55.3100
+overlap_true        0.0640     0.7047
+overlap_wrong       0.0793     0.0900
+loss_true           3.6122     0.3824
+loss_wrong          3.6440     3.9623
+loss_gap            0.0318     3.5799
+
+saved 100 rows with both generations to adapters/phase3_lora/recheck_2026-12-03/test_copy_eval.json

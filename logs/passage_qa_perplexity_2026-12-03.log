@@ -1,0 +1,70 @@
+W1203 10:55:28.155000 9652 .venv/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/111 [00:00<?, ?it/s]Loading weights: 100%|██████████| 111/111 [00:00<00:00, 3796.68it/s]
+Loading weights:   0%|          | 0/111 [00:00<?, ?it/s]Loading weights: 100%|██████████| 111/111 [00:00<00:00, 6191.06it/s]
+Loading weights:   0%|          | 0/111 [00:00<?, ?it/s]Loading weights: 100%|██████████| 111/111 [00:00<00:00, 5059.69it/s]
+plain text perplexity (loss)
+  alpaca_answers   125 texts  28614 tokens base 35.0 (3.554)  phase2b 240.3 (5.482)  phase3 19.4 (2.967)
+  passages         230 texts  13463 tokens base 32.7 (3.489)  phase2b 296.0 (5.690)  phase3 27.7 (3.322)
+  written           30 texts   1165 tokens base 28.5 (3.349)  phase2b 596.8 (6.392)  phase3 60.3 (4.099)
+
+perplexity of the second copy of a repeated passage
+  passages        base 29.2  phase2b 2.0  phase3 5.1
+  written         base 27.4  phase2b 2.8  phase3 7.6
+
+answer perplexity per task: own prompt / prompt of another passage
+  copy                   phase2b    1.59 /    586.1   phase3    2.02 /     69.8
+  first_sentence         phase2b    1.54 /    444.4   phase3    1.86 /     52.4
+  last_sentence          phase2b    2.24 /    492.5   phase3    3.11 /     75.7
+  first_words            phase2b    1.36 /    536.3   phase3    1.88 /    102.3
+  last_words             phase2b    4.02 /    307.5   phase3    6.07 /     83.8
+  second_sentence        phase2b    1.97 /    385.6   phase3    2.78 /     54.9
+  first_word             phase2b    1.23 /    185.5   phase3    1.41 /     59.4
+  last_word              phase2b    6.84 /     35.7   phase3   10.22 /     26.4
+  sentence_with_word     phase2b    2.21 /    418.4   phase3    2.71 /     63.3
+  word_after             phase2b   20.78 /     39.2   phase3   21.74 /     41.9
+  word_before            phase2b    8.03 /     24.9   phase3    8.74 /     18.3
+  replace_word           phase2b    2.20 /    379.4   phase3    2.82 /     93.8
+  delete_word            phase2b    2.22 /    401.9   phase3    2.70 /     78.8
+  delete_first_sentence  phase2b    2.01 /    546.2   phase3    2.79 /     62.1
+  delete_last_sentence   phase2b    1.62 /    452.0   phase3    1.99 /     56.0
+  reverse_sentences      phase2b    2.42 /    401.3   phase3    3.20 /     44.8
+  copy_inline            phase2b    1.63 /    620.4   phase3    2.03 /     81.1
+  first_word_inline      phase2b    1.33 /    162.7   phase3    1.49 /     58.7
+  word_after_inline      phase2b   18.48 /     41.9   phase3   30.81 /     54.9
+  replace_inline         phase2b    2.34 /    416.2   phase3    2.98 /     98.7
+  ALL                    phase2b    2.07 /    427.6   phase3    2.66 /     69.5
+
+saved to adapters/perplexity_eval_2026-12-03.json
+W1203 10:57:03.540000 9651 .venv/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/111 [00:00<?, ?it/s]Loading weights: 100%|██████████| 111/111 [00:00<00:00, 5919.41it/s]
+Loading weights:   0%|          | 0/111 [00:00<?, ?it/s]Loading weights: 100%|██████████| 111/111 [00:00<00:00, 3918.66it/s]
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+Loading weights:   0%|          | 0/111 [00:00<?, ?it/s]Loading weights: 100%|██████████| 111/111 [00:00<00:00, 3717.61it/s]
+60 questions
+
+system    passage  choice_acc ppl_answer
+base      own           0.250       58.4
+base      swapped       0.233       61.2
+base      none          0.233       63.9
+phase2b   own           0.217       50.4
+phase2b   swapped       0.250      396.0
+phase2b   none          0.233      126.1
+phase3    own           0.267       36.8
+phase3    swapped       0.267      124.2
+phase3    none          0.300      173.8
+
+system    passage  rep    exact short_hit    hit  copied  stopped
+phase2b   own      1.1    0.000     0.050  0.417   0.217    0.933
+phase2b   own      1.0    0.000     0.000  0.550   0.350    0.883
+phase2b   swapped  1.1    0.000     0.000  0.017   0.283    0.967
+phase2b   swapped  1.0    0.000     0.000  0.017   0.400    0.917
+phase2b   none     1.1    0.000     0.000  0.000   0.000    1.000
+phase2b   none     1.0    0.000     0.000  0.000   0.000    1.000
+phase3    own      1.1    0.000     0.033  0.133   0.000    0.900
+phase3    own      1.0    0.000     0.050  0.233   0.000    0.900
+phase3    swapped  1.1    0.000     0.017  0.017   0.000    0.950
+phase3    swapped  1.0    0.000     0.017  0.033   0.033    0.900
+phase3    none     1.1    0.000     0.000  0.017   0.000    0.800
+phase3    none     1.0    0.000     0.000  0.017   0.000    0.683
+
+saved to adapters/passage_qa_eval_2026-12-03.json

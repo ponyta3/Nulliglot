@@ -15,6 +15,17 @@ own README.
   Bulgarian MMLU and ARC are at chance (25%).
 - Next step under discussion: continued Bulgarian-only pretraining of the base model.
 
+Re-check of 3 December 2026 (no new training):
+
+- The stored passage tests reproduce the 18 November numbers exactly.
+- On 60 new questions about what a passage says (`data/passage_qa/`), neither adapter gives an
+  exact answer, and picking the right word out of four from the passage is at chance (22% and
+  27%, chance 25%). `phase2b_lora` replies with a sentence of the passage or all of it.
+- Base model perplexity on held-out Bulgarian text is 29 to 35. `phase2b_lora` reads a repeated
+  passage back at perplexity 2.0 (base 29.2) but is at 240 to 600 on plain text.
+- Results: `adapters/passage_qa_eval_2026-12-03.json`, `adapters/perplexity_eval_2026-12-03.json`
+  and `adapters/<run>/recheck_2026-12-03/`.
+
 ## Layout
 
 | Path | Content |
@@ -22,8 +33,8 @@ own README.
 | `train_lora.py` | training (LoRA or full fine-tune, stop token, template embeddings) |
 | `instruct_prompt.py`, `stop_token.py` | prompt template and stop-token handling shared by all scripts |
 | `generate.py` | inference with an adapter and the decoding rules |
-| `eval_*.py` | test-set, reading-task, decoding and MMLU/ARC evaluations |
-| `make_*.py`, `split_data.py`, `prepare_benchmarks.py` | build the data sets for each stage |
+| `eval_*.py` | test-set, reading-task, passage-question, perplexity, decoding and MMLU/ARC evaluations |
+| `make_*.py`, `split_data.py`, `prepare_benchmarks.py` | build the data sets for each stage and the passage question test |
 | `make_plots.py`, `make_status_plots.py` | figures in `plots/` (first runs) and `plots_current_status/` (curriculum) |
 | `agents.py`, `dialogue_sim.py`, `ui.py`, `chat_bul_100m.py` | earlier base-model dialogue experiments |
 | `data/` | training, validation and test sets for every stage; `data/HANDOFF.md` describes the cleaning |
