@@ -177,6 +177,11 @@ no model, tokenizer or data with them.
   - The stronger weight decay, higher learning rate and longer training were taken from a
     literature search on training at 100 to 200 million tokens (arXiv 2509.14786 and others).
     The papers were not checked by hand; the comparison above is the check.
+- 28 Nov 2026: data decided: the base model is trained on the strict corpus only (95.3 million
+  words). Sangraha verified (about 2.2 billion words) is not used: 1 of 43 documents read in
+  the survey looked machine-translated and there is no label to remove such pages, and its
+  licence comes from the collector, not from the news sites the text was taken from. FineWeb-2,
+  IndicCorp v2 and HPLT 2.0 stay rejected for the reasons in `survey/strict_shortlist.md`.
 - 29 Nov 2026: pre-training finished; run H is the base model.
   - Four more runs, all with run B's settings (weight decay 0.8, learning rate 1e-3, context
     1,024). E and F train the 12-layer model longer. G and H use 24 layers (251.1 million
@@ -228,11 +233,21 @@ no model, tokenizer or data with them.
     about Sachin Tendulkar continues with a player from Colombia). Three of the eight samples
     fall into repeating one phrase, and a few words are malformed. This is what was expected
     from 95 million words: fluent Tamil, unreliable facts.
+- 3 Dec 2026: goal of the instruction model decided. It should do two things, if possible:
+  (1) answer from a passage given in the prompt, and (2) give a relevant answer to a question
+  that comes with no passage. Having both is wanted but not required. The base model is
+  uploaded to Hugging Face as a private repository, not a public one:
+  `pgopalan/tamil-base-251m` (weights, config, tokenizer and `model_card.md` as its README).
+  The corpus (`dataset_card.md`, `scripts/make_hf_dataset.py`) is built on the laptop in
+  `data/hf_dataset/` and is not uploaded.
 
 ## Not decided yet
 
-- The goal: a research model, or one that should answer questions well. This sets how much
-  data is needed.
+- The data is no longer open: the strict corpus only, 95.3 million words (28 Nov 2026). With
+  this much text the model writes fluent Tamil but its facts are unreliable.
+- What the instruction model should do is no longer open: answer from a passage given in the
+  prompt, and give a relevant answer when there is no passage; both if possible, not required
+  (3 Dec 2026).
 - Model size is no longer open: 24 layers, 251.1 million parameters, vocabulary 32,000,
   context 1,024 (run H, 29 Nov 2026).
 - The instruction stage: where Tamil instruction data that is not machine-translated comes
