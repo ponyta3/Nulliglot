@@ -29,6 +29,13 @@ Measured on the validation rows at every evaluation, written to eval.tsv
   loss_aya, loss_passage   loss per answer token for each kind of row
   val_loss                 the mean of the two, so both goals count the same; the checkpoint
                            with the lowest val_loss is kept in <out_dir>/best
+  loss_indicqa, em_indicqa, f1_indicqa, has_indicqa, from_passage_indicqa
+                           only when the set holds IndicQA rows (make_instruct_set.py
+                           --indicqa-train): the loss then also counts in val_loss (mean of
+                           three), and for every IndicQA validation question the generated
+                           answer is compared with the annotators' answers without punctuation:
+                           exact match, word F1, contains an expected answer, is a piece of
+                           the passage
   em_<task>                share of --gen-per-task validation rows of a passage task for which
                            the generated answer (greedy) is exactly the expected one, after
                            white space is made uniform; em_all is their mean over the tasks
@@ -37,7 +44,7 @@ Measured on the validation rows at every evaluation, written to eval.tsv
 samples.txt holds, for every evaluation, the answers generated for a fixed set of validation
 questions without a passage, to be read by eye.
 """
-import argparse, json, math, os, random, shutil, sys, time
+import argparse, json, math, os, random, re, shutil, sys, time
 
 import torch
 from tokenizers import Tokenizer
@@ -130,6 +137,21 @@ def norm(s):
     return " ".join(s.split())
 
 
+PUNCT = re.compile(r"[.,;:!?\"'“”‘’()\[\]\-–—]")
+
+
+def plain(s):
+    """Text without punctuation, for comparing short answers."""
+    return norm(PUNCT.sub(" ", s))
+
+
+def qa_scores(got, answers, passage):
+    """(exact, word F1, contains an expected answer, is a piece of the passage) for one generated answer."""
+    g, want = plain(got), [plain(x) for x in answers]
+    return (any(g == w for w in want), max(word_f1(g, w) for w in want),
+            any(w and w in g for w in want), bool(g) and g in plain(passage))
+
+
 def word_f1(a, b):
     a, b = a.split(), b.split()
     if not a or not b: return 0.0
@@ -169,6 +191,7 @@ def main():
     ap.add_argument("--evals-per-epoch", type=int, default=2)
     ap.add_argument("--gen-per-task", type=int, default=60, help="validation rows per passage task that are generated")
     ap.add_argument("--samples", type=int, default=12, help="validation questions without a passage whose answers are written to samples.txt")
+    ap.add_argument("--repeat-indicqa", type=int, default=1, help="times each IndicQA training row is used per epoch (they are few)")
     ap.add_argument("--max-steps", type=int, default=0, help="stop after this many steps (for tests); 0 = all epochs")
     ap.add_argument("--limit-rows", type=int, default=0, help="use only this many training rows (for tests)")
     ap.add_argument("--seed", type=int, default=1)
@@ -193,9 +216,12 @@ def main():
     dec = lambda ids: tok.decode(ids, skip_special_tokens=True)
     train_rows = load(os.path.join(a.set_dir, "train.jsonl"))
     if a.limit_rows: train_rows = train_rows[:a.limit_rows]
+    train_rows += [r for r in train_rows if r["kind"] == "indicqa"] * (a.repeat_indicqa - 1)
     val_rows = load(os.path.join(a.set_dir, "val.jsonl"))
     train = [e for e in (encode(tok, r, a.context) for r in train_rows) if e]
-    val = {k: [e for e in (encode(tok, r, a.context) for r in val_rows if r["kind"] == k) if e] for k in ("aya", "passage")}
+    kinds = ["aya", "passage"] + (["indicqa"] if any(r["kind"] == "indicqa" for r in val_rows) else [])
+    val = {k: [e for e in (encode(tok, r, a.context) for r in val_rows if r["kind"] == k) if e] for k in kinds}
+    qa_rows = [r for r in val_rows if r["kind"] == "indicqa" and encode(tok, r, a.context)]
     rng = random.Random(a.seed)
     gen_rows = []
     for t in EM_TASKS + ["headline"]:
@@ -227,6 +253,7 @@ def main():
 
     import transformers
     cols = ["val_loss", "loss_aya", "loss_passage", "em_all"] + ["em_" + t for t in EM_TASKS] + ["f1_headline"]
+    if qa_rows: cols += ["loss_indicqa", "em_indicqa", "f1_indicqa", "has_indicqa", "from_passage_indicqa"]
     json.dump({"settings": vars(a), "parameters": sum(p.numel() for p in net.parameters()), "device": str(dev),
                "gpu": torch.cuda.get_device_name(0) if cuda else None, "train_rows": len(train),
                "train_rows_dropped_too_long": len(train_rows) - len(train),
@@ -244,9 +271,14 @@ def main():
 
     def evaluate(step, epoch):
         net.eval()
-        m = {"loss_aya": answer_loss(net, val["aya"], a.batch_tokens, dev, amp),
-             "loss_passage": answer_loss(net, val["passage"], a.batch_tokens, dev, amp)}
-        m["val_loss"] = (m["loss_aya"] + m["loss_passage"]) / 2
+        m = {"loss_" + k: answer_loss(net, val[k], a.batch_tokens, dev, amp) for k in kinds}
+        m["val_loss"] = sum(m["loss_" + k] for k in kinds) / len(kinds)
+        if qa_rows:
+            enc = [encode(tok, r, a.context) for r in qa_rows]
+            got = generate(net, [p for p, x in enc], [min(48, a.context - len(p)) for p, x in enc], dev, amp)
+            sc = [qa_scores(dec(ids), r["answers"], r["input"]) for r, ids in zip(qa_rows, got)]
+            for i, c in enumerate(["em_indicqa", "f1_indicqa", "has_indicqa", "from_passage_indicqa"]):
+                m[c] = sum(x[i] for x in sc) / len(sc)
         enc = [encode(tok, r, a.context) for r in gen_rows]
         got = generate(net, [p for p, x in enc], [min(len(x) + 16, 400) for p, x in enc], dev, amp)
         hit = {t: [] for t in EM_TASKS}; f1 = []

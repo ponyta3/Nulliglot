@@ -17,9 +17,9 @@ Three tests, all answers generated greedily (no sampling):
    One number is counted: for the questions whose expected answer has at most 5 words, the
    share of generated answers that contain the expected answer (`aya_short_contains`). It is a
    rough measure of facts known, lower than the truth when the answer is worded differently.
-3. IndicQA (test_indicqa.jsonl): a free question about a Wikipedia passage, a kind of task the
-   model was not trained on (training had fixed tasks about a passage and free questions
-   without one). At most 48 new tokens. Punctuation is removed before comparing. Counted
+3. IndicQA (test_indicqa.jsonl): a free question about a Wikipedia passage. With the first
+   set the model was not trained on this kind of task; with a set made with --indicqa-train
+   the file holds only the passages kept for the test. At most 48 new tokens. Punctuation is removed before comparing. Counted
    against the best of the annotators' answers: exact match, word F1, share of generated
    answers that contain an expected answer, and share of generated answers that are a piece of
    the passage (`from_passage`).
@@ -33,13 +33,7 @@ from tokenizers import Tokenizer
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from finetune_instruct import (ASSISTANT, BOS, EM_TASKS, EOS, USER, answer_loss, encode, generate,
-                               load, norm, word_f1)
-
-PUNCT = re.compile(r"[.,;:!?\"'“”‘’()\[\]\-–—]")
-
-
-def plain(s):
-    return norm(PUNCT.sub(" ", s))
+                               load, norm, plain, qa_scores, word_f1)
 
 
 def main():
@@ -118,9 +112,8 @@ def main():
     em, f1, has, frm = [], [], [], []
     with open(P("answers_indicqa.jsonl"), "w", encoding="utf-8") as o:
         for r, g in zip(rows, got):
-            gp, want = plain(g), [plain(x) for x in r["answers"]]
-            em.append(any(gp == w for w in want)); f1.append(max(word_f1(gp, w) for w in want))
-            has.append(any(w and w in gp for w in want)); frm.append(bool(gp) and gp in plain(r["input"]))
+            sc = qa_scores(g, r["answers"], r["input"])
+            em.append(sc[0]); f1.append(sc[1]); has.append(sc[2]); frm.append(sc[3])
             o.write(json.dumps({"id": r["id"], "exact": em[-1], "f1": round(f1[-1], 3), "contains": has[-1],
                                 "from_passage": frm[-1], "question": r["instruction"], "model": g,
                                 "expected": r["answers"]}, ensure_ascii=False) + "\n")

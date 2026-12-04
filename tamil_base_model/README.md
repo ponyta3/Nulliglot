@@ -338,6 +338,54 @@ no model, tokenizer or data with them.
   - What this means: goal 1 (answer from a passage) is reached for the fixed tasks the model
     was trained on, and not for a free question about a passage. Goal 2 (a relevant answer
     without a passage) is reached in form and topic, not in facts.
+- **3 Dec 2026: IndicQA used for training (decided by the user).** The first model could not
+  answer a free question about a passage, and IndicQA is the only human-written Tamil data of
+  that kind that was found. This is an exception to the strict rule for the IndicQA passages
+  only: they are Tamil Wikipedia text, where machine-translated articles cannot be ruled out.
+  The questions and answers were written by annotators.
+  - `make_instruct_set.py --indicqa-train --out set_qa` splits IndicQA by passage (hash of the
+    passage text): 805 questions for training, 116 for validation, 243 for the test. No
+    passage is in two parts. Everything else in `data/instruct/set_qa/` is the same as in the
+    first set, which is kept.
+- **4 Dec 2026: instruction model with IndicQA, five runs.** Same settings as the first chosen
+  model (learning rate 5e-5, 3 epochs); the runs differ only in how many times each IndicQA
+  training question is used per epoch (`--repeat-indicqa`). `val_loss` is now the mean of
+  three losses (Aya, passage tasks, IndicQA). Validation rows, each run at its best
+  checkpoint (after 2 epochs in every run):
+
+  | Run | Repeats | val_loss | Aya loss | Passage loss | IndicQA loss | Passage tasks exact | IndicQA exact (116) | IndicQA F1 |
+  |---|---|---|---|---|---|---|---|---|
+  | `b_qa_rep1_lr5e-5_ep3` | 1 | 1.6294 | 2.972 | 0.052 | 1.864 | 89.0% | 7.8% | 0.09 |
+  | `b_qa_rep4_lr5e-5_ep3` | 4 | 1.5291 | 2.986 | 0.053 | 1.548 | 89.2% | 11.2% | 0.17 |
+  | `b_qa_rep10_lr5e-5_ep3` | 10 | 1.5074 | 3.039 | 0.060 | 1.424 | 89.6% | 18.1% | 0.22 |
+  | `b_qa_rep20_lr5e-5_ep3` | 20 | 1.5980 | 3.105 | 0.073 | 1.616 | 84.8% | 17.2% | 0.24 |
+  | `b_qa_rep40_lr5e-5_ep3` | 40 | 1.7771 | 3.303 | 0.103 | 1.926 | 81.3% | 13.8% | 0.20 |
+
+  - **Chosen: `b_qa_rep10_lr5e-5_ep3`, checkpoint after 2 epochs** (lowest `val_loss`). More
+    repeats do not help IndicQA and make the other two kinds worse. 116 validation questions
+    are few, so differences of a few points between runs can be chance.
+- **4 Dec 2026: final test of the instruction model with IndicQA.** `test_instruct.py` on
+  `b_qa_rep10_lr5e-5_ep3`, run once; files in `runs_instruct/b_qa_rep10_lr5e-5_ep3/test/`.
+  The first model (`a_lr5e-5_ep3`) is given for comparison.
+
+  | Test | First model | Model with IndicQA |
+  |---|---|---|
+  | IndicQA, 243 test questions: exact match | 0.0% | 18.1% |
+  | IndicQA: word F1 | 0.03 | 0.24 |
+  | IndicQA: answer contains an expected answer | 10.3% | 21.0% |
+  | IndicQA: answer is a piece of the passage | 3.3% | 71.6% |
+  | Passage tasks, all 1,800 rows exact | 90.7% | 89.7% |
+  | Passage tasks, mean of the eight tasks | 88.4% | 87.5% |
+  | Headline word F1 (31 rows) | 0.39 | 0.32 |
+  | Questions without a passage: loss per answer token | 3.12 | 3.18 |
+  | Questions without a passage: short answer found (87 rows) | 13.8% | 9.2% |
+
+  - The first model's IndicQA numbers here are counted again on the same 243 questions, from
+    its answers to all 1,164.
+  - What this means: with 805 training questions the model learned to take its answer out of
+    the passage (72% of answers), and it picks the right piece for about one question in
+    five. The other skills fell slightly. The 243 test questions were among the 1,164 that
+    the first model was tested on and read from; no setting was chosen on them.
 
 ## Not decided yet
 

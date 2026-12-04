@@ -1,6 +1,6 @@
 """Put the instruction data together: one training, one validation and one test file.
 
-    python make_instruct_set.py <instruct_dir> <tokenizer_dir>
+    python make_instruct_set.py <instruct_dir> <tokenizer_dir> [--indicqa-train --out set_qa]
 
 Reads  <instruct_dir>/aya/final.jsonl          (aya_prepare.py: questions without a passage)
        <instruct_dir>/passage/{train,val,test}.jsonl   (make_passage_tasks.py)
@@ -23,6 +23,13 @@ Every row has: id, kind (aya or passage), task, instruction, input (empty for ay
   It measures what the template tasks cannot: a free question about a passage. Each row has
   the instruction "read the passage and answer this question: ...", the passage as input, and
   `answers` (the answer spans given by the annotators; the first one is also in `output`).
+- With --indicqa-train (decided by the user on 3 Dec 2026, an exception to the strict rule for
+  these passages only, because the first model could not answer a free question about a
+  passage): IndicQA is split by passage with a hash of the passage text, 70% training, 10%
+  validation, 20% test. The training and validation rows go into train.jsonl and val.jsonl
+  with kind `indicqa`; test_indicqa.jsonl holds only the test passages. All questions about
+  one passage are in one part. --out names the output folder (default `set`; the first set,
+  without IndicQA in training, is kept as it is).
 """
 import collections, hashlib, json, os, sys
 
@@ -35,11 +42,16 @@ def load(path):
 
 
 def main():
-    root, tok_dir = sys.argv[1], sys.argv[2]
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("root"); ap.add_argument("tok_dir")
+    ap.add_argument("--indicqa-train", action="store_true"); ap.add_argument("--out", default="set")
+    a = ap.parse_args()
+    root, tok_dir = a.root, a.tok_dir
     from tokenizers import Tokenizer
     tok = Tokenizer.from_file(os.path.join(tok_dir, "tokenizer.json"))
     ntok = lambda s: len(tok.encode(s, add_special_tokens=False).ids)
-    out = os.path.join(root, "set"); os.makedirs(out, exist_ok=True)
+    out = os.path.join(root, a.out); os.makedirs(out, exist_ok=True)
     sets = {"train": [], "val": [], "test": []}
     for r in load(os.path.join(root, "aya", "final.jsonl")):
         b = int(hashlib.sha1(r["q"].encode("utf-8")).hexdigest(), 16) % 100
@@ -51,6 +63,31 @@ def main():
             sets[sp].append({"id": r["id"], "kind": "passage", "task": r["task"],
                              "instruction": r["instruction"], "input": r["input"], "output": r["output"]})
     stats = collections.Counter()
+    from huggingface_hub import hf_hub_download
+    p = hf_hub_download("ai4bharat/IndicQA", "data/indicqa.ta.json", repo_type="dataset",
+                        local_dir=os.path.join(root, "indicqa_raw"))
+    qa_test = []
+    for art in json.load(open(p, encoding="utf-8"))["data"]:
+        for par in art["paragraphs"]:
+            ctx = " ".join(par["context"].split())
+            b = int(hashlib.sha1(ctx.encode("utf-8")).hexdigest(), 16) % 10
+            sp = "test" if not a.indicqa_train or b >= 8 else "val" if b == 7 else "train"
+            for qa in par["qas"]:
+                ans = [" ".join(x["text"].split()) for x in qa["answers"] if x["text"].strip()]
+                ans = [x for x in dict.fromkeys(ans) if x in ctx]
+                q = " ".join(qa["question"].split())
+                if not ans or not q: continue
+                ins = QA_INSTRUCTION.replace("{q}", q)
+                if ntok(ins) + ntok(ctx) + ntok(ans[0]) > MAX_TOKENS: stats[("test_indicqa", "indicqa", "too_long")] += 1; continue
+                r = {"id": "indicqa-%s" % qa["id"], "kind": "indicqa", "task": "passage_question",
+                     "instruction": ins, "input": ctx, "output": ans[0], "answers": ans}
+                (qa_test if sp == "test" else sets[sp]).append(r)
+    with open(os.path.join(out, "test_indicqa.jsonl"), "w", encoding="utf-8") as o:
+        for r in qa_test: o.write(json.dumps(r, ensure_ascii=False) + "\n")
+    held = {r["input"] for r in qa_test}
+    assert not any(r["input"] in held for sp in sets for r in sets[sp] if r["kind"] == "indicqa")
+    assert not {r["input"] for r in sets["train"] if r["kind"] == "indicqa"} & {r["input"] for r in sets["val"] if r["kind"] == "indicqa"}
+    n = len(qa_test)
     for sp, rows in sets.items():
         rows.sort(key=lambda r: hashlib.sha1(r["id"].encode("utf-8")).hexdigest())      # fixed mixed order
         with open(os.path.join(out, sp + ".jsonl"), "w", encoding="utf-8") as o:
@@ -61,24 +98,6 @@ def main():
     qa_train = {r["instruction"] for r in sets["train"] if r["kind"] == "aya"}
     assert not any(r["instruction"] in qa_train for sp in ("val", "test") for r in sets[sp] if r["kind"] == "aya")
 
-    from huggingface_hub import hf_hub_download
-    p = hf_hub_download("ai4bharat/IndicQA", "data/indicqa.ta.json", repo_type="dataset",
-                        local_dir=os.path.join(root, "indicqa_raw"))
-    n = 0
-    with open(os.path.join(out, "test_indicqa.jsonl"), "w", encoding="utf-8") as o:
-        for art in json.load(open(p, encoding="utf-8"))["data"]:
-            for par in art["paragraphs"]:
-                ctx = " ".join(par["context"].split())
-                for qa in par["qas"]:
-                    ans = [" ".join(x["text"].split()) for x in qa["answers"] if x["text"].strip()]
-                    ans = [x for x in dict.fromkeys(ans) if x in ctx]
-                    q = " ".join(qa["question"].split())
-                    if not ans or not q: continue
-                    ins = QA_INSTRUCTION.replace("{q}", q)
-                    if ntok(ins) + ntok(ctx) + ntok(ans[0]) > MAX_TOKENS: stats[("test_indicqa", "indicqa", "too_long")] += 1; continue
-                    o.write(json.dumps({"id": "indicqa-%s" % qa["id"], "kind": "indicqa", "task": "passage_question",
-                                        "instruction": ins, "input": ctx, "output": ans[0], "answers": ans},
-                                       ensure_ascii=False) + "\n"); n += 1
     stats[("test_indicqa", "indicqa", "rows")] = n
     with open(os.path.join(out, "STATS.tsv"), "w", encoding="utf-8") as o:
         o.write("split\tkind\tmeasure\tvalue\n")

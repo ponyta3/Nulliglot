@@ -1,0 +1,26 @@
+{
+ "steps": 3975,
+ "minutes": 27.8,
+ "best": {
+  "step": 2650,
+  "epoch": 2.0,
+  "loss_aya": 3.302914170458815,
+  "loss_passage": 0.1025314408816587,
+  "loss_indicqa": 1.9257225930153787,
+  "val_loss": 1.7770560681186174,
+  "em_indicqa": 0.13793103448275862,
+  "f1_indicqa": 0.1959770114942529,
+  "has_indicqa": 0.15517241379310345,
+  "from_passage_indicqa": 0.646551724137931,
+  "em_copy": 0.85,
+  "em_first_sentence": 0.9333333333333333,
+  "em_last_sentence": 0.95,
+  "em_first_words": 0.9166666666666666,
+  "em_last_words": 0.4166666666666667,
+  "em_sentence_with_word": 0.6833333333333333,
+  "em_next_sentence": 0.8833333333333333,
+  "em_prev_sentence": 0.8666666666666667,
+  "em_all": 0.8125,
+  "f1_headline": 0.27729023320161084
+ }
+}
