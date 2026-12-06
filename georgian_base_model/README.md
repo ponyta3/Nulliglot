@@ -175,29 +175,41 @@ is built (tokenizer, pre-training) until the user approves it.
 
   | Source | Documents | Georgian words | Words in other scripts |
   |---|---|---|---|
-  | Wikipedia | 110,606 | 26,455,012 | 0.62% |
-  | Laws and codes (Legislative Herald, matsne.gov.ge) | 768 | 3,511,641 | 0.05% |
+  | Wikipedia | 110,569 | 26,441,066 | 0.62% |
+  | Official acts: ministers and other state bodies | 7,921 | 8,969,084 | 0.18% |
+  | Official acts: Parliament, President, Government | 10,385 | 6,172,739 | 0.28% |
+  | Official acts: municipalities and autonomous republics | 9,032 | 3,632,656 | 0.10% |
+  | Laws and codes | 767 | 3,514,840 | 0.05% |
   | Voice of America, original group (text from the live site, fetched 4 to 6 Dec 2026) | 4,126 | 2,632,055 | 0.18% |
   | Journals (15) | 970 | 2,494,457 | 0.63% |
+  | Official acts: Constitutional Court | 1,073 | 2,020,309 | 0.10% |
   | Wikisource, literature | 1,494 | 1,409,847 | 0.02% |
   | Wikibooks | 357 | 124,343 | 1.89% |
   | Wikiquote | 99 | 18,818 | 0.01% |
-  | Total | 118,420 | 36,646,173 | |
+  | Total | 146,793 | 57,430,214 | |
 
-  - Duplicates: 1,314,365 words (3.46%) removed, as whole documents or as passages of 60 words
-    or more. The copy kept follows a fixed order: Wikisource, journals, Voice of America,
-    laws, Wikipedia, Wikibooks, Wikiquote. Most of it (732,832 words) is law text repeated
-    from one law to another, above all the yearly state budget laws.
-  - Laws and codes, added 6 Dec 2026 (user: "1 and 2"): constitution, constitutional and
-    organic laws, codes and laws only, 787 cleaned documents (`data/clean/matsne/`,
-    `scripts/clean_matsne.py`); official documents, not protected (Article 8(1)(a)). Checked
-    against 40 pages of the official site (`scripts/matsne_fidelity.py`): the crawl copy is
-    identical to the site piece by piece; in the cleaned text 81 words in 159,814 differ
-    (about 1 in 2,000; mostly a space inside or between words). Four draft bills (114,655
-    words) are left out by hand: a draft is not an adopted act. Decrees, orders, municipal
-    acts and Constitutional Court acts (about 42.7 million cleaned words) are not used.
+  - Legal text (the five rows from the Legislative Herald, matsne.gov.ge) is 24,309,628 words,
+    42.3% of the corpus. Added on 6 Dec 2026 because the user asked for more words (laws and
+    codes first, then every other type of act). All are official documents, not protected
+    (Article 8(1)(a)); cleaned by `scripts/clean_matsne.py` into `data/clean/matsne/` (38,668
+    documents, 47,061,328 words before the corpus build).
+  - Duplicates: 81.0 million words went into the build and 57.4 million came out. Most of the
+    difference is official acts repeating each other (municipal acts fall from 16.2 to 3.6
+    million words). The copy kept follows a fixed order: Wikisource, journals, Voice of
+    America, laws, government acts, ministers' acts, Constitutional Court acts, municipal
+    acts, Wikipedia, Wikibooks, Wikiquote.
+  - Check against the official site (`scripts/matsne_fidelity.py`, 40 pages of all types): the
+    crawl copy is identical to the site piece by piece; in the cleaned text 81 words in
+    159,814 differ (about 1 in 2,000; mostly a space inside or between words).
+  - Left out of the official acts by rule (`scripts/matsne_personal.py`,
+    `survey/exclusions/matsne_personal_drops.tsv`): 194 documents that hold an 11-digit number
+    (the form of a personal number; 195,951 words); 230 documents (287,940 words) and 142
+    single paragraphs with the replacement character U+FFFD (letters lost on the official
+    page). By hand: four draft bills (114,655 words), not adopted acts.
   - Wikiquote: quotations by authors who died before 1801 are out since 6 Dec 2026 (Old and
     Middle Georgian, the same rule as on Wikisource).
+  - Not read by eye: no sample of the official acts was read after cleaning; the checks were
+    by script.
   - Left out by hand (`survey/exclusions/corpus_manual_exclusions.tsv`): ten Wikisource works,
     273,237 words: old-style language (four authors born in the 18th century, and Platon
     Ioseliani) and two retellings (Greek myths, Bible stories).
@@ -213,7 +225,7 @@ is built (tokenizer, pre-training) until the user approves it.
 
 ## Not decided yet
 
-- Whether any official legal text beyond the laws and codes is used (decrees, orders, municipal acts, court decisions). Laws and codes are in since 6 Dec 2026, at 9.6% of the corpus.
+- Whether the share of legal text (42.3% since 6 Dec 2026) should be capped before training. Common-court and Supreme Court decisions are not used (personal data).
 - Whether to ask the National Library for permission (typed classics, newspaper scans).
 - Where the human-written passage questions for the instruction model come from.
 - Model size, vocabulary size and context length; these follow from the corpus size.

@@ -1,0 +1,12 @@
+2026-12-06 14:23:52 === start; phases ['news', 'methodology', 'publications']; 0 ids in the manifest
+2026-12-06 14:23:53 robots.txt read; pause 1.5 s
+2026-12-06 14:28:20 100 answers saved in this run
+2026-12-06 14:29:43 news archive: 130 listing pages, 3103 news items
+2026-12-06 14:32:04 error IncompleteRead(9137601 bytes read, 1779300 more expected) https://geostat.ge/media/47429/IEA_EnergyEfficiencyIndicatorsFundamentalsonStatistics.pdf
+2026-12-06 14:34:13 error IncompleteRead(9417045 bytes read, 1499856 more expected) https://geostat.ge/media/47429/IEA_EnergyEfficiencyIndicatorsFundamentalsonStatistics.pdf
+2026-12-06 14:36:32 === start; phases ['news', 'methodology', 'publications']; 142 ids in the manifest
+2026-12-06 14:36:32 news archive: 130 listing pages, 3103 news items
+2026-12-06 14:36:32 robots.txt read; pause 1.5 s
+2026-12-06 14:42:29 100 answers saved in this run
+2026-12-06 14:42:42 methodology: 25 category pages, 210 linked files
+2026-12-06 14:42:42 news pages: 0 saved, 3103 to fetch (about 2.2 h without attachments)

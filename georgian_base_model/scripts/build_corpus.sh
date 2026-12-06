@@ -25,6 +25,9 @@ echo "=== 1. Wikiquote copyright filter"
 $PY wikiquote_copyright.py "$W/kawikiquote-$D-pages-articles.xml.bz2" "$C/wikiquote" "$C/wikipedia_origin.tsv" "$X" \
     --wikisource "$C/wikisource/metadata.tsv" ${OFFLINE:+--offline}
 
+echo "=== 1b. Legislative Herald documents with personal numbers"
+$PY matsne_personal.py "$C/matsne" "$X/matsne_personal_drops.tsv"
+
 echo "=== 2. selection and duplicate removal"
 rm -rf "$F"; mkdir -p "$F"
 $PY -u corpus_dedup.py "$C" "$F" corpus_sources.tsv "$X"

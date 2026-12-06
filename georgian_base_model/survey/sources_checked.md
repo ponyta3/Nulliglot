@@ -28,3 +28,13 @@ documents under Article 8(1)(a) of the copyright law.
 What `legali` points to: the Supreme Court's own site (supremecourt.ge), not covered by any
 other source. In the crawl its decisions are 63,087 documents and 101.7 million words, about
 half of them rulings that an appeal is inadmissible. Not fetched.
+
+## Checked on 6 Dec 2026 (third round): non-legal sources asked for by the user
+
+| Source | What it is | Result |
+|---|---|---|
+| Zenodo, Georgian-language open records (489; 475 CC BY 4.0) | 126 master's theses deposited by Business and Technology University in its own community, 47 books, 72 conference papers, 34 preprints | Theses: licence passes (set by the university). 16 are dated 2019 to 2022 (154,918 Georgian words in the text layer, not cleaned); 110 are dated 2023 to 2026 and stay out, because it cannot be shown that they were written without a text generator (condition: no synthetic text). The 16 are downloaded (`scripts/download_zenodo.py`, `data/raw/zenodo/`) and not yet cleaned or added. Books are mostly Russian; the preprints are one author's notes of 2026: out |
+| Free story books, school textbooks, online libraries (StoryWeaver, el.ge, lib.ge, litklubi) | | Out, as found on 4 Dec: no open licence, or translations (StoryWeaver) |
+| Voice of America articles about Georgia without a byline (3,822 articles, 939,130 words) | group "cannot be told" | Out: public domain, but not shown to be original |
+| Geostat (geostat.ge) | releases, publications, methodology | Licence passes (terms page: any purpose, also commercial, with Geostat named). Being fetched and cleaned; see `geostat.md` |
+| National Library typed collections | | Only with written permission; request letter drafted for the user |

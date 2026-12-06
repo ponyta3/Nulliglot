@@ -10,10 +10,14 @@ source	use	rank	folder	list	id	where	drops	reason
 wikisource	in	1	wikisource/a_literature				corpus_manual_exclusions.tsv	original literature by authors who died 1801 to 1955 (public domain); the primary text, kept when another source repeats it
 journals	in	2	journals/*					15 open-access journals, CC BY or CC BY-SA checked per article; first publication by the authors
 voa	in	3	voa	voa/clean_stats.tsv	id	status=kept;bucket=original		Voice of America Georgian, group shown to be original (signed or credited to the Georgian service); public domain
-laws	in	4	matsne	matsne/clean_stats.tsv	id	status=kept;type=constitution|constitutional law|organic law|code|law	corpus_manual_exclusions.tsv	Legislative Herald (matsne.gov.ge): constitution, laws and codes, consolidated text; official documents, not protected (Article 8(1)(a)); other act types are not used
-wikipedia	in	5	wikipedia					Georgian Wikipedia, CC BY-SA 4.0
-wikibooks	in	6	wikibooks					Georgian Wikibooks, CC BY-SA 4.0
-wikiquote	in	7	wikiquote				wikiquote_copyright_drops.tsv	Georgian Wikiquote, CC BY-SA 4.0; quotations of authors still in copyright are dropped (wikiquote_copyright.py)
+laws	in	4	matsne	matsne/clean_stats.tsv	id	status=kept;type=constitution|constitutional law|organic law|code|law	corpus_manual_exclusions.tsv;matsne_personal_drops.tsv	Legislative Herald (matsne.gov.ge): constitution, laws and codes, consolidated text; official documents, not protected (Article 8(1)(a))
+acts_government	in	5	matsne	matsne/clean_stats.tsv	id	status=kept;type=parliament resolution|presidential decree|presidential order|government resolution|government ordinance	corpus_manual_exclusions.tsv;matsne_personal_drops.tsv	Legislative Herald: acts of Parliament, the President and the Government; official documents (Article 8(1)(a)); added 6 Dec 2026 (user: more words)
+acts_ministers	in	6	matsne	matsne/clean_stats.tsv	id	status=kept;type=ministerial order|national bank act|election commission act|regulatory commission act|act of another state body	corpus_manual_exclusions.tsv;matsne_personal_drops.tsv	Legislative Herald: orders of ministers and acts of other state bodies; official documents (Article 8(1)(a)); added 6 Dec 2026
+acts_concourt	in	7	matsne	matsne/clean_stats.tsv	id	status=kept;type=constitutional court act	corpus_manual_exclusions.tsv;matsne_personal_drops.tsv	Legislative Herald: acts of the Constitutional Court; official documents (Article 8(1)(a)); added 6 Dec 2026
+acts_municipal	in	8	matsne	matsne/clean_stats.tsv	id	status=kept;type=municipal act|autonomous republic act	corpus_manual_exclusions.tsv;matsne_personal_drops.tsv	Legislative Herald: acts of municipalities and the autonomous republics; official documents (Article 8(1)(a)); added 6 Dec 2026
+wikipedia	in	9	wikipedia					Georgian Wikipedia, CC BY-SA 4.0
+wikibooks	in	10	wikibooks					Georgian Wikibooks, CC BY-SA 4.0
+wikiquote	in	11	wikiquote				wikiquote_copyright_drops.tsv	Georgian Wikiquote, CC BY-SA 4.0; quotations of authors still in copyright are dropped (wikiquote_copyright.py)
 wikisource_copyright	out		wikisource/b_copyright					author died after 1955 or alive: in copyright
 wikisource_translation	out		wikisource/c_translation					translations into Georgian
 wikisource_archaic	out		wikisource/d_archaic					Old and Middle Georgian (before about 1800): not the modern language
