@@ -250,6 +250,47 @@ def fig_benchmarks():
          "Bulgarian MMLU and ARC, four choices each, scored by the mean likelihood of each choice with the instruction template.")
 
 
+def fig_perplexity():
+    r = load("perplexity_eval_2026-12-03.json")["results"]
+    rows = [
+        ("Plain text: Alpaca answers", lambda s: s["plain"]["alpaca_answers"]["ppl"]),
+        ("Plain text: reading passages", lambda s: s["plain"]["passages"]["ppl"]),
+        ("Plain text: written passages", lambda s: s["plain"]["written"]["ppl"]),
+        ("Second copy of a repeated passage", lambda s: s["repeat"]["passages"]["ppl_second_copy"]),
+        ("Reading-task answer, own passage", lambda s: s["tasks"]["ALL"]["ppl_own"]),
+        ("Reading-task answer, another passage", lambda s: s["tasks"]["ALL"]["ppl_wrong"]),
+    ]
+    systems = [("Base model", "base", GREY, "o", 13), ("phase2b_lora (reading)", "phase2b", BLUE, "s", 13),
+               ("phase3_lora (open questions)", "phase3", GREEN, "D", -14)]
+    fig, ax = plt.subplots(figsize=(9.5, 5.4))
+    for i, (_, get) in enumerate(rows):
+        y = len(rows) - 1 - i
+        vals = []
+        for label, key, color, marker, dy in systems:
+            try:
+                v = get(r[key])
+            except KeyError:  # the base model has no template tasks
+                continue
+            vals.append(v)
+            ax.plot([v], [y], marker, ms=9, color=color, mec=SURFACE, mew=1.5, zorder=5,
+                    label=label if i == 0 else None)
+            ax.annotate(f"{v:.1f}" if v < 100 else f"{v:.0f}", (v, y), xytext=(0, dy),
+                        textcoords="offset points", ha="center", va="center", fontsize=9.5, color=INK)
+        ax.plot([min(vals), max(vals)], [y, y], color=GRID, lw=2, zorder=2)
+    ax.axhline(2.5, color=GRID, lw=1)
+    ax.set_xscale("log"); ax.set_xlim(1.2, 1000)
+    ax.set_xticks([2, 5, 10, 30, 100, 300, 1000]); ax.set_xticklabels(["2", "5", "10", "30", "100", "300", "1000"])
+    ax.minorticks_off()
+    ax.set_yticks(range(len(rows))); ax.set_yticklabels([n for n, _ in reversed(rows)])
+    ax.set_ylim(-0.7, len(rows) - 0.3); ax.grid(axis="y", visible=False)
+    ax.set_xlabel("perplexity (log scale, lower is better)")
+    ax.set_title("Perplexity: the adapters read a passage, phase2b loses plain-text fluency")
+    ax.legend(loc="upper center", bbox_to_anchor=(0.4, -0.13), ncol=3)
+    save(fig, "7_perplexity.png",
+         "Measured 3 December 2026 on held-out text. Reading-task rows use the instruction template, which the base model never saw.",
+         note_y=-0.1)
+
+
 if __name__ == "__main__":
     fig_reading_loss()
     fig_question_loss()
@@ -257,3 +298,4 @@ if __name__ == "__main__":
     fig_tasks()
     fig_open_questions()
     fig_benchmarks()
+    fig_perplexity()
