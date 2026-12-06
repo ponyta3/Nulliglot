@@ -1,0 +1,311 @@
+2026-12-04 22:01:35 === wanted 39513, already saved 3, recorded missing 0, to fetch 39510
+2026-12-04 22:01:35 robots.txt read; pause 1.5 s
+2026-12-04 22:08:04 200 of 39510 fetched, 1.94 s per page, about 21.2 h left
+2026-12-04 22:14:32 400 of 39510 fetched, 1.94 s per page, about 21.1 h left
+2026-12-04 22:19:24 error UnicodeEncodeError('ascii', 'GET /a/russian-stray-missiles-have-just-hit-a-farm-in-przewodów-on-the- https://www.amerikiskhma.com/a/russian-stray-missiles-have-just-hit-a-farm-in-przewodów-on-the-polish-side-of-the-polish-ukrainian-border-killing-2-poles-/6835589.html
+2026-12-04 22:19:54 error UnicodeEncodeError('ascii', 'GET /a/russian-stray-missiles-have-just-hit-a-farm-in-przewodów-on-the- https://www.amerikiskhma.com/a/russian-stray-missiles-have-just-hit-a-farm-in-przewodów-on-the-polish-side-of-the-polish-ukrainian-border-killing-2-poles-/6835589.html
+2026-12-04 22:20:54 error UnicodeEncodeError('ascii', 'GET /a/russian-stray-missiles-have-just-hit-a-farm-in-przewodów-on-the- https://www.amerikiskhma.com/a/russian-stray-missiles-have-just-hit-a-farm-in-przewodów-on-the-polish-side-of-the-polish-ukrainian-border-killing-2-poles-/6835589.html
+2026-12-04 22:24:18 600 of 39510 fetched, 2.27 s per page, about 24.5 h left
+2026-12-04 22:30:52 800 of 39510 fetched, 2.19 s per page, about 23.6 h left
+2026-12-04 22:34:18 error UnicodeEncodeError('ascii', 'GET /a/ჲnterview-with-ian-bremmer-on-georgia/5807454.html HTTP/1.1', 7, https://www.amerikiskhma.com/a/ჲnterview-with-ian-bremmer-on-georgia/5807454.html
+2026-12-04 22:34:48 error UnicodeEncodeError('ascii', 'GET /a/ჲnterview-with-ian-bremmer-on-georgia/5807454.html HTTP/1.1', 7, https://www.amerikiskhma.com/a/ჲnterview-with-ian-bremmer-on-georgia/5807454.html
+2026-12-04 22:35:48 error UnicodeEncodeError('ascii', 'GET /a/ჲnterview-with-ian-bremmer-on-georgia/5807454.html HTTP/1.1', 7, https://www.amerikiskhma.com/a/ჲnterview-with-ian-bremmer-on-georgia/5807454.html
+2026-12-04 22:40:31 1000 of 39510 fetched, 2.33 s per page, about 25.0 h left
+2026-12-04 22:47:09 1200 of 39510 fetched, 2.28 s per page, about 24.2 h left
+2026-12-04 22:50:03 error UnicodeEncodeError('ascii', 'GET /a/interview-with-sebastian-mოlineus/5301454.html HTTP/1.1', 33, 34 https://www.amerikiskhma.com/a/interview-with-sebastian-mოlineus/5301454.html
+2026-12-04 22:50:33 error UnicodeEncodeError('ascii', 'GET /a/interview-with-sebastian-mოlineus/5301454.html HTTP/1.1', 33, 34 https://www.amerikiskhma.com/a/interview-with-sebastian-mოlineus/5301454.html
+2026-12-04 22:51:33 error UnicodeEncodeError('ascii', 'GET /a/interview-with-sebastian-mოlineus/5301454.html HTTP/1.1', 33, 34 https://www.amerikiskhma.com/a/interview-with-sebastian-mოlineus/5301454.html
+2026-12-04 22:56:37 1400 of 39510 fetched, 2.36 s per page, about 25.0 h left
+2026-12-04 23:03:12 1600 of 39510 fetched, 2.31 s per page, about 24.3 h left
+2026-12-04 23:09:50 1800 of 39510 fetched, 2.27 s per page, about 23.8 h left
+2026-12-04 23:13:36 error UnicodeEncodeError('ascii', 'GET /a/ალტერნატიული-საქართველო-სტალინი-და-ანტიტოტალიტარული-9-მაისი/4388 https://www.amerikiskhma.com/a/ალტერნატიული-საქართველო-სტალინი-და-ანტიტოტალიტარული-9-მაისი/4388605.html
+2026-12-04 23:14:06 error UnicodeEncodeError('ascii', 'GET /a/ალტერნატიული-საქართველო-სტალინი-და-ანტიტოტალიტარული-9-მაისი/4388 https://www.amerikiskhma.com/a/ალტერნატიული-საქართველო-სტალინი-და-ანტიტოტალიტარული-9-მაისი/4388605.html
+2026-12-04 23:15:06 error UnicodeEncodeError('ascii', 'GET /a/ალტერნატიული-საქართველო-სტალინი-და-ანტიტოტალიტარული-9-მაისი/4388 https://www.amerikiskhma.com/a/ალტერნატიული-საქართველო-სტალინი-და-ანტიტოტალიტარული-9-მაისი/4388605.html
+2026-12-04 23:19:14 2000 of 39510 fetched, 2.33 s per page, about 24.3 h left
+2026-12-04 23:25:39 2200 of 39510 fetched, 2.29 s per page, about 23.8 h left
+2026-12-04 23:32:12 2400 of 39510 fetched, 2.27 s per page, about 23.3 h left
+2026-12-04 23:38:36 2600 of 39510 fetched, 2.24 s per page, about 23.0 h left
+2026-12-04 23:44:53 2800 of 39510 fetched, 2.21 s per page, about 22.6 h left
+2026-12-04 23:51:13 3000 of 39510 fetched, 2.19 s per page, about 22.2 h left
+2026-12-04 23:57:34 3200 of 39510 fetched, 2.17 s per page, about 21.9 h left
+2026-12-05 00:04:14 3400 of 39510 fetched, 2.16 s per page, about 21.7 h left
+2026-12-05 00:10:47 3600 of 39510 fetched, 2.15 s per page, about 21.5 h left
+2026-12-05 00:17:11 3800 of 39510 fetched, 2.14 s per page, about 21.2 h left
+2026-12-05 00:23:39 4000 of 39510 fetched, 2.13 s per page, about 21.0 h left
+2026-12-05 00:26:36 error UnicodeEncodeError('ascii', 'GET /a/orbán-arrives-in-georgia-/7842003.html HTTP/1.1', 10, 11, 'ordin https://www.amerikiskhma.com/a/orbán-arrives-in-georgia-/7842003.html
+2026-12-05 00:27:06 error UnicodeEncodeError('ascii', 'GET /a/orbán-arrives-in-georgia-/7842003.html HTTP/1.1', 10, 11, 'ordin https://www.amerikiskhma.com/a/orbán-arrives-in-georgia-/7842003.html
+2026-12-05 00:28:06 error UnicodeEncodeError('ascii', 'GET /a/orbán-arrives-in-georgia-/7842003.html HTTP/1.1', 10, 11, 'ordin https://www.amerikiskhma.com/a/orbán-arrives-in-georgia-/7842003.html
+2026-12-05 00:33:21 4200 of 39510 fetched, 2.17 s per page, about 21.3 h left
+2026-12-05 00:39:58 4400 of 39510 fetched, 2.16 s per page, about 21.1 h left
+2026-12-05 00:46:28 4600 of 39510 fetched, 2.15 s per page, about 20.9 h left
+2026-12-05 00:53:05 4800 of 39510 fetched, 2.14 s per page, about 20.7 h left
+2026-12-05 00:59:40 5000 of 39510 fetched, 2.14 s per page, about 20.5 h left
+2026-12-05 01:06:10 5200 of 39510 fetched, 2.13 s per page, about 20.3 h left
+2026-12-05 01:06:38 error UnicodeEncodeError('ascii', 'GET /a/ბრიტანეთის-პრემიერ-მინისტრმა-პარლამენტში-ბოდიში-მოიხადა-/6421860 https://www.amerikiskhma.com/a/ბრიტანეთის-პრემიერ-მინისტრმა-პარლამენტში-ბოდიში-მოიხადა-/6421860.html
+2026-12-05 01:07:08 error UnicodeEncodeError('ascii', 'GET /a/ბრიტანეთის-პრემიერ-მინისტრმა-პარლამენტში-ბოდიში-მოიხადა-/6421860 https://www.amerikiskhma.com/a/ბრიტანეთის-პრემიერ-მინისტრმა-პარლამენტში-ბოდიში-მოიხადა-/6421860.html
+2026-12-05 01:08:08 error UnicodeEncodeError('ascii', 'GET /a/ბრიტანეთის-პრემიერ-მინისტრმა-პარლამენტში-ბოდიში-მოიხადა-/6421860 https://www.amerikiskhma.com/a/ბრიტანეთის-პრემიერ-მინისტრმა-პარლამენტში-ბოდიში-მოიხადა-/6421860.html
+2026-12-05 01:09:40 error UnicodeEncodeError('ascii', 'GET /a/აშშ-მზადაა-პუტინის-უახლოეს-გარემოცვას-სანქციები-დაუწესოს/6420061 https://www.amerikiskhma.com/a/აშშ-მზადაა-პუტინის-უახლოეს-გარემოცვას-სანქციები-დაუწესოს/6420061.html
+2026-12-05 01:10:10 error UnicodeEncodeError('ascii', 'GET /a/აშშ-მზადაა-პუტინის-უახლოეს-გარემოცვას-სანქციები-დაუწესოს/6420061 https://www.amerikiskhma.com/a/აშშ-მზადაა-პუტინის-უახლოეს-გარემოცვას-სანქციები-დაუწესოს/6420061.html
+2026-12-05 01:11:10 error UnicodeEncodeError('ascii', 'GET /a/აშშ-მზადაა-პუტინის-უახლოეს-გარემოცვას-სანქციები-დაუწესოს/6420061 https://www.amerikiskhma.com/a/აშშ-მზადაა-პუტინის-უახლოეს-გარემოცვას-სანქციები-დაუწესოს/6420061.html
+2026-12-05 01:12:47 error UnicodeEncodeError('ascii', 'GET /a/პრეზიდენტი-ჯო-ბაიდენი-უზენაესი-სასამართლოს-წევრად-შავკანიან-ქალს https://www.amerikiskhma.com/a/პრეზიდენტი-ჯო-ბაიდენი-უზენაესი-სასამართლოს-წევრად-შავკანიან-ქალს-წარადგენს/6417056.html
+2026-12-05 01:13:17 error UnicodeEncodeError('ascii', 'GET /a/პრეზიდენტი-ჯო-ბაიდენი-უზენაესი-სასამართლოს-წევრად-შავკანიან-ქალს https://www.amerikiskhma.com/a/პრეზიდენტი-ჯო-ბაიდენი-უზენაესი-სასამართლოს-წევრად-შავკანიან-ქალს-წარადგენს/6417056.html
+2026-12-05 01:14:17 error UnicodeEncodeError('ascii', 'GET /a/პრეზიდენტი-ჯო-ბაიდენი-უზენაესი-სასამართლოს-წევრად-შავკანიან-ქალს https://www.amerikiskhma.com/a/პრეზიდენტი-ჯო-ბაიდენი-უზენაესი-სასამართლოს-წევრად-შავკანიან-ქალს-წარადგენს/6417056.html
+2026-12-05 01:15:49 error UnicodeEncodeError('ascii', 'GET /a/საფრანგეთის-პრეზიდენტს-უკრაინასთან-მიმართებაში-რუსეთის-პოზიციის- https://www.amerikiskhma.com/a/საფრანგეთის-პრეზიდენტს-უკრაინასთან-მიმართებაში-რუსეთის-პოზიციის-გარკვევა-სურს/6416828.html
+2026-12-05 01:16:19 error UnicodeEncodeError('ascii', 'GET /a/საფრანგეთის-პრეზიდენტს-უკრაინასთან-მიმართებაში-რუსეთის-პოზიციის- https://www.amerikiskhma.com/a/საფრანგეთის-პრეზიდენტს-უკრაინასთან-მიმართებაში-რუსეთის-პოზიციის-გარკვევა-სურს/6416828.html
+2026-12-05 01:17:19 error UnicodeEncodeError('ascii', 'GET /a/საფრანგეთის-პრეზიდენტს-უკრაინასთან-მიმართებაში-რუსეთის-პოზიციის- https://www.amerikiskhma.com/a/საფრანგეთის-პრეზიდენტს-უკრაინასთან-მიმართებაში-რუსეთის-პოზიციის-გარკვევა-სურს/6416828.html
+2026-12-05 01:19:05 error UnicodeEncodeError('ascii', 'GET /a/სახელმწიფო-დეპარტამენტმა-ადამიანებით-ტრეფიკინგზე-ყოველწლიური-ანგ https://www.amerikiskhma.com/a/სახელმწიფო-დეპარტამენტმა-ადამიანებით-ტრეფიკინგზე-ყოველწლიური-ანგარიში-გამოაქვეყნა/6413468.html
+2026-12-05 01:19:35 error UnicodeEncodeError('ascii', 'GET /a/სახელმწიფო-დეპარტამენტმა-ადამიანებით-ტრეფიკინგზე-ყოველწლიური-ანგ https://www.amerikiskhma.com/a/სახელმწიფო-დეპარტამენტმა-ადამიანებით-ტრეფიკინგზე-ყოველწლიური-ანგარიში-გამოაქვეყნა/6413468.html
+2026-12-05 01:20:35 error UnicodeEncodeError('ascii', 'GET /a/სახელმწიფო-დეპარტამენტმა-ადამიანებით-ტრეფიკინგზე-ყოველწლიური-ანგ https://www.amerikiskhma.com/a/სახელმწიფო-დეპარტამენტმა-ადამიანებით-ტრეფიკინგზე-ყოველწლიური-ანგარიში-გამოაქვეყნა/6413468.html
+2026-12-05 01:22:11 error UnicodeEncodeError('ascii', 'GET /a/ლონდონის-პოლიცია-პრემიერ-მინისტრის-მიერ-კოვიდ-კარანტინის-დარღვევ https://www.amerikiskhma.com/a/ლონდონის-პოლიცია-პრემიერ-მინისტრის-მიერ-კოვიდ-კარანტინის-დარღვევის-საქმეს-იძიებს/6411744.html
+2026-12-05 01:22:41 error UnicodeEncodeError('ascii', 'GET /a/ლონდონის-პოლიცია-პრემიერ-მინისტრის-მიერ-კოვიდ-კარანტინის-დარღვევ https://www.amerikiskhma.com/a/ლონდონის-პოლიცია-პრემიერ-მინისტრის-მიერ-კოვიდ-კარანტინის-დარღვევის-საქმეს-იძიებს/6411744.html
+2026-12-05 01:23:41 error UnicodeEncodeError('ascii', 'GET /a/ლონდონის-პოლიცია-პრემიერ-მინისტრის-მიერ-კოვიდ-კარანტინის-დარღვევ https://www.amerikiskhma.com/a/ლონდონის-პოლიცია-პრემიერ-მინისტრის-მიერ-კოვიდ-კარანტინის-დარღვევის-საქმეს-იძიებს/6411744.html
+2026-12-05 01:25:24 error UnicodeEncodeError('ascii', 'GET /a/აშშ-ს-რუსეთის-წინააღმდეგ-სანქციებზე-ჯერ-ჯერობით-უარს-ამბობს/6410 https://www.amerikiskhma.com/a/აშშ-ს-რუსეთის-წინააღმდეგ-სანქციებზე-ჯერ-ჯერობით-უარს-ამბობს/6410106.html
+2026-12-05 01:25:54 error UnicodeEncodeError('ascii', 'GET /a/აშშ-ს-რუსეთის-წინააღმდეგ-სანქციებზე-ჯერ-ჯერობით-უარს-ამბობს/6410 https://www.amerikiskhma.com/a/აშშ-ს-რუსეთის-წინააღმდეგ-სანქციებზე-ჯერ-ჯერობით-უარს-ამბობს/6410106.html
+2026-12-05 01:26:54 error UnicodeEncodeError('ascii', 'GET /a/აშშ-ს-რუსეთის-წინააღმდეგ-სანქციებზე-ჯერ-ჯერობით-უარს-ამბობს/6410 https://www.amerikiskhma.com/a/აშშ-ს-რუსეთის-წინააღმდეგ-სანქციებზე-ჯერ-ჯერობით-უარს-ამბობს/6410106.html
+2026-12-05 01:28:49 error UnicodeEncodeError('ascii', 'GET /a/ბაიდენს-ირანის-მსხვერპლთა-ინტერესების-გათვალისწინებას-სთხოვენ/64 https://www.amerikiskhma.com/a/ბაიდენს-ირანის-მსხვერპლთა-ინტერესების-გათვალისწინებას-სთხოვენ/6403461.html
+2026-12-05 01:29:19 error UnicodeEncodeError('ascii', 'GET /a/ბაიდენს-ირანის-მსხვერპლთა-ინტერესების-გათვალისწინებას-სთხოვენ/64 https://www.amerikiskhma.com/a/ბაიდენს-ირანის-მსხვერპლთა-ინტერესების-გათვალისწინებას-სთხოვენ/6403461.html
+2026-12-05 01:30:19 error UnicodeEncodeError('ascii', 'GET /a/ბაიდენს-ირანის-მსხვერპლთა-ინტერესების-გათვალისწინებას-სთხოვენ/64 https://www.amerikiskhma.com/a/ბაიდენს-ირანის-მსხვერპლთა-ინტერესების-გათვალისწინებას-სთხოვენ/6403461.html
+2026-12-05 01:32:13 error UnicodeEncodeError('ascii', 'GET /a/უფასო-კოვიდ-ტესტ-კომპლექტები-ამერიკელი-ოჯახებისთვის/6400285.html https://www.amerikiskhma.com/a/უფასო-კოვიდ-ტესტ-კომპლექტები-ამერიკელი-ოჯახებისთვის/6400285.html
+2026-12-05 01:32:43 error UnicodeEncodeError('ascii', 'GET /a/უფასო-კოვიდ-ტესტ-კომპლექტები-ამერიკელი-ოჯახებისთვის/6400285.html https://www.amerikiskhma.com/a/უფასო-კოვიდ-ტესტ-კომპლექტები-ამერიკელი-ოჯახებისთვის/6400285.html
+2026-12-05 01:33:43 error UnicodeEncodeError('ascii', 'GET /a/უფასო-კოვიდ-ტესტ-კომპლექტები-ამერიკელი-ოჯახებისთვის/6400285.html https://www.amerikiskhma.com/a/უფასო-კოვიდ-ტესტ-კომპლექტები-ამერიკელი-ოჯახებისთვის/6400285.html
+2026-12-05 01:35:15 error UnicodeEncodeError('ascii', 'GET /a/ჩრდილოეთ-კორეამ-ფხენიანის-აეროპორტიდან-რაკეტები-გაუშვა/6400193.h https://www.amerikiskhma.com/a/ჩრდილოეთ-კორეამ-ფხენიანის-აეროპორტიდან-რაკეტები-გაუშვა/6400193.html
+2026-12-05 01:35:45 error UnicodeEncodeError('ascii', 'GET /a/ჩრდილოეთ-კორეამ-ფხენიანის-აეროპორტიდან-რაკეტები-გაუშვა/6400193.h https://www.amerikiskhma.com/a/ჩრდილოეთ-კორეამ-ფხენიანის-აეროპორტიდან-რაკეტები-გაუშვა/6400193.html
+2026-12-05 01:36:45 error UnicodeEncodeError('ascii', 'GET /a/ჩრდილოეთ-კორეამ-ფხენიანის-აეროპორტიდან-რაკეტები-გაუშვა/6400193.h https://www.amerikiskhma.com/a/ჩრდილოეთ-კორეამ-ფხენიანის-აეროპორტიდან-რაკეტები-გაუშვა/6400193.html
+2026-12-05 01:42:59 5400 of 39510 fetched, 2.46 s per page, about 23.3 h left
+2026-12-05 01:48:52 error UnicodeEncodeError('ascii', 'GET /a/შავ-ზღვაში-ამერიკული-სამხედრო-გემების-ყოფნას-რუსეთი-პროვოკაციად- https://www.amerikiskhma.com/a/შავ-ზღვაში-ამერიკული-სამხედრო-გემების-ყოფნას-რუსეთი-პროვოკაციად-აფასებს/6304361.html
+2026-12-05 01:49:22 error UnicodeEncodeError('ascii', 'GET /a/შავ-ზღვაში-ამერიკული-სამხედრო-გემების-ყოფნას-რუსეთი-პროვოკაციად- https://www.amerikiskhma.com/a/შავ-ზღვაში-ამერიკული-სამხედრო-გემების-ყოფნას-რუსეთი-პროვოკაციად-აფასებს/6304361.html
+2026-12-05 01:50:22 error UnicodeEncodeError('ascii', 'GET /a/შავ-ზღვაში-ამერიკული-სამხედრო-გემების-ყოფნას-რუსეთი-პროვოკაციად- https://www.amerikiskhma.com/a/შავ-ზღვაში-ამერიკული-სამხედრო-გემების-ყოფნას-რუსეთი-პროვოკაციად-აფასებს/6304361.html
+2026-12-05 01:52:21 error UnicodeEncodeError('ascii', 'GET /a/საქართველოს-აშშ-ის-სახელმწიფო-მდივნის-თანაშემწის-მოადგილე-ეწვევა https://www.amerikiskhma.com/a/საქართველოს-აშშ-ის-სახელმწიფო-მდივნის-თანაშემწის-მოადგილე-ეწვევა-/6297024.html
+2026-12-05 01:52:51 error UnicodeEncodeError('ascii', 'GET /a/საქართველოს-აშშ-ის-სახელმწიფო-მდივნის-თანაშემწის-მოადგილე-ეწვევა https://www.amerikiskhma.com/a/საქართველოს-აშშ-ის-სახელმწიფო-მდივნის-თანაშემწის-მოადგილე-ეწვევა-/6297024.html
+2026-12-05 01:53:52 error UnicodeEncodeError('ascii', 'GET /a/საქართველოს-აშშ-ის-სახელმწიფო-მდივნის-თანაშემწის-მოადგილე-ეწვევა https://www.amerikiskhma.com/a/საქართველოს-აშშ-ის-სახელმწიფო-მდივნის-თანაშემწის-მოადგილე-ეწვევა-/6297024.html
+2026-12-05 01:55:39 5600 of 39510 fetched, 2.51 s per page, about 23.6 h left
+2026-12-05 01:57:08 error UnicodeEncodeError('ascii', 'GET /a/president-of-the-republic-of-lithuania-gitanas-nausėda-is-for-a https://www.amerikiskhma.com/a/president-of-the-republic-of-lithuania-gitanas-nausėda-is-for-an-official-visit-to-georgia-/5923646.html
+2026-12-05 01:57:38 error UnicodeEncodeError('ascii', 'GET /a/president-of-the-republic-of-lithuania-gitanas-nausėda-is-for-a https://www.amerikiskhma.com/a/president-of-the-republic-of-lithuania-gitanas-nausėda-is-for-an-official-visit-to-georgia-/5923646.html
+2026-12-05 01:58:38 error UnicodeEncodeError('ascii', 'GET /a/president-of-the-republic-of-lithuania-gitanas-nausėda-is-for-a https://www.amerikiskhma.com/a/president-of-the-republic-of-lithuania-gitanas-nausėda-is-for-an-official-visit-to-georgia-/5923646.html
+2026-12-05 02:05:12 5800 of 39510 fetched, 2.52 s per page, about 23.6 h left
+2026-12-05 02:11:46 6000 of 39510 fetched, 2.50 s per page, about 23.3 h left
+2026-12-05 02:18:37 6200 of 39510 fetched, 2.49 s per page, about 23.0 h left
+2026-12-05 02:19:52 error UnicodeEncodeError('ascii', 'GET /a/khashoggi-fiancée-urges-punishment-for-saudi-crown-prince/579714 https://www.amerikiskhma.com/a/khashoggi-fiancée-urges-punishment-for-saudi-crown-prince/5797144.html
+2026-12-05 02:20:22 error UnicodeEncodeError('ascii', 'GET /a/khashoggi-fiancée-urges-punishment-for-saudi-crown-prince/579714 https://www.amerikiskhma.com/a/khashoggi-fiancée-urges-punishment-for-saudi-crown-prince/5797144.html
+2026-12-05 02:21:22 error UnicodeEncodeError('ascii', 'GET /a/khashoggi-fiancée-urges-punishment-for-saudi-crown-prince/579714 https://www.amerikiskhma.com/a/khashoggi-fiancée-urges-punishment-for-saudi-crown-prince/5797144.html
+2026-12-05 02:27:36 error UnicodeEncodeError('ascii', 'GET /a/მიანმარში-სამხედრო-გადატრიალებას-აპროტესტებენ/5771224.html HTTP/ https://www.amerikiskhma.com/a/მიანმარში-სამხედრო-გადატრიალებას-აპროტესტებენ/5771224.html
+2026-12-05 02:28:06 error UnicodeEncodeError('ascii', 'GET /a/მიანმარში-სამხედრო-გადატრიალებას-აპროტესტებენ/5771224.html HTTP/ https://www.amerikiskhma.com/a/მიანმარში-სამხედრო-გადატრიალებას-აპროტესტებენ/5771224.html
+2026-12-05 02:29:06 error UnicodeEncodeError('ascii', 'GET /a/მიანმარში-სამხედრო-გადატრიალებას-აპროტესტებენ/5771224.html HTTP/ https://www.amerikiskhma.com/a/მიანმარში-სამხედრო-გადატრიალებას-აპროტესტებენ/5771224.html
+2026-12-05 02:31:13 6400 of 39510 fetched, 2.53 s per page, about 23.2 h left
+2026-12-05 02:37:48 6600 of 39510 fetched, 2.51 s per page, about 23.0 h left
+2026-12-05 02:43:34 error UnicodeEncodeError('ascii', 'GET /a/press-communiqué-of-the-co-chairs-of-the-geneva-international-di https://www.amerikiskhma.com/a/press-communiqué-of-the-co-chairs-of-the-geneva-international-discussions/5696311.html
+2026-12-05 02:44:04 error UnicodeEncodeError('ascii', 'GET /a/press-communiqué-of-the-co-chairs-of-the-geneva-international-di https://www.amerikiskhma.com/a/press-communiqué-of-the-co-chairs-of-the-geneva-international-discussions/5696311.html
+2026-12-05 02:45:04 error UnicodeEncodeError('ascii', 'GET /a/press-communiqué-of-the-co-chairs-of-the-geneva-international-di https://www.amerikiskhma.com/a/press-communiqué-of-the-co-chairs-of-the-geneva-international-discussions/5696311.html
+2026-12-05 02:47:20 6800 of 39510 fetched, 2.52 s per page, about 22.9 h left
+2026-12-05 02:54:20 7000 of 39510 fetched, 2.51 s per page, about 22.7 h left
+2026-12-05 03:00:48 7200 of 39510 fetched, 2.49 s per page, about 22.4 h left
+2026-12-05 03:07:27 7400 of 39510 fetched, 2.48 s per page, about 22.1 h left
+2026-12-05 03:14:04 7600 of 39510 fetched, 2.47 s per page, about 21.9 h left
+2026-12-05 03:20:38 7800 of 39510 fetched, 2.45 s per page, about 21.6 h left
+2026-12-05 03:21:25 error UnicodeEncodeError('ascii', 'GET /a/როგორ-იმოქმედა-ჯორჯ-ფლოიდის-სიკვდილმა-ამერიკელთა-ცხოვრებაზე/5479 https://www.amerikiskhma.com/a/როგორ-იმოქმედა-ჯორჯ-ფლოიდის-სიკვდილმა-ამერიკელთა-ცხოვრებაზე/5479094.html
+2026-12-05 03:21:55 error UnicodeEncodeError('ascii', 'GET /a/როგორ-იმოქმედა-ჯორჯ-ფლოიდის-სიკვდილმა-ამერიკელთა-ცხოვრებაზე/5479 https://www.amerikiskhma.com/a/როგორ-იმოქმედა-ჯორჯ-ფლოიდის-სიკვდილმა-ამერიკელთა-ცხოვრებაზე/5479094.html
+2026-12-05 03:22:55 error UnicodeEncodeError('ascii', 'GET /a/როგორ-იმოქმედა-ჯორჯ-ფლოიდის-სიკვდილმა-ამერიკელთა-ცხოვრებაზე/5479 https://www.amerikiskhma.com/a/როგორ-იმოქმედა-ჯორჯ-ფლოიდის-სიკვდილმა-ამერიკელთა-ცხოვრებაზე/5479094.html
+2026-12-05 03:30:16 8000 of 39510 fetched, 2.47 s per page, about 21.6 h left
+2026-12-05 03:35:51 error UnicodeEncodeError('ascii', 'GET /a/it-s-a-boy-british-pm-johnson-and-fiancée-thrilled-by-birth-of-s https://www.amerikiskhma.com/a/it-s-a-boy-british-pm-johnson-and-fiancée-thrilled-by-birth-of-son-/5397139.html
+2026-12-05 03:36:21 error UnicodeEncodeError('ascii', 'GET /a/it-s-a-boy-british-pm-johnson-and-fiancée-thrilled-by-birth-of-s https://www.amerikiskhma.com/a/it-s-a-boy-british-pm-johnson-and-fiancée-thrilled-by-birth-of-son-/5397139.html
+2026-12-05 03:37:21 error UnicodeEncodeError('ascii', 'GET /a/it-s-a-boy-british-pm-johnson-and-fiancée-thrilled-by-birth-of-s https://www.amerikiskhma.com/a/it-s-a-boy-british-pm-johnson-and-fiancée-thrilled-by-birth-of-son-/5397139.html
+2026-12-05 03:39:50 8200 of 39510 fetched, 2.47 s per page, about 21.5 h left
+2026-12-05 03:46:30 8400 of 39510 fetched, 2.46 s per page, about 21.3 h left
+2026-12-05 03:52:58 8600 of 39510 fetched, 2.45 s per page, about 21.0 h left
+2026-12-05 03:59:23 8800 of 39510 fetched, 2.44 s per page, about 20.8 h left
+2026-12-05 04:05:53 9000 of 39510 fetched, 2.43 s per page, about 20.6 h left
+2026-12-05 04:06:20 error UnicodeEncodeError('ascii', 'GET /a/აშშ-ის-საელჩო-საკონსტიტუციო-ცვლილებების-კენჭისყრაზე-განცხადებას- https://www.amerikiskhma.com/a/აშშ-ის-საელჩო-საკონსტიტუციო-ცვლილებების-კენჭისყრაზე-განცხადებას-ავრცელებს/5165779.html
+2026-12-05 04:06:50 error UnicodeEncodeError('ascii', 'GET /a/აშშ-ის-საელჩო-საკონსტიტუციო-ცვლილებების-კენჭისყრაზე-განცხადებას- https://www.amerikiskhma.com/a/აშშ-ის-საელჩო-საკონსტიტუციო-ცვლილებების-კენჭისყრაზე-განცხადებას-ავრცელებს/5165779.html
+2026-12-05 04:07:50 error UnicodeEncodeError('ascii', 'GET /a/აშშ-ის-საელჩო-საკონსტიტუციო-ცვლილებების-კენჭისყრაზე-განცხადებას- https://www.amerikiskhma.com/a/აშშ-ის-საელჩო-საკონსტიტუციო-ცვლილებების-კენჭისყრაზე-განცხადებას-ავრცელებს/5165779.html
+2026-12-05 04:15:16 9200 of 39510 fetched, 2.44 s per page, about 20.5 h left
+2026-12-05 04:18:38 error UnicodeEncodeError('ascii', 'GET /a/საგუშაგო-ჩორჩანასთან-და-ესკალაციის-რისკი/5063551.html HTTP/1.1', https://www.amerikiskhma.com/a/საგუშაგო-ჩორჩანასთან-და-ესკალაციის-რისკი/5063551.html
+2026-12-05 04:19:08 error UnicodeEncodeError('ascii', 'GET /a/საგუშაგო-ჩორჩანასთან-და-ესკალაციის-რისკი/5063551.html HTTP/1.1', https://www.amerikiskhma.com/a/საგუშაგო-ჩორჩანასთან-და-ესკალაციის-რისკი/5063551.html
+2026-12-05 04:20:08 error UnicodeEncodeError('ascii', 'GET /a/საგუშაგო-ჩორჩანასთან-და-ესკალაციის-რისკი/5063551.html HTTP/1.1', https://www.amerikiskhma.com/a/საგუშაგო-ჩორჩანასთან-და-ესკალაციის-რისკი/5063551.html
+2026-12-05 04:24:40 9400 of 39510 fetched, 2.45 s per page, about 20.5 h left
+2026-12-05 04:27:45 error UnicodeEncodeError('ascii', 'GET /a/ацоста-ресигнс/4997796.html HTTP/1.1', 7, 13, 'ordinal not in ra https://www.amerikiskhma.com/a/ацоста-ресигнс/4997796.html
+2026-12-05 04:28:15 error UnicodeEncodeError('ascii', 'GET /a/ацоста-ресигнс/4997796.html HTTP/1.1', 7, 13, 'ordinal not in ra https://www.amerikiskhma.com/a/ацоста-ресигнс/4997796.html
+2026-12-05 04:29:15 error UnicodeEncodeError('ascii', 'GET /a/ацоста-ресигнс/4997796.html HTTP/1.1', 7, 13, 'ordinal not in ra https://www.amerikiskhma.com/a/ацоста-ресигнс/4997796.html
+2026-12-05 04:34:03 9600 of 39510 fetched, 2.45 s per page, about 20.4 h left
+2026-12-05 04:40:28 9800 of 39510 fetched, 2.44 s per page, about 20.2 h left
+2026-12-05 04:46:49 10000 of 39510 fetched, 2.43 s per page, about 19.9 h left
+2026-12-05 04:53:12 10200 of 39510 fetched, 2.42 s per page, about 19.7 h left
+2026-12-05 04:59:31 10400 of 39510 fetched, 2.41 s per page, about 19.5 h left
+2026-12-05 05:05:57 10600 of 39510 fetched, 2.40 s per page, about 19.3 h left
+2026-12-05 05:12:25 10800 of 39510 fetched, 2.39 s per page, about 19.1 h left
+2026-12-05 05:17:42 error UnicodeEncodeError('ascii', 'GET /a/მსოფლიო-ჩემპიონატთან-ახლოს-უკრაინაში-ძალადობა-იზრდება-/4450166.h https://www.amerikiskhma.com/a/მსოფლიო-ჩემპიონატთან-ახლოს-უკრაინაში-ძალადობა-იზრდება-/4450166.html
+2026-12-05 05:18:12 error UnicodeEncodeError('ascii', 'GET /a/მსოფლიო-ჩემპიონატთან-ახლოს-უკრაინაში-ძალადობა-იზრდება-/4450166.h https://www.amerikiskhma.com/a/მსოფლიო-ჩემპიონატთან-ახლოს-უკრაინაში-ძალადობა-იზრდება-/4450166.html
+2026-12-05 05:19:12 error UnicodeEncodeError('ascii', 'GET /a/მსოფლიო-ჩემპიონატთან-ახლოს-უკრაინაში-ძალადობა-იზრდება-/4450166.h https://www.amerikiskhma.com/a/მსოფლიო-ჩემპიონატთან-ახლოს-უკრაინაში-ძალადობა-იზრდება-/4450166.html
+2026-12-05 05:21:46 11000 of 39510 fetched, 2.40 s per page, about 19.0 h left
+2026-12-05 05:27:10 error UnicodeEncodeError('ascii', 'GET /a/სენატის-წინასწარ-არჩევნებში-რესპუბლიკელებმა-სამ-შტატში-გაიმარჯვე https://www.amerikiskhma.com/a/სენატის-წინასწარ-არჩევნებში-რესპუბლიკელებმა-სამ-შტატში-გაიმარჯვეს/4386413.html
+2026-12-05 05:27:40 error UnicodeEncodeError('ascii', 'GET /a/სენატის-წინასწარ-არჩევნებში-რესპუბლიკელებმა-სამ-შტატში-გაიმარჯვე https://www.amerikiskhma.com/a/სენატის-წინასწარ-არჩევნებში-რესპუბლიკელებმა-სამ-შტატში-გაიმარჯვეს/4386413.html
+2026-12-05 05:28:40 error UnicodeEncodeError('ascii', 'GET /a/სენატის-წინასწარ-არჩევნებში-რესპუბლიკელებმა-სამ-შტატში-გაიმარჯვე https://www.amerikiskhma.com/a/სენატის-წინასწარ-არჩევნებში-რესპუბლიკელებმა-სამ-შტატში-გაიმარჯვეს/4386413.html
+2026-12-05 05:30:12 error UnicodeEncodeError('ascii', 'GET /a/ვოლკერი-უკრაინაში-ომი-მხოლოდ-მაშინ-დამთავრდება-თუ-ეს-სურვილი-პუტ https://www.amerikiskhma.com/a/ვოლკერი-უკრაინაში-ომი-მხოლოდ-მაშინ-დამთავრდება-თუ-ეს-სურვილი-პუტინს-გაუჩნდება/4386394.html
+2026-12-05 05:30:42 error UnicodeEncodeError('ascii', 'GET /a/ვოლკერი-უკრაინაში-ომი-მხოლოდ-მაშინ-დამთავრდება-თუ-ეს-სურვილი-პუტ https://www.amerikiskhma.com/a/ვოლკერი-უკრაინაში-ომი-მხოლოდ-მაშინ-დამთავრდება-თუ-ეს-სურვილი-პუტინს-გაუჩნდება/4386394.html
+2026-12-05 05:31:42 error UnicodeEncodeError('ascii', 'GET /a/ვოლკერი-უკრაინაში-ომი-მხოლოდ-მაშინ-დამთავრდება-თუ-ეს-სურვილი-პუტ https://www.amerikiskhma.com/a/ვოლკერი-უკრაინაში-ომი-მხოლოდ-მაშინ-დამთავრდება-თუ-ეს-სურვილი-პუტინს-გაუჩნდება/4386394.html
+2026-12-05 05:33:14 error UnicodeEncodeError('ascii', 'GET /a/ჰასპელს-დაკითხვის-მკაცრ-მეთოდებზე-სენატი-შეკითხვებს-დაუსვამს/438 https://www.amerikiskhma.com/a/ჰასპელს-დაკითხვის-მკაცრ-მეთოდებზე-სენატი-შეკითხვებს-დაუსვამს/4386236.html
+2026-12-05 05:33:44 error UnicodeEncodeError('ascii', 'GET /a/ჰასპელს-დაკითხვის-მკაცრ-მეთოდებზე-სენატი-შეკითხვებს-დაუსვამს/438 https://www.amerikiskhma.com/a/ჰასპელს-დაკითხვის-მკაცრ-მეთოდებზე-სენატი-შეკითხვებს-დაუსვამს/4386236.html
+2026-12-05 05:34:44 error UnicodeEncodeError('ascii', 'GET /a/ჰასპელს-დაკითხვის-მკაცრ-მეთოდებზე-სენატი-შეკითხვებს-დაუსვამს/438 https://www.amerikiskhma.com/a/ჰასპელს-დაკითხვის-მკაცრ-მეთოდებზე-სენატი-შეკითხვებს-დაუსვამს/4386236.html
+2026-12-05 05:36:15 error UnicodeEncodeError('ascii', 'GET /a/ჩრ-კორეამ-ამერიკის-სამი-მოქალაქე-პატიმრობიდან-გაათავისუფლა/43861 https://www.amerikiskhma.com/a/ჩრ-კორეამ-ამერიკის-სამი-მოქალაქე-პატიმრობიდან-გაათავისუფლა/4386189.html
+2026-12-05 05:36:45 error UnicodeEncodeError('ascii', 'GET /a/ჩრ-კორეამ-ამერიკის-სამი-მოქალაქე-პატიმრობიდან-გაათავისუფლა/43861 https://www.amerikiskhma.com/a/ჩრ-კორეამ-ამერიკის-სამი-მოქალაქე-პატიმრობიდან-გაათავისუფლა/4386189.html
+2026-12-05 05:37:45 error UnicodeEncodeError('ascii', 'GET /a/ჩრ-კორეამ-ამერიკის-სამი-მოქალაქე-პატიმრობიდან-გაათავისუფლა/43861 https://www.amerikiskhma.com/a/ჩრ-კორეამ-ამერიკის-სამი-მოქალაქე-პატიმრობიდან-გაათავისუფლა/4386189.html
+2026-12-05 05:39:17 error UnicodeEncodeError('ascii', 'GET /a/ამერიკამ-ირანის-წინააღმდეგ-სანქციები-აღადგინა/4386154.html HTTP/ https://www.amerikiskhma.com/a/ამერიკამ-ირანის-წინააღმდეგ-სანქციები-აღადგინა/4386154.html
+2026-12-05 05:39:47 error UnicodeEncodeError('ascii', 'GET /a/ამერიკამ-ირანის-წინააღმდეგ-სანქციები-აღადგინა/4386154.html HTTP/ https://www.amerikiskhma.com/a/ამერიკამ-ირანის-წინააღმდეგ-სანქციები-აღადგინა/4386154.html
+2026-12-05 05:40:47 error UnicodeEncodeError('ascii', 'GET /a/ამერიკამ-ირანის-წინააღმდეგ-სანქციები-აღადგინა/4386154.html HTTP/ https://www.amerikiskhma.com/a/ამერიკამ-ირანის-წინააღმდეგ-სანქციები-აღადგინა/4386154.html
+2026-12-05 05:42:17 STOPPED: 5 addresses in a row failed; the site may be down or refusing.
+2026-12-05 08:39:59 === wanted 39513, already saved 11172, recorded missing 3, to fetch 28338
+2026-12-05 08:39:59 robots.txt read; pause 1.5 s
+2026-12-05 08:46:23 200 of 28338 fetched, 1.91 s per page, about 15.0 h left
+2026-12-05 08:52:36 400 of 28338 fetched, 1.89 s per page, about 14.7 h left
+2026-12-05 08:58:50 600 of 28338 fetched, 1.88 s per page, about 14.5 h left
+2026-12-05 09:05:18 800 of 28338 fetched, 1.90 s per page, about 14.5 h left
+2026-12-05 09:11:39 1000 of 28338 fetched, 1.90 s per page, about 14.4 h left
+2026-12-05 09:18:02 1200 of 28338 fetched, 1.90 s per page, about 14.3 h left
+2026-12-05 09:24:38 1400 of 28338 fetched, 1.91 s per page, about 14.3 h left
+2026-12-05 09:31:05 1600 of 28338 fetched, 1.92 s per page, about 14.2 h left
+2026-12-05 09:37:36 1800 of 28338 fetched, 1.92 s per page, about 14.2 h left
+2026-12-05 09:41:43 error URLError(TimeoutError(60, 'Operation timed out')) https://www.amerikiskhma.com/a/obituary-mcguinness/3775562.html
+2026-12-05 09:45:02 2000 of 28338 fetched, 1.95 s per page, about 14.3 h left
+2026-12-05 09:51:41 2200 of 28338 fetched, 1.95 s per page, about 14.2 h left
+2026-12-05 09:58:05 2400 of 28338 fetched, 1.95 s per page, about 14.1 h left
+2026-12-05 10:04:33 2600 of 28338 fetched, 1.95 s per page, about 13.9 h left
+2026-12-05 10:11:02 2800 of 28338 fetched, 1.95 s per page, about 13.8 h left
+2026-12-05 10:17:25 3000 of 28338 fetched, 1.95 s per page, about 13.7 h left
+2026-12-05 10:23:50 3200 of 28338 fetched, 1.95 s per page, about 13.6 h left
+2026-12-05 10:30:24 3400 of 28338 fetched, 1.95 s per page, about 13.5 h left
+2026-12-05 10:36:56 3600 of 28338 fetched, 1.95 s per page, about 13.4 h left
+2026-12-05 10:43:20 3800 of 28338 fetched, 1.95 s per page, about 13.3 h left
+2026-12-05 10:43:44 error URLError(TimeoutError(60, 'Operation timed out')) https://www.amerikiskhma.com/a/monitary-fund/3152790.html
+2026-12-05 10:50:30 error URLError(TimeoutError(60, 'Operation timed out')) https://www.amerikiskhma.com/a/ukraine-conflict/3095181.html
+2026-12-05 10:51:30 4000 of 28338 fetched, 1.97 s per page, about 13.3 h left
+2026-12-05 10:56:35 error URLError(TimeoutError(60, 'Operation timed out')) https://www.amerikiskhma.com/a/us-solders-killed-in-jordan/3050078.html
+2026-12-05 10:58:45 4200 of 28338 fetched, 1.98 s per page, about 13.3 h left
+2026-12-05 11:03:57 error URLError(TimeoutError(60, 'Operation timed out')) https://www.amerikiskhma.com/a/us-isis-syria/2963500.html
+2026-12-05 11:06:00 4400 of 28338 fetched, 1.99 s per page, about 13.2 h left
+2026-12-05 11:12:20 4600 of 28338 fetched, 1.99 s per page, about 13.1 h left
+2026-12-05 11:18:49 4800 of 28338 fetched, 1.99 s per page, about 13.0 h left
+2026-12-05 11:25:15 5000 of 28338 fetched, 1.98 s per page, about 12.9 h left
+2026-12-05 11:31:43 5200 of 28338 fetched, 1.98 s per page, about 12.7 h left
+2026-12-05 11:38:13 5400 of 28338 fetched, 1.98 s per page, about 12.6 h left
+2026-12-05 11:44:45 5600 of 28338 fetched, 1.98 s per page, about 12.5 h left
+2026-12-05 11:51:18 5800 of 28338 fetched, 1.98 s per page, about 12.4 h left
+2026-12-05 11:52:07 error URLError(TimeoutError(60, 'Operation timed out')) https://www.amerikiskhma.com/a/russia_iran_nuclear/1792550.html
+2026-12-05 11:53:30 error URLError(TimeoutError(60, 'Operation timed out')) https://www.amerikiskhma.com/a/lavrov-stability-egypt/1790162.html
+2026-12-05 11:55:24 error URLError(TimeoutError(60, 'Operation timed out')) https://www.amerikiskhma.com/a/iran-nuclear-jeneva/1785632.html
+2026-12-05 12:00:23 6000 of 28338 fetched, 2.00 s per page, about 12.4 h left
+2026-12-05 12:06:49 6200 of 28338 fetched, 2.00 s per page, about 12.3 h left
+2026-12-05 12:13:13 6400 of 28338 fetched, 2.00 s per page, about 12.2 h left
+2026-12-05 12:14:47 error URLError(TimeoutError(60, 'Operation timed out')) https://www.amerikiskhma.com/a/guns_expoer_europe/1724381.html
+2026-12-05 12:16:43 error URLError(TimeoutError(60, 'Operation timed out')) https://www.amerikiskhma.com/a/turkey-angry-over-morsis-ouster/1714795.html
+2026-12-05 12:21:17 6600 of 28338 fetched, 2.01 s per page, about 12.1 h left
+2026-12-05 12:27:49 6800 of 28338 fetched, 2.01 s per page, about 12.0 h left
+2026-12-05 12:34:19 7000 of 28338 fetched, 2.01 s per page, about 11.9 h left
+2026-12-05 12:41:15 7200 of 28338 fetched, 2.01 s per page, about 11.8 h left
+2026-12-05 12:47:38 7400 of 28338 fetched, 2.01 s per page, about 11.7 h left
+2026-12-05 12:54:02 7600 of 28338 fetched, 2.01 s per page, about 11.6 h left
+2026-12-05 13:00:30 7800 of 28338 fetched, 2.00 s per page, about 11.4 h left
+2026-12-05 13:06:56 8000 of 28338 fetched, 2.00 s per page, about 11.3 h left
+2026-12-05 13:12:52 error URLError(TimeoutError(60, 'Operation timed out')) https://www.amerikiskhma.com/a/kerry-diplomacy-style/1620150.html
+2026-12-05 13:14:13 8200 of 28338 fetched, 2.01 s per page, about 11.2 h left
+2026-12-05 13:20:35 8400 of 28338 fetched, 2.00 s per page, about 11.1 h left
+2026-12-05 13:26:57 8600 of 28338 fetched, 2.00 s per page, about 11.0 h left
+2026-12-05 13:33:16 8800 of 28338 fetched, 2.00 s per page, about 10.9 h left
+2026-12-05 13:39:27 9000 of 28338 fetched, 2.00 s per page, about 10.7 h left
+2026-12-05 13:46:11 9200 of 28338 fetched, 2.00 s per page, about 10.6 h left
+2026-12-05 13:47:05 error URLError(TimeoutError(60, 'Operation timed out')) https://www.amerikiskhma.com/a/syria-humanitarian-crisis/1568872.html
+2026-12-05 13:53:53 9400 of 28338 fetched, 2.00 s per page, about 10.5 h left
+2026-12-05 14:00:21 9600 of 28338 fetched, 2.00 s per page, about 10.4 h left
+2026-12-05 14:06:48 9800 of 28338 fetched, 2.00 s per page, about 10.3 h left
+2026-12-05 14:13:15 10000 of 28338 fetched, 2.00 s per page, about 10.2 h left
+2026-12-05 14:19:58 10200 of 28338 fetched, 2.00 s per page, about 10.1 h left
+2026-12-05 14:26:24 10400 of 28338 fetched, 2.00 s per page, about 10.0 h left
+2026-12-05 14:33:06 10600 of 28338 fetched, 2.00 s per page, about 9.8 h left
+2026-12-05 14:39:44 10800 of 28338 fetched, 2.00 s per page, about 9.7 h left
+2026-12-05 14:46:05 11000 of 28338 fetched, 2.00 s per page, about 9.6 h left
+2026-12-05 14:52:51 11200 of 28338 fetched, 2.00 s per page, about 9.5 h left
+2026-12-05 14:59:20 11400 of 28338 fetched, 2.00 s per page, about 9.4 h left
+2026-12-05 15:05:45 11600 of 28338 fetched, 2.00 s per page, about 9.3 h left
+2026-12-05 15:12:13 11800 of 28338 fetched, 1.99 s per page, about 9.2 h left
+2026-12-05 15:18:45 12000 of 28338 fetched, 1.99 s per page, about 9.0 h left
+2026-12-05 15:25:17 12200 of 28338 fetched, 1.99 s per page, about 8.9 h left
+2026-12-05 15:31:38 12400 of 28338 fetched, 1.99 s per page, about 8.8 h left
+2026-12-05 15:38:02 12600 of 28338 fetched, 1.99 s per page, about 8.7 h left
+2026-12-05 15:44:32 12800 of 28338 fetched, 1.99 s per page, about 8.6 h left
+2026-12-05 15:51:00 13000 of 28338 fetched, 1.99 s per page, about 8.5 h left
+2026-12-05 15:57:24 13200 of 28338 fetched, 1.99 s per page, about 8.4 h left
+2026-12-05 16:03:56 13400 of 28338 fetched, 1.99 s per page, about 8.2 h left
+2026-12-05 16:10:23 13600 of 28338 fetched, 1.99 s per page, about 8.1 h left
+2026-12-05 16:17:06 13800 of 28338 fetched, 1.99 s per page, about 8.0 h left
+2026-12-05 16:23:50 14000 of 28338 fetched, 1.99 s per page, about 7.9 h left
+2026-12-05 16:30:41 14200 of 28338 fetched, 1.99 s per page, about 7.8 h left
+2026-12-05 16:34:59 error URLError(TimeoutError(60, 'Operation timed out')) https://www.amerikiskhma.com/a/ukrainian-photojournalist-has-been-killed--134724838/537305.html
+2026-12-05 16:38:07 14400 of 28338 fetched, 1.99 s per page, about 7.7 h left
+2026-12-05 16:44:32 14600 of 28338 fetched, 1.99 s per page, about 7.6 h left
+2026-12-05 16:51:01 14800 of 28338 fetched, 1.99 s per page, about 7.5 h left
+2026-12-05 16:57:37 15000 of 28338 fetched, 1.99 s per page, about 7.4 h left
+2026-12-05 17:04:08 15200 of 28338 fetched, 1.99 s per page, about 7.3 h left
+2026-12-05 17:10:33 15400 of 28338 fetched, 1.99 s per page, about 7.1 h left
+2026-12-05 17:16:57 15600 of 28338 fetched, 1.99 s per page, about 7.0 h left
+2026-12-05 17:23:29 15800 of 28338 fetched, 1.99 s per page, about 6.9 h left
+2026-12-05 17:29:57 16000 of 28338 fetched, 1.99 s per page, about 6.8 h left
+2026-12-05 17:36:21 16200 of 28338 fetched, 1.99 s per page, about 6.7 h left
+2026-12-05 17:42:45 16400 of 28338 fetched, 1.99 s per page, about 6.6 h left
+2026-12-05 17:49:03 16600 of 28338 fetched, 1.98 s per page, about 6.5 h left
+2026-12-05 17:55:20 16800 of 28338 fetched, 1.98 s per page, about 6.4 h left
+2026-12-05 18:01:41 17000 of 28338 fetched, 1.98 s per page, about 6.2 h left
+2026-12-05 18:08:02 17200 of 28338 fetched, 1.98 s per page, about 6.1 h left
+2026-12-05 18:14:21 17400 of 28338 fetched, 1.98 s per page, about 6.0 h left
+2026-12-05 18:20:40 17600 of 28338 fetched, 1.98 s per page, about 5.9 h left
+2026-12-05 18:27:06 17800 of 28338 fetched, 1.98 s per page, about 5.8 h left
+2026-12-05 18:33:32 18000 of 28338 fetched, 1.98 s per page, about 5.7 h left
+2026-12-05 18:39:57 18200 of 28338 fetched, 1.98 s per page, about 5.6 h left
+2026-12-05 18:46:17 18400 of 28338 fetched, 1.98 s per page, about 5.5 h left
+2026-12-05 18:52:36 18600 of 28338 fetched, 1.98 s per page, about 5.3 h left
+2026-12-05 18:58:58 18800 of 28338 fetched, 1.98 s per page, about 5.2 h left
+2026-12-05 19:05:24 19000 of 28338 fetched, 1.97 s per page, about 5.1 h left
+2026-12-05 19:12:04 19200 of 28338 fetched, 1.98 s per page, about 5.0 h left
+2026-12-05 19:18:25 19400 of 28338 fetched, 1.97 s per page, about 4.9 h left
+2026-12-05 19:24:49 19600 of 28338 fetched, 1.97 s per page, about 4.8 h left
+2026-12-05 19:31:18 19800 of 28338 fetched, 1.97 s per page, about 4.7 h left
+2026-12-05 19:37:38 20000 of 28338 fetched, 1.97 s per page, about 4.6 h left
+2026-12-05 19:44:03 20200 of 28338 fetched, 1.97 s per page, about 4.5 h left
+2026-12-05 19:50:26 20400 of 28338 fetched, 1.97 s per page, about 4.3 h left
+2026-12-05 19:56:46 20600 of 28338 fetched, 1.97 s per page, about 4.2 h left
+2026-12-05 20:03:12 20800 of 28338 fetched, 1.97 s per page, about 4.1 h left
+2026-12-05 20:09:39 21000 of 28338 fetched, 1.97 s per page, about 4.0 h left
+2026-12-05 20:16:02 21200 of 28338 fetched, 1.97 s per page, about 3.9 h left
+2026-12-05 20:22:29 21400 of 28338 fetched, 1.97 s per page, about 3.8 h left
+2026-12-05 20:28:56 21600 of 28338 fetched, 1.97 s per page, about 3.7 h left
+2026-12-05 20:35:26 21800 of 28338 fetched, 1.97 s per page, about 3.6 h left
+2026-12-05 20:41:48 22000 of 28338 fetched, 1.97 s per page, about 3.5 h left
+2026-12-05 20:48:10 22200 of 28338 fetched, 1.97 s per page, about 3.4 h left
+2026-12-05 20:54:32 22400 of 28338 fetched, 1.97 s per page, about 3.2 h left
+2026-12-05 21:00:50 22600 of 28338 fetched, 1.97 s per page, about 3.1 h left
+2026-12-05 21:07:07 22800 of 28338 fetched, 1.97 s per page, about 3.0 h left
+2026-12-05 21:13:28 23000 of 28338 fetched, 1.97 s per page, about 2.9 h left
+2026-12-05 21:19:51 23200 of 28338 fetched, 1.97 s per page, about 2.8 h left
+2026-12-05 21:26:13 23400 of 28338 fetched, 1.96 s per page, about 2.7 h left
+2026-12-05 21:32:36 23600 of 28338 fetched, 1.96 s per page, about 2.6 h left
+2026-12-05 21:38:53 23800 of 28338 fetched, 1.96 s per page, about 2.5 h left
+2026-12-05 21:45:13 24000 of 28338 fetched, 1.96 s per page, about 2.4 h left
+2026-12-05 21:51:38 24200 of 28338 fetched, 1.96 s per page, about 2.3 h left
+2026-12-05 21:57:59 24400 of 28338 fetched, 1.96 s per page, about 2.1 h left
+2026-12-05 22:04:19 24600 of 28338 fetched, 1.96 s per page, about 2.0 h left
+2026-12-05 22:10:42 24800 of 28338 fetched, 1.96 s per page, about 1.9 h left
+2026-12-05 22:17:06 25000 of 28338 fetched, 1.96 s per page, about 1.8 h left
+2026-12-05 22:23:26 25200 of 28338 fetched, 1.96 s per page, about 1.7 h left
+2026-12-05 22:29:45 25400 of 28338 fetched, 1.96 s per page, about 1.6 h left
+2026-12-05 22:36:05 25600 of 28338 fetched, 1.96 s per page, about 1.5 h left
+2026-12-05 22:42:24 25800 of 28338 fetched, 1.96 s per page, about 1.4 h left
+2026-12-05 22:48:43 26000 of 28338 fetched, 1.96 s per page, about 1.3 h left
+2026-12-05 22:55:07 26200 of 28338 fetched, 1.96 s per page, about 1.2 h left
+2026-12-05 23:01:29 26400 of 28338 fetched, 1.96 s per page, about 1.1 h left
+2026-12-05 23:07:59 26600 of 28338 fetched, 1.96 s per page, about 0.9 h left
+2026-12-05 23:14:24 26800 of 28338 fetched, 1.96 s per page, about 0.8 h left
+2026-12-05 23:20:48 27000 of 28338 fetched, 1.96 s per page, about 0.7 h left
+2026-12-05 23:27:07 27200 of 28338 fetched, 1.96 s per page, about 0.6 h left
+2026-12-05 23:33:28 27400 of 28338 fetched, 1.96 s per page, about 0.5 h left
+2026-12-05 23:39:48 27600 of 28338 fetched, 1.96 s per page, about 0.4 h left
+2026-12-05 23:46:15 27800 of 28338 fetched, 1.96 s per page, about 0.3 h left
+2026-12-05 23:52:41 28000 of 28338 fetched, 1.96 s per page, about 0.2 h left
+2026-12-05 23:59:02 28200 of 28338 fetched, 1.96 s per page, about 0.1 h left
+2026-12-06 00:03:24 finished: 28337 pages fetched in this run

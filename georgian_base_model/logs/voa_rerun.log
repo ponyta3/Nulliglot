@@ -1,0 +1,100 @@
+part	item	documents	georgian_words
+kept	bucket: original	3731	1970211
+kept	bucket: translated	2285	514927
+kept	bucket: unknown	28951	4076174
+kept	all buckets	34967	6561312
+excluded document (words as in the archive)	agency or RFE/RL material (afp, byline)	34	6460
+excluded document (words as in the archive)	agency or RFE/RL material (ap, twin)	1	162
+excluded document (words as in the archive)	agency or RFE/RL material (reuters, credit line)	4	1626
+excluded document (words as in the archive)	agency or RFE/RL material (reuters, twin)	1	139
+excluded document (words as in the archive)	agency or RFE/RL material (rferl, byline)	1161	260017
+excluded document (words as in the archive)	agency or RFE/RL material (rferl, credit line)	8	4151
+excluded document (words as in the archive)	agency or RFE/RL material (rferl, twin)	5	846
+excluded document (words as in the archive)	damaged batch of June 2008 to May 2010 (glued words)	4823	550463
+excluded document (words as in the archive)	exact duplicate	93	10692
+excluded document (words as in the archive)	glued words (2 or more), article moved in 2010	115	36877
+excluded document (words as in the archive)	near duplicate	79	16700
+excluded document (words as in the archive)	under 40 Georgian words	1796	72005
+excluded document (words as in the archive)	not an article: audio description	5902	131234
+excluded document (words as in the archive)	not an article: photo description	289	7204
+excluded document (words as in the archive)	not an article: video description	7751	218127
+removed inside kept articles	dateline		511
+removed inside kept articles	fragment		2102
+removed inside kept articles	hole left by lost inline text		197625
+removed inside kept articles	line in 10 or more articles		24
+removed inside kept articles	not georgian		21302
+removed inside kept articles	paragraph repeated in the article		2319
+removed inside kept articles	prompt or credit		355
+removed inside kept articles	sign-off		397
+removed inside kept articles	teaser repeated in the article		43833
+kept, year 2002	bucket: original	0	0
+kept, year 2002	bucket: translated	0	0
+kept, year 2002	bucket: unknown	1	50
+kept, year 2003	bucket: original	0	0
+kept, year 2003	bucket: translated	0	0
+kept, year 2003	bucket: unknown	1	57
+kept, year 2004	bucket: original	0	0
+kept, year 2004	bucket: translated	5	696
+kept, year 2004	bucket: unknown	122	9506
+kept, year 2005	bucket: original	1	72
+kept, year 2005	bucket: translated	8	1015
+kept, year 2005	bucket: unknown	153	11460
+kept, year 2006	bucket: original	11	3341
+kept, year 2006	bucket: translated	2	244
+kept, year 2006	bucket: unknown	1027	121837
+kept, year 2007	bucket: original	2	692
+kept, year 2007	bucket: translated	1	329
+kept, year 2007	bucket: unknown	1050	137938
+kept, year 2008	bucket: original	0	0
+kept, year 2008	bucket: translated	0	0
+kept, year 2008	bucket: unknown	455	61935
+kept, year 2010	bucket: original	167	57222
+kept, year 2010	bucket: translated	98	41344
+kept, year 2010	bucket: unknown	2492	360004
+kept, year 2011	bucket: original	167	50895
+kept, year 2011	bucket: translated	135	43329
+kept, year 2011	bucket: unknown	3796	496484
+kept, year 2012	bucket: original	177	51282
+kept, year 2012	bucket: translated	83	19554
+kept, year 2012	bucket: unknown	4280	483552
+kept, year 2013	bucket: original	172	59248
+kept, year 2013	bucket: translated	119	32402
+kept, year 2013	bucket: unknown	3032	323189
+kept, year 2014	bucket: original	98	32392
+kept, year 2014	bucket: translated	13	3230
+kept, year 2014	bucket: unknown	851	123608
+kept, year 2015	bucket: original	169	72707
+kept, year 2015	bucket: translated	3	270
+kept, year 2015	bucket: unknown	703	101264
+kept, year 2016	bucket: original	334	135082
+kept, year 2016	bucket: translated	2	1463
+kept, year 2016	bucket: unknown	1544	174431
+kept, year 2017	bucket: original	367	195540
+kept, year 2017	bucket: translated	91	12671
+kept, year 2017	bucket: unknown	1671	222350
+kept, year 2018	bucket: original	372	201111
+kept, year 2018	bucket: translated	147	25580
+kept, year 2018	bucket: unknown	1543	231691
+kept, year 2019	bucket: original	367	185447
+kept, year 2019	bucket: translated	207	36067
+kept, year 2019	bucket: unknown	1353	222352
+kept, year 2020	bucket: original	310	211837
+kept, year 2020	bucket: translated	517	114026
+kept, year 2020	bucket: unknown	2175	421367
+kept, year 2021	bucket: original	238	155865
+kept, year 2021	bucket: translated	317	61682
+kept, year 2021	bucket: unknown	1329	269821
+kept, year 2022	bucket: original	273	192139
+kept, year 2022	bucket: translated	236	50425
+kept, year 2022	bucket: unknown	696	140139
+kept, year 2023	bucket: original	209	156242
+kept, year 2023	bucket: translated	123	25688
+kept, year 2023	bucket: unknown	303	67779
+kept, year 2024	bucket: original	260	179430
+kept, year 2024	bucket: translated	112	30183
+kept, year 2024	bucket: unknown	322	80314
+kept, year 2025	bucket: original	37	29667
+kept, year 2025	bucket: translated	66	14729
+kept, year 2025	bucket: unknown	52	15046
+
+most repeated lines: [('განაცხადა პრეზიდენტმა ობამამ.', 10), ('ირაკლი ქუთელია 0.0.0 ოპიტნოე, დონეცკი', 7), ('კოსტანტინე ლაშხია 0.0.0 მარიუპოლი', 7), ('თამაზ სუხიაშვილი 0.0.0 დონეცკის აეროპორტი', 7), ('გიორგი ბარათელი 0.0.0 ბუტოვკის მაღარო, დონეცკი', 7), ('გიორგი ჯანელიძე 0.0.0 შიროკინო, მარიუპოლი', 7), ('„ქართულმა ოცნებამ“ კანონპროექტი 0 წლის 0 აპრილს და', 7), ('რეზო წიკლაური 0.0.0 ავდეევკა, დონეცკი', 6)]

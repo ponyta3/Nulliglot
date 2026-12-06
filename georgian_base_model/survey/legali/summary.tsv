@@ -1,0 +1,44 @@
+measure	group 1	group 2	group 3	group 4	group constcourt	all
+documents, raw crawl	25221	11785	1921	63087	3058	105072
+Georgian words, raw crawl	63180722	36983167	3781262	101707088	9983153	215635392
+words of legali's page title (its own wording)	50442	29814	5188	336632	15530	437606
+documents under 50 Georgian words	0	1	0	2	13	16
+documents with over 10% words in another script	6	1	3	57	24	91
+documents kept by the filtered version	6819	4421	65	57072	505	68882
+Georgian words in the filtered version	16015819	13858879	134928	85171052	1092374	116273052
+share of words the filter deleted inside kept documents	0.0461	0.0316	0.0608	0.0698	0.0270	0.0618
+exact repeat of an earlier legali document	2	0	0	281	14	297
+match in ecd-court / const-court of the crawl: exact, documents	25215	11779	1921	37	0	38952
+match in ecd-court / const-court of the crawl: exact, words	63159925	36955555	3781262	35558	0	103932300
+match in ecd-court / const-court of the crawl: near, documents	4	4	0	1113	3042	4163
+match in ecd-court / const-court of the crawl: near, words	16031	21625	0	2607395	9977979	12623030
+match in ecd-court / const-court of the crawl: partial, documents	2	2	0	10102	2	10108
+match in ecd-court / const-court of the crawl: partial, words	4766	5987	0	11928359	4792	11943904
+match in ecd-court / const-court of the crawl: none, documents	0	0	0	51835	14	51849
+match in ecd-court / const-court of the crawl: none, words	0	0	0	87135776	382	87136158
+group 3 against group 4: exact	0	0	37	0	0	37
+group 3 against group 4: near	0	0	1088	0	0	1088
+group 3 against group 4: partial	0	0	577	0	0	577
+group 3 against group 4: none	0	0	219	0	0	219
+dash masks per 1,000 words	47.47	48.97	34.88	0.33	0.01	23.07
+initial masks (ფ. პ-ი) per 1,000 words	1.88	1.23	0.77	16.77	0.37	8.70
+dot masks (...) per 1,000 words	0.14	0.14	0.09	4.34	0.63	2.14
+documents with no mask of any kind	71	12	7	547	1144	1781
+documents with an 11-digit number	723	110	19	594	26	1472
+documents with an 11-digit number after a personal-number label	709	104	16	77	18	924
+documents with a mobile-number pattern	52	20	3	69	2	146
+documents with a mobile number after a telephone label	30	12	1	20	1	64
+documents with a home-address pattern	417	242	0	40	1	700
+documents with a full name next to a party word	540	148	20	155	528	1391
+documents with letter-spaced headings	22102	11153	1921	62558	1287	99021
+documents with the old-font number sign	41	25	2	16597	43	16708
+case number masked in the text but printed in legali's title	1510	215	0	0	0	1725
+
+ecd-court documents of the crawl found in legali: exact	38915	words	103896997
+ecd-court documents of the crawl found in legali: near	13	words	54890
+ecd-court documents of the crawl found in legali: partial	26	words	52187
+ecd-court documents of the crawl found in legali: none	18	words	59245
+const-court documents of the crawl found in legali: exact	0	words	0
+const-court documents of the crawl found in legali: near	3043	words	10075823
+const-court documents of the crawl found in legali: partial	8	words	20660
+const-court documents of the crawl found in legali: none	49	words	123872

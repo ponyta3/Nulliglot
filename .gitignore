@@ -20,3 +20,11 @@ __pycache__/
 # Tamil base model: downloaded text and weights stay out of git.
 /tamil_base_model/data/
 /tamil_base_model/models/
+
+# Telugu base model: downloaded text and weights stay out of git.
+/telugu_base_model/data/
+/telugu_base_model/models/
+
+# Georgian base model: downloaded text and weights stay out of git.
+/georgian_base_model/data/
+/georgian_base_model/models/

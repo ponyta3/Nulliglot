@@ -1,0 +1,19 @@
+14:18:05 ===  wikimedia
+14:18:06 kawikisource pages-articles.xml.bz2 14283976 bytes, sha1 matches
+14:18:06 kawikisource page.sql.gz 304357 bytes, sha1 matches
+14:18:06 kawikisource page_props.sql.gz 48971 bytes, sha1 matches
+14:18:06 kawikisource categorylinks.sql.gz 194152 bytes, sha1 matches
+14:18:06 kawikisource linktarget.sql.gz 220015 bytes, sha1 matches
+14:18:08 kawikibooks pages-articles.xml.bz2 1428284 bytes, sha1 matches
+14:18:11 kawikiquote pages-articles.xml.bz2 1837336 bytes, sha1 matches
+14:19:03 kawiki pages-articles.xml.bz2 258040540 bytes, sha1 matches
+14:19:09 kawiki page.sql.gz 27445653 bytes, sha1 matches
+14:19:11 kawiki page_props.sql.gz 6164671 bytes, sha1 matches
+14:19:12 kawiki change_tag_def.sql.gz 2087 bytes, sha1 matches
+14:19:16 kawiki change_tag.sql.gz 11945831 bytes, sha1 matches
+14:19:21 kawiki linktarget.sql.gz 20668202 bytes, sha1 matches
+14:19:24 kawiki categorylinks.sql.gz 14340186 bytes, sha1 matches
+14:19:25 kawiki user_groups.sql.gz 2585 bytes, sha1 matches
+14:20:55 kawiki stub-meta-history.xml.gz 462954679 bytes, sha1 matches
+14:20:55 wikimedia: all files verified
+14:20:55 finished

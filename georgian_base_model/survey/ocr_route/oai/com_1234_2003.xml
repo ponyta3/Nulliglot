@@ -1,0 +1,1923 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type="text/xsl" href="static/style.xsl"?><OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd"><responseDate>2026-12-04T18:39:18Z</responseDate><request verb="ListRecords" metadataPrefix="oai_dc" set="com_1234_2003">https://dspace.nplg.gov.ge/oai/request</request><ListRecords><record><header><identifier>oai:dspace.nplg.gov.ge:1234/2817</identifier><datestamp>2020-07-04T14:05:18Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>ვეფხისტყაოსნის მზისმეტყველება</dc:title>
+<dc:creator>ნოზაძე, ვიქტორ</dc:creator>
+<dc:subject>ქართული ეპიკური პოეზიის ისტორია</dc:subject>
+<dc:subject>Georgian epic poetry - History</dc:subject>
+<dc:date>2012-09-06T07:21:39Z</dc:date>
+<dc:date>2012-09-06T07:21:39Z</dc:date>
+<dc:date>1957</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/2817</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>224 გვ.</dc:format>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/2818</identifier><datestamp>2020-07-04T14:05:21Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>ქვათა ღაღადი</dc:title>
+<dc:creator>ჭავჭავაძე, ილია</dc:creator>
+<dc:contributor>სანიკიძე, თენგიზ</dc:contributor>
+<dc:subject>ქართულ – სომხური ურთიერთობები</dc:subject>
+<dc:date>2012-09-06T07:34:03Z</dc:date>
+<dc:date>2012-09-06T07:34:03Z</dc:date>
+<dc:date>1994</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/2818</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>164 გვ.</dc:format>
+<dc:publisher>სამშობლო</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/2822</identifier><datestamp>2020-07-04T14:05:22Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>ვეფხისტყაოსნის სახისმეტყველება</dc:title>
+<dc:creator>გამსახურდია, ზვიად</dc:creator>
+<dc:contributor>ცაიშვილი, სარგის</dc:contributor>
+<dc:contributor>საქართველოს მეცნიერებათა აკადემია, რუსთაველის სახელობის ქართული ლიტერატურის ინსტიტუტი.</dc:contributor>
+<dc:subject>ქართული ეპიკური პოეზიის ისტორია</dc:subject>
+<dc:subject>History of Georgian epic poetry</dc:subject>
+<dc:date>2012-09-06T10:01:02Z</dc:date>
+<dc:date>2012-09-06T10:01:02Z</dc:date>
+<dc:date>1991</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/2822</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>356 გვ.</dc:format>
+<dc:publisher>მეცნიერება</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/2823</identifier><datestamp>2020-07-04T14:05:24Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>"ვეფხისტყაოსნის" გადამწერნი</dc:title>
+<dc:creator>ტატიშვილი, ლამარა</dc:creator>
+<dc:subject>ქართული ხელნაწერები</dc:subject>
+<dc:subject>Georgian manuscripts</dc:subject>
+<dc:description>ნაშრომი ეძღვნება "ვეფხისტყაოსნის" შესწავლის ისტორიას, გადამწერების ცხოვრებასა და მოღვაწეობას</dc:description>
+<dc:date>2012-09-06T10:15:10Z</dc:date>
+<dc:date>2012-09-06T10:15:10Z</dc:date>
+<dc:date>2000</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/2823</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>324 გვ.</dc:format>
+<dc:publisher>თბილისი: კოპენჰაგენი</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/2824</identifier><datestamp>2023-06-29T20:10:22Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>ვეფხისტყაოსანი და მისი ავტორი</dc:title>
+<dc:creator>რატიანი, პროკოფი</dc:creator>
+<dc:contributor>მაღრაძე, ელგუჯა</dc:contributor>
+<dc:subject>ქართული ეპიკური პოეზიის ისტორია</dc:subject>
+<dc:subject>History of Georgian epic poetry</dc:subject>
+<dc:subject>შოთა რუსთაველი - XII საუკუნე</dc:subject>
+<dc:subject>რუსთაველი შოთა და მისი "ვეფხისტყაოსანი"</dc:subject>
+<dc:subject>ლიტერატურის ისტორია და კრიტიკა</dc:subject>
+<dc:description>აღწერილობას ახლავს ორი ელექტრონული რესურსი : სკანირებული და გატექსტებული ფაილი</dc:description>
+<dc:description>ვეფხისტყაოსნის ავტორის ვინაობისათვის; ამოსავალი დებულება; ვეფხისტყაოსნის ავტორის ვინაობა სადაურობაზე ამჟამად გავრცელებული შეხედულებანი; საკითხის დაყენებისათვის ; გეოგრაფიული ადგილებიდან სახელწოდებათა წარმოქმნის ორი გზა: საერო და სასულიერო; ვეფხისტყაოსნის ტექსტის მონაცემები მისი ავტორის ვინაობაზე; ვეფხისტყაოსნის ავტორის ვინაობა ხალხური შემოქმედებისა და ლიტერატურული ტრადიციების მიხედვით. თეიმურაზ ბაგრატიონის პატრიოტული ნაბიჯი ; ისტორიული ცნობები რუსთავსა და რუსთველებზე. ღმრთაების გუჯარი; ქართული ეკლესიის სახელმწიფოებრივი ფუნქციები, რუსთველთა სადროშო; რუსთველის პორტრეტი იერუსალიმის ჯვრის მონასტერში და მასთან დაკავშირებული პრობლემები; ისევ ვეფხისტყაოსნის ავტორის ვინაობაზე; წინასწარი შენიშვნები; ორი რუსთველის პრობლემა; ვეფხისტყაოსნის ტექსტის მონაცემები მისი ავტორის ვინაობაზე და მათი მნიშვნელობა; აღორძინების ხანის მწერლობა და შოთა რუსთველი. სერაპიონ საბაშვილის ცნობა; აღორძინების ხანის მწერლობა და შოთა რუსთველი. არჩილ მეფის ტრაქტატი და პოემა; აღორძინების ხანის მწერლობა და შოთა რუსთველი კათალიკოს ანტონ I თვალსაზრისი; სალხინებელი თუ მონასტრის გუმბათი?; სვინაქსარი და ისტორიის მეთოდოლოგია; ერთხელ კიდევ ვეფხისტყაოსნის ავტორის ვინაობაზე ; მეცნიერული კამათის თაობაზე ; ეკლექტიზმის კრიზისის გამო ; ფაქტების ობიექტური ანალიზისათვის; ნ. შოშიაშვილის ახალი აღმოჩენები ქართულ ისტორიოგრაფიაში გაგრძელება; საქართველოს ისტორიის ზოგიერთი საკითხი და ჩვენი კრიტიკოსების თეორიულ-მეთოდოლოგიური უმწეობა; მე რუსთველი ხელობითა ; ბოლოს მინაწერი ; "ვინმე მესხის" პრობლემის ირგვლივ ; საკითხის დაყენებისათვის ; სანდოა თუ არა ლიტერატურული ტრადიცია?; მოჯადოებული წრე ; რას ნიშნავს სიტყვა რუსთველისად?; შოთა რუსთველის მშობლიური კუთხე მესხეთ-ჯავახეთია</dc:description>
+<dc:date>2012-09-06T11:29:04Z</dc:date>
+<dc:date>2012-09-06T11:29:04Z</dc:date>
+<dc:date>1975</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/2824</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>436 გვ.</dc:format>
+<dc:publisher>თბილისი : მერანი</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/2825</identifier><datestamp>2020-07-04T14:05:28Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>ვეფხისტყაოსნის ავტორის მსოფლმხედველობისათვის</dc:title>
+<dc:creator>ცინცაძე, კალისტრატე</dc:creator>
+<dc:contributor>საქართველოს მეცნიერებათა აკადემია, კორნელი კეკელიძის სახელობის ხელნაწერთა ინსტიტუტი.</dc:contributor>
+<dc:subject>ქართული ეპიკური პოეზიის ისტორია</dc:subject>
+<dc:subject>History of Georgian epic poetry</dc:subject>
+<dc:date>2012-09-06T11:58:07Z</dc:date>
+<dc:date>2012-09-06T11:58:07Z</dc:date>
+<dc:date>1966</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/2825</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>64 გვ.</dc:format>
+<dc:publisher>მეცნიერება</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/2826</identifier><datestamp>2020-12-29T22:18:44Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>ვეფხისტყაოსანი და მისი ავტორი</dc:title>
+<dc:creator>აბჟანდაძე, ანზორ</dc:creator>
+<dc:subject>ქართული ეპიკური პოეზიის ისტორია</dc:subject>
+<dc:subject>History of Georgian epic poetry</dc:subject>
+<dc:date>2012-09-06T12:10:31Z</dc:date>
+<dc:date>2012-09-06T12:10:31Z</dc:date>
+<dc:date>1994</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/2826</dc:identifier>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>226 გვ.</dc:format>
+<dc:publisher>სამშობლო</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/2827</identifier><datestamp>2020-07-04T14:05:31Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>ქართველები პოლონეთში</dc:title>
+<dc:creator>გრიშიკაშვილი, ამბროსი</dc:creator>
+<dc:contributor>ლორთქიფანიძე, გურამ</dc:contributor>
+<dc:subject>ევროპის ზოგადი ისტორია</dc:subject>
+<dc:date>2012-09-06T12:24:57Z</dc:date>
+<dc:date>2012-09-06T12:24:57Z</dc:date>
+<dc:date>2006</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/2827</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>192 გვ.</dc:format>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/2852</identifier><datestamp>2020-07-04T14:05:54Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>გზა ევროკავშირისაკენ</dc:title>
+<dc:title>კანდიდატი ქვეყნების ეკონომიკური მდგომარეობის ზოგადი დახასიათება</dc:title>
+<dc:title>Road to the European Union</dc:title>
+<dc:creator>გრიშიკაშვილი, ამბროსი</dc:creator>
+<dc:contributor>ვეშაპიძე, შოთა</dc:contributor>
+<dc:subject>ეკონომიკური რეფორმები საქართველოში</dc:subject>
+<dc:subject>Economic reforms in Georgia</dc:subject>
+<dc:description>კავშირში გაერთიანების ზოგიერთი წინაპირობა; კანდიდატი ქვეყნების ძირითადი სოციალურ-ეკონომიკური მახასიათებლები; მთლიანი შიდა პროდუქტის წარმოება – ქვეყნის განვითარების უმთავრესი ბარომეტრი; კანდიდატი ქვეყნების ცენტრალური სახელმწიფო ბიუჯეტები; უცხოური ინვესტიციები კანდიდატ ქვეყნებში; კანდიდატი ქვეყნების ეკონომიკური აქტიურობა; უმუშევრობა – აქილევსის ქუსლი კანდიდატი ქვეყნებისათვის; ინფლაცია კანდიდატ ქვეყნებში; კანდიდატი ქვეყნების საბანკო - საკრედიტო პრობლემები; პოლონეთის საბანკო სისტემა: განვითარების გზები და პერსპექტივები; კანდიდატი ქვეყნების დარგობრივი პრიორიტეტები; სატრანსპორტო და საგზაო მეურნეობა კანდიდატ ქვეყნებში; კანდიდატი ქვეყნების საერთაშორისო და ადგილობრივი ვაჭრობა; კანდიდატი ქვეყნების საგარეო და საშინაო ვალები; კანდიდატ ქვეყნების სოციალური პრიორიტეტები და სირთულეები; პენსიონერთა პრობლემები კანდიდატ ქვეყნებში; მოხმარების სფერო კანდიდატ ქვეყნებში; საერთაშორისო ტურიზმი კანდიდატ ქვეყნებში; გადასახადები კანდიდატ ქვეყნებში; საქართველოს ძირითადი ეკონომიკური მაჩვენებლები; დასასრულის მაგიერ, ანუ რელიგია და ეკონომიკა, ესტონეთი - პროტესტანტული აღმსარებლობის ქვეყანა ლიდერობს.</dc:description>
+<dc:date>2012-09-07T10:34:58Z</dc:date>
+<dc:date>2012-09-07T10:34:58Z</dc:date>
+<dc:date>2003</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>99928-0-290-1</dc:identifier>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/2852</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>102 გვ.</dc:format>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/2855</identifier><datestamp>2020-07-04T14:05:56Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>პოლონეთიდან დანახული საქართველო</dc:title>
+<dc:creator>გრიშიკაშვილი, ამბროსი</dc:creator>
+<dc:contributor>ბაღათურია, დ.</dc:contributor>
+<dc:subject>პოლონეთ-საქართველოს ურთიერთობა</dc:subject>
+<dc:subject>Polish-Georgian relationships</dc:subject>
+<dc:date>2012-09-07T10:49:41Z</dc:date>
+<dc:date>2012-09-07T10:49:41Z</dc:date>
+<dc:date>2006</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/2855</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>175 გვ.</dc:format>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/2957</identifier><datestamp>2022-11-03T20:10:33Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_54922</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>საქართველოს ისტორიის ნარკვევები  : რვა ტომად : ტომი IV</dc:title>
+<dc:title>საქართველოს XVI საუკ. დასაწყისიდან XIX საუკ. 30-იან წლებამდე</dc:title>
+<dc:contributor>დუმბაძე, მამია</dc:contributor>
+<dc:contributor>მელიქიშვილი, გ.</dc:contributor>
+<dc:contributor>საქართველოს სსრ მეცნიერებათა აკადემია</dc:contributor>
+<dc:contributor>ივანე ჯავახიშვილის სახელობის ისტორიის, არქეოლოგიისა და ეთნოგრაფიის ინსტიტუტის სამეცნიერო საბჭო</dc:contributor>
+<dc:subject>საქართველოს ისტორია</dc:subject>
+<dc:subject>History of Georgia</dc:subject>
+<dc:subject>საქართველოს ახალი ისტორია</dc:subject>
+<dc:date>2012-09-11T20:06:57Z</dc:date>
+<dc:date>2012-09-11T20:06:57Z</dc:date>
+<dc:date>1973</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/2957</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:relation>ტომი IV</dc:relation>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>1074 გვ.</dc:format>
+<dc:publisher>თბილისი : საბჭოთა საქართველო</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/2960</identifier><datestamp>2022-11-03T20:28:04Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_54922</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>საქართველოს ისტორიის ნარკვევები : რვა ტომად : ტომი VII</dc:title>
+<dc:title>საქართველო XX საუკუნის 20-30-იან წლებში</dc:title>
+<dc:contributor>კაჭარავა, იური</dc:contributor>
+<dc:contributor>მელიქიშვილი, გ.</dc:contributor>
+<dc:contributor>საქართველოს სსრ მეცნიერებათა აკადემია</dc:contributor>
+<dc:contributor>ივანე ჯავახიშვილის სახელობის ისტორიის, არქეოლოგიისა და ეთნოგრაფიის ინსტიტუტის სამეცნიერო საბჭო</dc:contributor>
+<dc:subject>საქართველოს ისტორია</dc:subject>
+<dc:subject>History of Georgia</dc:subject>
+<dc:date>2012-09-11T20:33:44Z</dc:date>
+<dc:date>2012-09-11T20:33:44Z</dc:date>
+<dc:date>1976</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/2960</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>971 გვ.</dc:format>
+<dc:publisher>თბილისი : საბჭოთა საქართველო</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/2998</identifier><datestamp>2020-07-04T14:05:09Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>ქართული ლიტერატურის ისტორია</dc:title>
+<dc:title>ტომი I: კ. კეკელიძის ძველი მწერლობა</dc:title>
+<dc:contributor>ბარამიძე, ალექსანდრე</dc:contributor>
+<dc:subject>ქართული ლიტერატურის ისტორია</dc:subject>
+<dc:subject>History of Georgian literature</dc:subject>
+<dc:description>ქართული ლიტერატურის ისტორიის ექვსტომეულის წინამდებარე ტომში, ბუნებრივია, მთავარი ადგილი უჭირავს კლასიკოსებს, რომელთა შემოქმედებამ განსაზღვრა XIX ს. პირველი ნახევრის ქართული ლიტერატურის განვითარების მაგისტრალური ხაზი. ამასთანავე, წიგნში განხილულია ნაკლებად ცნობილი მწერლების შემოქმედებაც, რასაც ეპოქის საერთო ლიტერატურული პროცესის ისტორიული სურათის აღსადგენად გარკვეული მნიშვნელობა აქვს. ტომი ორი ნაწილისაგან შედგება: პირველ ნაწილში მიმოხილულია რომანტიზმი, ხოლო მეორეში − ქართული რეალიზმის განვითარების პირველი ეტაპი, რომელიც ესაზღვრება 60-იან წლებს. თვითეულ ნაწილს წინ უძღვის ეპოქის სოციალურ-პოლიტიკური და კულტურული ვითარების საერთო ნარკვევი, სადაც ნაჩვენებია ისტორიულ-საზოგადოებრივ გარემოსთან ლიტერატურული მოვლენების მჭიდრო კავშირი, მიმოხილულია ლიტერატურულ მიმართულებათა ეროვნულ ნიადაგზე ჩამოყალიბებისა და განვითარების პროცესი.</dc:description>
+<dc:description>წინასიტყვაობა; შესავალი; ნაწილი პირველი; იაკობ ცურტაველი; შიო მღვიმელი; კირიონ კათოლიკოსი; მარტვირი საბაწმიდელი; გრიგოლ დიაკონი; იოანე საბანისძე; სეითი; გრიგოლ ხანძთელი; არსენ დიდი საფარელი; დაჩი; გიორგი მაწყვერელი და სტეფანე მტბევარი; ბასილ ზარზმელი; გიორგი მერჩული; კათოლიკოსი არსენ ΙΙ; ბასილი საბაწმიდელი; იოანე-ზოსიმე; გრიგოლ ოშკელი; იოანე მინჩხი; იოანე მტბევარი; მიქელ მოდრეკილი; ეზრა; იოანე ქონქოზისძე; კურდანაჲ; ფილიპე; სტეფანე სანანოჲსძე და დავით ტბელი; იოანე ბოლნელი; ექვთიმე მთაწმიდელი; გიორგი მთაწმიდელი; სტეფანე ათონელი; ეზრა მთაწმიდელი; ბასილი; ზოსიმე; ლეონტი მროველი; თეოფილე ხუცესმონაზონი; პროკოპი მღვდელი; გიორგი მცირე; ეფრემ მცირე; ბასილ ვაჩესძე; დავით აღმაშენებელი; არსენ იყალთოელი; იოანე პეტრიწი; იეზეკიელი; იოანე ტარიჭისძე; არსენ ბერი; დიმიტრი მეფე; იოანე ჭიმჭიმელი; ნიკოლოზ გულაბერიძე; იოანე ანჩელი; იოანე შავთელი; არსენ ბულმაისიმისძე; საბა სვინგელოზი; აბუსერიძე ტბელი; პეტრე გელათელი; მაკარი მღვდელი; ნიკოლოზ, ქართველთა მნათობი; ბაგრატ ბატონიშვილი; კვიპრიანე სამთავნელი; ნიკოლოზ რუსთველი; გრიგოლ დოდორქელი; მაკრინე მონაზონი; ნიკოლოზ თბილელი; რომანოზ მიტროპოლიტი; ბესარიონ ბარათაშვილი-ორბელიშვილი; ტიმოთე გაბაშვილი; ალექსი მესხიშვილი; ფილიპე ყაითმაზაშვილი; დოსითეოზ ჩერქეზიშვილი; კათოლიკოსი ანტონ პირველი; იონა გედევანიშვილი; გაიოზ რექტორი; ამბროსი ნეკრესელი; ანტონ ცაგერელ-ჭყონდიდელი; იოანე ქსიფილინოს-პაპუწისშვილი; გაბრიელ მცირე; იონა ხელაშვილი; ნაწილი მეორე; ბიბლიოლოგია; აპოკრიფები; ეგზეგეტიკა; დოგმატიკა; პოლემიკა; აგიოგრაფია; ასკეტიკა და მისტიკა; ჰომილეტიკა; კანონიკა; ლიტურგიკა; პოეზია.</dc:description>
+<dc:date>2012-09-12T13:04:51Z</dc:date>
+<dc:date>2012-09-12T13:04:51Z</dc:date>
+<dc:date>1960</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/2998</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>611 გვ.</dc:format>
+<dc:publisher>თბილისი: საბჭოთა საქართველო</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/2999</identifier><datestamp>2020-09-16T22:33:15Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>ქართული ლიტერატურის ისტორია : ტომი II : (XII-XIII სს.)</dc:title>
+<dc:contributor>ბარამიძე, ალექსანდრე</dc:contributor>
+<dc:contributor>იმედაშვილი, ვ.</dc:contributor>
+<dc:contributor>მიქაძე, გ.</dc:contributor>
+<dc:subject>ქართული ლიტერატურის ისტორია</dc:subject>
+<dc:subject>History of Georgian literature</dc:subject>
+<dc:description>ქართული ლიტერატურის ისტორიის ექვსტომეულის წინამდებარე ტომში, ბუნებრივია, მთავარი ადგილი უჭირავს კლასიკოსებს, რომელთა შემოქმედებამ განსაზღვრა XIX ს. პირველი ნახევრის ქართული ლიტერატურის განვითარების მაგისტრალური ხაზი. ამასთანავე, წიგნში განხილულია ნაკლებად ცნობილი მწერლების შემოქმედებაც, რასაც ეპოქის საერთო ლიტერატურული პროცესის ისტორიული სურათის აღსადგენად გარკვეული მნიშვნელობა აქვს. ტომი ორი ნაწილისაგან შედგება: პირველ ნაწილში მიმოხილულია რომანტიზმი, ხოლო მეორეში − ქართული რეალიზმის განვითარების პირველი ეტაპი, რომელიც ესაზღვრება 60-იან წლებს. თვითეულ ნაწილს წინ უძღვის ეპოქის სოციალურ-პოლიტიკური და კულტურული ვითარების საერთო ნარკვევი, სადაც ნაჩვენებია ისტორიულ-საზოგადოებრივ გარემოსთან ლიტერატურული მოვლენების მჭიდრო კავშირი, მიმოხილულია ლიტერატურულ მიმართულებათა ეროვნულ ნიადაგზე ჩამოყალიბებისა და განვითარების პროცესი.</dc:description>
+<dc:description>საერო მწერლობის აღმოცენება და განვითარება (ალ. ბარამიძე); ამირანდარეჯანიანი (გ. იმედაშვილი); ვისრამიანი (გ. იმედაშვილი); სახოტბო პოეზია; დავითისა და თამარის ქება (ე. წ. აბდულმესიანი) (ელ. მეტრეველი); თამარიანი (ალ. ბარამიძე); ვეფხისტყაოსანი (ალ. ბარამიძე); ფრამგენტები, არმოღწეული ძეგლები და უცნობი ავტორები (ივ. ლოლაშვილი); ΧV – ΧVΙΙΙ საუკუნეების მწერლობა (ალ. ბარამიძე); ვეფხისტყაოსნის გაგრძელებანი (ალ. ბარამიძე); როსტომიანი (ალ. ბარამიძე); თეიმურაზ პირველი (ალ. ბარამიძე); სპარსულ-ქართული ლიტერატურული ურთიერთობანი თეიმურაზის შემდეგ (ალ. გვახარია); გარსევან ჩოლოყაშვილი (გ. მიქაძე); არჩილი (რ. ბარამიძე); ფეშანგი (ს. ცაიშვილი); დიდმოურავიანი (ს. ცაიშვილი); ბაქარიანი (ალ. ბარამიძე); რუსუდანიანი (ს. ცაიშვილი); სულხან-საბა ორბელიანი (კ. კეკელიძე); ქილილა და დამანა (ალ. ბარამიძე).</dc:description>
+<dc:date>2012-09-12T13:19:48Z</dc:date>
+<dc:date>2012-09-12T13:19:48Z</dc:date>
+<dc:date>1966</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/2999</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>699 გვ.</dc:format>
+<dc:publisher>თბილისი: საბჭოთა საქართველო</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3000</identifier><datestamp>2020-07-04T14:05:11Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>ქართული ლიტერატურის ისტორია</dc:title>
+<dc:title>ტომი III: (XIX საუკუნის პირველი ნახევარი)</dc:title>
+<dc:contributor>აბზიანიძე, გ.</dc:contributor>
+<dc:subject>ქართული ლიტერატურის ისტორია</dc:subject>
+<dc:subject>History of Georgian literature</dc:subject>
+<dc:description>სოციალურ-პოლიტიკური და კულტურულ-ლიტერატურული ვითარება ΧΙΧ ს. 20 – 30-იანი წწ. საქართველოში (გ. აბზიანიძე); ალექსანდრე ჭავჭავაძე (აკ. კენჭოშვილი); გრიგოლ ორბელიანი (აკ. გაწერელია); ნიკოლოზ ბარათაშვილი (გ. აბზიანიძე); სოლომონ რაზმაძე (ნ. ალანია); მიხეილ თუმანიშვილი (ჯ. ჭუმბურიძე); ალექსანდრე ორბელიანი (ა. გაჩეჩილაძე); დავით მაჩაბელი (ნ. ალანია); ვახტანგ ორბელიანი (ა. ალანია); გრიგოლ რჩეულიშვილი (ჯ. ჭუმბურიძე); სოციალურ-პოლიტიკური და კულტურულ-ლიტერატურული ვითარება ΧΙΧ საუკ. 40 – 50-იან წწ. საქართველოში (დ. გამეზარდაშვილი); გიორგი ერისთავი (დ. გამეზარდაშვილი); ზურაბ ანტონოვი (დ. გამეზარდაშვილი); ივანე კერესელიძე (ა. კალანდაძე); დანიელ ჭონქაძე (ა. გაჩეჩილაძე); ლავრენტი არდაზიანი (ა. გაჩეჩილაძე).</dc:description>
+<dc:date>2012-09-12T13:33:27Z</dc:date>
+<dc:date>2012-09-12T13:33:27Z</dc:date>
+<dc:date>1969</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3000</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>497 გვ.</dc:format>
+<dc:publisher>თბილისი: საბჭოთა საქართველო</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3003</identifier><datestamp>2020-07-04T14:04:42Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>ქართული ლიტერატურის ისტორია</dc:title>
+<dc:title>XIX საუკუნის მეორე ნახევარი</dc:title>
+<dc:contributor>ასათიანი, ბ.</dc:contributor>
+<dc:contributor>აბზიანიძე, გ.</dc:contributor>
+<dc:contributor>კალანდაძე, ა.</dc:contributor>
+<dc:subject>ქართული ლიტერატურის ისტორია</dc:subject>
+<dc:subject>History of Georgian literature</dc:subject>
+<dc:description>საზოგადოებრივ-ლიტერატურული მოძრაობა ΧΙΧ საუკუნის 60 – 70-იან წლებში (გ.აბზიანიძე); ილია ჭავჭავაძე (გ. ჯიბლაძე); აკაკი წერეთელი (გ. აბზიანიძე); გიორგი წერეთელი (შ. რადიანი); ნიკო ნიკოლაძე (გ. აბზიანიძე); რაფიელ ერისთავი (შ. ვაშაყმაძე); კირილე ლორთქიფანიძე (ნ. ალანია); სერგეი მესხი (ნ. ალანია); ანტონ ფურცელაძე (ვ. ვახანია); გიორგი ჭალადიდელი (გ. ასათიანი); იაკობ გოგებაშვილი (გ. თავზიშვილი); ΧΙΧ საუკუნის 80-იანი წლების ქართული მწერლობა (აკ. კენჭოშვილი); ალექსანდრე ყაზბეგი (გ. ასათიანი); ვაჟა-ფშაველა (აკ. გაწერელია); ივანე მაჩაბელი (გ. აბზიანიძე); ნიკო ლომოური (აკ. კენჭოშვილი); სოფრომ მგალობლიშვილი (აკ. კენჭოშვილი); ეკატერინე გაბაშვილი (ნ. ალანია); ავქსენტი ცაგარელი (ა. გაჩეჩილაძე); იოსებ დავითაშვილი (შ. ვაშაყმაძე); ბაჩანა (დ. რამიშვილი); თედო რაზიკაშვილი (ნ. ალანია).</dc:description>
+<dc:date>2012-09-13T08:08:28Z</dc:date>
+<dc:date>2012-09-13T08:08:28Z</dc:date>
+<dc:date>1974</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3003</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:relation>ტომი IV</dc:relation>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>681 გვ.</dc:format>
+<dc:publisher>თბილისი: საბჭოთა საქართველო</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3021</identifier><datestamp>2023-02-17T12:56:36Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_54922</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>ქართული ლიტერატურის ისტორია : ექვს ტომად : ტომი V</dc:title>
+<dc:title>XIX ს. დასასრული - XX ს. დასაწყისი : ტომი V</dc:title>
+<dc:contributor>ჟღენტი,  ბ.</dc:contributor>
+<dc:contributor>გვერწითელი, გ.</dc:contributor>
+<dc:contributor>კალანდაძე, გ.</dc:contributor>
+<dc:contributor>მერკვილაძე, გ.</dc:contributor>
+<dc:subject>ქართული ლიტერატურის ისტორია</dc:subject>
+<dc:subject>ქართული ლიტერატურის კრიტიკა</dc:subject>
+<dc:date>2012-09-14T07:01:58Z</dc:date>
+<dc:date>2012-09-14T07:01:58Z</dc:date>
+<dc:date>1982</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3021</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:relation>ტომი V</dc:relation>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>616 გვ.</dc:format>
+<dc:publisher>თბილისი : საბჭოთა საქართველო</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3027</identifier><datestamp>2020-07-04T14:03:39Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>Алфавитный указатель к пятиверстной карте Кавказского края, издания Кавказского военно-технического отдела: Кн. 30</dc:title>
+<dc:title>Записки Кавказского отдела Императорского Русского географического общества = Memories de la section Caucasienne de la societe Imperiale Russe de geogrephie</dc:title>
+<dc:title>Перечень некоторых книг, статей и заметок о Кавказе и сборный лист пятиверстной карты</dc:title>
+<dc:creator>Пагирев, Д. Д.</dc:creator>
+<dc:creator>Русское географическое общество Кавказский отдел</dc:creator>
+<dc:contributor>Ляйстер, А.Ф.</dc:contributor>
+<dc:subject>კავკასია</dc:subject>
+<dc:subject>კავკასიის გეოგრაფიული საძიებელი</dc:subject>
+<dc:subject>კავკასიის რუკის საძიებელი</dc:subject>
+<dc:description>სატიტულო გვერდზე მითითებულია: Совместное издание Кавказского Отдела Императорского Русского Географического Общества и Кавказского Военно-Топографического Отдела.</dc:description>
+<dc:description>შეიცავს დამატებას ზოგიერთი წიგნის, სტატიისა და ჩანაწერის ჩამონათვალს კავკასიის შესახებ. გამოცემულია თბილისში 1913 წელს.</dc:description>
+<dc:date>2012-09-14T08:55:59Z</dc:date>
+<dc:date>2012-09-14T08:55:59Z</dc:date>
+<dc:date>1913</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3027</dc:identifier>
+<dc:language>ru</dc:language>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>544 с.</dc:format>
+<dc:publisher>Тифлис: Тип. К.П. Козловского</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3028</identifier><datestamp>2020-07-04T14:04:09Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>Ани: Книжная история города и раскопки на месте городища</dc:title>
+<dc:title>Известия Государственной Академии Истории Материальной Культуры: Выпуск 105</dc:title>
+<dc:creator>Марр, Николай Яковлевич</dc:creator>
+<dc:creator>Кипарисов, Ф. В.</dc:creator>
+<dc:creator>Гильо, Г. Г.</dc:creator>
+<dc:description>გამოცემულია სანკტ-პეტერბურგსა (მაშინდელი ლენინგრადი)და მოსკოვში ისტორიისა და მატერიალური კულტურის სახელმწიფო აკადემიის მიერ. დაბეჭდილია სანკტ-პეტერბურგის (ლენინგრადის) სსსრ მეცნიერებათა აკადემიის ტიპოგრაფიაში. ორიგინალის ზომა: 68X100 სმ.</dc:description>
+<dc:date>2012-09-14T09:22:53Z</dc:date>
+<dc:date>2012-09-14T09:22:53Z</dc:date>
+<dc:date>1934</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3028</dc:identifier>
+<dc:language>ru</dc:language>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>205 с.</dc:format>
+<dc:publisher>Государственное Социально-Экономическое издательство Ленинград</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3033</identifier><datestamp>2020-07-04T14:03:41Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>Древнегрузинская литература (V-XVIII вв.)</dc:title>
+<dc:creator>Менабде, Л.</dc:creator>
+<dc:contributor>Гвахариа, А.</dc:contributor>
+<dc:subject>ძველი ქართული ლიტერატურის ისტორია</dc:subject>
+<dc:subject>История древнегрузинской литературы</dc:subject>
+<dc:date>2012-09-14T10:37:36Z</dc:date>
+<dc:date>2012-09-14T10:37:36Z</dc:date>
+<dc:date>1987</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3033</dc:identifier>
+<dc:language>ru</dc:language>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>282 с.</dc:format>
+<dc:publisher>Тбилиси : ТГУ</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3038</identifier><datestamp>2020-07-04T14:03:47Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>Жизнь Вахтанга Горгасала</dc:title>
+<dc:title>ცხოვრება ვახტანგ გორგასლისა</dc:title>
+<dc:creator>Джуаншериани, Джуаншер</dc:creator>
+<dc:subject>საქართველოს ისტორიის წყაროები</dc:subject>
+<dc:subject>Источники по истории Грузии</dc:subject>
+<dc:description>Произведение грузинского историка XI в. Джуаншера Джуаншериани «Жизнь Вахтанга Горгасала» («Цховреба Вахтанг Горгаслиса») является одним из сложных и важных памятников средневековой грузинской литературы. В нем содержатся важные сведения, касающиеся не только Грузии, но и сопредельных с нею стран и народов (Северного Кавказа, Армении, Кавказской Албании, Византии, Передней Азии), их участия и роли в истории Грузии и всего Закавказского региона. На русский язык переводится впервые. Публикация состоит из введения, в котором дана источниковедческая характеристика памятника, его полного перевода и примечаний.</dc:description>
+<dc:description>Г.В. Цулая. Джуаншер Джуаншериани и его исторический труд; Джуаншер Джуаншериани. Жизнь Вахтанга Горгасала; Примечания; Juansher Juansheriani. The Life of Vakhtang Gorgasal.</dc:description>
+<dc:date>2012-09-14T10:55:00Z</dc:date>
+<dc:date>2012-09-14T10:55:00Z</dc:date>
+<dc:date>1986</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3038</dc:identifier>
+<dc:language>ru</dc:language>
+<dc:relation>Памятники грузинской исторической литературы</dc:relation>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>90 с.</dc:format>
+<dc:publisher>Тбилиси: Мецниереба</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3049</identifier><datestamp>2020-07-04T14:06:01Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>Жизнь царицы цариц Тамар</dc:title>
+<dc:title>ცხოვრება მეფისა თამარისა</dc:title>
+<dc:contributor>Кикнадзе, Р.</dc:contributor>
+<dc:subject>საქართველოს ისტორიის წყაროები</dc:subject>
+<dc:subject>Источники по истории Грузии</dc:subject>
+<dc:description>Печатается комментированный русский перевод сочинения т. н. второго историка царицы Тамар (XIII в.). «Жизнь царицы цариц Тамар» является ценным первоисточником по политической и социально-экономической истории Грузии и Кавказа конца XII — нач. XIII вв.</dc:description>
+<dc:description>В. Д. Дондуа — Басили, историк царицы Тамар; М. М. Бердзнишвили — Второй историк царицы Тамар и его сочинение; Жизнь царицы цариц Тамар; Примечания; The Life of the Queens Tamarж; Summary.</dc:description>
+<dc:date>2012-09-14T12:01:24Z</dc:date>
+<dc:date>2012-09-14T12:01:24Z</dc:date>
+<dc:date>1985</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3049</dc:identifier>
+<dc:language>ru</dc:language>
+<dc:relation>Памятники грузинской исторической литературы</dc:relation>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>38 с.</dc:format>
+<dc:publisher>Тбилиси: Мецниереба</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3050</identifier><datestamp>2020-07-04T14:03:51Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>История Грузии</dc:title>
+<dc:title>Тбилиси: Мецниереба</dc:title>
+<dc:creator>Горгиджанидзе, Парсадан</dc:creator>
+<dc:contributor>Дзидзигури, Шота</dc:contributor>
+<dc:subject>საქართველოს ისტორიის წყაროები</dc:subject>
+<dc:subject>Источники по истории Грузии</dc:subject>
+<dc:description>Сочинение известного грузинского историка и государственного деятеля XVII века Парсадана Горгиджанидзе «История Грузии» является ценным источником для изучения истории как Грузии, так и стран Закавказья, Ирана и Турции. Печатается русский перевод «Истории Грузии» П. Горгиджанидзе, в которой описываются события XIV — XVII веков.</dc:description>
+<dc:description>От редактора; Парсадан Горгиджанидзе и его исторический труд; Парсадан Горгиджанидзе. История Грузии; Summary.</dc:description>
+<dc:date>2012-09-14T12:08:33Z</dc:date>
+<dc:date>2012-09-14T12:08:33Z</dc:date>
+<dc:date>1990</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3050</dc:identifier>
+<dc:language>ru</dc:language>
+<dc:relation>Памятники грузинской исторической литературы</dc:relation>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>108 с.</dc:format>
+<dc:publisher>Тбилиси: Мецниереба</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3051</identifier><datestamp>2020-07-01T20:19:44Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_54922</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>История Грузии</dc:title>
+<dc:title>Том I: С древнейших времен до 60-х годов XIX века: Учебное пособие</dc:title>
+<dc:contributor>Бердзенишвили, Николай</dc:contributor>
+<dc:subject>საქართველოს ისტორია</dc:subject>
+<dc:subject>История Грузии</dc:subject>
+<dc:description>Предисловие; Первобытнообщинный строй; Глава I. Население Грузии на ранних этапах первобытнообщинного строя; Глава II. Распад первобытнообщинного строя. Образование племенных союзов; Глава III. Раннерабовладельческие государства в Грузии в VI — III веках до н. э.; Глава IV. Грузия раннерабовладельческой эпохи со II века до н. э. по III век н. э.; Глава V. Зарождение феодальных отношений в Грузии (IV — VI века); Глава VI. Установление феодальных отношений в Грузии; Глава VII. Борьба грузинского народа против иноземных захватчиков в VII—VIII веках; Глава VIII. Объединение Грузии; Глава IX. Грузинское феодальное государство; Глава X. Экономическое и социальное положение Грузии в XI — XII веках; Глава XI. Внутриполитическое положение Грузии и внешние отношения в XII — начале XIII веков; Глава XII. Государственный строй и культура Грузии в XII—XIII веках; Глава XIV. Распад единого грузинского царства; Глава XV. Грузия в XVI веке; Глава XVI. Борьба грузинского народа за независимость в XVII веке. Возобновление отношений с Россией; Глава XVII. Грузинское феодальное общество в XVI—XVII веках; Глава XVIII. Культура в XVI—XVII веках; Глава XIX. Грузия в первой половине XVIII века; Глава XX. Политическое положение Грузии во второй половине XVIII века; Глава XXI. Социальное и экономическое положение Грузии во второй половине XVIII века; Глава XXII. Государственное устройство Картлийско-Кахетинского царства во второй половине XVIII века; Глава XXIII. Присоединение Грузии к России; Глава XXIV. Культура Грузии во второй половине XVIII века; Глава XXV. Грузия в первой трети XIX века; Глава XXVI. Колониальная политика царской России в Грузии в 30—50-х годах XIX века; Глава XXVII. Разложение натурального хозяйства в Грузии и зарождение буржуазных отношений в 30—50-х годах XIX века; Глава XXVIII. Культура Грузии в первой половине XIX века.</dc:description>
+<dc:date>2012-09-14T12:13:54Z</dc:date>
+<dc:date>2012-09-14T12:13:54Z</dc:date>
+<dc:date>1962</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3051</dc:identifier>
+<dc:language>ru</dc:language>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>253 с.</dc:format>
+<dc:publisher>Тбилиси: Цодна</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3057</identifier><datestamp>2020-07-04T14:06:04Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>История Грузии</dc:title>
+<dc:title>Том II: Учебное пособие</dc:title>
+<dc:creator>Качарава, Ю.</dc:creator>
+<dc:creator>Киквидзе, А.</dc:creator>
+<dc:creator>Ратиани, П.</dc:creator>
+<dc:subject>საქართველოს ისტორია</dc:subject>
+<dc:subject>История Грузии</dc:subject>
+<dc:description>Настоящая книга является вторым томом трехтомного учебного пособия по истории Грузии, подготовленного коллективом Института истории, археологии и этнографии им. И. А. Джавахишвили АН Грузинской ССР под общей редакцией академика АН Грузинской ССР Н. А. Бердзенишвили. Первый и третий тома были изданы ранее.</dc:description>
+<dc:description>В книге освещается история Грузии периода буржуазной эпохи. В ней излагаются: подготовка и проведение буржуазных реформ и развитие капитализма в Грузии во второй половине XIX века; формирование грузинской буржуазной нации и развитие национально-освободительного движения; формирование промышленного пролетариата; история рабочего движения; распространение марксизма в Грузии и история социал-демократических организаций; революционное движение в Грузии в 1905-1907 гг, история Грузии периода столыпинской реакции и нового революционного подъема (1997—1914 гг.), первой мировой войны и Февральской буржуазной революции в России; история Грузии периода диктатуры контрреволюционеров Закавказья (апрель 1917 г. — май 1918 г.) и меньшевистско-буржуазной власти (май 1918 г.— февраль 1921 г.), борьба трудящихся Грузии против меньшевистской власти и иностранных интервентов; победа Советской власти в Грузии; вопросы истории развития грузинской культуры. Книга предназначена в качестве учебного пособия по истории Грузии для высших учебных заведений; она может быть использована в старших классах средней школы, а также широким, кругом читателей.</dc:description>
+<dc:description>ГЛАВА I. Буржуазные реформы в Грузии; ГЛАВА II. Развитие капитализма в Грузии во второй половине XIXвека; ГЛАВА III.Формирование грузинской буржуазной нации и расширение национально освободительного движения. Деятельность шестидесятников (тергдалеулни); ГЛАВА IV. Аграрный вопрос в Грузии в пореформенный период. Грузинские народники; ГЛАВА V.Общественно-политические течения в 80-90-х годах. Усиление реакции и национально-освободительное движение; ГЛАВА VI.Формирование рабочего класса Грузии и начало рабочего движения. Распространение марксизма в Грузии; ГЛАВА VII. Грузинская культура во второй половине XIXвека; ГЛАВА VIII. Начало открытой политической борьбы рабочего класса Грузии против самодержавия; ГЛАВА IX .Буржуазно-демократическая революция в Грузии (1905-1907 гг.); ГЛАВА X. Грузия в годы реакции и нового революционного подъема (1907-1914 гг.); ГЛАВА XI. Грузия в период мировой империалистической Воины и второй русской революции (1914-1917 гг.); ГЛАВА XII. Грузия после Февральской революции, в период диктатуры контрреволюционеров Закавказья (апрель 1917 г. — май 1918 г.); ГЛАВА XIII. Грузия в период иностранной военной интервенции и меньшевистско-буржуазной власти ( май1918 г—февраль1921 г.); ГЛАВА XIV. Грузинская культура в эпоху империализма и Пролетарской революции (1900-1921 гг.).</dc:description>
+<dc:date>2012-09-14T12:29:30Z</dc:date>
+<dc:date>2012-09-14T12:29:30Z</dc:date>
+<dc:date>1973</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3057</dc:identifier>
+<dc:language>ru</dc:language>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>224 с.</dc:format>
+<dc:publisher>Тбилиси: Ганатлеба</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3059</identifier><datestamp>2025-12-08T11:12:13Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>ვეფხის ტყაოსანი - ვახტანგ მეექვსის სტამბაში დაბეჭდილი ილია ჭავჭავაძის პირადი ბიბლიოთეკის ეგზემპლარი</dc:title>
+<dc:title>ვეფხისტყაოსანი</dc:title>
+<dc:title>ვეფხვისტყაოსანი</dc:title>
+<dc:creator>რუსთაველი, შოთა</dc:creator>
+<dc:subject>ვახტანგ მეექვსე</dc:subject>
+<dc:subject>ჭავჭავაძე, ილია (1837-1907წწ.)</dc:subject>
+<dc:subject>რუსთველი, შოთა</dc:subject>
+<dc:description>თავფურცელზე: "ვეფხის ტყაოსანი. აწ ახალი დაბეჭდული ქართულს ენასა ზედა ჟამსა ამაღლებულისა საქართველოს მპყრობელისა უფლისა უფლისა ვახტანგისსა. შრომითა წარსაგებელითა მისვე მპყრობელისათა. გაიმართა ხელითა ხელმწიფის კარის დეკანოზის შვილის მიქელისათა. ქალაქსა ტფილისისასა. ქრისტეს აქეთ ათ[ა]ს შვიდას და თორმეტსა. დასაბამითგან ვიდრე აქამომდე შვიდიათას ორას ოცსა". ტექსტის ქვემოთ: ორი ვინიეტი. წიგნს ახლავს ბაგრატიონთა გერბი: &#xd;
+”ქართული ორნამენტით გარემოცულ კვადრატულ ფარში, ოთხ ფრთოსან ანგელოზს სახელურებით უპყრია მცირე, მრგვალი ე.წ. ბიზანტიური ფარ, რომლის ცენტრშიც მაცხოვრის კვართია. კვართის მარჯვნივ: ბიბლიური მეფე დავითის ქნარია, მრცხნივ - მისივე შურდული.ფარის დაბოლოებაში მოთავსებულია სიასამურის ბეწვი მომცრო ჯვრით. გერბის უკიდეურესი ბოლო ნაწილი ძნელი გასარჩევიაა. ჩასმულ ფარს თავზე გვიგვინი ადგას. მარჯვნივ- მარცხნივ კი, შესაბამისდ, სამეფო რეგალიები - ხმალი და სკიპტრაა განთავსებული, ხოლო ქვევით - ლეოპარდი. გერბი ორნამენტების სიუხვით გამოირჩევა”. (გერბის აღწერილობა ციტირებულია თ. ასათიანის წიგნიდნ ”ქართული გერბმცოდნეობა”, თბ., 2010) &#xd;
+გერბის შიგნითა არეში ინიციალები: წ. ღ. დ. პ. მ. გ. ყ. ს.="წმიდაო ღმერთო! დაიცევ პატრონი მეფე გიორგი ყოვლისა საქართველოისა". გერბის ქვემოთ და შემდეგ აღუნუსხავ გვერდზე მოთავსებული ექვსსტროფიანი ლექსი წარმოადგენს 1709 წლის სამოციქულოს [ნ] გერბის ქვეშ მოთავსებული ლექსის გამეორებას. ქვემოთ: ვახტანგის წინასიტყვაობა. &#xd;
+შემდეგ გვერდზე: ვახტანგის პორტრეტი, მდიდრულად შემკული ორნამენტებით. პორტრეტის ქვემოთ: ყვავილებიანი ლარნაკი. &#xd;
+ტექსტში ყოველი თავის დასაწყისში: შემკულობა. აღნუსხულია ქართული ასოებით: გვერდებად და რვეულებად. ტექსტი იწყება ”ა” გვერდზე (შესავალით) სათაურით: "ქ. ამა ამბის დასაწყისი პირველი ამო და სასმენლად შვენიერი სწავლისათვის მოშაირეთასა ტარიელს და ნესტანდარეჯანს ვეფხის ტყაოსნობით უხმობენ". &#xd;
+ტექტის ბოლოს: ორტაეპიანი ლექსი. ქვემოთა: ვახტანგის გამოკვლევა სათაურით: ”თარგმანი პირველი წიგნისა ამის ვეფხის ტყაოსნისა, თქმული ბატონის შვილის გამგებლის პატრონის ვახტანგისა" (სპვ-ტნა გვ.) ("თარგმანის" თავში ვახტანგი თავის თავს უწოდებს "ქართლის გამგებელს".)</dc:description>
+<dc:date>2012-09-14T12:33:53Z</dc:date>
+<dc:date>2012-09-14T12:33:53Z</dc:date>
+<dc:date>1712</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3059</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:publisher>თბილისი: ვახტანგის სტამბა</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3061</identifier><datestamp>2020-07-01T20:18:53Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_54922</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>История Грузии</dc:title>
+<dc:title>Том III: Учебное пособие</dc:title>
+<dc:creator>Качарава, Ю.</dc:creator>
+<dc:creator>Махарадзе, Н.</dc:creator>
+<dc:creator>Стуруа, Н.</dc:creator>
+<dc:creator>Сургуладзе, А.</dc:creator>
+<dc:creator>Каландадзе, Ц.</dc:creator>
+<dc:creator>Кочиашвили, М.</dc:creator>
+<dc:creator>Натмеладзе, М.</dc:creator>
+<dc:creator>Чхартишвили, С.</dc:creator>
+<dc:contributor>Натмеладзе, М.</dc:contributor>
+<dc:contributor>Стуруа, Н.</dc:contributor>
+<dc:subject>საქართველოს ისტორია</dc:subject>
+<dc:subject>История Грузии</dc:subject>
+<dc:description>ГЛАВА I. — Грузия в период восстановления народного хозяйства (1921 — 1925 гг.); ГЛАВА II. — Начало социалистической индустриализации и курс на коллективизацию сельского хозяйства (1926 — 1929 гг.); ГЛАВА III. — Советская Грузия в период развернутого наступления социализма по всему фронту, создание колхозного строя (1929 — 1932 гг.); ГЛАВА IV. Советская Грузия в период завершения социалистической реконструкции народного хозяйства и победа социализма в СССР (1933 — 1937 гг.); ГЛАВА V. Советская Грузия в период упрочения и развития социалистического общества (1938 — июнь 1941 гг.); ГЛАВА VI. Грузия в период Великой Отечественной войны Советского Союза (1941 — 1945 гг.); ГЛАВА VII. Грузинская ССР в период восстановления и послевоенного развития народного хозяйства (1946 — 1953 гг.); ГЛАВА IX Грузия в период коммунистического строительства (1959 — 1967 гг.);</dc:description>
+<dc:date>2012-09-14T12:45:28Z</dc:date>
+<dc:date>2012-09-14T12:45:28Z</dc:date>
+<dc:date>1968</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3061</dc:identifier>
+<dc:language>ru</dc:language>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>234 с.</dc:format>
+<dc:publisher>Тбилиси: Сабчота Сакартвело</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3064</identifier><datestamp>2020-07-04T14:04:46Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>История и повествование о Багратионах</dc:title>
+<dc:title>ცხოვრება და უწყება ბაგრატონიანთა</dc:title>
+<dc:creator>Сумбат Давитис-дзе</dc:creator>
+<dc:subject>საქართველოს ისტორიის წყაროები</dc:subject>
+<dc:subject>Источники по истории Грузии</dc:subject>
+<dc:description>Публикуется русский перевод «Истории и повествования о Багратионах» Сумбата Давитис-дзе (XI в.). В сочинении дается генеалогия рода Багратиони, определено время получения ими власти в Картли и изложена история их царствования. «История» Сумбата содержит ценные сведения также и о соседних с Грузией государствах и народах.</dc:description>
+<dc:description>Сумбат Давитис-дзе и его историческое сочинение; История и повествование о Багратионах; Примечания; Список сокращений; Summary.</dc:description>
+<dc:date>2012-09-14T12:59:06Z</dc:date>
+<dc:date>2012-09-14T12:59:06Z</dc:date>
+<dc:date>1979</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3064</dc:identifier>
+<dc:language>ru</dc:language>
+<dc:relation>Памятники грузинской исторической литературы</dc:relation>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>34 с.</dc:format>
+<dc:publisher>Тбилиси: Мецниереба</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3067</identifier><datestamp>2022-11-09T20:23:23Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>История царства Грузинского</dc:title>
+<dc:title>აღწერა სამეფოსა საქართველოსა</dc:title>
+<dc:creator>Багратиони, Вахушти</dc:creator>
+<dc:contributor>Институт истории, археологии и этнографии им. И.А. Джавахишвили</dc:contributor>
+<dc:contributor>Накашидзе, Н.</dc:contributor>
+<dc:subject>საქართველოს ისტორიის წყაროები</dc:subject>
+<dc:subject>Источники по истории Грузии</dc:subject>
+<dc:description>აღწერილობას ახლავს ორი ელექტრონული რესურსი : სკანირებული და გატექსტებული ფაილი</dc:description>
+<dc:description>Вахушти Багратиони; К переводу; Слово к читателям для чего сей труд; Жизнь и деяния царей Картли после распада царства на три царства и пять княжеств; Возникновение и жизнь Кахети и Эрети; Жизнь Самцхэ-Кларджети; Подтверждение рода Багратионов; Жизнь Эгриси, Абхазети или Имерети; Жизнь Имерети; Хроники (хронологии); Словарь этногеографических названий; Терминологический словарь; Именной указатель.</dc:description>
+<dc:date>2012-09-14T13:06:00Z</dc:date>
+<dc:date>2012-09-14T13:06:00Z</dc:date>
+<dc:date>1976</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3067</dc:identifier>
+<dc:language>ru</dc:language>
+<dc:relation>Памятники грузинской исторической литературы</dc:relation>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>340 cт.</dc:format>
+<dc:publisher>Тбилиси : Мецниереба</dc:publisher>
+<dc:source>История царства Грузинского : აღწერა სამეფოსა საქართველოსა / Вахушти Багратиони ; Перевел, снабдил предисловием, словарями и указателем Н.Т. Накашидзе ; Академия наук Грузинской ССР, Институт истории, археологии и этнографии имени И.А. Джавахишвили. Тб. : "Мецниереба", 1976 (Типография Академии наук Грузинской ССР) 340 с. ; 22 см. 1 р. 90 к., 5500 экз. (საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა, საარქივო ფონდი -  T 8.421/3)</dc:source>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3071</identifier><datestamp>2020-07-04T14:03:45Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>Кацхский храм в Имеретии</dc:title>
+<dc:creator>Чеховский, Иван</dc:creator>
+<dc:subject>კაცხის ეკლესია</dc:subject>
+<dc:subject>იმერეთი</dc:subject>
+<dc:subject>ჩეხოვსკი</dc:subject>
+<dc:subject>Закавказский Вестник</dc:subject>
+<dc:description>გამოცემულია თბილისში. ფორზაცზე არის შენიშვნა: Из Закавказского Вестника N16.</dc:description>
+<dc:date>2012-09-17T07:15:50Z</dc:date>
+<dc:date>2012-09-17T07:15:50Z</dc:date>
+<dc:date>1845</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3071</dc:identifier>
+<dc:language>ru</dc:language>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>8 с.</dc:format>
+<dc:publisher>Типография главного управления Закавказским Краем</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3160</identifier><datestamp>2020-07-04T14:04:12Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>Летопись Картли</dc:title>
+<dc:title>მატიანე ქართლისა</dc:title>
+<dc:contributor>Дзидзигури, Шота</dc:contributor>
+<dc:subject>საქართველოს ისტორიის წყაროები</dc:subject>
+<dc:subject>Источники по истории Грузии</dc:subject>
+<dc:description>«Летопись Картли» («Матиане Картлиса») является одним из первостепенных источников по истории становления объединенного и независимого феодального Грузинского царства в VIII — XI вв. Она содержит также важные сведения о сопредельных с Грузией странах и народах (племенах Северного Кавказа, а также Армении, Кавказской Албании, Азербайджана, Византии и др.), об их участии и роли в один из наиболее сложных периодов в истории обширного региона. Предлагаемая публикация состоит из введения, в котором дана источниковедческая характеристика памятника, его полного перевода и примечаний.</dc:description>
+<dc:date>2012-09-17T12:32:15Z</dc:date>
+<dc:date>2012-09-17T12:32:15Z</dc:date>
+<dc:date>1982</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3160</dc:identifier>
+<dc:language>ru</dc:language>
+<dc:relation>Памятники груз. истор. лит-ры; IV: Источники по истории Грузии;</dc:relation>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>69 c.</dc:format>
+<dc:publisher>Тбилиси: Мецниереба</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3162</identifier><datestamp>2020-07-01T20:19:24Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_54922</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>Об осетинской мифологеме истории</dc:title>
+<dc:creator>Топчишвили, Роланд</dc:creator>
+<dc:contributor>Лежава, Антон</dc:contributor>
+<dc:contributor>Хуцишвили, Кетеван</dc:contributor>
+<dc:contributor>საქართველოს მეცნიერებათა აკადემიის ივ. ჯავახიშვილის სახელობის ისტორიისა და ეთნოლოგიის ინსტიტუტი</dc:contributor>
+<dc:subject>ქართულ-ოსური ურთიერთობის ისტორია</dc:subject>
+<dc:subject>История грузино-осетинских отношений</dc:subject>
+<dc:description>На протяжении своей многовековой истории, грузины имели длительные взаимоотношения со многими народами, в том числе - осетинами, неоднократно оказывая им помощь, поселив на исконных грузинских землях. Однако, оказавшись в плену подстрекательства со стороны Российской империи, осетины, в ответ на благородное отношение и предложенную со стороны грузин дружбу, начали присвоение исконных грузинских земель. Впоследствие они создали лже-историю, извратили грузино-осетинские связи. С данной точки зрения, ярким примером искажения подлинной сути предмета с обилием лже-свидетельств, служит изданная в 1994 году в Санкт-Петербурге объемистая книга, рассмотрению которой посвящена представленная ниже работа.</dc:description>
+<dc:date>2012-09-17T12:39:25Z</dc:date>
+<dc:date>2012-09-17T12:39:25Z</dc:date>
+<dc:date>2005</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>99940-23-33-0</dc:identifier>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3162</dc:identifier>
+<dc:language>ru</dc:language>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>61 с.</dc:format>
+<dc:publisher>Тбилиси: Эна да культура</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3164</identifier><datestamp>2020-07-04T14:03:55Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>Обращение Грузии</dc:title>
+<dc:title>მოქცევაია ქართლისაი</dc:title>
+<dc:contributor>Чхартишвили, М.</dc:contributor>
+<dc:subject>საქართველოს ისტორიის წყაროები</dc:subject>
+<dc:subject>Источники по истории Грузии</dc:subject>
+<dc:description>В настоящей книге переиздается русский перевод Е. С. Такайшвили важнейшего памятника древнегрузинской литературы «Обращения Грузии (Картли)». Текст отредактирован, снабжен комментариями, научным аппаратом, исследованием, в котором в свете современных достижений грузинской исторической науки решены проблемы времени и конкретных условий возникновения данного памятника, выявлены его историографические особенности. Книга рассчитана на специалистов — историков и филологов, а также на широкий круг читателей.</dc:description>
+<dc:date>2012-09-17T12:52:11Z</dc:date>
+<dc:date>2012-09-17T12:52:11Z</dc:date>
+<dc:date>1989</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>5-520-00413-7</dc:identifier>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3164</dc:identifier>
+<dc:language>ru</dc:language>
+<dc:relation>Памятники грузинской исторической литературы</dc:relation>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>44 с.</dc:format>
+<dc:publisher>Тбилиси: Мецниереба</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3170</identifier><datestamp>2020-07-04T14:04:16Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>Описание Марткопского монастыря</dc:title>
+<dc:title>Марткопский Монастырь в Грузии</dc:title>
+<dc:creator>Иоселиани, Платон</dc:creator>
+<dc:subject>მარტყოფის მონასტერი</dc:subject>
+<dc:subject>იოსელიანი, პლატონ</dc:subject>
+<dc:description>გამოცემულია თბილისში. მესამე გვედზე შინაარსი დაწერილია ხელით. ქართულენოვანი კედლის წარწერები ტექსტში უცვლელად არის წარმოდგენილი.</dc:description>
+<dc:date>2012-09-17T13:41:58Z</dc:date>
+<dc:date>2012-09-17T13:41:58Z</dc:date>
+<dc:date>1847</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3170</dc:identifier>
+<dc:language>ru</dc:language>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>45 с.</dc:format>
+<dc:publisher>Типография Канцелярии Наместника Кавказского</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3172</identifier><datestamp>2020-07-04T14:03:59Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>Описание Шиомгвимской Пустыни в Грузии</dc:title>
+<dc:title>Шиомгвимская Пустыня</dc:title>
+<dc:creator>Иоселиани, Платон</dc:creator>
+<dc:subject>შიომღვიმე</dc:subject>
+<dc:subject>შიომღვიმის უდაბნო</dc:subject>
+<dc:subject>იოსელიანი, პლატონ</dc:subject>
+<dc:description>გამოცემულია თბილისში.</dc:description>
+<dc:date>2012-09-17T19:50:27Z</dc:date>
+<dc:date>2012-09-17T19:50:27Z</dc:date>
+<dc:date>1845</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3172</dc:identifier>
+<dc:language>ru</dc:language>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>67 с.</dc:format>
+<dc:publisher>Типография главного управления Наместника Кавказского</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3173</identifier><datestamp>2022-01-20T08:14:03Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_54922</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>Очерки истории Грузии : В восьми томах : Том V</dc:title>
+<dc:title>Грузия в XIX веке</dc:title>
+<dc:contributor>Гаприндашвили, М.</dc:contributor>
+<dc:contributor>Жорданиа, О.</dc:contributor>
+<dc:subject>საქართველოს ისტორია</dc:subject>
+<dc:subject>История Грузии</dc:subject>
+<dc:description>Книга является сокращенным, переработанным и дополненным вариантом вышедшего в 1970 г. на грузинском языке V тома восьмитомника «Очерков истории Грузии» (редактор д-р ист. наук, проф. И. Г. Антелава). В ней изложена история Грузии XIX в. Это период присоединения Грузии к России, отмены крепостного права и развития капиталистических отношений, объединения грузинских исторических земель, усиления национально- и социально-освободительного движения против царизма и крепостничества, возрождения и обновления многовековой грузинской культуры. Предназначена для специалистов-историков и широкого круга читателей.</dc:description>
+<dc:description>ВВЕДЕНИЕ; ГЛАВА I ГРУЗИЯ В ПЕРВОЙ ТРЕТИ XIX В.; ГЛАВА II РАЗЛОЖЕНИЕ ФЕОДАЛЬНО-КРЕПОСТНИЧЕСКОЙ СИСТЕМЫ И РАЗВИТИЕ БУРЖУАЗНЫХ ОТНОШЕНИЙ В 30-х—50-х гг. XIX В.; ГЛАВА III КОЛОНИАЛЬНАЯ ПОЛИТИКА ЦАРИЗМА В ГРУЗИИ В ЗО-х-50-х гг. XIX в. И. Г. АНТЕЛАВА; ГЛАВА IV СОЦИАЛЬНО-ЭКОНОМИЧЕСКОЕ ПОЛОЖЕНИЕ КРЕСТЬЯН И ИХ БОРЬБА ПРОТИВ СОЦИАЛЬНОГО И КОЛОНИАЛЬНОГО ГНЕТА В 30-х—50-х гг. XIX В. (ДО КРЫМСКОЙ ВОЙНЫ); ГЛАВА V КРЫМСКАЯ ВОЙНА И УПРАЗДНЕНИЕ КНЯЖЕСТВ; ГЛАВА VI ОБОСТРЕНИЕ КЛАССОВОЙ БОРЬБЫ, РАЗВИТИЕ И РАСПРОСТРАНЕНИЕ АНТИКРЕПОСТНИЧЕСКОЙ ИДЕОЛОГИИ НАКАНУНЕ ОТМЕНЫ КРЕПОСТНОГО ПРАВА; ГЛАВА VII; КРЕСТЬЯНСКАЯ РЕФОРМА И АГРАРНЫЕ ОТНОШЕНИЯ В ПОРЕФОРМЕННЫЙ ПЕРИОД (60-е—90-е гг.)ГЛАВА VIII ВВЕДЕНИЕ СЕЛЬСКОГО ОБЩЕСТВЕННОГО УПРАВЛЕНИЯ. СУДЕБНАЯ И ГОРОДСКАЯ РЕФОРМЫ. ГОРОДСКИЕ САМОУПРАВЛЕНИЯ В ПОСЛЕДНЕЙ ТРЕТИ XIX В.; ГЛАВА IX; РАЗВИТИЕ КАПИТАЛИЗМА В ГРУЗИИ В ПОРЕФОРМЕННЫЙ ПЕРИОД (1865—1900-е гг.); ГЛАВА X РУССКО-ТУРЕЦКАЯ ВОЙНА 1877—1878 гг. И ГРУЗИЯ; ГЛАВА XI ГРУЗИНСКАЯ НАЦИЯ, НАЦИОНАЛЬНО- И СОЦИАЛЬНО-ОСВОБОДИТЕЛЬНОЕ ДВИЖЕНИЕ В ГРУЗИИ В XIX В.; ГЛАВА ХII НАРОДНИЧЕСКИЕ ОРГАНИЗАЦИИ В ГРУЗИИ В 70-х-80-х гг.; ГЛАВА XIII РЕАКЦИЯ 80-х гг. И ОБЩЕСТВЕННЫЕ СИЛЫ ГРУЗИИ; ГЛАВА XIV ПОЛОЖЕНИЕ РАБОЧЕГО КЛАССА И РАБОЧЕЕ ДВИЖЕНИЕ 70-х—90-х гг. XIX В.; ГЛАВА XV РАСПРОСТРАНЕНИЕ МАРКСИЗМА В ГРУЗИИ; ГЛАВА XVI ГРУЗИНСКАЯ КУЛЬТУРА В XIX В.</dc:description>
+<dc:date>2012-09-17T20:14:40Z</dc:date>
+<dc:date>2012-09-17T20:14:40Z</dc:date>
+<dc:date>1990</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>5-520-00499-4</dc:identifier>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3173</dc:identifier>
+<dc:language>ru</dc:language>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>362 с.</dc:format>
+<dc:publisher>Тбилиси: Мецниереба</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3174</identifier><datestamp>2022-01-20T08:15:28Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_54922</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>Очерки истории Грузии : В восьми томах : Том II</dc:title>
+<dc:title>Грузия в IV-X веках</dc:title>
+<dc:contributor>Лордкипанидзе, Мариам</dc:contributor>
+<dc:contributor>Мусхелишвили, Д.</dc:contributor>
+<dc:subject>საქართველოს ისტორია</dc:subject>
+<dc:subject>История Грузии</dc:subject>
+<dc:description>Публикуемая книга, являющаяся сокращенным и переработанным вариантом вышедшего в 1973 г. на грузинском языке II тома восьмитомника «Очерков истории Грузии» (ред. Ш. А. Месхиа), касается чрезвычайно важного периода истории Грузии. Это период генезиса и становления феодальных отношений, окончательного определения культурно-политичеcкой ориентации грузинского народа, отмеченного принятием христианства в начале IV в., и воссоединения Западной и Восточной Грузии в одну феодальную монархию. Все эти важнейшие проблемы истории Грузии IV — X вв. исследуются на основании новейших достижений грузинской историографии. Книга предназначена для специалистов-историков и широкого круга читателей.</dc:description>
+<dc:date>2012-09-17T20:19:31Z</dc:date>
+<dc:date>2012-09-17T20:19:31Z</dc:date>
+<dc:date>1988</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3174</dc:identifier>
+<dc:language>ru</dc:language>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>349 с.</dc:format>
+<dc:publisher>Тбилиси: Мецниереба</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3175</identifier><datestamp>2022-01-20T08:14:39Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_54922</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>Очерки истории Грузии : В восьми томах : Том I</dc:title>
+<dc:title>Грузия с древнейших времен до IV в.н.э.</dc:title>
+<dc:contributor>Меликишвили, Г.</dc:contributor>
+<dc:contributor>Лордкипанидзе, О.</dc:contributor>
+<dc:subject>საქართველოს ისტორია</dc:subject>
+<dc:subject>История Грузии</dc:subject>
+<dc:description>Этой книгой начинается публикация серий «Очерков», посвященных истории Грузии с древнейших времен до наших дней. В I том вошла история Грузии вплоть до IV в.н.э. В нем рассматриваются отдельные археологические культуры, выявленные на территории Грузии, этногенез, содержатся сведения о древнейших племенных союзах и раннеклассовых государствах, подробно излагается социально-экономическая и политическая история древней Иберии и Колхиды — грузинских государств античной эпохи. Заканчивается том очерком, посвященным культуре древней Грузии. Книга является сокращенным и переработанным вариантом вышедшего в 1970 г. на грузинском языке I тома восьмитомника «Очерков истории Грузии». Предназначена для специалистов-историков и широкого круга читателей.</dc:description>
+<dc:date>2012-09-17T20:26:20Z</dc:date>
+<dc:date>2012-09-17T20:26:20Z</dc:date>
+<dc:date>1989</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>5-520-00498-6</dc:identifier>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3175</dc:identifier>
+<dc:language>ru</dc:language>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>309 с.</dc:format>
+<dc:publisher>Тбилиси: Мецниереба</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3176</identifier><datestamp>2020-07-04T14:04:18Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>Памятник эриставов</dc:title>
+<dc:title>ძეგლი ერისთავთა</dc:title>
+<dc:contributor>Дзидзигури, Шота</dc:contributor>
+<dc:subject>საქართველოს ისტორიის წყაროები</dc:subject>
+<dc:subject>Источники по истории Грузии</dc:subject>
+<dc:description>Публикуемый в русском переводе памятник, грузинская родовая хроника ксанских эриставов, составлен в начале XV века и содержит ценные, сведения для характеристики социально-экономических отношений в горной части Грузии, а также изучения истории взаимоотношений Восточной Грузии с горскими племенами.</dc:description>
+<dc:description>От редакционной коллегии; Хроника ксанских эриставов начала XV века ; Памятник эриставов. Перевод ; Примечания к переводу хроники; Указатели; The Record of the Eristavs.</dc:description>
+<dc:date>2012-09-17T20:31:47Z</dc:date>
+<dc:date>2012-09-17T20:31:47Z</dc:date>
+<dc:date>1979</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3176</dc:identifier>
+<dc:language>ru</dc:language>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>25 с.</dc:format>
+<dc:publisher>Тбилиси: Мецниереба</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3238</identifier><datestamp>2020-09-24T11:42:01Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>ვეფხის ტყაოსანი</dc:title>
+<dc:title>ვეფხისტყაოსანი</dc:title>
+<dc:title>ვეფხვისტყაოსანი</dc:title>
+<dc:title>Витязь в тигровой шкуре</dc:title>
+<dc:title>Le preux a la peau de tigre</dc:title>
+<dc:creator>რუსთაველი, შოთა</dc:creator>
+<dc:contributor>შანიძე, აკაკი</dc:contributor>
+<dc:subject>რუსთველი</dc:subject>
+<dc:subject>ვახტანგ მეექვსე</dc:subject>
+<dc:subject>ვახტანგის სტამბა</dc:subject>
+<dc:description>I. ა. შანიძე, წინასიტყვაობა; II. თავფურცლის წარწერა; ბეჭდვის იგავი (ლექსი); ვახტანგ VI, სტამბის ამბავი; III. შ. რუსთველი ვეფხის ტყაოსანი; IV. წიგნის დასრულება (ლექსი); V. ვახტანგ VI. თარგმანი პირველი წიგნისა ამის ვეფხის ტყაოსანი; VI. ა. შანიძე, დამატებანი.</dc:description>
+<dc:date>2012-09-19T11:04:01Z</dc:date>
+<dc:date>2012-09-19T11:04:01Z</dc:date>
+<dc:date>1937</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3238</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:relation>1712 წლის ვახტანგისეული გამოცემა ვეფხისტყაოსანი აღდგენილია აკაკი შანიძის მიერ. დაბეჭდილია თბილისის სახელმწიფო უნივერსიტეტის გამომცემლობაში.</dc:relation>
+<dc:relation>ქართული ლიტერატურის ძეგლები</dc:relation>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>424 გვ.</dc:format>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3245</identifier><datestamp>2020-07-04T15:38:44Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>ვეფხის ტყაოსანი</dc:title>
+<dc:title>ვეფხისტყაოსანი</dc:title>
+<dc:title>ვეფხვისტყაოსანი</dc:title>
+<dc:title>Витязь в тигровой шкуре</dc:title>
+<dc:creator>რუსთაველი, შოთა</dc:creator>
+<dc:contributor>აბაშიძე, ირაკლი</dc:contributor>
+<dc:contributor>ბარამიძე, ალექსანდრე</dc:contributor>
+<dc:contributor>ინგოროყვა, პავლე</dc:contributor>
+<dc:contributor>შანიძე, აკაკი</dc:contributor>
+<dc:contributor>წერეთელი, გიორგი</dc:contributor>
+<dc:contributor>ქობულაძე, სერგო</dc:contributor>
+<dc:subject>რუსთველი</dc:subject>
+<dc:description>დაიბეჭდა საქართველოს მთავრობის საიუბილეო კომიტეტის დადგენილებით შოთა რუსთაველის დაბადების 800 წლისთავისათვის.</dc:description>
+<dc:date>2012-09-19T12:26:34Z</dc:date>
+<dc:date>2012-09-19T12:26:34Z</dc:date>
+<dc:date>1966</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3245</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>305 გვ.</dc:format>
+<dc:publisher>თბილისი: საბჭოთა საქართველო</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3255</identifier><datestamp>2020-07-04T14:06:09Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>Парижская хроника</dc:title>
+<dc:title>პარიზის ქრონიკა</dc:title>
+<dc:contributor>Берадзе, Тамаз</dc:contributor>
+<dc:contributor>Институт истории, археологии и этнографии им. И.А. Джавахишвили</dc:contributor>
+<dc:subject>საქართველოს ისტორიის წყაროები</dc:subject>
+<dc:subject>Источники по истории Грузии</dc:subject>
+<dc:description>Предлагается комментированный русский перевод анонимной грузинской хроники&#xd;
+XVIII  века с событиями трехвековой истории Грузии (1373—1683  гг.).  Публикация&#xd;
+снабжена источниковедческим анализом памятника и критическим обзором истории его&#xd;
+изучения.</dc:description>
+<dc:description>Парижская хроника (Грузинская хроника XVIII века); Парижская хроника (перевод); Примечания к переводу; Сокращения; Summary.</dc:description>
+<dc:date>2012-09-20T06:18:53Z</dc:date>
+<dc:date>2012-09-20T06:18:53Z</dc:date>
+<dc:date>1991</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>5-520-01114-1</dc:identifier>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3255</dc:identifier>
+<dc:language>ru</dc:language>
+<dc:relation>Памятники грузинской исторической литературы</dc:relation>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>75 с.</dc:format>
+<dc:publisher>Тбилиси: Мецниереба</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3326</identifier><datestamp>2021-07-28T06:23:00Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>გეორგიკა : ტომი II</dc:title>
+<dc:title>ბიზანტიელი მწერლების ცნობები საქართველოს შესახებ : ტომი II</dc:title>
+<dc:title>Сведения</dc:title>
+<dc:title>Византийских писателей о Грузии Том II</dc:title>
+<dc:title>Georgica</dc:title>
+<dc:title>Scriptorium Byzantinorum excerpta ad Georgiam pertinentia Tomus II</dc:title>
+<dc:contributor>ყაუხჩიშვილი, სიმონ</dc:contributor>
+<dc:subject>საქართველოს ისტორიის ბიზანტიური წყაროები</dc:subject>
+<dc:subject>პეტრე იბერი</dc:subject>
+<dc:subject>პროკოფი კესარიელი</dc:subject>
+<dc:description>წინასიტყვაობა; ანონიმი მეხუთე საუკუნისა; შესავალი; Anonymi PeripIus 3.—შენიშვნები მეხუთე საუკუნის ანონიმური «მოგზაურობისათვის» 19. იუსტინიანეს ნოველები ; პროკოპი კესარიელი ; De deIIo persico; პეროზ მეფე; ფარსმან კოლხი; კარები; დავა ლაზიკის გარშემო; იბერია და გურგენ მეფე. ლაზების ყოფაცხოვრება;ჭანების ტომი ;კასპიის კარე ბის დაცვის საკითხი; 532 წლის უვადო ზავი ;ხოსროს ლაშქრობა კოლხიდაში; ბიზანტიის პოლიტიკა არმენიაში, ჭანეთსა და ლაზეთში; გადასახადი კასპიის კარების დაცვისათვის ; ბიზანტის ეკონომიური პოლიტიკისათვის ლაზეთში (ვაჭრობის მონოპოლია) ; ქალაქი პეტრა; კათალიკოზი ; დვინი და იბერთა აღებ-მიცემობა; პერანი და მისი რაზმები; ხუთწლიანი დროებითი ზავი; ბრძოლა პეტრას გარშემო; De deIIo gothico; ჭანეთისა და ლაზეთის აღწერა; აბაზგები და მათი მეზობლები. აბაზგების გაქრისტიანება; გუთები-ტეტრაქსიტები; ევბსინის პონტო; მდინარე ფაზისი; სპარსეთისა და ლაზიკის ურთიერთობა ხოსროს დროს; ბრძოლა ლაზ-ბიზანტიელებსა და სპარსელებს შორის იპისის ნაპირას 550 წელს; აფხაზთა განდგომა; აფშილების განდგომა; ბრძოლა პეტრასთან 550 წელს; სპარსელების ლაშქრობა არქეოპოლისის წინააღმდეგ. სკანდე, შორაპანი და ვარდციხე; ბრძოლა არქეოპოლისთან; ქუთაისი ; მეორე ხუთწლიანი ზავი; ლაზ თეოფობის განდგომა და უქიმერიონის დაპყრობა სპარსელთა მიერ; სპარსელების დამარცხება ლაზიკეში 552 წელს; პაკური პერანის ძე; გურგენ მეფის მემკვიდრეები ბიზანტიაში; De aedificiis ; ჭანეთი 213; ლაზიკე ; იბერთა და ლაზთა მონასტრები; მდინარე ფაზისი; Anedota; სპარსელები ლაზიკეში; ვაჭრობის მოპოპოლია; ვაჭრობის მონოპოლია ალექსანდრიაში; De deIIo vandaIico; მდინარე ფაზისი; ფარსმან კოლხისშვილიშვილები; გურგენ მეფის მემკვიდრეები ბიზანტიაში (BG VII, 27); იოანე ლიდე; კოლხეთი - ლაზიკე; კასპიის კარები და ვირაპარახი; სკვითები კოლხეთში; კოლხები; ლაზები; კოლხიკე, ლაზიკე; დამატება: მასალები პეტრე იბერის ბიოგრაფიისათვის; პეტრე იბერის «ბიოგრაფიები»; იოანე რუფუსის « პეტრე იბერის ცხოვრება»; დამატება პირველი: (იოანე რუფუსი) წმინდა პეტრე იბერის ცხოვრება; დამატება მეორე: იოანე რუფუსი - «პლეროფორიები»; საძიებლები; საკუთარ სახელთა საძიებელი; საგანთა საძიებელი; Addenda et corrigenda.</dc:description>
+<dc:date>2012-09-20T21:42:33Z</dc:date>
+<dc:date>2012-09-20T21:42:33Z</dc:date>
+<dc:date>1965</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3326</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:relation>ტექსტი ქართულად თარგმნა, გამოსცა და დამტებები დაურთო სიმონ ყაუხჩიშვილმა.</dc:relation>
+<dc:relation>უცხოური წყაროები საქართველოს შესახებ</dc:relation>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>347 გვ.</dc:format>
+<dc:publisher>თბილისი: მეცნიერება</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3327</identifier><datestamp>2021-07-28T06:25:03Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>გეორგიკა : ტომი III</dc:title>
+<dc:title>ბიზანტიელი მწერლების ცნობები საქართველოს შესახებ : ტომი III</dc:title>
+<dc:title>Сведения</dc:title>
+<dc:title>Византийских писателей о Грузии Том III</dc:title>
+<dc:title>Georgica</dc:title>
+<dc:title>Scriptorium Byzantinorum excerpta ad Georgiam pertinentia Tomus III</dc:title>
+<dc:contributor>ყაუხჩიშვილი, სიმონ</dc:contributor>
+<dc:subject>საქართველოს ისტორიის ბიზანტიური წყაროები</dc:subject>
+<dc:subject>ზაქარია რეტორი</dc:subject>
+<dc:subject>აათია მენანდრე</dc:subject>
+<dc:subject>იოანე მალალა</dc:subject>
+<dc:description>წინასიტყვაობა; ზაქარია რტორი; პეტრე ქართველი; [ფსევდო-ზაქარია:] ჰუნების გადმოსვლა დარიალის კარით; ფარსმან კოლხი; ლაზიკე; კავკასიის ქვეყნების (ქართლის, ბაზგუნის და სხვათა) აღწერა; პეტრე ქართველი. აგათია სქოლასტიკოსი; შესავალი; ხუთწლიანი ზავის შედეგები ლაზიკისთვის; ბრძოლა ტელფისის წინააღმდეგ; ბიზანტიელი სარდლების შეთქმულება გუბაზ მეფის წინააღდეგ და მისი მოკვლა; ლაზთა ტომის დახასიათება. ბრძოლა ონოგურისთან; ლაზების თათბირი შექმნილი პოლიტიკური მდგომარეობის შესახებ. აიეტისა და ფარტაზის სიტყვები; ლაზთა ელჩები იუსტინიანესთან. წათეს დამტკიცება ლაზთა მეფედ; მისიმიელთა აჯანყება ბიზანტიელების წინააღმდეგ; ნაზორაგანის ლაშქრობა ლაზეთში 555 წელს არქეოპოლისის მახლობლად. საბირები და დილიმნიტები; ნახორაგანის ლაშქრობა ნესოსისაკენ; ნახორაგანისლაშქრობა ფოთის წინააღმდეგ; გუბაზ მეფის მკვლელთა გასამართლება; ბიზანტიელების ბრძოლა მისიმიელთა წინააღმდეგ; ვარდციხის აღება ბიზანტიელების მიერ; მისიმიელთა წინააღმდეგ ბრძოლის გაგრძელება; მარტინეს გადაყენება და იუსტინეს დანიშვნა სტრატეგოსად; იოანე ლიბიელის თარეში ლაზიკის სოფლებში; სტრატეგოსად; იოანე ლიბიელის თარეში ლაზიკის სოფლებში; დროებითი ზავი ბიზანტიასა და ირანს შორის4 ჭანთა ტომის დამორჩილება; ბიზანტიის ჯარის რაოდენობა. საბას ანდერძი; პეტრე პატრიკიოსი; იბერთა მეფე მითრიდატე; საზავო მოლაპარაკება რომაელებსა და ირანელებს შორის 298 წელს. იბერიის დამოკიდებულება რომისაგან; იოანე ეპიფანიელი; ავტორის გეგმა და მიზნები 196; ომის განახლება იუსტინეს დროს ; მარტინეს ლაშქრობა აღმოსავლეთში. მენანდრე პროტიქტორი; დროებითი ზავი ბიზანტიელებსა და ირანელებს შორის; ავარების შესახებ; ორმოცდაათწლიანი ზავი; დავა სვანეთის შესახებ; სვანეთის საკითხზე დავის გაგრძელება იუსტინე მეორის მეფობაში; ბიზანტიელთა და თურქთა ურთიერთობანი; უკმაყოფილება ბიზანტიურ ჯარში; ბრძოლა პერსარმენიასა და ალბანიაში; ბიზანტიის ელჩები თურქეთში; საზავო მოლაპარაკება ბიზანტიელებსა და ირანელებს შორის 576-577 წლებში; საომარი ოპერაციების განახლება 580 წელს; თეოფანე ბიზანტიელი; თეოფანეს თხზულების შინაარსი; ურთიერთობა თურქებთან ქართველთა აჯანყება ირანის წინააღმდეგ. იოანე მალალა პონტოს პროვინცია ჭანიკე; ჭანები; კასპიის კარები; ლაზთა მეფე წათი; იბერთა მეფე ძამანაძი; ირანელთა ლაშქრობა ლაზიკესა და პერსარმენიაში; ფარანგიონის ოქროს მადნები; საბირების გადმოსვლა კასპიის კარებით; წლის «საუკუნე» ზავი; სტეფანე ბიზანტიელი; ევაგრი სქოლასტიკოსი; პეტრე იბერიელი; პონტო, კავკასიონი და კოლხეთი; კონსტანტინეს გაქრისტიანება და იბერია-ალბანია-კოლხეთი; კაპადოკიის (კასპიის) კარები; ქრისტიანობის განმტკიცება აფხაზებში და გუთებში; ავარების წასვლა კავკასიიდან; სომეხთა [და ქართველთა] განდგომა ირანისაგან; დამატება ბიზანტიური ეპოქის ციხე-სიმაგრეები ლაზეთში; საძიებლები.</dc:description>
+<dc:date>2012-09-21T07:14:30Z</dc:date>
+<dc:date>2012-09-21T07:14:30Z</dc:date>
+<dc:date>1936</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3327</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:relation>ბერძნული ტექსტი ქართულ თარგმანითურთ გამოსცა და განმარტებები დაურთო სიმონ ყაუხჩიშვილმა.</dc:relation>
+<dc:relation>უცხოური წყაროები საქართველოს შესახებ, სერია III</dc:relation>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>390 გვ.</dc:format>
+<dc:publisher>თბილისი: თსუს გამომცემლობა</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3346</identifier><datestamp>2021-07-28T06:15:14Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_54922</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>გეორგიკა : ტომი IV ნაწილი I</dc:title>
+<dc:title>ბიზანტიელი მწერლების ცნობები საქართველოს შესახებ : ტომი IV ნაწილი I</dc:title>
+<dc:title>მასალები საქართველოსა და კავკასიის ისტორიისათვის</dc:title>
+<dc:title>Сведения</dc:title>
+<dc:title>Византийских писателей о Грузии Том IV Часть I</dc:title>
+<dc:title>Материалы по истории Грузии и Кавказа</dc:title>
+<dc:contributor>ყაუხჩიშვილი, სიმონ</dc:contributor>
+<dc:subject>საქართველოს ისტორიის ბიზანტიური წყაროები</dc:subject>
+<dc:subject>კავკასიის ისტორია</dc:subject>
+<dc:description>იოანე ანტიოქელი; იაფეტის მოდგმა; პომპეუსის ლაშქრობანი; ბიზანტიის ჯარის რაოდენობა ლაზეთში. Chronicon Paschale იაფეტის მოდგნმა; დედამიწის მოსახლეობა; ცნობა კასპის კარის შესახებ; დედამიწის ქალაქები; ლაზთა მეფე წათი; ირსნელების ლაშქრობა ლაზების წინააღმდეგ; თეოფილაქე სიმოკატტი; სტრატეგიოსი ფილიპე და იპოსტრატეგოსიაფსიხი; დაწყნარებული კოლხეთი; ლაშქრობა სვანეთის წინააღმდეგ; ბიზანტიისა და ირანის ურთიერთობა565-572 წლებში; მავრიკის ლაშქრობა სომხეთში 578 წელს; ჰორმიზდას გამეფება ირანში; ბარამის დამარცხება სვანეთში; კავკასიის მთები; ფოკას ტირანობა; თეოდოსი განგრელი; მაქსიმეს გადასახლება ლაზეთში; ანასტასის თავგადასავალი ლაზეთში; თეოდოსი განგრელის „“ მოგონებებიდან; ეპიფანე კონატანტინეპოლელი; ანდრია მოციქულიმს მიერ დამოძღვრილი ტომები და ადგილები; ლაზეთის ქალაქი ტრაპიზონი; სვანეთი, ფუსტა, აბაზგია, ჯიქეთი; გიორგი სინგელოზი; იაფეტის სამფლობელო; იაფეტის მოდგმა; ალექსანდრე მაკედონელი  კავკასიაში; პომპეუსის ლაშქრობა ალბანიაში, იბერიაში და კოლხეთში; 532 წლიანი მოქცევა; კოლხეთის დაპყრობა რომაელთა მიმართ; კეისარ ტაკიტეს მოკვლა; თეოფანე ჟამთააღმწერელი; იბერიელთა და სომეხთა მოქცევა; იოანე ოქროპირის გაძევება ბიჭვინტაში; ფარსმან კოლხი; ლაზთა მეფე წათე; ირანელთა ლაშქრობა წათეს წინააღმდეგ; იბერიელთა მეფე ძამანარძე; ბულგარელ ტყვეთა გაგზავნა სომხეთსა და ლაზეთში; ლაზები და პეტრას ციხე; 562 წლის საზავო ხელშეკრულება; ირანელების ლაშქრობა სავანეთის წინააღმდეგ; ირაკლი კეისრის ლაშქრობანი; ლაზები, აბაზები და იბერიელებიირაკლის ჯარში; ირაკლი კეისარი საქართველოში; იბერიელთა მთავარი ვარსამუსე; ფაზისის ეპისკოპოსი კვიროსი; აჯანყება სომხეთში; არაბთა ლაშქრობა სომხეთში; იბერიის კრება; ხარკი სომხეთიდან და იბერიიდან; იბერიისა და სომხეთის დამორჩილება; ლაზეთის პატრიკიოსი სერგი; აბაზგია ლეონ ისავრიელის დროს; ხაზართა ლაშქრობა სომხეთზე; არაბთა ლაშქრობა თურქების წინააღმდეგ; არაბები კასპიის კარებთან; „რკინის ციხის აღება არაბთა მიერ; მაკარის წამება; მიწისძვრა კასპიის კარებთან; თურქების გადმოსვლა კასპიის კარებით; თურქების შემოსევა იბერიაში.</dc:description>
+<dc:date>2012-09-21T10:45:55Z</dc:date>
+<dc:date>2012-09-21T10:45:55Z</dc:date>
+<dc:date>1941</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3346</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:relation>ტექსტი ქართულად თარგმნა, გამოსცა და დამტებები დაურთო სიმონ ყაუხჩიშვილმა.</dc:relation>
+<dc:relation>უცხოური წყაროები საქართველოს შესახებ</dc:relation>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>125 გვ.</dc:format>
+<dc:publisher>თბილისი: თსუს გამომცემლობა</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3354</identifier><datestamp>2021-07-28T06:14:18Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>გეორგიკა :  ტომი IV ნაწილი II</dc:title>
+<dc:title>ბიზანტიელი მწერლების ცნობები საქართველოს შესახებ :  ტომი IV ნაწილი II</dc:title>
+<dc:title>Сведения</dc:title>
+<dc:title>Византийских писателей о Грузии Том IV Часть II</dc:title>
+<dc:contributor>ყაუხჩიშვილი, სიმონ</dc:contributor>
+<dc:subject>საქართველოს ისტორიის ბიზანტიური წყაროები</dc:subject>
+<dc:subject>ნიკიფორე კონსტანტინეპოლელი</dc:subject>
+<dc:subject>ასილი სოფენელი</dc:subject>
+<dc:description>წინასიტყვაობა; ბასილი სოფენელი; ნიკოფორე კონსტანტინეპოლელი; 532-წლიანი მოქცევა; ტრაპეზუნის ეპისკოპოსი ანთიმოზი; ირაკლი კეისრის ლაშქრობა; ნიკოლოზ მისტიკოსი; ნიკოლოზის წერილთა ადრესატები; წერილი მე-40: აბაზგიის მთავარს; წერილი მე-51: აბაზგიის მთავარს; წერილი მე-162: აბაზგიის მთავარს გრიგოლს (გიორგის); კონსტანტინე პორფიროგენეტი; De adminisndo imperio; შავი ზღვის ჩრდილო სანაპირო (თავი 42); ტარონის ქვეყანა. ალექსანდრე იბერიელი ( თავი 43); სამთავრობო ვანის ტბის ჩრდილო სანაპიროზე( თავი 44); იბერიელთა გენეალოგია, ბაგრატიონთა გამეფება იბერიაში, ბასიანის საკითხი ( თავი 45) ; იბერთა გენეალოგიისა და ადრანუჯის ციხის შესახებ (თავი46); ლაზეთის დაპყრობა სარმატების მიერ III საუკუნეში (თავი 53). De caerimoniis უცხოელებისადმი მიმართვის წესთა სახეები; De thematidus არმენიაკის თემი; ხალდიის თემი; იოსებ გენესიოსი; ქართველების მონაწილეობა თომა სლავის აჯანყებაში; არმენიელთა წარმოშობა; გიორგი ამარტოლი; იაფეტი და მისი მოდგმა; ქართველთა და სომეხთა მოქცევა; იბერიელი ბაკური; სვიდას ლექსიკონი; თეოფანეს გამგრძელებელი; თომა სლავის აჯანყება და ქართველთა მონაწილეობა ამ აჯენყებაში; ბიზანტიელთა ბრძოლა აფხაზეთის ტერიტორიაზე; თეოქტისტეს ლაშქრობა აფხაზეთის წინააღმდეგ; იბერთა კუროპალატი კონსტანტინეპოლში; საკუთარი სახელთა საძიებელი; საგანთა საძიებელი; დამატებანი; დამატებაI: ცნობა “ზიგანევის“ შესახებ ძველქართულ მწერლობაში; დამატებაII: ნიკიფორე კონსტანტინეპოლელის ისტორიიის“ კვალი ძველქართულ მწერლობაში; შესწორებანი და დამატებანი.</dc:description>
+<dc:date>2012-09-21T11:15:45Z</dc:date>
+<dc:date>2012-09-21T11:15:45Z</dc:date>
+<dc:date>1952</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3354</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:relation>ბერძნული ტექსტი ქართულ თარგმანითურთ გამოსცა და განმარტებები დაურთო სიმონ ყაუხჩიშვილმა.</dc:relation>
+<dc:relation>უცხოური წყაროები საქართველოს შესახებ</dc:relation>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>322 გვ.</dc:format>
+<dc:publisher>თბილისი: თსუს გამომცემლობა</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3364</identifier><datestamp>2021-07-28T06:22:17Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>გეორგიკა : ტომი V</dc:title>
+<dc:title>ბიზანტიელი მწერლების ცნობები საქართველოს შესახებ : ტომი V</dc:title>
+<dc:title>Сведения</dc:title>
+<dc:title>Византийских писателей о Грузии Том V</dc:title>
+<dc:title>Georgica</dc:title>
+<dc:title>Scriptorium Byzantinorum excerpta ad Georgiam pertinentia Tomus V</dc:title>
+<dc:contributor>ყაუხჩიშვილი, სიმონ</dc:contributor>
+<dc:subject>საქართველოს ისტორიის ბიზანტიური წყაროები</dc:subject>
+<dc:subject>პეტრიწონის წესდება</dc:subject>
+<dc:description>წინასიტყვაობა; ლეონ გრამატიკოსი; იაფეტის მოდგმა; - იბერიელთა და სომეხთა გაქრისტიანება; - იბერიელი კუროპალატი კონსტანტინოპოლში; - ბაიბერდის ციხე-სიმაგრე; გიორგი კედრენე; იაფეტის სამფლობელო; - არგონევტების ლაშქრობა კოლხეთში; - ჰერეკლეს (გმირის) მოგზაურობა კოლხეთში; - კასპიის კარები; - ლაზთა მეფე წათე; - სპარსელების ლაშქრობა ლაზების წინააღმდეგ; - იბერთა მეფე ძამანარძე; - ლაზები და აბაზგები ბიზანტიის ჯარში; - ირაკლი კეისრის ჩასვლა ლაზეთში; - ფაზისის ეპისკოპოსი კვიროსი; - ლაზეთის პატრიკიოსი სერგი; - ბარდა სკლეროსის ამბოხი; - ბასილი კეისარი იბერიაში; - ნიკიფორე ქსიფიანისი და ნიკიფორე ფოკას ძის აჯანყება; - ქართლის მეფე გიორგი პირველი; - იბერის კატეპანი ნიკიტა; - ბერძენთა მეფის ძმისწული ელენე; - საქართველოს დედოფალი; - გიორგი I-ის მეუღლე ალდე; - იბერიის კატეპანი იასიტე; - ომი ანისის გამო და გიორგი მეფე; - ლიპარიტ ერისთავი; - თბილისი და იბერია; - ლიპარიტ ერისთავი; - იბერიას მტრად მიაჩნია ბიზანტია; - იბერის ციხე-სიმაგრეები; - ყარსის გარემოცვა, იბერიის დარბევა; - იბერები ბიზანტიის ჯარში; - იბერია მდიდარი ქვეყანაა; - ფარესმანე იბერია; პეტრიწონის წესდება; შესავალი; - პეტრიწონის ტიპიკონი. ტექსტი და თარგმანი; - კონიექტურები ბერძნული ტექსტისათვის; - ბერძნული და ქართული ტექსტების ურთიერთობა; - ქიოსური ნუსხის დათარიღება; - შემოკლებანი ქიოსურ ხალნაწერში; - ქიოსური ნუსხის გრაფიკული სამკაულები; - ლექსიკონი; - საკუთარ სახელთა საძიებელი პეტრიწონის წესდებისათვის; ნიკიფორე ვრიენიოსი; ნიკიფორე ვრიენიოსის მიზანი; - თურქთა ტომი; - მარიამ დედოფალი, მართა-ყოფილი; - მარიამის დიშვილი ირინე; - ბრძოლა თურქებთან; - ალექსი კომნენოსის ლაშქრობა; - ნიკიფორე ბოტანიატი და მარიამ დედოფალი; - ალექსი კომნენოსი მარიამ დედოფლის ნაშვილებია; კეკავმენოსი; იბერიის დაბეგვრა მძიმე გადასახადებით; დამატება: ბაკურიანისძეთა მოღვაწეობის ისტორიიდან; საკუთარ სახელთა საძიებელი; Addenda et corrigenda ტაბულა.</dc:description>
+<dc:date>2012-09-21T11:59:31Z</dc:date>
+<dc:date>2012-09-21T11:59:31Z</dc:date>
+<dc:date>1963</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3364</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:relation>ტექსტი ქართულად თარგმნა, გამოსცა და დამტებები დაურთო სიმონ ყაუხჩიშვილმა</dc:relation>
+<dc:relation>უცხოური წყაროები საქართველოს შესახებ</dc:relation>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>354 გვ.</dc:format>
+<dc:publisher>თბილისი: მეცნიერებათა აკადემია</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3425</identifier><datestamp>2021-07-28T06:15:59Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>გეორგიკა : ტომი VI</dc:title>
+<dc:title>ბიზანტიელი მწერლების ცნობები საქართველოს შესახებ : ტომი VI</dc:title>
+<dc:title>Сведения</dc:title>
+<dc:title>Византийских писателей о Грузии Том VI</dc:title>
+<dc:title>Georgica</dc:title>
+<dc:title>Scriptorium Byzantinorum excerpta ad Georgiam pertinentia Tomus VI</dc:title>
+<dc:contributor>ყაუხჩიშვილი, სიმონ</dc:contributor>
+<dc:subject>საქართველოს ისტორიის ბიზანტიური წყაროები</dc:subject>
+<dc:description>წინასიტყვაობა; მიქელ პსელოსელი; ცხოვრება და მოღვაწეობა; შესავალი; იბერთა ჯარი; იბერიელთა საგანძურების დაცალიერება; იბერიის თემი; მარიამ დედოფალი და კონსტანტინე; მიხეილ ატალაიტე ; იბერიელთა წარმოშობა; იბერიელთა მონაწილეობა ბიზანტიის ჯარში ლიპარიტ ორბელიანი; იბერიის სოფლები; აბაზგების აჯანყება მეფის წინააღმდეგ; იბერია. ხალდია. ანისი; ანნა კომნენე; ცხოვრება და მოღვაწეობა; მარიამი შეირთო ნიკიფორე ბოტანიატემ; მიხეილ დუკა და მისი შვილი კონსტანტინე; მარიამის ვაჟი კონსტანტინე ალექსი კომნენოსის თანა კეისარია; დედოფალი მარიამი და ბოტანიატე დედოფალი მარიამი და ალექსი კომნენოსი; ნიკიფორე ბოტანიატეს ჩამოგდება და დედოფალი მარიამი; მარიამ დედოფლის ვაჟი კონსტანტინე; და ანნა კომნენე; იბერიული წარმოშობის სიაოში; გრიგოლ ბაკურიანი. მისი ურთიერთობა ალექსი კომნენოსთან; გრიგოლ ბაკურიანი იგზავნება სკვითების წინააღმდეგ საბრძოლველად; ალექსი კომნენოსი და მარიამის ვაჟი კონსტანტინე; დედოფალ მარიამის მონაწილეობა ნიკიფორე დიოგენეს შეთქმულებაში; იოანე იტალიოსი; პეტრიწონი; ხალიბები; იბერიელი მოლოზნები; ხალდიის თემი; ტრაპეზუნტი; ქალაქი ბაიბურთი ; შენიშვნები: ანნა კომნენეს ცნობები მარიამ დედოფლის შესახებ; ანნა კომნენეს ცნობები იოანე იტალოსის შესახებ; ნიკიტა ხონიატე; ბიზანტიელი წარჩინებულის ჩაცმულობა; მუჰამედს დაპყრობილი აქვს იბერია; იბერიელები ბიზანტიის ჯარში ალექსი II კომნენოსის დროს; ფაზისის სანაპიროებზე მცხოვრები იბერიელები; ფოთი სავაჭრო ქალაქია; ბიზანტიის კეისრის ტიტული; იბერია ჯვაროსანთა ომების დროს; იოანე კინამოსი; ცხოვრება და მოღვაწეობა; შესავალიდან; იბერიელები ბიზანტიის ჯარში; იბერიელთა და აბაზგთა ელჩები; რიზე; მიხეილ გაბრა; გიორგი კოდინე; მარიამ დედოფალი; სამეფო წაღა; იოველის ქრონოგრაფია; მიხეილ VII დუკა, მისი მეუღლე მარიამი და მათი ვაჟი კონსტანტინე; იოანე სკილიცეს გამგრძელებელი; იბერია - მდიდარი ქვეყანაა; მწვალებლობა იბერიაში; მარიამ მართა ყოფილი; მარიამის ვაჟი კონსტანტინე მიხეილ VII მარიამი და კონსტანტინე; ფარესმანე იბერი; კონსტანტინე მანასე; ბარდას აჯანყება და იბერიები; მიხეილ VII პარაპინაკი და მისი მეუღლე მარიამი დამატებები; დამატება პირველი - იოანე ზონარა (175-240) დამატება მეორე; მიქელ პსელოსის ორი ტრაქტატი (241-263); საკუთარ სახელთა საძიებელი; Addenda et corrigenda; ილუსტრაციები.</dc:description>
+<dc:date>2012-09-24T13:24:44Z</dc:date>
+<dc:date>2012-09-24T13:24:44Z</dc:date>
+<dc:date>1966</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3425</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:relation>ტექსტი ქართულად თარგმნა, გამოსცა და დამტებები დაურთო სიმონ ყაუხჩიშვილმა</dc:relation>
+<dc:relation>უცხოური წყაროები საქართველოს შესახებ</dc:relation>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>320 გვ.</dc:format>
+<dc:publisher>თბილისი: თსუს გამომცემლობა</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3428</identifier><datestamp>2021-07-28T06:24:21Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>გეორგიკა : ტომი VII</dc:title>
+<dc:title>ბიზანტიელი მწერლების ცნობები საქართველოს შესახებ : ტომი VII</dc:title>
+<dc:title>XII-XIV საუკუნეთა ბიზანტიურ-ბერძნული მასალები</dc:title>
+<dc:title>Сведения</dc:title>
+<dc:title>Византийских писателей о Грузии Том VII</dc:title>
+<dc:title>Georgica</dc:title>
+<dc:title>Scriptorium Byzantinorum excerpta ad Georgiam pertinentia Tomus VII</dc:title>
+<dc:contributor>ყაუხჩიშვილი, სიმონ</dc:contributor>
+<dc:subject>საქართველოს ისტორიის ბიზანტიური წყაროები</dc:subject>
+<dc:subject>საქართველოს ისტორიის ბერძნული წყაროები</dc:subject>
+<dc:description>წინასიტყვაობა; კორიდეთის ოთხთავის ბერძნული მინაწერები; X-XIII საუკუნისა; - კორიდეთის ბერძნული სახარების ქართული მინაწერების დათარიღებისათვის; - დამატება; იოანე ცეცე; იოანეს ბიოგრაფია - იბერები, აბაზგები და ალანები ერთი ტომისა არიან; მასაგეტები არიან აბაზგები; - ხალიბები; - ქალაქი ალიბე; -ამორძალები და სავრომატები; - დედოფალი კირკე ოდისევსის მეუღლეა; - იასონი და პელიასი; - იბერიის ქსოვილები; - კოლხეთის ქალაქი კÕტაია; - ოქროს საწმისი; - იასონი უკან იბრუნებს ოქროს საწმისს; - მედეამ თავის მამას სამეფო ტახტი კვლავ მოაპოვებინა; - კოლხური დრაკონი; - მედეა აქილევსის მეუღლეა; - არგონავტების ლაშქრობა; - კოლხები ეგვიპტიდან არიან გადმოსახლებული; - კოლხების ქალაქი პოლები; - აია კოლხეთის ქალაქია; - ხალიბები - სკვითური ტომია; - კოლხები-ლაზური ტომია; - კოლხეთის ქალაქი კვიტაია; - კოლხების ქალაქი პოლები; გიორგი აკროპოლიტე; შრომის სათაური; - ისტორიის მიზანი და დანიშნულება; დავითი ტრაპიზონის მბრძანებლის ალექსის ძმა; - სიაოში; გიორგი პახიმერე; გიორგი პახიმერეს ავტობიოგრაფიიდან; - საქართველოს მეფე დავით XII; – კონსტანტინოპოლის პატრიარქი გერმანე, წარმოშობით ლაზი; - მონღოლების შემოსევა შავი ზღვის სანაპიროზე; - ლაზთა არქონტი იოანე; - ლაზთა მთავრის იოანე II კომნენოსის გარდაცვალება; - ტრაპიზონის მეფე ალექსი II; ეფრემის ქრონიკა; კეისარი ბასილი II აბაზგების წინააღმდეგ; - თურქების შეჭრა ბიზანტიაში კავკასიის გზით კონსტანტინე IX მონომახოსის დროს; - მიხეილ VII პარაპინაკი, მისი ცოლი მარიამ მართა-ყოფილი; კონსტანტინე გაბრა; - ხალდიდის მმართველი ალტუხი; - იბერიელები ბიზანტიის ჯარში; ნიკიფორე ქსანთოპულოსი; ბიოგრაფიული ცნობები; - იბერთა მოქცევა; - ევაგრი პონტოელი; - ნიკიფორე ქსანთოპულოსის ცნობები ევაგრი პონტოელის შესახებ; - ანდრია მოციქული საქართველოში; -აბაზგების გაქრისტიანება. ნიკიფორე გრიგორასი; ბიოგრაფიული ცნობები; - კოლხიდის დამპყრობელი ელექსი კომნენოსი; - სკვითები; - სკვითების ლაშქრობანი. ჯიქები, აბაზგები; - სკვითების ლაშქრობა კოლხიდაში და იბერიაში; - კოლხეთი-მართლმადიდებელი ქვეყანა; - კოლხთა და ლაზთა ქვეყანა; - პომპეუსის ლაშქრობა კავკასიაში; - იოანე ლაზის გარდაცვალება; - ეგვიპტელი ჯამბაზები იბერიასა და კოლხეთში; - ტრაპიზონის სეფე ბასილი; - დედოფალი ირინე და ანახუტლე; - ტრაპიზონის მეფე ბასილი; მიქელ პანარეტოსი; ბიოგრაფიული ცნობები; - ალექსის მეფობა; - ანდრონიკეს მეფობა; - იოანე აქსუხოსის მეფობა; მანუელის მეფობა; - ანდრონიკეს მეფობა; - იოანეს მეფობა; - ალექსის მეფობა; - ტრაპიზონის «ქრონიკის» დანარჩენი ცნობები; დამატება: ბიზანტიურ-ქართული დოკუმენტირებული ლექსიკონი.</dc:description>
+<dc:date>2012-09-24T13:47:56Z</dc:date>
+<dc:date>2012-09-24T13:47:56Z</dc:date>
+<dc:date>1967</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3428</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:relation>ტექსტი ქართულად თარგმნა, გამოსცა და დამტებები დაურთო სიმონ ყაუხჩიშვილმა</dc:relation>
+<dc:relation>უცხოური წყაროები საქართველოს შესახებ</dc:relation>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>344 გვ.</dc:format>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3430</identifier><datestamp>2021-07-28T06:17:38Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>გეორგიკა : ტომი VIII</dc:title>
+<dc:title>ბიზანტიელი მწერლების ცნობები საქართველოს შესახებ : ტომი VIII</dc:title>
+<dc:title>Сведения</dc:title>
+<dc:title>Византийских писателей о Грузии Том VIII</dc:title>
+<dc:title>Georgica</dc:title>
+<dc:title>Scriptorium Byzantinorum excerpta ad Georgiam pertinentia Tomus VII</dc:title>
+<dc:contributor>ყაუხჩიშვილი, სიმონ</dc:contributor>
+<dc:subject>საქართველოს ისტორიის ბიზანტიური წყაროები</dc:subject>
+<dc:description>წინასიტყვაობა; ევსტათი თესელონიკელი; ქალაქი აჲა; იასონი და იასონი; არგონავტები; მედეა; აქილევსი და კ. სკიროსი; იბერიის ქალაქი „ოდისეია“; იბერები ბიზანტიის ჯარში; იბერული ქუდი ხურავს წარჩინებულ ბიზანტიელს; ლაზური თავსაბურავი; თეოდორე ბალსმონი; იბერიის ეკლესიის ავტოკეფალია; დუკა; თურქთა თარეში; სკვითები და აბაზგები; თემურხანმა შეკრიბა ჯიქები დააბაზგები; ლაზების მეზობელი ყარაიულუკი; უზუნ-ჰასანი კოლხეთში; ლაშქრობა სინოპში, არმენიაში, კავკასიაში, ფაზისზე,; ლაშქრობა ვლახეთში. გიორგი სფრანძესი; შესავალი; სფრანძესის ტექსტის ახალი გამოცემა; გიორგი სფრანძესის ელჩობა იბერიაში და ტრაპიზონში; ბიზანტიის კეისრის მოციქული იბერიაში; გიორგი სფრანძესის ელჩობა იბერიაში და ტრაპიზონში. ლაონიკე ხალკოკონდილე; ცნობები იბერიის ისტორიიდან; ტრაპიზონის მეფის ძმა დავითი; სკვითები და პელაზგები; სკვითები, ჩერქეზები და მეგრელები; იბერიის სპილენძი; კოლხეთი-ტრაპიზონის სამეფო; თემურლენგი იბერიაში; კოლხეთი-ტრაპიზონის სამეფო; კავკასია; არაბეთი და მისი საზღვრები; მათე ბლასტარესი; იბერთა ეკლესია; ათონის ივერთა მონასტერის აქტები (ხრისობულები, სიგელ-გუჯრები, პრაქტიკონები) X-XIV საუკუნეებისა; დამატება: ბიზანტიურ-ქართული დოკუმენტირებული ლექსიკონი; საძიებლები; საკუთარ სახელთა საძიებელი; ტერმინებისა და საგანთა საძიებელი.</dc:description>
+<dc:date>2012-09-24T13:58:32Z</dc:date>
+<dc:date>2012-09-24T13:58:32Z</dc:date>
+<dc:date>1970</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3430</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:relation>ტექსტი ქართულად თარგმნა, გამოსცა და დამტებები დაურთო სიმონ ყაუხჩიშვილმა</dc:relation>
+<dc:relation>უცხოური წყაროები საქართველოს შესახებ</dc:relation>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>366 გვ.</dc:format>
+<dc:publisher>თბილისი: მეცნიერება</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3443</identifier><datestamp>2020-07-04T14:08:55Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>Материалы по церковной и этнополитической истории Абхазии</dc:title>
+<dc:title>Посольство Федота Елчина и Павла Захарьева в Мегрелию (1639-1640)</dc:title>
+<dc:contributor>Гамахария, Джемал</dc:contributor>
+<dc:subject>Этнополитика</dc:subject>
+<dc:subject>Религия</dc:subject>
+<dc:description>Предисловие; Preface; Geographic Maps; Отчет русских послов в Мегрелии в 1639-1640 годах как источник для изучения исторической географии Мегрелии; Reports of Russian Ambassadors in Megrelia in 1639-1640, which is a source of study of historical geography of the Principality; Предисловие издания 1888 года; Посольство дьяка Федота Елчина И священника Павла Захарьева в Дадианскую землю; Показание грузинскаго посла митрополита Никифора1 о Дидианской земле - (Московский Государственный Архив Министерства Иностранных Дел Грузинския дела к 2 ./b д. № 1 - 1636 декабря-1639 г.май); Показание гонца Афан. Иевскаго в посольском приказe. (Ibidem-там же – Дж. Г.); Допрос в Посольском приказе посласвященника Гавриила (Ibidem); Грамата Дидианскаго царя Леонта к царю Михаилу с послом священником Гаврилом (Ibidem); «Допросныя речи попа Гавриила» (Ibidem Д. № 3-1639 апреля - 1640 июля); Показание в Посольском приказепопа Евдокима (Ibidem); Нака,з данный Федоту Елчину (Ibidem); «Изложение о православной вере» (Ibidem); Дополнительния статьи наказа Елчину (Ibidem); Грамата царя Михаила Дадианскому царю Леонтию Запись целовалная, на чом привести ко кресту Дидиянского Леонтья царя, будет он сам крест Государю целовать похочет (Ibidem) Роспись что отпущено государевых дел в Дидиянскую землю с Федотом Елчиным (Ibidem); Грамота Дидианскаго царя Леонтья к царю Михаилу. 1640 г. мая 15 д.(Ibidem д, № 9); Дело по челобитью священника Павла Захарьева на толмача Федота Елчина (Ibidem д. № 5); Статейный список Федота Елчина (Ibidem. д. № 4. 1639 мая 29-1640 август); Статейный список священника Павла Захарьева (Ibidem д. №. 6, 1639 июня 2 – 1640 июль); Комментарий.</dc:description>
+<dc:date>2012-09-25T07:09:47Z</dc:date>
+<dc:date>2012-09-25T07:09:47Z</dc:date>
+<dc:date>2005</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3443</dc:identifier>
+<dc:language>ru</dc:language>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>125 с.</dc:format>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3448</identifier><datestamp>2024-11-20T11:23:09Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_54922</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>ეთნოისტორიული ეტიუდები : წიგნი I</dc:title>
+<dc:creator>თოფჩიშვილი, როლანდ</dc:creator>
+<dc:contributor>მუსხელიშვილი, დავით</dc:contributor>
+<dc:contributor>ასათიანი, ნოდარ</dc:contributor>
+<dc:contributor>საქართველოს მეცნიერებათა აკადემიის ივ. ჯავახიშვილის სახელობის ისტორიისა და ეთნოლოგიის ინსტიტუტი</dc:contributor>
+<dc:contributor>საქართველოს განათლების სამინისტროს თბილისის ილია ჭავჭავაძის სახ.  &#xd;
+ენისა და კულტურის სახელმწიფო უნივერსიტეტი</dc:contributor>
+<dc:subject>ქართველების ისტორია</dc:subject>
+<dc:subject>ქართველების ეთნოგრაფია</dc:subject>
+<dc:subject>ეროვნული საკითხი საქართველოში</dc:subject>
+<dc:subject>ქართული გვარების ისტორია</dc:subject>
+<dc:description>ეთნოისტორიული ეტიუდების პირველ წიგნში შეტანილია ავტორის მიერ სხვადასხვა&#xd;
+სამეცნიერო კრებულებსა და ჟურნალებში გამოქვეყნებული სამეცნიერო ნაშრომები, &#xd;
+რომლებიც საქართველოს ეთნოისტორიას, ეთნიკურ ისტორიას, ეთნოკონფესიურ ვითარებას, &#xd;
+ქართულ გვარსახელებსა და სხვა პრობლემებს ეხება. ამ საკითხებზე ავტორს რამდენიმე წიგნი&#xd;
+აქვს გამოქვეყნებული. წინამდებარე ეტიუდები აღნიშნულ მონოგრაფიებში ასახული არაა.</dc:description>
+<dc:description>ვინ არის ქართველი; ქართველთა ეთნიკური იდენტობისათვის (ერთი ანტიეროვნული გამოხდომის გამო); რად გვჭირდება ეთნიკური ტერმინების გაუმართლებელი ხმარება; ხალხთა (ეთნოსთა) სახელწოდებანი _ ეთნონომები; საქართველოს მოსახლეობის ზოგიერთი ეთნოისტორიული საკითხი აკად. ნ. ბერძენიშვილის ნაშრომებში; XIX ს. მოსახლეობის აღწერის მასალები საქართველოს ეთნოისტორიისა და სოციალური ყოფის შესახებ; საქართველოს მოსახლეობის ეთნიკური შემადგენლობა (ზოგადისტორიული მიმოხილვა); ეთნიკური კონსოლიდაციისა და დიფერენციაციის რელიგიური ასპექტები; რელიგიური სიტუაცია საქართველოში: ზოგადისტორიული მიმოხილვა; ქართველი მაჰმადიანები, ქართველი კათოლიკეები, ქართველი გრიგორიანები; კვლავ დვალთა ეთნიკური ვინაობისათვის; ცენტრალური კავკასიის ეთნიკური ისტორიისათვის; ეთნიკური სიჭრელისა და მრავალენიანობის მიზეზების შესახებ დაღესტანში; ქართულ-ოსური კულტურულ-ენობრივი და ისტორიული ურთიერთობისათვის; მოსახლეობის შიდა მიგრაციული პროცესების მნიშვნელობისათვის საქართველოს ისტორიაში; პიროვნებისა და სოციალური ჯგუფების თემიდან გამოყოფის ტენდენციები ხევსურეთში; ზეპირი საისტორიო წყაროები; აღმოსავლეთ საქართველოს მთიანეთის ისტორიული გეოგრაფიისათვის; ქართული გვარსახელები; ქართული მემკვიდრეობითი სახელებისათვის; საქართველოში საკუთარ სახელთა რქმევის ზოგიერთი ტრადიციის შესახებ; აღმოსავლური და დასავლური ელემენტი ქართულ ანთროპონიმიაში; ქართული ანთროპონიმული მოდელი წარსულში, აწმყოსა და მომავალში.</dc:description>
+<dc:date>2012-09-25T07:34:59Z</dc:date>
+<dc:date>2012-09-25T07:34:59Z</dc:date>
+<dc:date>2005</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3448</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>179 გვ.</dc:format>
+<dc:publisher>თბილისი : ენა და კულტურა</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3450</identifier><datestamp>2020-07-01T20:13:34Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_54922</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>ქართველთა ეთნიკური ისტორია და საქართველოს ისტორიულ-ეთნოგრაფიული მხარეები</dc:title>
+<dc:creator>თოფჩიშვილი, როლანდ</dc:creator>
+<dc:contributor>მუსხელიშვილი, დავით</dc:contributor>
+<dc:subject>ქართველების ეთნოგრაფია</dc:subject>
+<dc:subject>საქართველოს ისტორიულ-ეთნოგრაფიული მხარეები</dc:subject>
+<dc:subject>ქართველთა ეთნოგენეზი</dc:subject>
+<dc:date>2012-09-25T07:46:37Z</dc:date>
+<dc:date>2012-09-25T07:46:37Z</dc:date>
+<dc:date>2002</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3450</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:relation>კონსპექტური ვარიანტი</dc:relation>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>82 გვ.</dc:format>
+<dc:publisher>თბილისი: ენა და კულტურა</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3457</identifier><datestamp>2020-07-04T14:07:08Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>Грузино-осетинские этноисторические очерки</dc:title>
+<dc:creator>Топчишвили, Роланд</dc:creator>
+<dc:contributor>Лордкипанидзе, Мариам</dc:contributor>
+<dc:contributor>Институт истории, археологии и этнографии им. И.А. Джавахишвили</dc:contributor>
+<dc:subject>История грузино-осетинских отношений</dc:subject>
+<dc:date>2012-09-25T08:03:26Z</dc:date>
+<dc:date>2012-09-25T08:03:26Z</dc:date>
+<dc:date>2006</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>99928-79-82-1</dc:identifier>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3457</dc:identifier>
+<dc:language>ru</dc:language>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>97 с.</dc:format>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3461</identifier><datestamp>2020-07-04T15:38:35Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>Витязь в тигровой шкуре</dc:title>
+<dc:creator>Руставели, Шота</dc:creator>
+<dc:contributor>Киселев, В.С.</dc:contributor>
+<dc:contributor>Барамидзе, А.</dc:contributor>
+<dc:contributor>Цаишвили, С.</dc:contributor>
+<dc:contributor>Бальмонта, К.Д.</dc:contributor>
+<dc:contributor>Петренко, П. А.</dc:contributor>
+<dc:contributor>Заболоцкий, Н.А.</dc:contributor>
+<dc:subject>Грузинская эпическая поэзия</dc:subject>
+<dc:description>Новое издание "Витязь в тигровой шкуре" Ш. Руставели отличается от всех предидуших тем, что в него вошли три наиболее известных перевода поэмы - К.Д. Балмонта, П.А. Петренко и Н.А. Заболоцкого. Сопоставительное прочтение переводов открывает возможность более глубокого проникновения в образный строй прославленногопамятника грузинской литературы XII в.</dc:description>
+<dc:date>2012-09-25T08:15:51Z</dc:date>
+<dc:date>2012-09-25T08:15:51Z</dc:date>
+<dc:date>1988</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>5-265-01103-X</dc:identifier>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3461</dc:identifier>
+<dc:language>ru</dc:language>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>493 с.</dc:format>
+<dc:publisher>Ленинград: Советский писатель</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3469</identifier><datestamp>2020-07-04T14:08:57Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>ვეფხისტყაოსანის ღმრთისმეტყველება</dc:title>
+<dc:title>Les problemes philosophiques et religieux dans le poeme Georgien du 12 siecle de Chot'a Roust'aveli "Le preux a la Peau de tigre"</dc:title>
+<dc:title>Филосовско-религиозные вопросы в поэме Руставели: "Витязь в тигровой шкуре"</dc:title>
+<dc:creator>ნოზაძე, ვიქტორ</dc:creator>
+<dc:subject>ქართული ეპიკური პოემის ისტორია და კრიტიკა</dc:subject>
+<dc:subject>რუსთაველი, შოთა</dc:subject>
+<dc:subject>ვეფხისტყაოსანი</dc:subject>
+<dc:date>2012-09-25T08:31:05Z</dc:date>
+<dc:date>2012-09-25T08:31:05Z</dc:date>
+<dc:date>1963</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3469</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>766 გვ.</dc:format>
+<dc:publisher>იულია კობახიძის ასული</dc:publisher>
+<dc:publisher>ნოზაძე, ლიდა</dc:publisher>
+<dc:publisher>არსენიძე, რაჟდენ</dc:publisher>
+<dc:publisher>შავგულიძე, აკაკი</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3489</identifier><datestamp>2020-07-01T20:18:04Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_54922</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>აფხაზები და აფხაზეთი</dc:title>
+<dc:creator>ლორთქიფანიძე, მარიამ</dc:creator>
+<dc:subject>აფხაზების ეთნოგრაფია</dc:subject>
+<dc:subject>აფხაზეთის ისტორია</dc:subject>
+<dc:description>ნარკვევი მიზნად არ ისახავს აფხაზეთისა და აფხაზების ისტორიის გადმოცემას. მისი ამოცანა უფრო ვიწრო და კონკრეტულია, სახელდობრ: ცნებების «აფხაზეთი» და «აფხაზები»-ს მნიშვნელობის წარმოჩენა სხვადასხვა ეპოქისა და სხვადასხვაენოვან წერილობით წყაროებში. Очерк не ставит целью передачу истории абхазов и Абхазии. Цель очерка конкретна - выявление значения терминов "Абхазия" и "абхаз" в разноязычных письменных источниках времени. The purpose of the essay is not to give an exposition of the history of Abkhazia and the Abkhazians. Its task is to shed light on the meaning of the terms "Abkhazian" and "Abkhazia" in the written sources of various languages and different times as well as their modern meaning.</dc:description>
+<dc:date>2012-09-25T11:58:15Z</dc:date>
+<dc:date>2012-09-25T11:58:15Z</dc:date>
+<dc:date>1990</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>5-505-01479-8</dc:identifier>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3489</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>48 გვ.</dc:format>
+<dc:publisher>თბილისი: განათლება</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3494</identifier><datestamp>2020-07-04T14:07:43Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>მეფე დიმიტრი თავდადებული</dc:title>
+<dc:title>King Dimitri's Sacrifice</dc:title>
+<dc:creator>ჭავჭავაძე, ილია</dc:creator>
+<dc:subject>ქართული ეპიკური პოეზია</dc:subject>
+<dc:subject>დემეტრე თავდადებული</dc:subject>
+<dc:subject>წმინდა მეფე დემეტრე</dc:subject>
+<dc:description>„მეფე დიმიტრი თავდადებული“  ილიას ერთ-ერთი საუკეთესო და ტიპიური პოემაა. ბრმა მეფანდურის მიერ დამღერებული ხალხური ლექსის ჩარჩო ახალ სამყაროში გაჭრილი სარკმელია.  მისი ენა საგანგებოდ ზეაწეულია,  არქაულიც კი, კეთილშობილურ ხატოვანებას ერწყმის დიდაქტიკური ქრისტიანული სიბრძნე.  ეს არის,  უწინარეს ყოვლისა,  ფეოდალიზმის თანამედროვე რეინტერპრეტაცია,  როცა&#xd;
+მეფის ვასალური მოვალეობა ტრაგიკულად უფრო მძიმეა, ვიდრე ქვეშევრდომისა. ეს თარგმანი ილიას ტექსტს შეძლებისდაგვარად ზედმიწევნით მიჰყვება. ერთადერთი თავისუფლება ისაა,  რომ თარგმანი ფორმით უფრო ლაკონიურია და რითმაც - უფრო იშვიათი: ქართული კატრენები ინგლისურად ორ-ორი სტრიქონითაა გადმოღებლი. 'King Dimitri's Sacrifice' (literally: King Dimitri who laid down his head) is one of the finest and most typical of Ilia's narratives. Framed as a folk poem sung by a blind musician, it is meant as a window to another world. Its language is deliberately exalted even  archaic, yet alternating imagery of nobility  with didactic Christian wisdom. Above all, it is a modern reinterpretation of feudalism, where the duty of king to vassal is tragically even greater than the general duty of the subject.This translation takes as few liberties as possible with Ilia's text, but allows for the more &#xd;
+laconic nature and the sparser rhymes of English by reducing four Georgian lines to two English lines.</dc:description>
+<dc:date>2012-09-25T12:43:06Z</dc:date>
+<dc:date>2012-09-25T12:43:06Z</dc:date>
+<dc:date>1998</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3494</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:language>en</dc:language>
+<dc:relation>ინგლისურად თარგმნა დონალდ რეიფილდმა</dc:relation>
+<dc:relation>Translated by Donald Rayfield</dc:relation>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>41 გვ.</dc:format>
+<dc:publisher>თბილისი: მერანი</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3762</identifier><datestamp>2020-07-04T14:07:15Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>История Грузинской литературы</dc:title>
+<dc:title>Кратки очерк</dc:title>
+<dc:creator>Барамидзе, А.</dc:creator>
+<dc:creator>Радиани, Ш.</dc:creator>
+<dc:creator>Жгенти, В.</dc:creator>
+<dc:subject>История Грузинской литературы</dc:subject>
+<dc:description>Введение; Древняя грузинская литература; Глава первая. Литература V—XI вв; Агиографическая литература; Афонская литературная школа; Глава вторая. Литература XI—XIII вв; Шота Руставели; Глава третья. Литература XIII—XVIII вв; Теймураз I; Арчил; Вахтанг VI; Сулхан-Саба Орбелиани; Мамука Бараташвили; Давид Гурамишвили; Писатели грузинской колонии в Москве; Теймураз II; Бесики; Саят-Нова (XVIII в); Грузинская литература с начала XIX в. до установления советской власти в Грузии; Глава первая. Грузинская литература первой половины XIX в; Александр Чавчавадзе; Григорий Орбелиани; Николай Бараташвили; Вахтанг Орбелиани; Георгий Эристави; Лаврентий Ардазиани; Даниил Чонкадзе; Глава вторая. Литература 60—70-х годов XIX в; Илья Чавчавадзе; Акакий Церетели; Георгий Церетели; Рафаил Эристави; Глава третья. Литература 80-х годов XIX в; Антон Пурцеладзе; Нико Ломоури; Сопром Мгалоблишвили; Екатерина Габашвили; Иосиф Давиташвили; Александр Казбеги; Важа Пшавела; Глава четвёртая. Литература 90-х годов XIX в., периода революционного подъёма и русской революции 1905—1907 гг.; Эгнате Ниношвили; Давид Клдиашвили; Василий Барнов. Шио Арагвиспирели; Александр Цулукидзе. Возникновение марксистско-ленинской литературной критики в Грузии; Иродион Евдошвили; Глава пятая. Литература периода реакции, мировой войны и меньшевистской диктатуры в Грузии; Ной Чхиквадзе; Чола Ломтатидзе; Нико Лордкипанидзе; Грузинская советская литература; Пути развития грузинской советской литературы; Литература периода восстановления народного хозяйства СССР; Литература периода индустриализации страны и коллективизации сельского хозяйства; Литература периода борьбы за завершение строительства социалистического общества; Литература периода Великой Отечественной войны; Литература послевоенного периода; Поэты Советской Грузии; Галактион Табидзе; Иосиф Гришашвили; Георгий Леонидзе; Симон Чиковани; Алио Мирцхулава (Машашвили).; Григол Абашидзе; Писатели—мастера грузинской советской прозы; Лео Киачели; Александр Чейшвили; Грузинские советские драматурги; Шалва Дадиани; Сандро Шаншиашвили; Ило Мосашвили.</dc:description>
+<dc:date>2012-10-02T07:11:02Z</dc:date>
+<dc:date>2012-10-02T07:11:02Z</dc:date>
+<dc:date>1952</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3762</dc:identifier>
+<dc:language>ru</dc:language>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>223 с.</dc:format>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3771</identifier><datestamp>2024-06-14T20:14:29Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>Works</dc:title>
+<dc:title>თხზულებანი</dc:title>
+<dc:creator>Chavchavadze, Ilia</dc:creator>
+<dc:creator>ჭავჭავაძე, ილია</dc:creator>
+<dc:contributor>Sharadze, Guram</dc:contributor>
+<dc:contributor>შარაძე, გურამ</dc:contributor>
+<dc:contributor>Wardrop, Marjory</dc:contributor>
+<dc:contributor>Wardrof, Oliver</dc:contributor>
+<dc:contributor>უორდროპი, მარჯორი</dc:contributor>
+<dc:contributor>უორდროპი, ოლივერ</dc:contributor>
+<dc:subject>ქართული პროზა</dc:subject>
+<dc:subject>ქართული პოეზია</dc:subject>
+<dc:subject>Georgien prose</dc:subject>
+<dc:subject>Georgien poetry</dc:subject>
+<dc:subject>ქართველი ავტორები ინგლისურ ენაზე</dc:subject>
+<dc:description>აღწერილობას ახლავს ორი ელექტრონული რესურსი : სკანირებული და გატექსტებული ფაილი</dc:description>
+<dc:description>The book features some works of Ilia Chavchavadze translated into English by brother and sister Oliver and Marjory Wardrop. The translations have not lost their literary value to the &#xd;
+present day. The publication is intended as a gift to the Georgian reader in connection with the 150th anniversary celebrations of the birth of the outstanding Georgian writer and public figure</dc:description>
+<dc:description>Preface; Autobiography; Notes of a Journey from Vladikavkaz to Tiflis; The Sportsman's Story; Is that a Man?; The Hermit; Poems .</dc:description>
+<dc:date>2012-10-02T08:53:38Z</dc:date>
+<dc:date>2012-10-02T08:53:38Z</dc:date>
+<dc:date>1987</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3771</dc:identifier>
+<dc:language>en</dc:language>
+<dc:language>ka</dc:language>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>84 p.</dc:format>
+<dc:publisher>Tbilisi : Mecniereba</dc:publisher>
+<dc:source>თხზულებანი = Works / ი. ჭავჭავაძე ; მთარგმნ.: მარჯორი და ოლივერ უორდროპები ; [ტექსტი გამოსაც. მოამზადა, წინასიტყვ. და შენიშვნები დაურთო ი. ფოფხაძემ ; რედ. გ. შარაძე].თბილისი : განათლება, 1987. 87 გვ. ; 20 სმ. (საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა, წიგნთსაცავი - E 79.033/3)</dc:source>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3779</identifier><datestamp>2022-10-17T20:08:36Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>ცნობები და ალბომი საქართველოს შესახებ</dc:title>
+<dc:title>Relazione e album dei schizzi sulla Georgia del secolo XVII</dc:title>
+<dc:title>იტალიელი მისიონერის ჩანაწერები 1628-1654 წლებში</dc:title>
+<dc:creator>კასტელი, დონ კრისტოფორო დე</dc:creator>
+<dc:subject>თეიმურაზ პირველი</dc:subject>
+<dc:subject>გიორგი სააკაძე</dc:subject>
+<dc:subject>აფხაზეთის მთავრები</dc:subject>
+<dc:subject>გურიის მთავრები</dc:subject>
+<dc:description>აღწერილობას ახლავს ორი ელექტრონული რესურსი: სკანირებული და გატექსტებული ფაილი</dc:description>
+<dc:description>1627-1654 წლებში საქართველოში სამისიონერო მოღვაწეობას ეწეოდა სწავლული აღმოსავლეთმცოდნე დონ კრისტოფორო დე კასტელი, რომელმაც დაგვიტოვა უნიკალური ჩანახატები საყურადღებო მინაწერებით XVII საუკუნის საქართველოს პოლიტიკურ-სოციალურ და სამეურნეო ცხოვრებაზე. წინამდებარე ალბომი წარმოადგენს კასტელის ჩანახატების პირველ სრულ პუბლიკაციას, რომელთა დედნები დაცულია პალერმოში.</dc:description>
+<dc:description>დე კასტელის ალბომისა და ცნობების გამო; ტექსტისათვის; აღმოსავლეთ იბერიის სამეფოსა და მისი აწინდელი ომების შესახებ; მინაწერები სურათებზე; Iberia orientalis Regni- eiugue recentulis Bellis; Schizzi georgiani di Don Chistoforo De Castelli Panormitano; Альбом зарисовок и реляция Де Кастелли; საძიებლები.</dc:description>
+<dc:date>2012-10-02T11:46:48Z</dc:date>
+<dc:date>2012-10-02T11:46:48Z</dc:date>
+<dc:date>1976</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3779</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:language>it</dc:language>
+<dc:relation>კასტელის ხელით შესრულებული მინაწერები სურათებზე ლათინურ, ბერძნულ, იტალიურ, სირიულ, ებრაულ, თურქულ, ქართულ ენებსა თუ სიცილიურ ან მეგრულ დიალექტებზე, თარგმნა, გაშიფრა, გამოკვლევა და კომენტარები დაურთო ბეჟან გიორგაძემ.</dc:relation>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>948 გვ.</dc:format>
+<dc:publisher>თბილისი: მეცნიერება</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3884</identifier><datestamp>2020-07-04T14:06:40Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>Библиография русской периодической печати 1703-1900 гг.</dc:title>
+<dc:title>Материалы для истории русской журналистики</dc:title>
+<dc:creator>Лисовский, Николай Михайлович</dc:creator>
+<dc:subject>периодические издания</dc:subject>
+<dc:date>2012-10-03T13:33:12Z</dc:date>
+<dc:date>2012-10-03T13:33:12Z</dc:date>
+<dc:date>1915</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3884</dc:identifier>
+<dc:language>ru</dc:language>
+<dc:relation>Лисовский Н.М. Библиография русской периодической печати, 1703-1900 гг.: (Материалы для истории рус. журналистики)/ Cост. и изд. Н.М. Лисовский.- Пг.: Тип. АО тип. дел, 1915.- [8], XVI, 1066 с.</dc:relation>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>1088 с.</dc:format>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3893</identifier><datestamp>2020-07-04T14:07:18Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>მცირე ფერმერული მეურნეობისათვის საკვებწარმოების "შეფუტული სენაჟის ტექნოლოგიისა და ტექნიკური საშუალებების დამუშავება</dc:title>
+<dc:creator>გაჩეჩილაძე, მამუკა</dc:creator>
+<dc:contributor>მახარობლიძე, რევაზი</dc:contributor>
+<dc:contributor>თედორაძე, ომარი</dc:contributor>
+<dc:subject>რესურსდამზოგი სამანქანო ტექნოლოგია</dc:subject>
+<dc:subject>შეფუთული სენაჟის ტექნოლოგიის ეფექტურობა</dc:subject>
+<dc:description>მონოგრაფიაში განხილულია სხვადასხვა სახის მწვანე მასებიდან “შეფუთული სენაჟის” დამზადების რესურსდამზოგი სამანქანო ტექნოლოგია და ტექნიკური საშუალებები. დასაბუთებულია მათი ტექნიკური, საექსპლუატაციო და ტექნოლოგიური პარამეტრები. ამ მიზნით მონოგრაფიაში წარმოდგენილია ჩატარებული თეორიული და ექსპერიმენტული, აგრეთვე&#xd;
+ენერგეტიკული და ეკონომიკური კვლევის მასალები, რომლის შედეგად დადგენილია “შეფუთული” სენაჟის დამზადების ტექნოლოგიის ეფექტურობა,&#xd;
+მანქანის დამზადების დანახარჯები, თვითღირებულება და ეფექტიანობა. მონოგრაფიაში წარმოდგენილი მასალები და ტექნიკურ საშუალებაზე მიღებული პატენტი გამოგონებაზე შესაძლებელია გამოყენებული იქნეს&#xd;
+მეცხოველეობის ფერმებში და სოფლის მეურნეობის სხვა დარგების დასაქმებული ფერმერების და სხვა მუშაკების, მეცნიერების, კონსტრუქტორების, აგრარული დარგის მაგისტრების და დოქტორანტების მიერ, რომლებიც&#xd;
+მუშაობენ მეცხოველეობის საკვები ბაზის მექანიზაციის და ავტომატიზაციის&#xd;
+საკითხებზე.</dc:description>
+<dc:description>შესავალი;&#xd;
+თავი I. სენაჟის დამზადების ტექნოლოგიების და ტექნიკური&#xd;
+საშუალებების მიმოხილვა; კვლევის მიზნები და ამოცანები;&#xd;
+თავი II. “შეფუთული” სენაჟის დამამზადებელი მანქანის&#xd;
+კონსტრუქციის დამუშავება;&#xd;
+თავი III. შნეკური წნეხ-შემფუთავის სამუშაო პროცესის&#xd;
+თეორიული ანალიზი;&#xd;
+თავი IV. “შეფუთული” სენაჟის დამამზადებელი მანქანის კვლევა&#xd;
+მრავალფაქტორიანი ექსპერიმენტების დაგეგმვის მეთოდით;&#xd;
+თავი V. “შეფუთული” სენაჟის საწნეხ-საფუთავი დანადგარის&#xd;
+ენერგეტიკული და ეკონომიკური შეფასება;&#xd;
+ძირითადი დასკვნები და რეკომენდაციები;&#xd;
+გამოყენებული ლიტერატურა;&#xd;
+დანართი.</dc:description>
+<dc:date>2012-10-04T07:03:39Z</dc:date>
+<dc:date>2012-10-04T07:03:39Z</dc:date>
+<dc:date>2012</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>978-9941-9250 -0-9</dc:identifier>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3893</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>112 გვ.</dc:format>
+<dc:publisher>თბილისი: ქართული წიგნი</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3896</identifier><datestamp>2020-07-04T14:08:38Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>Novel approach to indirect actions of military theory</dc:title>
+<dc:creator>Medzmariashvili, Elguja</dc:creator>
+<dc:subject>სამხედრო დაგეგმვა</dc:subject>
+<dc:subject>სისტემატიზაციის დინამიურობა</dc:subject>
+<dc:subject>მათემატიკური მოდელირება</dc:subject>
+<dc:description>The major object of the study of the military theory is a mili-tary action. There are many variants of its definition, ranging from simple rather complex interpretation.&#xd;
+According to general consensus military action is a result of human civilization, of armed confrontation between the formal and informal groups of society, their mutual apparition and offering of resistance to one another.</dc:description>
+<dc:description>Introduction; Fighting capasity of the combatants; Dynamic and geometrical parametrs of the fighting systems;&#xd;
+Systematization of dynamic processes of indirect actions; Interdependency of strategy, operational art and Tactics; Matematical modeling of military planning space; References.</dc:description>
+<dc:date>2012-10-04T07:34:34Z</dc:date>
+<dc:date>2012-10-04T07:34:34Z</dc:date>
+<dc:date>2009</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3896</dc:identifier>
+<dc:language>en</dc:language>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>96 p.</dc:format>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3902</identifier><datestamp>2020-07-04T14:07:54Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>Трансформируемые конструкции в космосе и на земле</dc:title>
+<dc:title>ტრანსფორმირებადი კონსტრუქციები კოსმოსში და დედამიწაზე</dc:title>
+<dc:title>Transformable space and ground constructions</dc:title>
+<dc:creator>Медзмариашвили, Элгуджа</dc:creator>
+<dc:creator>Medzmariashvili, Elguja</dc:creator>
+<dc:creator>მეძმარიაშვილი, ელგუჯა</dc:creator>
+<dc:subject>ტრანსფორმირებადი ნაგებობები</dc:subject>
+<dc:subject>რადიოტექნიკური კომპლექსები</dc:subject>
+<dc:subject>Трансформируемые систеы</dc:subject>
+<dc:subject>Космические конструкторы</dc:subject>
+<dc:date>2012-10-04T08:26:03Z</dc:date>
+<dc:date>2012-10-04T08:26:03Z</dc:date>
+<dc:date>1995</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3902</dc:identifier>
+<dc:language>ru</dc:language>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>447 с.</dc:format>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3909</identifier><datestamp>2020-07-04T14:07:25Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>ძახილი მოლოდინში</dc:title>
+<dc:creator>ჩუბინიძე, რუსუდან</dc:creator>
+<dc:contributor>მაჭავარიანი, ხუტა</dc:contributor>
+<dc:subject>ქართული პოეზია</dc:subject>
+<dc:date>2012-10-04T09:19:20Z</dc:date>
+<dc:date>2012-10-04T09:19:20Z</dc:date>
+<dc:date>2012</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>978-9941-9282-4-6</dc:identifier>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3909</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:publisher>თბილისი: უნივერსალი</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3935</identifier><datestamp>2020-07-04T14:09:04Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>საინფორმაციო სისტემების დაპროექტება</dc:title>
+<dc:creator>სტურუა, თეიმურაზ</dc:creator>
+<dc:subject>საინფორმაციო სისტემები</dc:subject>
+<dc:subject>კომპიუტერული პროგრამები</dc:subject>
+<dc:description>მოცემულია საინფორმაციო სისტემის ცნება, კლასიფიკაცია და უზრუნველყოფის ქვესისტემები, საინფორმაციო სისტემის სასიცოცხლო ციკლი და მისი დამუშავების ეტაპები. განსაკუთრებული ყურადღებაა გამახვილებული საინფორმაციო სისტემების დაპროექტების თანამედროვე საშუალებებზე - CASE-სისტემებზე. განხილულია საინფორმაციო სისტემების სტრუქტურასა და ობიექტზე ორიენტირებული დაპროექტების საშუალებანი, კერძოდ შესაბამისი დიაგრამები, მათი აგების წესები და ამ დიაგრამების ასაგებად გამოყენებულია Windows-ის დიაგრამებისა და ბლოკ-სქემების რედაქტორის Microsoft Visio.</dc:description>
+<dc:date>2012-10-04T13:34:30Z</dc:date>
+<dc:date>2012-10-04T13:34:30Z</dc:date>
+<dc:date>2012</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>978-9941-20-102-8</dc:identifier>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3935</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>203 გვ.</dc:format>
+<dc:publisher>თბილისი: ტექნიკური უნივერსიტეტი</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3939</identifier><datestamp>2020-07-04T14:09:13Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>Web-გვერდების დაპროექტება (HTML)</dc:title>
+<dc:title>მეთოდური მითითებები ლაბორატორიული სამუშაოს შესასრულებლად</dc:title>
+<dc:creator>ნანობაშვილი, ქ.</dc:creator>
+<dc:creator>სტურუა, თეიმურაზ</dc:creator>
+<dc:creator>დოლიძე, მაია</dc:creator>
+<dc:subject>პროგრამირების ენები</dc:subject>
+<dc:subject>ლაბორატიული სამუშაოები</dc:subject>
+<dc:subject>პროგრამული გვერდების დაპროექტება</dc:subject>
+<dc:description>დამხმარე სახელმძღვანელო, HTML ენის ელემენტარული საფუძვლებიდან დაწყებული და რთული პრაქტიკული საკითხებით დამთავრებული, საკითხების ფართო სპექტრს მოიცავს. ასევე, მოყვანილია Web-გვერდების შექმნის მრავალი მაგალითი და შესასრულებლად გამზადებულ პროგრამათა ტექსტები HTML ენის გამოყენებით. დამხმარე სახელმძღვანელო განკუთვნილია ინფორმა-ტიკისა და მართვის სისტემების ფაკულტეტის პროფესიული სწავლებისა და ბაკალავრიატის სტუდენტებისათვის, აგრეთვე, Web-გვერდების შექმნით დაინტერესებული სხვა სპეციალისტები-სათვის.</dc:description>
+<dc:date>2012-10-04T13:47:06Z</dc:date>
+<dc:date>2012-10-04T13:47:06Z</dc:date>
+<dc:date>2012</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>978-9941-20-105-9</dc:identifier>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3939</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>175 გვ.</dc:format>
+<dc:publisher>თბილისი: ტექნიკური უნივერსიტეტი</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3940</identifier><datestamp>2020-07-04T14:08:31Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>რეზო კლდიაშვილი</dc:title>
+<dc:contributor>თანამედროვე ქართული თეატრის კვლევის ცენტრი</dc:contributor>
+<dc:contributor>ჩხარტიშვილი, ლაშა</dc:contributor>
+<dc:subject>ქართველი დრამატურგები</dc:subject>
+<dc:date>2012-10-04T14:07:51Z</dc:date>
+<dc:date>2012-10-04T14:07:51Z</dc:date>
+<dc:date>2012</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>978-9941-0-4810-4</dc:identifier>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3940</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3948</identifier><datestamp>2022-10-19T08:10:33Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>ფერადი აპერიტივი</dc:title>
+<dc:creator>კინწურაშვილი, ტარიელ (ტატო)</dc:creator>
+<dc:contributor>ბედოიძე, კობა</dc:contributor>
+<dc:subject>მეღვინეობა</dc:subject>
+<dc:subject>საქართველო იტალიის ურთიერთობა</dc:subject>
+<dc:description>ბროკენის ლანდი და ედელვაისი; ტონი ნერი; ფრანკო ნერი; საქართველო; ნაწყვეტი ფერადი აპერიტივიდან; დრო ნავივით მიცურავს; გროტესკული სიზმარი; ექვსს უკლია ოცდახუთი წუთი; ეპილოგი.</dc:description>
+<dc:date>2012-10-05T08:32:51Z</dc:date>
+<dc:date>2012-10-05T08:32:51Z</dc:date>
+<dc:date>2012</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>978-9941-0-4576-9</dc:identifier>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3948</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>28 გვ.</dc:format>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3953</identifier><datestamp>2023-09-28T20:10:35Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>რუსთველოლოგიური ლიტერატურა : კრებული V</dc:title>
+<dc:title>1981-2000 წწ. ანოტირებული ბიბლიოგრაფია</dc:title>
+<dc:contributor>გამყრელიძე, თამაზ</dc:contributor>
+<dc:contributor>არაბული, გიორგი</dc:contributor>
+<dc:subject>შოთა რუსთაველი</dc:subject>
+<dc:subject>ვეფხისტყაოსანი</dc:subject>
+<dc:subject>რუსთველოლოგია</dc:subject>
+<dc:subject>ბიბლიოგრაფია</dc:subject>
+<dc:description>წინაბდებარე წიგნი გაგრძელებაა რუსთველოლოგიური ლიტერატურის ანოტირებული ბიბლიოგრაფიის სერიისა და შედგენილია იმავე პრინციპით, რომლითაც მომზადდა წინა კრებულები. წგნში მასალა დალაგებულია ქრონოლოგიური თანმიმდევრობით, ერთვის ავტორთა და საგნობრივი საძიებლები.</dc:description>
+<dc:date>2012-10-05T09:11:49Z</dc:date>
+<dc:date>2012-10-05T09:11:49Z</dc:date>
+<dc:date>2012</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>978-9947-0-4498-4</dc:identifier>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3953</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:relation>კრებული V</dc:relation>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>371 გვ.</dc:format>
+<dc:publisher>თბილისი: მეცნიერებათა აკადემია</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3954</identifier><datestamp>2020-07-04T14:08:01Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>თორა მომითხრობს მე</dc:title>
+<dc:creator>ბააზოვი, მარინა</dc:creator>
+<dc:creator>კოზლოვსკი, ციპორა</dc:creator>
+<dc:subject>თორა</dc:subject>
+<dc:description>ორ-ავნერი საქართველოში - საგანმანათლებლო ქსელი</dc:description>
+<dc:date>2012-10-05T09:24:57Z</dc:date>
+<dc:date>2012-10-05T09:24:57Z</dc:date>
+<dc:date>2012</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>978-9941-0-4514-1</dc:identifier>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3954</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>62 გვ.</dc:format>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3955</identifier><datestamp>2020-07-04T14:08:35Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>ინფორმაციული ომის მათემატიკური მოდელირება</dc:title>
+<dc:creator>კერესელიძე, ნუგზარ</dc:creator>
+<dc:contributor>ჩილაჩავა, თემურ</dc:contributor>
+<dc:subject>მათემატიკური მოდელირება</dc:subject>
+<dc:description>მონოგრაფიაში განხილულია: ზოგადი წრფივი უწყვეტი მათემატიკური მოდელი, მისი კერძო შემთხვევები; არაწრფივი უწყვეტი; წრფივი დისკრეტული, მისი კერძო შემთხვევები; გამოკვლეულია ინფორმაციული ომის მათემატიკური მოდელების მინიმიზაციის, ოპტიმალური მართვის ამოცანები. ნაპოვნია და გამოკვლეულია მათემატიკური მოდელების ზუსტი ანალიზური ამოხსნები; გამოყენებითი პროგრამების პაკეტ Matlab-ის საშუალებით ამოხსნილია რიგი მათემატიკური მოდელები, ჩატარებულია გამოთვლითი ექსპერიმენტი და მიღებულია შედეგების ვიზუალიზაცია. მათემატიკური მოდელის კონსტანტებსა და საწყის პირობებს შორის დადგენილია თანაფარდობები, რომლის დროსაც ანტაგონისტური მხარეები აძლიერებენ ინფორმაციულ შეტევებს; ერთი, ანაც ორივე მხარე, ასრულებს ინფორმაციულ ომს.</dc:description>
+<dc:date>2012-10-05T10:32:24Z</dc:date>
+<dc:date>2012-10-05T10:32:24Z</dc:date>
+<dc:date>2012</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>978-9941-0-4892-0</dc:identifier>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3955</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>177 გვ.</dc:format>
+<dc:publisher>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3957</identifier><datestamp>2020-07-04T14:07:33Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>Голубой огонь</dc:title>
+<dc:title>Blue light</dc:title>
+<dc:creator>Юзефпольская-Цилосани, София</dc:creator>
+<dc:creator>Yuzefpolskaya-Tsilosani, Sofiya</dc:creator>
+<dc:contributor>Tsilosani-Yuzefpolsky, Nugzar</dc:contributor>
+<dc:subject>Поэзия</dc:subject>
+<dc:subject>Poetry</dc:subject>
+<dc:date>2012-10-05T11:19:53Z</dc:date>
+<dc:date>2012-10-05T11:19:53Z</dc:date>
+<dc:date>2012</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>978 -9941-0-4733-6</dc:identifier>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3957</dc:identifier>
+<dc:language>ru</dc:language>
+<dc:language>en</dc:language>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>270 გვ.</dc:format>
+<dc:publisher>თბილისი: ფავორიტი</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3956</identifier><datestamp>2020-07-04T14:07:30Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>დაჭრილთა და დაზიანებულთა ანესთეზიოლოგიური უზრუნველყოფა პრეჰოსპიტალურ პერიოდში</dc:title>
+<dc:creator>ქაჯაია, სამსონ (ტატო)</dc:creator>
+<dc:subject>დაჭრილთა ანესთეზია</dc:subject>
+<dc:subject>დაზიანებულთა ანესთეზია</dc:subject>
+<dc:date>2012-10-05T10:49:35Z</dc:date>
+<dc:date>2012-10-05T10:49:35Z</dc:date>
+<dc:date>2012</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>978-9941-0-4658-2</dc:identifier>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3956</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>110 გვ.</dc:format>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3958</identifier><datestamp>2020-07-04T14:06:41Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>საქართველოს უდიდესი მეფეები</dc:title>
+<dc:creator>მუმლაძე, ლევან</dc:creator>
+<dc:contributor>აბაშიძე, ზაზა</dc:contributor>
+<dc:subject>საქართველოს მეფეები</dc:subject>
+<dc:description>წინასიტყვაობა;&#xd;
+ვახტანგ გორგასალი;&#xd;
+დავით აღმაშენებელი;&#xd;
+თამარ მეფე;&#xd;
+გიორგი ბრწყინვალე.</dc:description>
+<dc:date>2012-10-05T11:40:17Z</dc:date>
+<dc:date>2012-10-05T11:40:17Z</dc:date>
+<dc:date>2012</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>978-9941-0-4599-8</dc:identifier>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3958</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>23 გვ.</dc:format>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3966</identifier><datestamp>2020-07-04T13:59:47Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>სპირიდონ კედია: მასალები პირადი არქივიდან</dc:title>
+<dc:contributor>ნონეშვილი, ალექსანდრე</dc:contributor>
+<dc:contributor>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:contributor>
+<dc:contributor>უცხოეთში მცხოვრებ თანამემამულეებთან კულტურული &#xd;
+კავშირის საქართველოს საზოგადოება</dc:contributor>
+<dc:contributor>XX  საუკუნის  შემსწავლელი  სამეცნიერო - კვლევითი  ცენტრი</dc:contributor>
+<dc:subject>პოლიტოლოგია</dc:subject>
+<dc:subject>სპირიდონ კედია</dc:subject>
+<dc:subject>ემიგრაცია</dc:subject>
+<dc:description>წიგნში შესულია ცნობილი ქართველი მოღვაწის სპირიდონ კედიას პირად&#xd;
+არქივში დაცული დოკუმენტების ნაწილი,  რომელსაც ეროვნულ-საზოგადოებრივი&#xd;
+ღირებულება გააჩნია. &#xd;
+სპირიდონ კედიას არქივი 2005  წელს პარიზიდან საქართველოში ჩამოიტანეს&#xd;
+ისტორიკოსებმა ოთარ ჯანელიძემ და ალექსანდრე ნონეშვილმა.</dc:description>
+<dc:date>2012-10-08T06:29:06Z</dc:date>
+<dc:date>2012-10-08T06:29:06Z</dc:date>
+<dc:date>2007</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>978-9941-0-0211-3</dc:identifier>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3966</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:relation>შესავალი წერილი, შენიშვნები და კომენტარები  &#xd;
+დაურთო ოთარ ჯანელიძემ</dc:relation>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>222 გვ.</dc:format>
+<dc:publisher>თბილისი: ბონა კაუზა</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3967</identifier><datestamp>2020-07-04T14:06:15Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>ბრალი სისხლის სამართალში</dc:title>
+<dc:creator>კუტალია, ლაშა–გიორგი</dc:creator>
+<dc:contributor>ტყეშელიაძე, გ.</dc:contributor>
+<dc:contributor>ტურავა, მ.</dc:contributor>
+<dc:subject>სისხლის სამართალი</dc:subject>
+<dc:subject>ბრალის ცნება</dc:subject>
+<dc:description>წინამდებარე ნაშრომი წარმოადგენს ვრცელ მონოგრაფიულ გამოკვლევას&#xd;
+სისხლისსამართლებრივ ბრალზე.  ქართულ სისხლის სამართალში ეს პირველი&#xd;
+მონოგრაფიაა, რომელშიც საფუძვლიანად შეისწავლება ბრალის ცნების წარმოქმნისა და&#xd;
+განვითარების პროცესი და მისი თანამედროვე მდგომარეობა,  რის შემდგომაც&#xd;
+ჩამოყალიბებულია ბრალის სისხლისსამართლებრივი ცნების ახლებური დეფინიცია</dc:description>
+<dc:date>2012-10-08T07:03:53Z</dc:date>
+<dc:date>2012-10-08T07:03:53Z</dc:date>
+<dc:date>2000</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>99928-31-99-5</dc:identifier>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3967</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:language>ge</dc:language>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>632 გვ.</dc:format>
+<dc:publisher>თბილისი: უნივერსიტეტის გამომცემლობა</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3969</identifier><datestamp>2025-12-08T07:44:39Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>ილია ჭავჭავაძე ბიობიბლიოგრაფია II 1907-2007</dc:title>
+<dc:creator>გორგაძე, ილია</dc:creator>
+<dc:creator>მიქაბერიძე, მაია</dc:creator>
+<dc:creator>ლომჯარია, თინა</dc:creator>
+<dc:creator>ბარნაბიშვილი, ნანა</dc:creator>
+<dc:contributor>მინაშვილი, ლადო</dc:contributor>
+<dc:subject>ჭავჭავაძე, ილია (1837-1907წწ.)</dc:subject>
+<dc:subject>ჭავჭავაძე, ილია - ბიობიბლიოგრაფია</dc:subject>
+<dc:subject>ქართული ლიტერატურის ბიბლიოგრაფია</dc:subject>
+<dc:description>რედაქტორისაგან; ილია ჭავჭავაძის ნაწერები; დამატება - ილია ჭავჭავაძის ნაწერები, რომლებიც არ შესულა თ. ნაკაშიძისა და ნ. კორძაიას მიერ შედგენილ ბიბლიოგრაფიაში; ლიტერატურა ილია ჭავჭავაძის; საძიებლები: სახელთა საძიებელი; ილია ჭავჭავაძის მხატვრული ნაწარმოებების სათაურთა საძიებელი; ილია ჭავჭავაძის პუბლიცისტური ნაწერების, გამოსვლების, გამონათქვამების, წერილების საძიებელი; ილია ჭავჭავაძის მიმოწერა; ილია ჭავჭავაძის შეხედულებები, ამოკრეფილი მისი ნაწერებიდან სხვადასხვა ავტორის მიერ; ილია ჭავჭავაძის უცნობი წერილები; ილია ჭავჭავაძის მიერ თარგმნილი ლიტერატურა; ილიას ნაწარმოებთა მთარგმნელები.</dc:description>
+<dc:date>2012-10-08T07:51:54Z</dc:date>
+<dc:date>2012-10-08T07:51:54Z</dc:date>
+<dc:date>2007</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3969</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>782 გვ.</dc:format>
+<dc:publisher>თბილისი: ილიას ფონდი</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3972</identifier><datestamp>2020-07-04T14:08:12Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>წმიდა მოწამე აბო ტფილელი</dc:title>
+<dc:title>Святый Або, Мученикь Тифлисский</dc:title>
+<dc:creator>ეპისკოპოსი კირიონი</dc:creator>
+<dc:subject>ქართველ წმინდანთა ცხოვრება</dc:subject>
+<dc:subject>აბო ტფილელი</dc:subject>
+<dc:subject>ქართველი წმინდანები</dc:subject>
+<dc:subject>ქრისტიანობისათვის წამებულნი</dc:subject>
+<dc:date>2012-10-08T08:39:24Z</dc:date>
+<dc:date>2012-10-08T08:39:24Z</dc:date>
+<dc:date>1988</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3972</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:language>ru</dc:language>
+<dc:relation>წმიდა მოწამე აბო ტფილელი / ეპისკოპოსი კირიონი (საძაგლიშვილი, გიორგი, 1855-1918); წიგნის თავდაპირველი ბეჭდური ვერსია გამოიცა 1899 წელს, ტფილისი: მ. შარაძისა და ამხანაგობის სტამბაში; საქართველოს პარლამენტის ეროვნულმა ბიბლიოთეკამ ფონდ "ქართული ბიბლიოთეკის" ხელშეწყობით ხელმეორედ გამოსცა კირიონ II-ის გასულ საუკუნეში გამოქვეყნებული შრომები; თბილისი: ნეკერი, 1988 წელს.</dc:relation>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>30 გვ.</dc:format>
+<dc:publisher>თბილისი: ნეკერი</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3974</identifier><datestamp>2020-07-04T14:07:07Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>წმიდა დავით III აღმაშენებელი მეფე ქართველთა (1089-1125)</dc:title>
+<dc:title>Святой Давид III Возобнавитель,Царь Грузии (1089-1125)</dc:title>
+<dc:creator>ეპისკოპოსი კირიონი</dc:creator>
+<dc:subject>დავით აღმაშენებელი</dc:subject>
+<dc:subject>ქართველი წმინდანები</dc:subject>
+<dc:date>2012-10-08T08:58:56Z</dc:date>
+<dc:date>2012-10-08T08:58:56Z</dc:date>
+<dc:date>1998</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3974</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:language>ru</dc:language>
+<dc:relation>წმიდა დავით III აღმაშენებელი მეფე ქართველთა (1089-1125)/ეპისკოპოსი კირიონი (საძაგლიშვილი, გიორგი, 1855-1918); წიგნის თავდაპირველი ბეჭდური ვერსია გამოიცა 1899 წელს, ტფილისი: მ. შარაძისა და ამხანაგობის სტამბაში; საქართველოს პარლამენტის ეროვნულმა ბიბლიოთეკამ ფონდ "ქართული ბიბლიოთეკის" ხელშეწყობით ხელმეორედ გამოსცა კირიონ II-ის გასულ საუკუნეში გამოქვეყნებული შრომები; თბილისი: ნეკერი, 1998 წელს.</dc:relation>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>18 გვ.</dc:format>
+<dc:publisher>თბილისი: ნეკერი</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3979</identifier><datestamp>2020-07-04T14:07:11Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>ამბავი დავით გარესჯის უდაბნოს საკვირველ-მომქმედის მადლის ქვისა</dc:title>
+<dc:title>Препадобный Давидь Гареджели и его Лавра</dc:title>
+<dc:creator>ეპისკოპოსი კირიონი</dc:creator>
+<dc:subject>ქართველ წმინდანთა ცხოვრება</dc:subject>
+<dc:subject>დავით გარეჯელი</dc:subject>
+<dc:date>2012-10-08T10:27:01Z</dc:date>
+<dc:date>2012-10-08T10:27:01Z</dc:date>
+<dc:date>1899</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3979</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:language>ru</dc:language>
+<dc:relation>ამბავი დავით გარესჯის უდაბნოს საკვირველ-მომქმედის მადლის ქვისა/ეპისკოპოსი კირიონი (საძაგლიშვილი, გიორგი, 1855-1918); წიგნის თავდაპირველი ბეჭდური ვერსია გამოიცა 1899 წელს, ტფილისი: მ. შარაძისა და ამხანაგობის სტამბაში; საქართველოს პარლამენტის ეროვნულმა ბიბლიოთეკამ ფონდ "ქართული ბიბლიოთეკის" ხელშეწყობით ხელმეორედ გამოსცა კირიონ II-ის გასულ საუკუნეში გამოქვეყნებული შრომები; თბილისი: ნეკერი, 1998 წელს.</dc:relation>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>55 გვ.</dc:format>
+<dc:publisher>თბილისი: ნეკერი</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3989</identifier><datestamp>2020-07-04T14:02:41Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>ცხოვრება და მოქალაქეობა ღირსისა მამისა ანტონ მესვეტისა, საკვირველთ-მოქმედისა მარტყოფელისა</dc:title>
+<dc:creator>ეპისკოპოსი კირიონი</dc:creator>
+<dc:subject>წმინდანთა ცხოვრება</dc:subject>
+<dc:subject>ანტონ მესვეტე</dc:subject>
+<dc:subject>სასწაულები</dc:subject>
+<dc:date>2012-10-08T11:29:15Z</dc:date>
+<dc:date>2012-10-08T11:29:15Z</dc:date>
+<dc:date>1899</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3989</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:relation>ცხოვრება და მოქალაქეობა ღირსისა მამისა ანტონ მესვეტისა, საკვირველთ-მოქმედისა მარტყოფელისა/ეპისკოპოსი კირიონი (საძაგლიშვილი, გიორგი, 1855-1918); წიგნის თავდაპირველი ბეჭდური ვერსია გამოიცა 1899 წელს, ტფილისი: მ. შარაძისა და ამხანაგობის სტამბაში; საქართველოს პარლამენტის ეროვნულმა ბიბლიოთეკამ ფონდ "ქართული ბიბლიოთეკის" ხელშეწყობით ხელმეორედ გამოსცა კირიონ II-ის გასულ საუკუნეში გამოქვეყნებული შრომები; თბილისი: ნეკერი, 1998 წელს.</dc:relation>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>15 გვ.</dc:format>
+<dc:publisher>თბილისი: ნეკერი</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3994</identifier><datestamp>2020-07-04T14:02:43Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>კირიონ II</dc:title>
+<dc:title>უწმინდესი და უნეტარესი სრულიად საქართველოს კათალიკოს-პატრიარქი (1917-1918)</dc:title>
+<dc:title>ცხოვრება და მოღვაწეობა</dc:title>
+<dc:creator>ვარდოსანიძე, სერგო</dc:creator>
+<dc:contributor>მამა გურამი</dc:contributor>
+<dc:subject>კირიონ II</dc:subject>
+<dc:subject>საქართველოს კათალიკოს-პატრიარქი</dc:subject>
+<dc:date>2012-10-08T11:53:46Z</dc:date>
+<dc:date>2012-10-08T11:53:46Z</dc:date>
+<dc:date>1994</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3994</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>33 გვ.</dc:format>
+<dc:format>15 გვ.</dc:format>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/3997</identifier><datestamp>2020-07-04T14:06:22Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>ღირსი სტეფანე და მის მიერ დაარსებული ხირსის მონასტერი</dc:title>
+<dc:creator>ეპისკოპოსი კირიონი</dc:creator>
+<dc:subject>ქართველი წმინდანები</dc:subject>
+<dc:subject>საქართველოს მონასტრების ისტორია</dc:subject>
+<dc:subject>ღირსი სტეფანე</dc:subject>
+<dc:date>2012-10-08T12:22:03Z</dc:date>
+<dc:date>2012-10-08T12:22:03Z</dc:date>
+<dc:date>1998</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/3997</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>51 გვ.</dc:format>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/4014</identifier><datestamp>2020-07-04T14:08:13Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>ოქროს საწმისი - ორი მზის  საიდუმლო</dc:title>
+<dc:title>The Golden Fleece - The Mystery of Two  Suns</dc:title>
+<dc:creator>ხანიაშვილი, ნაზი</dc:creator>
+<dc:creator>Khaniashvili, Nazi</dc:creator>
+<dc:subject>ოქროს საწმისი</dc:subject>
+<dc:subject>არგონავტები</dc:subject>
+<dc:date>2012-10-08T13:52:13Z</dc:date>
+<dc:date>2012-10-08T13:52:13Z</dc:date>
+<dc:date>2013</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>978-9941-0-5375-7</dc:identifier>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/4014</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>43 გვ.</dc:format>
+<dc:publisher>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/4016</identifier><datestamp>2020-07-04T14:02:45Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>ცოტნე ანუ ქართველთა დაცემა და ამაღლება</dc:title>
+<dc:creator>აბაშიძე, გრიგოლ</dc:creator>
+<dc:subject>მეცამეტე საუკუნის ქართული ქრონიკა</dc:subject>
+<dc:date>2012-10-08T14:01:39Z</dc:date>
+<dc:date>2012-10-08T14:01:39Z</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/4016</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>327 გვ.</dc:format>
+<dc:publisher>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/4030</identifier><datestamp>2020-07-04T14:09:07Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>ლექსები და პოემა</dc:title>
+<dc:creator>აბაშიძე, გრიგოლ</dc:creator>
+<dc:subject>ქართული ლიტერატურა</dc:subject>
+<dc:date>2012-10-09T07:07:44Z</dc:date>
+<dc:date>2012-10-09T07:07:44Z</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/4030</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>31 გვ.</dc:format>
+<dc:publisher>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/4039</identifier><datestamp>2020-07-04T13:58:07Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>ლაშარელა</dc:title>
+<dc:creator>აბაშიძე, გრიგოლ</dc:creator>
+<dc:subject>მეცამეტე საუკუნის ქრონიკა</dc:subject>
+<dc:date>2012-10-09T07:39:40Z</dc:date>
+<dc:date>2012-10-09T07:39:40Z</dc:date>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/4039</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>326 გვ.</dc:format>
+<dc:publisher>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/4041</identifier><datestamp>2020-07-04T14:08:59Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>კომედიები</dc:title>
+<dc:title>აქარნელები, მხედრები</dc:title>
+<dc:creator>არისტოფანე</dc:creator>
+<dc:contributor>ბერაია, ლაშა</dc:contributor>
+<dc:contributor>ბერძენიშვილი, ლევან</dc:contributor>
+<dc:subject>ბერძნული ლიტერატურა</dc:subject>
+<dc:subject>ანტიკური ლიტერატურა</dc:subject>
+<dc:date>2012-10-09T08:00:39Z</dc:date>
+<dc:date>2012-10-09T08:00:39Z</dc:date>
+<dc:date>2002</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>99928-924-3-9</dc:identifier>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/4041</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:relation>ანტიკური ლიტერატურის შედევრები</dc:relation>
+<dc:relation>ტომი I</dc:relation>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>181 გვ.</dc:format>
+<dc:publisher>თბილისი: ლოგოს-პრესი</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/4061</identifier><datestamp>2020-07-04T13:58:08Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>კომედიები</dc:title>
+<dc:title>ღრუბლები, კრაზანები</dc:title>
+<dc:creator>არისტოფანე</dc:creator>
+<dc:contributor>ბერაია, ლაშა</dc:contributor>
+<dc:contributor>ბერძენიშვილი, ლევან</dc:contributor>
+<dc:subject>ბერძნული ლიტერატურა</dc:subject>
+<dc:subject>ანტიკური ლიტერატურა</dc:subject>
+<dc:date>2012-10-09T10:20:26Z</dc:date>
+<dc:date>2012-10-09T10:20:26Z</dc:date>
+<dc:date>2004</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>99928-924-4-7</dc:identifier>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/4061</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:relation>ანტიკური ლიტერატურის შედევრები</dc:relation>
+<dc:relation>ტომი II</dc:relation>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>163 გვ.</dc:format>
+<dc:publisher>თბილისი : ლოგოს-პრესი</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/4072</identifier><datestamp>2020-07-04T14:09:10Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>მოთხრობები</dc:title>
+<dc:creator>აკუტაგავა, რიუნოსკე</dc:creator>
+<dc:subject>მოთხრობები</dc:subject>
+<dc:description>ლიტერატურა და  რიტორიკა</dc:description>
+<dc:description>რასიომონის კარიბჭე; MENZURA ZOILI; ოისი კურანოსკეს ერთი დღე; როგორ განეშორა თავი ტანს; ჯოჯოხეთის სურათები; ქრისტიანის სიკვდილი; მანდარინები; ეჭვი; ძურიანო კიტისკე; როგორ სწამდა ბისეის; ჯადოქარი; მაგიის სასწაულები; ამბავი ერთი შურისგებისა; სუსანოო-ნო-მიკოტო ხანდაზმულობისას; ნანკინელი ქრისტე; უცნაური შემთხვევა; გენერალი; ხელოვნებით შეპყრობილი; ამბავი სიკეთის საზღაურისა; ბაღი; როკუნომიელი ქალი; ო-გინი; ხინა-თოჯინები; თოვლია; სანემონის დანაშაული; დიალოგი წყვდიადში; წყლის კაცების ქვეყანაში; ცხოვრება იდიოტისა; ფიქრები ლიტერატურაზე.</dc:description>
+<dc:date>2012-10-09T10:57:31Z</dc:date>
+<dc:date>2012-10-09T10:57:31Z</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/4072</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>250 გვ.</dc:format>
+<dc:publisher>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/4075</identifier><datestamp>2020-07-04T14:09:00Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>ჯენი გერჰარდტი</dc:title>
+<dc:creator>დრაიზერი, თეოდორ</dc:creator>
+<dc:subject>საბავშვო ლიტერატურა</dc:subject>
+<dc:date>2012-10-09T11:16:31Z</dc:date>
+<dc:date>2012-10-09T11:16:31Z</dc:date>
+<dc:date>2005</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>99928-47-21-2</dc:identifier>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/4075</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:relation>მსოფლიო ლიტერატურის ბიბლიოთეკა ბავშვებისათვის</dc:relation>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>282 გვ.</dc:format>
+<dc:publisher>თბილისი: ნაკადული</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/4078</identifier><datestamp>2020-07-04T14:09:02Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>წერილები</dc:title>
+<dc:creator>ხომლელი</dc:creator>
+<dc:subject>პუბლიცისტიკა</dc:subject>
+<dc:date>2012-10-09T11:27:36Z</dc:date>
+<dc:date>2012-10-09T11:27:36Z</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/4078</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>90 გვ.</dc:format>
+<dc:publisher>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/4093</identifier><datestamp>2020-07-04T13:58:12Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>სამი მუშკეტერი</dc:title>
+<dc:creator>დიუმა, ალექსანდრე</dc:creator>
+<dc:subject>საბავშვო ლიტერატურა</dc:subject>
+<dc:date>2012-10-09T12:18:43Z</dc:date>
+<dc:date>2012-10-09T12:18:43Z</dc:date>
+<dc:date>2004</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>99928-47-17-4</dc:identifier>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/4093</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:relation>მსოფლიო ლიტერატურის ბიბლიოთეკა ბავშვებისათვის</dc:relation>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>554 გვ.</dc:format>
+<dc:publisher>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:publisher>
+<dc:publisher>თბილისი: ნაკადული</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/4096</identifier><datestamp>2020-07-04T14:09:21Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>გრაფი მონტე-კრისტო</dc:title>
+<dc:creator>დიუმა, ალექსანდრე</dc:creator>
+<dc:subject>რომანი</dc:subject>
+<dc:date>2012-10-09T12:56:56Z</dc:date>
+<dc:date>2012-10-09T12:56:56Z</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/4096</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>678 გვ.</dc:format>
+<dc:publisher>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/4102</identifier><datestamp>2020-07-04T14:08:43Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>ყარაჩუღელი ლოთი და მოგონებანი</dc:title>
+<dc:creator>ცაგარელი, აქვსენტი</dc:creator>
+<dc:subject>მოგონებანი</dc:subject>
+<dc:description>ყარაჩუღელი ლოთი; მოგონებანი</dc:description>
+<dc:date>2012-10-10T06:11:13Z</dc:date>
+<dc:date>2012-10-10T06:11:13Z</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/4102</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>29 გვ.</dc:format>
+<dc:publisher>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/4118</identifier><datestamp>2020-07-04T14:08:45Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>მოთხრობები</dc:title>
+<dc:creator>გოგებაშვილი, იაკობ</dc:creator>
+<dc:subject>მოთხრობები</dc:subject>
+<dc:date>2012-10-10T07:02:32Z</dc:date>
+<dc:date>2012-10-10T07:02:32Z</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/4118</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:relation>საყმაწვილო ბიბლიოთეკა</dc:relation>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>145 გვ.</dc:format>
+<dc:publisher>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/4128</identifier><datestamp>2020-07-04T14:08:47Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>ანა ფრანკის დღიური1942 -1944</dc:title>
+<dc:creator>ფრანკი, ანა</dc:creator>
+<dc:contributor>ამაშუკელი, ნელი</dc:contributor>
+<dc:subject>ანა ფრანკი</dc:subject>
+<dc:subject>დღიური</dc:subject>
+<dc:date>2012-10-10T07:46:04Z</dc:date>
+<dc:date>2012-10-10T07:46:04Z</dc:date>
+<dc:date>1964</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/4128</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:relation>ანა ფრანკის დღიური, 1942-1944 წლები / გერმანულიდან თარგმნა და წინასიტყვაობა დაურთო ნელი ამაშუკელმა; თბ. ნაკადული, 1988.</dc:relation>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>161 გვ.</dc:format>
+<dc:publisher>თბილისი: ნაკადული</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:dspace.nplg.gov.ge:1234/4151</identifier><datestamp>2020-07-04T13:58:20Z</datestamp><setSpec>com_1234_2003</setSpec><setSpec>col_1234_2815</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:doc="http://www.lyncode.com/xoai" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+<dc:title>მოთხრობები</dc:title>
+<dc:creator>ლომოური, ნიკო</dc:creator>
+<dc:date>2012-10-10T11:11:39Z</dc:date>
+<dc:date>2012-10-10T11:11:39Z</dc:date>
+<dc:type>Book</dc:type>
+<dc:identifier>http://www.nplg.gov.ge/dspace/handle/1234/4151</dc:identifier>
+<dc:language>ka</dc:language>
+<dc:rights>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:rights>
+<dc:format>117 გვ.</dc:format>
+<dc:publisher>საქართველოს პარლამენტის ეროვნული ბიბლიოთეკა</dc:publisher>
+</oai_dc:dc>
+</metadata></record><resumptionToken completeListSize="22060" cursor="0">oai_dc///com_1234_2003/100</resumptionToken></ListRecords></OAI-PMH>
+<!--PAGE-->
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type="text/xsl" href="static/style.xsl"?><OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd"><responseDate>2026-12-04T18:39:29Z</responseDate><request>https://dspace.nplg.gov.ge/oai/request</request><error code="badArgument">ResumptionToken cannot be sent together with from, until, metadataPrefix or set parameters</error></OAI-PMH>
+<!--PAGE-->
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type="text/xsl" href="static/style.xsl"?><OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd"><responseDate>2026-12-04T18:39:40Z</responseDate><request>https://dspace.nplg.gov.ge/oai/request</request><error code="badArgument">ResumptionToken cannot be sent together with from, until, metadataPrefix or set parameters</error></OAI-PMH>
+<!--PAGE-->
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type="text/xsl" href="static/style.xsl"?><OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd"><responseDate>2026-12-04T18:39:51Z</responseDate><request>https://dspace.nplg.gov.ge/oai/request</request><error code="badArgument">ResumptionToken cannot be sent together with from, until, metadataPrefix or set parameters</error></OAI-PMH>
+<!--PAGE-->
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type="text/xsl" href="static/style.xsl"?><OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd"><responseDate>2026-12-04T18:40:02Z</responseDate><request>https://dspace.nplg.gov.ge/oai/request</request><error code="badArgument">ResumptionToken cannot be sent together with from, until, metadataPrefix or set parameters</error></OAI-PMH>
+<!--PAGE-->
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type="text/xsl" href="static/style.xsl"?><OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd"><responseDate>2026-12-04T18:40:13Z</responseDate><request>https://dspace.nplg.gov.ge/oai/request</request><error code="badArgument">ResumptionToken cannot be sent together with from, until, metadataPrefix or set parameters</error></OAI-PMH>
+<!--PAGE-->
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type="text/xsl" href="static/style.xsl"?><OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd"><responseDate>2026-12-04T18:40:24Z</responseDate><request>https://dspace.nplg.gov.ge/oai/request</request><error code="badArgument">ResumptionToken cannot be sent together with from, until, metadataPrefix or set parameters</error></OAI-PMH>
+<!--PAGE-->
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type="text/xsl" href="static/style.xsl"?><OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd"><responseDate>2026-12-04T18:40:35Z</responseDate><request>https://dspace.nplg.gov.ge/oai/request</request><error code="badArgument">ResumptionToken cannot be sent together with from, until, metadataPrefix or set parameters</error></OAI-PMH>
+<!--PAGE-->
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type="text/xsl" href="static/style.xsl"?><OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd"><responseDate>2026-12-04T18:40:45Z</responseDate><request>https://dspace.nplg.gov.ge/oai/request</request><error code="badArgument">ResumptionToken cannot be sent together with from, until, metadataPrefix or set parameters</error></OAI-PMH>
+<!--PAGE-->
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type="text/xsl" href="static/style.xsl"?><OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd"><responseDate>2026-12-04T18:40:56Z</responseDate><request>https://dspace.nplg.gov.ge/oai/request</request><error code="badArgument">ResumptionToken cannot be sent together with from, until, metadataPrefix or set parameters</error></OAI-PMH>

@@ -1,0 +1,4 @@
+ERR verb=ListSets&resumptionToken=////500 Remote end closed connection without response
+sets 1261
+com_1234_2003 22060 oai_dc///com_1234_2003/100
+com_1234_94 176104 oai_dc///com_1234_94/100

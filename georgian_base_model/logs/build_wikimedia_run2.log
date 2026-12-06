@@ -1,0 +1,68 @@
+15:40:34 ===  wikimedia
+15:40:34 kawikisource pages-articles.xml.bz2 14283976 bytes, sha1 matches
+15:40:34 kawikisource page.sql.gz 304357 bytes, sha1 matches
+15:40:34 kawikisource page_props.sql.gz 48971 bytes, sha1 matches
+15:40:34 kawikisource categorylinks.sql.gz 194152 bytes, sha1 matches
+15:40:34 kawikisource linktarget.sql.gz 220015 bytes, sha1 matches
+15:40:34 kawikibooks pages-articles.xml.bz2 1428284 bytes, sha1 matches
+15:40:34 kawikiquote pages-articles.xml.bz2 1837336 bytes, sha1 matches
+15:40:34 kawiki pages-articles.xml.bz2 258040540 bytes, sha1 matches
+15:40:34 kawiki page.sql.gz 27445653 bytes, sha1 matches
+15:40:34 kawiki page_props.sql.gz 6164671 bytes, sha1 matches
+15:40:34 kawiki change_tag_def.sql.gz 2087 bytes, sha1 matches
+15:40:34 kawiki change_tag.sql.gz 11945831 bytes, sha1 matches
+15:40:34 kawiki linktarget.sql.gz 20668202 bytes, sha1 matches
+15:40:34 kawiki categorylinks.sql.gz 14340186 bytes, sha1 matches
+15:40:34 kawiki user_groups.sql.gz 2585 bytes, sha1 matches
+15:40:34 kawiki stub-meta-history.xml.gz 462954679 bytes, sha1 matches
+15:40:34 wikimedia: all files verified
+15:40:34 finished
+--- wikipedia: 112580 files
+item	documents	georgian_words
+pages read (main namespace, not redirects)	202490	30315341
+kept	112580	26611560
+dropped: under 30 Georgian words	36429	404679
+dropped: template stub	36041	853393
+dropped: year or date page	6242	397253
+dropped: disambiguation page	5735	8671
+dropped: translation tool	4304	1892244
+dropped: list page	837	83863
+dropped: translation-in-progress notice	226	27629
+dropped: machine-translation notice	90	35261
+dropped: language-model paste	6	788
+inside kept pages, removed: paragraph under 90% Georgian words		1342257
+inside kept pages, removed: list item that is not a sentence		720641
+inside kept pages, removed: sentence introducing a removed list		101674
+inside kept pages, removed: heading with nothing under it		84255
+inside kept pages, removed: paragraph with a formula or a figure filled in by a template		60674
+inside kept pages, removed: foreign names in brackets (words are Georgian labels only)		5118
+inside all pages, Georgian words in dropped templates (unnamed parameters)		227492
+--- wikibooks: 377 files
+item	documents	georgian_words
+pages read (main namespace, not redirects)	641	206213
+kept	377	202516
+dropped: under 30 Georgian words	262	1732
+dropped: translation-in-progress notice	2	1965
+inside kept pages, removed: paragraph under 90% Georgian words		40031
+inside kept pages, removed: paragraph with a formula or a figure filled in by a template		2431
+inside kept pages, removed: sentence introducing a removed list		1980
+inside kept pages, removed: list item that is not a sentence		1163
+inside kept pages, removed: heading with nothing under it		513
+inside kept pages, removed: foreign names in brackets (words are Georgian labels only)		4
+inside all pages, Georgian words in dropped templates (unnamed parameters)		44
+--- wikiquote: 356 files
+item	documents	georgian_words
+pages read (main namespace, not redirects)	1342	279561
+kept	356	85069
+dropped: translated quotations (author or work is not Georgian)	810	145087
+dropped: under 30 Georgian words	102	1456
+dropped: translated quotations (no quotation by a Georgian author)	61	344
+dropped: Bible and other scripture	7	41179
+dropped: list page	6	6426
+inside kept pages, removed: paragraph under 90% Georgian words		6122
+inside kept pages, removed: heading with nothing under it		18
+inside kept pages, removed: foreign names in brackets (words are Georgian labels only)		2
+inside all pages, Georgian words in dropped templates (unnamed parameters)		7
+quotations dropped: author is not a Georgian page	7637	
+quotations dropped: given with an original	52	
+quotations kept	3374	

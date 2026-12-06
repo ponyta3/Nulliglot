@@ -1,0 +1,717 @@
+group	court	year	documents_raw	georgian_words_raw	documents_filtered	georgian_words_filtered	also_in_ecd_or_const_court
+1	all courts	1903	1	6513	0	0	1
+1	all courts	1930	1	10574	0	0	1
+1	all courts	1953	1	2151	1	2010	1
+1	all courts	1969	2	5104	0	0	2
+1	all courts	1973	1	2373	0	0	1
+1	all courts	1978	1	7999	0	0	1
+1	all courts	1979	1	2214	0	0	1
+1	all courts	1980	1	4932	1	4836	1
+1	all courts	1981	1	1083	0	0	1
+1	all courts	1984	2	2390	1	976	2
+1	all courts	1985	1	1925	0	0	1
+1	all courts	1986	2	4913	1	3902	2
+1	all courts	1988	2	4833	0	0	2
+1	all courts	1989	4	13350	2	2671	4
+1	all courts	1990	2	2637	2	2477	2
+1	all courts	1991	2	5340	1	2074	2
+1	all courts	1992	1	4405	0	0	1
+1	all courts	1993	3	7712	0	0	3
+1	all courts	1994	5	9174	2	2286	5
+1	all courts	1995	3	6686	0	0	3
+1	all courts	1996	2	7415	1	4164	2
+1	all courts	1998	3	8051	1	1818	3
+1	all courts	1999	2	3650	0	0	2
+1	all courts	2000	3	6531	1	4061	3
+1	all courts	2001	5	9216	2	2549	5
+1	all courts	2002	1	3102	0	0	1
+1	all courts	2003	5	11634	3	6565	5
+1	all courts	2004	3	5930	0	0	3
+1	all courts	2005	2	12048	2	11832	2
+1	all courts	2007	8	28589	1	4506	8
+1	all courts	2008	24	62702	5	7993	24
+1	all courts	2009	7	18037	1	1261	7
+1	all courts	2010	2	3660	0	0	2
+1	all courts	2011	4	22204	1	2621	4
+1	all courts	2012	7	18899	2	8177	7
+1	all courts	2013	20	59217	8	22828	20
+1	all courts	2014	14	31828	4	9294	14
+1	all courts	2015	14	37602	6	19081	14
+1	all courts	2016	48	128562	9	23857	48
+1	all courts	2017	274	718208	167	406385	274
+1	all courts	2018	10453	25068998	3240	6928848	10452
+1	all courts	2019	11683	30060288	2852	7305704	11683
+1	all courts	2020	1562	3837045	239	537343	1562
+1	all courts	2021	4	7127	1	1619	4
+1	all courts	2022	4	6193	0	0	4
+1	all courts	2023	1	2795	1	2649	1
+1	all courts	2024	1	491	1	343	1
+1	all courts	2025	1	3528	0	0	1
+1	all courts	all years	25221	63180722	6819	16015819	25219
+1	all courts	unknown	1027	2890864	260	681089	1026
+1	court name damaged by the masking, or rare	2016	1	3980	0	0	1
+1	court name damaged by the masking, or rare	2017	1	2916	0	0	1
+1	court name damaged by the masking, or rare	2018	18	48012	11	18467	18
+1	court name damaged by the masking, or rare	2019	20	62735	10	33349	20
+1	court name damaged by the masking, or rare	2020	6	10556	1	1331	6
+1	court name damaged by the masking, or rare	all years	60	156019	25	55320	60
+1	court name damaged by the masking, or rare	unknown	14	27820	3	2173	14
+1	court not found	1903	1	6513	0	0	1
+1	court not found	1953	1	2151	1	2010	1
+1	court not found	1984	1	1035	1	976	1
+1	court not found	1989	1	1942	0	0	1
+1	court not found	1993	1	1146	0	0	1
+1	court not found	1994	4	6466	2	2286	4
+1	court not found	1995	1	2137	0	0	1
+1	court not found	1998	1	2143	0	0	1
+1	court not found	2000	1	4175	1	4061	1
+1	court not found	2001	1	1574	1	1479	1
+1	court not found	2005	1	9827	1	9732	1
+1	court not found	2007	1	4616	1	4506	1
+1	court not found	2008	4	9611	0	0	4
+1	court not found	2009	2	7392	0	0	2
+1	court not found	2010	1	2080	0	0	1
+1	court not found	2011	2	12509	1	2621	2
+1	court not found	2013	5	12744	2	6025	5
+1	court not found	2014	2	3573	0	0	2
+1	court not found	2015	2	5824	0	0	2
+1	court not found	2016	6	9842	2	3206	6
+1	court not found	2017	16	39782	7	20850	16
+1	court not found	2018	519	1384627	261	657563	519
+1	court not found	2019	716	1920877	177	545541	716
+1	court not found	2020	109	318281	19	50925	109
+1	court not found	2023	1	2795	1	2649	1
+1	court not found	all years	1655	4551871	556	1555156	1655
+1	court not found	unknown	255	778209	78	240726	255
+1	ამბროლაურის (district court)	2012	1	5266	1	5089	1
+1	ამბროლაურის (district court)	2018	41	99317	34	79485	41
+1	ამბროლაურის (district court)	2019	51	129789	34	90717	51
+1	ამბროლაურის (district court)	2020	6	15964	3	10764	6
+1	ამბროლაურის (district court)	all years	101	257708	74	193214	101
+1	ამბროლაურის (district court)	unknown	2	7372	2	7159	2
+1	ახალქალაქის (district court)	2016	1	3111	1	3059	1
+1	ახალქალაქის (district court)	2017	2	1879	2	1721	2
+1	ახალქალაქის (district court)	2018	84	176122	67	129348	84
+1	ახალქალაქის (district court)	2019	87	197683	61	138288	87
+1	ახალქალაქის (district court)	2020	13	27245	8	16205	13
+1	ახალქალაქის (district court)	all years	196	425146	148	306881	196
+1	ახალქალაქის (district court)	unknown	9	19106	9	18260	9
+1	ახალციხის (district court)	1996	2	7415	1	4164	2
+1	ახალციხის (district court)	1998	1	1893	1	1818	1
+1	ახალციხის (district court)	2003	2	6065	2	5728	2
+1	ახალციხის (district court)	2008	5	12606	2	3136	5
+1	ახალციხის (district court)	2009	2	5352	0	0	2
+1	ახალციხის (district court)	2012	1	3443	0	0	1
+1	ახალციხის (district court)	2013	1	2743	1	2639	1
+1	ახალციხის (district court)	2016	2	3439	1	1304	2
+1	ახალციხის (district court)	2017	15	37270	8	15127	15
+1	ახალციხის (district court)	2018	363	795912	283	552310	363
+1	ახალციხის (district court)	2019	273	719680	162	405539	273
+1	ახალციხის (district court)	2020	69	149033	33	64604	69
+1	ახალციხის (district court)	2021	2	4074	1	1619	2
+1	ახალციხის (district court)	all years	784	1884531	525	1149735	784
+1	ახალციხის (district court)	unknown	46	135606	30	91747	46
+1	ბათუმის (city court)	1986	1	3988	1	3902	1
+1	ბათუმის (city court)	1989	1	1176	1	995	1
+1	ბათუმის (city court)	1990	1	1650	1	1568	1
+1	ბათუმის (city court)	2007	1	6693	0	0	1
+1	ბათუმის (city court)	2008	1	2187	1	2071	1
+1	ბათუმის (city court)	2011	1	3314	0	0	1
+1	ბათუმის (city court)	2013	2	8971	2	8670	2
+1	ბათუმის (city court)	2014	2	6860	2	6638	2
+1	ბათუმის (city court)	2015	3	13608	3	13183	3
+1	ბათუმის (city court)	2016	5	15292	3	10325	5
+1	ბათუმის (city court)	2017	56	152033	44	120788	56
+1	ბათუმის (city court)	2018	1046	2407664	706	1579903	1046
+1	ბათუმის (city court)	2019	788	2161126	438	1244260	788
+1	ბათუმის (city court)	2020	193	512683	68	183459	193
+1	ბათუმის (city court)	all years	2142	5400853	1302	3255193	2142
+1	ბათუმის (city court)	unknown	41	103608	32	79431	41
+1	ბოლნისის (district court)	1989	1	1814	1	1676	1
+1	ბოლნისის (district court)	2008	1	1755	1	1618	1
+1	ბოლნისის (district court)	2013	1	1142	1	1078	1
+1	ბოლნისის (district court)	2017	4	10535	4	10092	4
+1	ბოლნისის (district court)	2018	291	673731	250	545501	291
+1	ბოლნისის (district court)	2019	239	602942	146	343592	239
+1	ბოლნისის (district court)	2020	33	62136	15	24975	33
+1	ბოლნისის (district court)	all years	583	1389833	428	953946	583
+1	ბოლნისის (district court)	unknown	13	35778	10	25414	13
+1	გორის (district court)	2014	1	2444	1	2344	1
+1	გორის (district court)	2017	7	13386	7	12913	7
+1	გორის (district court)	2018	494	942675	331	620969	494
+1	გორის (district court)	2019	435	943529	271	605307	435
+1	გორის (district court)	2020	58	105901	30	49707	58
+1	გორის (district court)	all years	1000	2021143	644	1303688	1000
+1	გორის (district court)	unknown	5	13208	4	12448	5
+1	გუდაუთის (district court)	2018	7	10600	0	0	7
+1	გუდაუთის (district court)	2019	13	17383	0	0	13
+1	გუდაუთის (district court)	2020	2	3933	0	0	2
+1	გუდაუთის (district court)	all years	22	31916	0	0	22
+1	გურჯაანის (district court)	2016	1	3948	1	3849	1
+1	გურჯაანის (district court)	2017	2	3217	1	717	2
+1	გურჯაანის (district court)	2018	208	425460	183	349254	208
+1	გურჯაანის (district court)	2019	227	433637	146	264738	227
+1	გურჯაანის (district court)	2020	39	80058	26	37958	39
+1	გურჯაანის (district court)	all years	480	954705	359	661474	480
+1	გურჯაანის (district court)	unknown	3	8385	2	4958	3
+1	ზესტაფონის (district court)	1990	1	987	1	909	1
+1	ზესტაფონის (district court)	2005	1	2221	1	2100	1
+1	ზესტაფონის (district court)	2012	1	3187	1	3088	1
+1	ზესტაფონის (district court)	2015	1	1452	1	1384	1
+1	ზესტაფონის (district court)	2017	2	4088	1	887	2
+1	ზესტაფონის (district court)	2018	227	582641	147	389580	227
+1	ზესტაფონის (district court)	2019	233	658254	125	363015	233
+1	ზესტაფონის (district court)	2020	35	115047	16	54492	35
+1	ზესტაფონის (district court)	all years	507	1384391	298	829565	507
+1	ზესტაფონის (district court)	unknown	6	16514	5	14110	6
+1	ზუგდიდის (district court)	2000	1	750	0	0	1
+1	ზუგდიდის (district court)	2001	1	1148	1	1070	1
+1	ზუგდიდის (district court)	2003	1	955	1	837	1
+1	ზუგდიდის (district court)	2008	2	2923	1	1168	2
+1	ზუგდიდის (district court)	2014	1	376	1	312	1
+1	ზუგდიდის (district court)	2015	1	1805	1	1733	1
+1	ზუგდიდის (district court)	2017	7	11340	7	10673	7
+1	ზუგდიდის (district court)	2018	313	502331	168	317377	313
+1	ზუგდიდის (district court)	2019	214	371469	77	161432	214
+1	ზუგდიდის (district court)	2020	22	51361	7	20938	22
+1	ზუგდიდის (district court)	2022	1	482	0	0	1
+1	ზუგდიდის (district court)	2024	1	491	1	343	1
+1	ზუგდიდის (district court)	all years	650	1071085	319	603088	650
+1	ზუგდიდის (district court)	unknown	85	125654	54	87205	85
+1	თბილისის (city court)	1930	1	10574	0	0	1
+1	თბილისის (city court)	1969	1	3435	0	0	1
+1	თბილისის (city court)	1973	1	2373	0	0	1
+1	თბილისის (city court)	1978	1	7999	0	0	1
+1	თბილისის (city court)	1980	1	4932	1	4836	1
+1	თბილისის (city court)	1988	1	3932	0	0	1
+1	თბილისის (city court)	1989	1	8418	0	0	1
+1	თბილისის (city court)	1991	1	3229	0	0	1
+1	თბილისის (city court)	1992	1	4405	0	0	1
+1	თბილისის (city court)	1995	2	4549	0	0	2
+1	თბილისის (city court)	1998	1	4015	0	0	1
+1	თბილისის (city court)	2001	3	6494	0	0	3
+1	თბილისის (city court)	2003	1	2507	0	0	1
+1	თბილისის (city court)	2004	2	2941	0	0	2
+1	თბილისის (city court)	2007	4	14541	0	0	4
+1	თბილისის (city court)	2008	4	16019	0	0	4
+1	თბილისის (city court)	2009	1	1188	0	0	1
+1	თბილისის (city court)	2010	1	1580	0	0	1
+1	თბილისის (city court)	2011	1	6381	0	0	1
+1	თბილისის (city court)	2012	2	2500	0	0	2
+1	თბილისის (city court)	2013	6	20232	1	3801	6
+1	თბილისის (city court)	2014	3	11183	0	0	3
+1	თბილისის (city court)	2015	2	3662	1	2781	2
+1	თბილისის (city court)	2016	11	31481	0	0	11
+1	თბილისის (city court)	2017	34	103057	2	4467	34
+1	თბილისის (city court)	2018	3474	9518403	11	31360	3473
+1	თბილისის (city court)	2019	5251	14481945	1154	3026226	5251
+1	თბილისის (city court)	2020	525	1311287	1	1274	525
+1	თბილისის (city court)	all years	9664	26680040	1195	3152785	9662
+1	თბილისის (city court)	unknown	327	1086778	24	78040	326
+1	თბილისის (court of appeal)	2018	3	5414	1	2877	3
+1	თბილისის (court of appeal)	all years	3	5414	1	2877	3
+1	თელავის (district court)	2016	1	1939	0	0	1
+1	თელავის (district court)	2017	6	11056	5	8988	6
+1	თელავის (district court)	2018	218	412904	65	113204	218
+1	თელავის (district court)	2019	204	381865	0	0	204
+1	თელავის (district court)	2020	20	47624	0	0	20
+1	თელავის (district court)	all years	449	855388	70	122192	449
+1	მცხეთის (district court)	1981	1	1083	0	0	1
+1	მცხეთის (district court)	1988	1	901	0	0	1
+1	მცხეთის (district court)	2012	1	587	0	0	1
+1	მცხეთის (district court)	2013	1	1826	0	0	1
+1	მცხეთის (district court)	2015	1	3853	0	0	1
+1	მცხეთის (district court)	2016	4	7352	0	0	4
+1	მცხეთის (district court)	2017	3	11678	0	0	3
+1	მცხეთის (district court)	2018	147	491155	28	82136	147
+1	მცხეთის (district court)	2019	160	379469	4	7059	160
+1	მცხეთის (district court)	2020	33	132115	0	0	33
+1	მცხეთის (district court)	all years	380	1069877	33	90558	380
+1	მცხეთის (district court)	unknown	28	39858	1	1363	28
+1	ოზურგეთის (district court)	1985	1	1925	0	0	1
+1	ოზურგეთის (district court)	1993	1	1241	0	0	1
+1	ოზურგეთის (district court)	1999	1	2047	0	0	1
+1	ოზურგეთის (district court)	2009	1	2751	0	0	1
+1	ოზურგეთის (district court)	2015	1	2501	0	0	1
+1	ოზურგეთის (district court)	2016	4	11759	0	0	4
+1	ოზურგეთის (district court)	2017	17	38460	12	24573	17
+1	ოზურგეთის (district court)	2018	164	330077	36	55678	164
+1	ოზურგეთის (district court)	2019	162	425340	0	0	162
+1	ოზურგეთის (district court)	2020	32	101799	0	0	32
+1	ოზურგეთის (district court)	all years	437	1090391	50	86320	437
+1	ოზურგეთის (district court)	unknown	53	172491	2	6069	53
+1	რუსთავის (city court)	1991	1	2111	1	2074	1
+1	რუსთავის (city court)	1993	1	5325	0	0	1
+1	რუსთავის (city court)	1994	1	2708	0	0	1
+1	რუსთავის (city court)	1999	1	1603	0	0	1
+1	რუსთავის (city court)	2000	1	1606	0	0	1
+1	რუსთავის (city court)	2002	1	3102	0	0	1
+1	რუსთავის (city court)	2007	1	356	0	0	1
+1	რუსთავის (city court)	2008	6	12962	0	0	6
+1	რუსთავის (city court)	2009	1	1354	1	1261	1
+1	რუსთავის (city court)	2013	1	1742	0	0	1
+1	რუსთავის (city court)	2014	4	6463	0	0	4
+1	რუსთავის (city court)	2015	2	3093	0	0	2
+1	რუსთავის (city court)	2016	5	11895	1	2114	5
+1	რუსთავის (city court)	2017	17	62040	9	29787	17
+1	რუსთავის (city court)	2018	682	1765877	161	411371	682
+1	რუსთავის (city court)	2019	719	1835745	38	59666	719
+1	რუსთავის (city court)	2020	79	200658	7	10695	79
+1	რუსთავის (city court)	2021	2	3053	0	0	2
+1	რუსთავის (city court)	2022	3	5711	0	0	3
+1	რუსთავის (city court)	all years	1585	4065826	220	527412	1585
+1	რუსთავის (city court)	unknown	57	138422	2	10444	57
+1	სამტრედიის (district court)	1979	1	2214	0	0	1
+1	სამტრედიის (district court)	2007	1	2383	0	0	1
+1	სამტრედიის (district court)	2017	5	4420	5	3966	5
+1	სამტრედიის (district court)	2018	113	194957	28	52388	113
+1	სამტრედიის (district court)	2019	93	167503	0	0	93
+1	სამტრედიის (district court)	2020	15	21679	0	0	15
+1	სამტრედიის (district court)	all years	249	434153	33	56354	249
+1	სამტრედიის (district court)	unknown	21	40997	0	0	21
+1	საჩხერის (district court)	2013	1	4281	0	0	1
+1	საჩხერის (district court)	2017	12	48032	9	32440	12
+1	საჩხერის (district court)	2018	182	454408	45	113642	182
+1	საჩხერის (district court)	2019	95	276595	0	0	95
+1	საჩხერის (district court)	2020	49	97618	0	0	49
+1	საჩხერის (district court)	all years	340	884280	54	146082	340
+1	საჩხერის (district court)	unknown	1	3346	0	0	1
+1	სენაკის (district court)	2004	1	2989	0	0	1
+1	სენაკის (district court)	2013	1	4861	0	0	1
+1	სენაკის (district court)	2015	1	1804	0	0	1
+1	სენაკის (district court)	2016	5	21108	0	0	5
+1	სენაკის (district court)	2017	7	15377	0	0	7
+1	სენაკის (district court)	2018	112	240524	23	49287	112
+1	სენაკის (district court)	2019	127	327852	3	5289	127
+1	სენაკის (district court)	2020	7	13177	2	6110	7
+1	სენაკის (district court)	2025	1	3528	0	0	1
+1	სენაკის (district court)	all years	271	656506	28	60686	271
+1	სენაკის (district court)	unknown	9	25286	0	0	9
+1	სიღნაღის (district court)	2014	1	929	0	0	1
+1	სიღნაღის (district court)	2017	8	6933	4	2128	8
+1	სიღნაღის (district court)	2018	160	285728	48	91478	160
+1	სიღნაღის (district court)	2019	166	300002	4	5099	166
+1	სიღნაღის (district court)	2020	46	76715	3	3906	46
+1	სიღნაღის (district court)	all years	383	673790	59	102611	383
+1	სიღნაღის (district court)	unknown	2	3483	0	0	2
+1	ფოთის (city court)	2017	3	3868	3	3616	3
+1	ფოთის (city court)	2018	230	500913	35	69888	230
+1	ფოთის (city court)	2019	195	413142	0	0	195
+1	ფოთის (city court)	2020	17	30752	0	0	17
+1	ფოთის (city court)	all years	447	953077	38	73504	447
+1	ფოთის (city court)	unknown	2	4402	0	0	2
+1	ქუთაისის (city court)	1969	1	1669	0	0	1
+1	ქუთაისის (city court)	2008	1	4639	0	0	1
+1	ქუთაისის (city court)	2012	1	3916	0	0	1
+1	ქუთაისის (city court)	2013	1	675	1	615	1
+1	ქუთაისის (city court)	2016	1	1914	0	0	1
+1	ქუთაისის (city court)	2017	44	124847	33	94420	44
+1	ქუთაისის (city court)	2018	925	2052837	194	415853	925
+1	ქუთაისის (city court)	2019	866	2238006	2	6587	866
+1	ქუთაისის (city court)	2020	116	284216	0	0	116
+1	ქუთაისის (city court)	all years	1986	4788508	230	517475	1986
+1	ქუთაისის (city court)	unknown	30	75789	0	0	30
+1	ქუთაისის (court of appeal)	2018	1	1679	1	1590	1
+1	ქუთაისის (court of appeal)	all years	1	1679	1	1590	1
+1	ცაგერის (district court)	2018	45	46009	8	6523	45
+1	ცაგერის (district court)	2019	44	80551	0	0	44
+1	ცაგერის (district court)	2020	10	25197	0	0	10
+1	ცაგერის (district court)	all years	106	162569	8	6523	106
+1	ცაგერის (district court)	unknown	7	10812	0	0	7
+1	ხაშურის (district court)	2003	1	2107	0	0	1
+1	ხაშურის (district court)	2017	3	5751	2	3358	3
+1	ხაშურის (district court)	2018	166	253375	52	72160	166
+1	ხაშურის (district court)	2019	144	194598	0	0	144
+1	ხაშურის (district court)	2020	23	31899	0	0	23
+1	ხაშურის (district court)	all years	346	499539	56	77060	346
+1	ხაშურის (district court)	unknown	9	11809	2	1542	9
+1	ხელვაჩაურის (district court)	1984	1	1355	0	0	1
+1	ხელვაჩაურის (district court)	1986	1	925	0	0	1
+1	ხელვაჩაურის (district court)	2016	1	1502	0	0	1
+1	ხელვაჩაურის (district court)	2017	3	6243	2	4874	3
+1	ხელვაჩაურის (district court)	2018	220	465646	63	119656	220
+1	ხელვაჩაურის (district court)	2019	161	338571	0	0	161
+1	ხელვაჩაურის (district court)	2020	5	10111	0	0	5
+1	ხელვაჩაურის (district court)	all years	394	830484	65	124530	394
+1	ხელვაჩაურის (district court)	unknown	2	6131	0	0	2
+2	all courts	2000	2	8672	1	3995	2
+2	all courts	2006	2	10530	2	10373	2
+2	all courts	2014	2	3422	1	2979	2
+2	all courts	2015	4	13442	2	4882	4
+2	all courts	2016	6	29136	3	11017	6
+2	all courts	2017	70	230385	42	142966	70
+2	all courts	2018	5073	15030351	2339	7089011	5072
+2	all courts	2019	5509	18129448	1620	5361914	5508
+2	all courts	2020	1066	3340949	398	1185541	1066
+2	all courts	all years	11785	36983167	4421	13858879	11783
+2	all courts	unknown	51	186832	13	46201	51
+2	court name damaged by the masking, or rare	2018	13	11674	10	7439	13
+2	court name damaged by the masking, or rare	2019	3	16057	1	2344	3
+2	court name damaged by the masking, or rare	all years	17	30031	11	9783	17
+2	court name damaged by the masking, or rare	unknown	1	2300	0	0	1
+2	court not found	2017	1	3521	1	3415	1
+2	court not found	2018	35	130820	11	41378	35
+2	court not found	2019	66	280008	22	82908	66
+2	court not found	2020	6	25772	2	7898	6
+2	court not found	all years	115	473741	36	135599	115
+2	court not found	unknown	7	33620	0	0	7
+2	ბათუმის (city court)	2019	3	5600	0	0	3
+2	ბათუმის (city court)	all years	3	5600	0	0	3
+2	ბოლნისის (district court)	2018	1	6032	0	0	1
+2	ბოლნისის (district court)	all years	1	6032	0	0	1
+2	გორის (district court)	2018	1	5060	1	4907	1
+2	გორის (district court)	2019	1	3609	0	0	1
+2	გორის (district court)	all years	2	8669	1	4907	2
+2	ზუგდიდის (district court)	2018	1	3492	1	3433	1
+2	ზუგდიდის (district court)	2019	1	4189	0	0	1
+2	ზუგდიდის (district court)	all years	2	7681	1	3433	2
+2	თბილისის (city court)	2018	8	24122	3	7766	8
+2	თბილისის (city court)	2019	10	40161	5	13590	10
+2	თბილისის (city court)	2020	5	21937	5	21450	5
+2	თბილისის (city court)	all years	23	86220	13	42806	23
+2	თბილისის (court of appeal)	2006	1	7666	1	7551	1
+2	თბილისის (court of appeal)	2014	1	3001	1	2979	1
+2	თბილისის (court of appeal)	2015	4	13442	2	4882	4
+2	თბილისის (court of appeal)	2016	6	29136	3	11017	6
+2	თბილისის (court of appeal)	2017	35	146438	27	107795	35
+2	თბილისის (court of appeal)	2018	3551	10976714	2044	6304191	3550
+2	თბილისის (court of appeal)	2019	3968	13658962	1591	5259841	3967
+2	თბილისის (court of appeal)	2020	775	2563713	391	1156193	775
+2	თბილისის (court of appeal)	all years	8369	27505535	4072	12898228	8367
+2	თბილისის (court of appeal)	unknown	28	106463	12	43779	28
+2	თელავის (district court)	2019	1	2215	0	0	1
+2	თელავის (district court)	all years	1	2215	0	0	1
+2	ოზურგეთის (district court)	2018	1	5706	0	0	1
+2	ოზურგეთის (district court)	2019	1	4654	0	0	1
+2	ოზურგეთის (district court)	all years	2	10360	0	0	2
+2	რუსთავის (city court)	2019	1	3354	1	3231	1
+2	რუსთავის (city court)	all years	1	3354	1	3231	1
+2	სამტრედიის (district court)	2018	1	4077	1	4000	1
+2	სამტრედიის (district court)	2019	1	3238	0	0	1
+2	სამტრედიის (district court)	all years	2	7315	1	4000	2
+2	სენაკის (district court)	2019	1	3819	0	0	1
+2	სენაკის (district court)	all years	1	3819	0	0	1
+2	ქუთაისის (city court)	2018	3	13020	1	4119	3
+2	ქუთაისის (city court)	2019	4	15179	0	0	4
+2	ქუთაისის (city court)	2020	2	7249	0	0	2
+2	ქუთაისის (city court)	all years	9	35448	1	4119	9
+2	ქუთაისის (court of appeal)	2000	2	8672	1	3995	2
+2	ქუთაისის (court of appeal)	2006	1	2864	1	2822	1
+2	ქუთაისის (court of appeal)	2014	1	421	0	0	1
+2	ქუთაისის (court of appeal)	2017	34	80426	14	31756	34
+2	ქუთაისის (court of appeal)	2018	1457	3846783	267	711778	1457
+2	ქუთაისის (court of appeal)	2019	1448	4088403	0	0	1448
+2	ქუთაისის (court of appeal)	2020	278	722278	0	0	278
+2	ქუთაისის (court of appeal)	all years	3236	8794296	284	752773	3236
+2	ქუთაისის (court of appeal)	unknown	15	44449	1	2422	15
+2	ხაშურის (district court)	2018	1	2851	0	0	1
+2	ხაშურის (district court)	all years	1	2851	0	0	1
+3	Supreme Court, administrative	2014	1	7047	0	0	1
+3	Supreme Court, administrative	2018	52	278696	12	53691	52
+3	Supreme Court, administrative	2019	56	295300	0	0	56
+3	Supreme Court, administrative	2020	7	22001	0	0	7
+3	Supreme Court, administrative	all years	116	603044	12	53691	116
+3	Supreme Court, civil	2017	8	27364	0	0	8
+3	Supreme Court, civil	2018	702	1481550	43	73075	702
+3	Supreme Court, civil	2019	241	600873	2	1899	241
+3	Supreme Court, civil	2020	4	15583	0	0	4
+3	Supreme Court, civil	all years	956	2127297	45	74974	956
+3	Supreme Court, civil	unknown	1	1927	0	0	1
+3	Supreme Court, criminal	2017	2	1955	0	0	2
+3	Supreme Court, criminal	2018	539	589990	6	3516	539
+3	Supreme Court, criminal	2019	268	378637	0	0	268
+3	Supreme Court, criminal	2020	21	47328	0	0	21
+3	Supreme Court, criminal	all years	831	1023849	6	3516	831
+3	Supreme Court, criminal	unknown	1	5939	0	0	1
+3	all courts	2014	1	7047	0	0	1
+3	all courts	2017	10	29319	0	0	10
+3	all courts	2018	1297	2355536	63	133029	1297
+3	all courts	2019	577	1292853	2	1899	577
+3	all courts	2020	34	88641	0	0	34
+3	all courts	all years	1921	3781262	65	134928	1921
+3	all courts	unknown	2	7866	0	0	2
+3	court name damaged by the masking, or rare	2018	4	5300	2	2747	4
+3	court name damaged by the masking, or rare	2019	12	18043	0	0	12
+3	court name damaged by the masking, or rare	2020	2	3729	0	0	2
+3	court name damaged by the masking, or rare	all years	18	27072	2	2747	18
+4	Supreme Court, administrative	2000	49	72329	45	63644	0
+4	Supreme Court, administrative	2001	219	295320	215	281740	0
+4	Supreme Court, administrative	2002	514	657388	504	624606	0
+4	Supreme Court, administrative	2003	742	933768	730	882959	0
+4	Supreme Court, administrative	2004	286	413931	280	387220	0
+4	Supreme Court, administrative	2005	418	711734	404	651545	0
+4	Supreme Court, administrative	2006	503	985895	485	907939	0
+4	Supreme Court, administrative	2007	1138	1955823	1091	1743951	0
+4	Supreme Court, administrative	2008	1329	2140772	1181	1845085	1
+4	Supreme Court, administrative	2009	1865	2204325	1672	1779708	0
+4	Supreme Court, administrative	2010	1682	1568947	1309	1185820	0
+4	Supreme Court, administrative	2011	1994	1751111	1450	1242501	0
+4	Supreme Court, administrative	2012	891	969928	759	776862	4
+4	Supreme Court, administrative	2013	632	892058	584	779819	0
+4	Supreme Court, administrative	2014	739	983827	653	780267	3
+4	Supreme Court, administrative	2015	868	994742	772	824989	0
+4	Supreme Court, administrative	2016	726	742204	661	605889	0
+4	Supreme Court, administrative	2017	919	1352378	880	1204894	0
+4	Supreme Court, administrative	2018	1162	1911175	1054	1493217	36
+4	Supreme Court, administrative	2019	926	1656894	747	1146394	43
+4	Supreme Court, administrative	2020	823	1677283	754	1441883	3
+4	Supreme Court, administrative	2021	978	2039620	905	1782407	0
+4	Supreme Court, administrative	2022	1250	3094775	1136	2653236	0
+4	Supreme Court, administrative	2023	1229	3340832	1096	2819744	0
+4	Supreme Court, administrative	2024	1080	3031499	950	2525501	0
+4	Supreme Court, administrative	2025	1000	2887559	812	2182658	0
+4	Supreme Court, administrative	2026	10	27727	4	7644	0
+4	Supreme Court, administrative	all years	23972	39293844	21133	32622122	90
+4	Supreme Court, civil	1999	3	1295	2	811	0
+4	Supreme Court, civil	2000	272	186235	257	165041	0
+4	Supreme Court, civil	2001	462	454803	459	429387	0
+4	Supreme Court, civil	2002	579	579300	575	547625	0
+4	Supreme Court, civil	2003	710	692125	702	651095	0
+4	Supreme Court, civil	2004	275	271303	271	256389	0
+4	Supreme Court, civil	2005	172	174875	171	164740	0
+4	Supreme Court, civil	2006	120	125805	119	119087	0
+4	Supreme Court, civil	2007	907	809361	889	704145	1
+4	Supreme Court, civil	2008	461	572087	451	513877	0
+4	Supreme Court, civil	2009	673	780595	664	707934	1
+4	Supreme Court, civil	2010	1143	1261613	1133	1136961	0
+4	Supreme Court, civil	2011	1658	2160241	1613	1938147	1
+4	Supreme Court, civil	2012	1805	2350300	1697	2069567	0
+4	Supreme Court, civil	2013	753	1147165	727	1030541	0
+4	Supreme Court, civil	2014	1113	1478852	1073	1304997	0
+4	Supreme Court, civil	2015	1731	3224621	1664	2925250	0
+4	Supreme Court, civil	2016	1250	2230208	1195	2017370	0
+4	Supreme Court, civil	2017	1557	2839630	1478	2550377	9
+4	Supreme Court, civil	2018	1642	2812635	1131	1672518	663
+4	Supreme Court, civil	2019	1852	3169318	1548	2306346	234
+4	Supreme Court, civil	2020	1548	2856407	1460	2522165	4
+4	Supreme Court, civil	2021	1783	3771851	1654	3370225	0
+4	Supreme Court, civil	2022	2148	4810572	2022	4337104	0
+4	Supreme Court, civil	2023	1854	4302279	1695	3741733	0
+4	Supreme Court, civil	2024	1721	4211160	1522	3534531	0
+4	Supreme Court, civil	2025	1349	3379190	1025	2377343	0
+4	Supreme Court, civil	2026	213	520940	133	267965	0
+4	Supreme Court, civil	all years	29754	51174766	27330	43363271	913
+4	Supreme Court, criminal	2000	50	51734	48	48882	0
+4	Supreme Court, criminal	2001	44	40528	43	37974	0
+4	Supreme Court, criminal	2002	36	37827	36	37006	0
+4	Supreme Court, criminal	2003	205	153591	200	143382	0
+4	Supreme Court, criminal	2004	172	147619	170	140606	0
+4	Supreme Court, criminal	2005	226	173602	222	162850	0
+4	Supreme Court, criminal	2006	48	42058	48	40515	0
+4	Supreme Court, criminal	2007	228	248226	227	232459	0
+4	Supreme Court, criminal	2008	204	216527	198	194000	0
+4	Supreme Court, criminal	2009	278	183423	270	146866	0
+4	Supreme Court, criminal	2010	176	128219	167	96292	0
+4	Supreme Court, criminal	2011	236	157214	215	112623	0
+4	Supreme Court, criminal	2012	162	104701	128	67106	0
+4	Supreme Court, criminal	2013	443	329873	442	278882	0
+4	Supreme Court, criminal	2014	120	98467	118	81664	0
+4	Supreme Court, criminal	2015	343	266455	308	200877	0
+4	Supreme Court, criminal	2016	636	430888	582	308668	4
+4	Supreme Court, criminal	2017	341	325109	323	264082	2
+4	Supreme Court, criminal	2018	210	304686	104	156073	104
+4	Supreme Court, criminal	2019	118	143065	79	72108	35
+4	Supreme Court, criminal	2020	175	172847	170	141417	0
+4	Supreme Court, criminal	2021	1202	1387911	1161	1177042	1
+4	Supreme Court, criminal	2022	925	1445951	876	1225844	0
+4	Supreme Court, criminal	2023	834	1329748	769	1137148	0
+4	Supreme Court, criminal	2024	1123	1851283	982	1493672	0
+4	Supreme Court, criminal	2025	742	1330991	644	1066907	1
+4	Supreme Court, criminal	2026	83	135199	78	120062	0
+4	Supreme Court, criminal	all years	9360	11237742	8608	9185007	147
+4	all courts	1999	3	1295	2	811	0
+4	all courts	2000	371	310298	350	277567	0
+4	all courts	2001	725	790651	717	749101	0
+4	all courts	2002	1129	1274515	1115	1209237	0
+4	all courts	2003	1657	1779484	1632	1677436	0
+4	all courts	2004	733	832853	721	784215	0
+4	all courts	2005	816	1060211	797	979135	0
+4	all courts	2006	671	1153758	652	1067541	0
+4	all courts	2007	2274	3014146	2208	2681207	1
+4	all courts	2008	1994	2929386	1830	2552962	1
+4	all courts	2009	2816	3168343	2606	2634508	1
+4	all courts	2010	3001	2958779	2609	2419073	0
+4	all courts	2011	3888	4068566	3278	3293271	1
+4	all courts	2012	2858	3424929	2584	2913535	4
+4	all courts	2013	1828	2369096	1753	2089242	0
+4	all courts	2014	1972	2561146	1844	2166928	3
+4	all courts	2015	2942	4485818	2744	3951116	0
+4	all courts	2016	2612	3403300	2438	2931927	4
+4	all courts	2017	2817	4517117	2681	4019353	11
+4	all courts	2018	3014	5028496	2289	3321808	803
+4	all courts	2019	2896	4969277	2374	3524848	312
+4	all courts	2020	2546	4706537	2384	4105465	7
+4	all courts	2021	3963	7199382	3720	6329674	1
+4	all courts	2022	4323	9351298	4034	8216184	0
+4	all courts	2023	3917	8972859	3560	7698625	0
+4	all courts	2024	3924	9093942	3454	7553704	0
+4	all courts	2025	3091	7597740	2481	5626908	1
+4	all courts	2026	306	683866	215	395671	0
+4	all courts	all years	63087	101707088	57072	85171052	1150
+4	court name damaged by the masking, or rare	2007	1	736	1	652	0
+4	court name damaged by the masking, or rare	all years	1	736	1	652	0
+all	all courts	1903	1	6513	0	0	1
+all	all courts	1917	1	5396	0	0	1
+all	all courts	1930	1	10574	0	0	1
+all	all courts	1938	1	978	0	0	1
+all	all courts	1953	1	2151	1	2010	1
+all	all courts	1955	1	8655	0	0	1
+all	all courts	1956	1	508	0	0	1
+all	all courts	1957	1	1057	0	0	1
+all	all courts	1960	1	1251	0	0	1
+all	all courts	1964	1	2268	0	0	1
+all	all courts	1969	2	5104	0	0	2
+all	all courts	1973	1	2373	0	0	1
+all	all courts	1978	2	10189	1	2137	2
+all	all courts	1979	1	2214	0	0	1
+all	all courts	1980	2	5675	1	4836	2
+all	all courts	1981	1	1083	0	0	1
+all	all courts	1983	2	1866	0	0	2
+all	all courts	1984	5	8315	1	976	5
+all	all courts	1985	1	1925	0	0	1
+all	all courts	1986	2	4913	1	3902	2
+all	all courts	1987	2	3008	1	1910	2
+all	all courts	1988	2	4833	0	0	2
+all	all courts	1989	4	13350	2	2671	4
+all	all courts	1990	2	2637	2	2477	2
+all	all courts	1991	16	26049	7	11305	16
+all	all courts	1992	19	34342	2	1794	19
+all	all courts	1993	10	14644	1	309	10
+all	all courts	1994	21	46235	4	3960	21
+all	all courts	1995	21	47618	2	2572	21
+all	all courts	1996	29	37133	8	8695	29
+all	all courts	1997	35	59696	9	8113	35
+all	all courts	1998	36	76626	7	13730	36
+all	all courts	1999	45	83223	9	4517	42
+all	all courts	2000	395	363106	357	289687	24
+all	all courts	2001	755	845235	725	755693	30
+all	all courts	2002	1149	1299154	1120	1213441	20
+all	all courts	2003	1700	1853477	1647	1693819	43
+all	all courts	2004	782	915095	736	808341	49
+all	all courts	2005	870	1166594	820	1017620	54
+all	all courts	2006	752	1385090	676	1118402	81
+all	all courts	2007	2346	3203268	2225	2717266	73
+all	all courts	2008	2060	3094380	1842	2567026	67
+all	all courts	2009	2857	3279462	2614	2646522	42
+all	all courts	2010	3054	3114675	2619	2438446	53
+all	all courts	2011	3979	4369361	3289	3314863	91
+all	all courts	2012	2951	3702119	2598	2945184	97
+all	all courts	2013	1930	2735376	1779	2166369	102
+all	all courts	2014	2094	2925185	1865	2207418	125
+all	all courts	2015	3110	5045450	2773	4028771	168
+all	all courts	2016	2806	3918614	2464	2986381	198
+all	all courts	2017	3278	5785293	2896	4582398	472
+all	all courts	2018	19971	47965008	7949	17521921	17758
+all	all courts	2019	20783	54786460	6869	16241042	18198
+all	all courts	2020	5358	12444741	3047	5871524	2819
+all	all courts	2021	4074	7575390	3749	6400044	112
+all	all courts	2022	4413	9610459	4047	8240520	90
+all	all courts	2023	3971	9143091	3571	7716335	54
+all	all courts	2024	3976	9307233	3465	7585461	52
+all	all courts	2025	3174	7887972	2502	5677082	84
+all	all courts	2026	314	728964	216	396568	8
+all	all courts	2028	1	23229	0	0	1
+all	all courts	all years	105072	215635392	68882	116273052	43115
+all	all courts	unknown	1898	6629509	363	1048994	1882
+constcourt	Constitutional Court	1917	1	5396	0	0	1
+constcourt	Constitutional Court	1938	1	978	0	0	1
+constcourt	Constitutional Court	1955	1	8655	0	0	1
+constcourt	Constitutional Court	1956	1	508	0	0	1
+constcourt	Constitutional Court	1957	1	1057	0	0	1
+constcourt	Constitutional Court	1960	1	1251	0	0	1
+constcourt	Constitutional Court	1964	1	2268	0	0	1
+constcourt	Constitutional Court	1978	1	2190	1	2137	1
+constcourt	Constitutional Court	1980	1	743	0	0	1
+constcourt	Constitutional Court	1983	2	1866	0	0	2
+constcourt	Constitutional Court	1984	3	5925	0	0	3
+constcourt	Constitutional Court	1987	2	3008	1	1910	2
+constcourt	Constitutional Court	1991	14	20709	6	9231	14
+constcourt	Constitutional Court	1992	18	29937	2	1794	18
+constcourt	Constitutional Court	1993	7	6932	1	309	7
+constcourt	Constitutional Court	1994	16	37061	2	1674	16
+constcourt	Constitutional Court	1995	18	40932	2	2572	18
+constcourt	Constitutional Court	1996	27	29718	7	4531	27
+constcourt	Constitutional Court	1997	35	59696	9	8113	35
+constcourt	Constitutional Court	1998	33	68575	6	11912	33
+constcourt	Constitutional Court	1999	40	78278	7	3706	40
+constcourt	Constitutional Court	2000	19	37605	5	4064	19
+constcourt	Constitutional Court	2001	25	45368	6	4043	25
+constcourt	Constitutional Court	2002	19	21537	5	4204	19
+constcourt	Constitutional Court	2003	38	62359	12	9818	38
+constcourt	Constitutional Court	2004	46	76312	15	24126	46
+constcourt	Constitutional Court	2005	52	94335	21	26653	52
+constcourt	Constitutional Court	2006	79	220802	22	40488	79
+constcourt	Constitutional Court	2007	64	160533	16	31553	64
+constcourt	Constitutional Court	2008	42	102292	7	6071	42
+constcourt	Constitutional Court	2009	34	93082	7	10753	34
+constcourt	Constitutional Court	2010	51	152236	10	19373	51
+constcourt	Constitutional Court	2011	87	278591	10	18971	86
+constcourt	Constitutional Court	2012	86	258291	12	23472	86
+constcourt	Constitutional Court	2013	82	307063	18	54299	82
+constcourt	Constitutional Court	2014	105	321742	16	28217	105
+constcourt	Constitutional Court	2015	150	508588	21	53692	150
+constcourt	Constitutional Court	2016	140	357616	14	19580	140
+constcourt	Constitutional Court	2017	107	290264	6	13694	107
+constcourt	Constitutional Court	2018	134	481627	18	49225	134
+constcourt	Constitutional Court	2019	118	334594	21	46677	118
+constcourt	Constitutional Court	2020	150	471569	26	43175	150
+constcourt	Constitutional Court	2021	107	368881	28	68751	107
+constcourt	Constitutional Court	2022	86	252968	13	24336	86
+constcourt	Constitutional Court	2023	53	167437	10	15061	53
+constcourt	Constitutional Court	2024	51	212800	10	31414	51
+constcourt	Constitutional Court	2025	82	286704	21	50174	82
+constcourt	Constitutional Court	2026	8	45098	1	897	8
+constcourt	Constitutional Court	2028	1	23229	0	0	1
+constcourt	Constitutional Court	all years	3058	9983153	505	1092374	3042
+constcourt	Constitutional Court	unknown	818	3543947	90	321704	803
+constcourt	all courts	1917	1	5396	0	0	1
+constcourt	all courts	1938	1	978	0	0	1
+constcourt	all courts	1955	1	8655	0	0	1
+constcourt	all courts	1956	1	508	0	0	1
+constcourt	all courts	1957	1	1057	0	0	1
+constcourt	all courts	1960	1	1251	0	0	1
+constcourt	all courts	1964	1	2268	0	0	1
+constcourt	all courts	1978	1	2190	1	2137	1
+constcourt	all courts	1980	1	743	0	0	1
+constcourt	all courts	1983	2	1866	0	0	2
+constcourt	all courts	1984	3	5925	0	0	3
+constcourt	all courts	1987	2	3008	1	1910	2
+constcourt	all courts	1991	14	20709	6	9231	14
+constcourt	all courts	1992	18	29937	2	1794	18
+constcourt	all courts	1993	7	6932	1	309	7
+constcourt	all courts	1994	16	37061	2	1674	16
+constcourt	all courts	1995	18	40932	2	2572	18
+constcourt	all courts	1996	27	29718	7	4531	27
+constcourt	all courts	1997	35	59696	9	8113	35
+constcourt	all courts	1998	33	68575	6	11912	33
+constcourt	all courts	1999	40	78278	7	3706	40
+constcourt	all courts	2000	19	37605	5	4064	19
+constcourt	all courts	2001	25	45368	6	4043	25
+constcourt	all courts	2002	19	21537	5	4204	19
+constcourt	all courts	2003	38	62359	12	9818	38
+constcourt	all courts	2004	46	76312	15	24126	46
+constcourt	all courts	2005	52	94335	21	26653	52
+constcourt	all courts	2006	79	220802	22	40488	79
+constcourt	all courts	2007	64	160533	16	31553	64
+constcourt	all courts	2008	42	102292	7	6071	42
+constcourt	all courts	2009	34	93082	7	10753	34
+constcourt	all courts	2010	51	152236	10	19373	51
+constcourt	all courts	2011	87	278591	10	18971	86
+constcourt	all courts	2012	86	258291	12	23472	86
+constcourt	all courts	2013	82	307063	18	54299	82
+constcourt	all courts	2014	105	321742	16	28217	105
+constcourt	all courts	2015	150	508588	21	53692	150
+constcourt	all courts	2016	140	357616	14	19580	140
+constcourt	all courts	2017	107	290264	6	13694	107
+constcourt	all courts	2018	134	481627	18	49225	134
+constcourt	all courts	2019	118	334594	21	46677	118
+constcourt	all courts	2020	150	471569	26	43175	150
+constcourt	all courts	2021	107	368881	28	68751	107
+constcourt	all courts	2022	86	252968	13	24336	86
+constcourt	all courts	2023	53	167437	10	15061	53
+constcourt	all courts	2024	51	212800	10	31414	51
+constcourt	all courts	2025	82	286704	21	50174	82
+constcourt	all courts	2026	8	45098	1	897	8
+constcourt	all courts	2028	1	23229	0	0	1
+constcourt	all courts	all years	3058	9983153	505	1092374	3042
+constcourt	all courts	unknown	818	3543947	90	321704	803

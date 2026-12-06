@@ -1,0 +1,78 @@
+=== 1. Wikiquote copyright filter
+wikiquote copyright filter: 356 pages, 85604 words read
+  kind film: pages	24
+  kind film: pages in	0
+  kind film: words before	4517
+  kind film: words in	0
+  kind person: pages	122
+  kind person: pages in	41
+  kind person: words before	43627
+  kind person: words in	13136
+  kind proverbs: pages	1
+  kind proverbs: pages in	1
+  kind proverbs: words before	3890
+  kind proverbs: words in	3890
+  kind theme: pages	185
+  kind theme: pages in	72
+  kind theme: words before	24941
+  kind theme: words in	5051
+  kind work: pages	24
+  kind work: pages in	8
+  kind work: words before	8629
+  kind work: words in	3132
+  pages in	122
+  pages out	234
+  paragraphs dropped inside kept pages	726
+  words in	25209
+  words out (paragraphs in kept pages)	9729
+  words out (whole pages)	50666
+  persons by verdict	copyright 90, folk 1, foreign 1, pd 48, unknown 4
+=== 2. selection and duplicate removal
+wikisource: 1517 documents, 1720348 words; drop lists take 8 documents, 0 paragraphs, 184221 words
+journals: 977 documents, 2529717 words; drop lists take 0 documents, 0 paragraphs, 0 words
+voa: 3731 documents, 1994131 words; drop lists take 0 documents, 0 paragraphs, 0 words
+wikipedia: 112580 documents, 26851840 words; drop lists take 0 documents, 0 paragraphs, 0 words
+wikibooks: 377 documents, 202516 words; drop lists take 0 documents, 0 paragraphs, 0 words
+wikiquote: 356 documents, 85604 words; drop lists take 234 documents, 726 paragraphs, 60395 words
+documents 119296 words 33139540
+exact copies of a whole document: 25
+document pairs that share text: 33875
+source	documents_before	words_before	documents_removed_exact_copy	words_removed_exact_copy	documents_removed_near_copy	words_removed_near_copy	documents_with_removed_passages	words_removed_passages_other_document	words_removed_passages_same_document	documents_after	words_after
+wikipedia	112580	26851840	15	832	1946	162765	1188	199641	16843	110619	26471740
+journals	977	2529717	3	3862	4	7685	157	6360	17496	970	2494314
+voa	3731	1994131	0	0	3	412	137	20160	237	3728	1973322
+wikisource	1509	1536127	7	9427	6	456	4	143	27381	1496	1498720
+wikibooks	377	202516	0	0	20	23168	29	53828	1177	357	124343
+wikiquote	122	25209	0	0	10	2983	9	1596	0	112	20630
+TOTAL	119296	33139540	25	14121	1989	197469	1524	281728	63134	117282	32583069
+
+words dropped, by (source of the dropped copy <- source of the kept copy):
+  wikipedia	<- wikipedia	359835
+  wikibooks	<- wikibooks	46833
+  wikibooks	<- wikipedia	30163
+  voa	<- voa	20466
+  journals	<- journals	17837
+  wikisource	<- wikisource	10026
+  wikiquote	<- wikisource	3349
+  wikipedia	<- journals	2780
+  wikiquote	<- wikipedia	1183
+  wikipedia	<- voa	384
+  wikipedia	<- wikisource	239
+  voa	<- journals	106
+  journals	<- wikisource	70
+  wikiquote	<- wikiquote	47
+=== 3. summary
+source	documents	paragraphs	georgian_words	other_script_words_pct	old_spelling_words_pct	sister_letter_words_pct	old_alphabet_words_pct	megabytes
+wikipedia	110619	884069	26471740	0.62	0.018	0.001	0.004	617.1
+journals	970	49867	2494314	0.63	0.037	0.004	0.001	61.1
+voa	3728	53841	1973322	0.18	0.000	0.000	0.000	45.2
+wikisource	1496	43020	1498720	0.02	0.014	0.000	0.000	29.0
+wikibooks	357	5209	124343	1.89	0.016	0.000	0.000	2.9
+wikiquote	112	1918	20630	0.00	0.044	0.000	0.000	0.4
+TOTAL	117282	1037924	32583069	0.57	0.018	0.001	0.004	755.8
+=== 4. validation
+../survey/corpus_validation.md: 406 lines; details in ../survey/corpus_validation/
+=== 5. checksum
+data/final: fb3cfb1e6b48afc32128700650d8a9d2e7b5119d95bcfdcdadc0190a7e5235dd
+validation: 078e41fdc838b6c9014758803c05c6cf746afa533ebc0d9e4b99f5cf22f5f62a
+exclusions: bbd65e3c43db034d1328b9284bdf008d6b28c6223ee492130058f4f210f8ef26

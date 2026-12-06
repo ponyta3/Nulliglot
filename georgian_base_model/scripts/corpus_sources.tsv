@@ -1,0 +1,24 @@
+# Which cleaned folders go into the final corpus (read by corpus_dedup.py; paths are relative to data/clean).
+# use       in = part of the corpus; out = left out (listed so that the decision is on record; counted, not copied)
+# rank      priority when two sources hold the same text: the copy in the source with the lower rank is kept
+# folder    folder with one .txt per document; a * takes every sub-folder (the document is then named <sub-folder>_<file>)
+# list      optional table that lists the documents to take (else every .txt in the folder); id = its document column;
+#           where = conditions column=value joined by ; (all must hold); value1|value2 = any of these values
+# drops     drop lists in survey/exclusions/ (documents or paragraphs to leave out), joined by ;
+# Decisions of the user, 4 Dec 2026. A changed or new source needs only a changed or new row here, then build_corpus.sh.
+source	use	rank	folder	list	id	where	drops	reason
+wikisource	in	1	wikisource/a_literature				corpus_manual_exclusions.tsv	original literature by authors who died 1801 to 1955 (public domain); the primary text, kept when another source repeats it
+journals	in	2	journals/*					15 open-access journals, CC BY or CC BY-SA checked per article; first publication by the authors
+voa	in	3	voa	voa/clean_stats.tsv	id	status=kept;bucket=original		Voice of America Georgian, group shown to be original (signed or credited to the Georgian service); public domain
+laws	in	4	matsne	matsne/clean_stats.tsv	id	status=kept;type=constitution|constitutional law|organic law|code|law	corpus_manual_exclusions.tsv	Legislative Herald (matsne.gov.ge): constitution, laws and codes, consolidated text; official documents, not protected (Article 8(1)(a)); other act types are not used
+wikipedia	in	5	wikipedia					Georgian Wikipedia, CC BY-SA 4.0
+wikibooks	in	6	wikibooks					Georgian Wikibooks, CC BY-SA 4.0
+wikiquote	in	7	wikiquote				wikiquote_copyright_drops.tsv	Georgian Wikiquote, CC BY-SA 4.0; quotations of authors still in copyright are dropped (wikiquote_copyright.py)
+wikisource_copyright	out		wikisource/b_copyright					author died after 1955 or alive: in copyright
+wikisource_translation	out		wikisource/c_translation					translations into Georgian
+wikisource_archaic	out		wikisource/d_archaic					Old and Middle Georgian (before about 1800): not the modern language
+wikisource_scholarship	out		wikisource/e_scholarship					modern scholarship: licence doubtful
+wikisource_official	out		wikisource/f_official					laws and official documents: kept apart, decided with the legal text
+wikisource_unknown	out		wikisource/unknown					author or year of death unknown: not assumed public domain
+voa_translated	out		voa	voa/clean_stats.tsv	id	status=kept;bucket=translated		translated or adapted from an English VOA text
+voa_unknown	out		voa	voa/clean_stats.tsv	id	status=kept;bucket=unknown		origin cannot be told
