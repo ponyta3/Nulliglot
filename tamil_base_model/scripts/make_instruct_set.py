@@ -30,6 +30,8 @@ Every row has: id, kind (aya or passage), task, instruction, input (empty for ay
   with kind `indicqa`; test_indicqa.jsonl holds only the test passages. All questions about
   one passage are in one part. --out names the output folder (default `set`; the first set,
   without IndicQA in training, is kept as it is).
+- With --passage-extra FILE the rows of that file (more training rows of one passage task,
+  made by make_passage_tasks.py --extra) are added to train.jsonl.
 """
 import collections, hashlib, json, os, sys
 
@@ -46,6 +48,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("root"); ap.add_argument("tok_dir")
     ap.add_argument("--indicqa-train", action="store_true"); ap.add_argument("--out", default="set")
+    ap.add_argument("--passage-extra", default="", help="a file in <instruct_dir>/passage/ with more training rows (make_passage_tasks.py --extra)")
     a = ap.parse_args()
     root, tok_dir = a.root, a.tok_dir
     from tokenizers import Tokenizer
@@ -62,6 +65,12 @@ def main():
         for r in load(os.path.join(root, "passage", sp + ".jsonl")):
             sets[sp].append({"id": r["id"], "kind": "passage", "task": r["task"],
                              "instruction": r["instruction"], "input": r["input"], "output": r["output"]})
+    if a.passage_extra:
+        have = {r["id"] for r in sets["train"]}
+        for r in load(os.path.join(root, "passage", a.passage_extra)):
+            assert r["id"] not in have
+            sets["train"].append({"id": r["id"], "kind": "passage", "task": r["task"],
+                                  "instruction": r["instruction"], "input": r["input"], "output": r["output"]})
     stats = collections.Counter()
     from huggingface_hub import hf_hub_download
     p = hf_hub_download("ai4bharat/IndicQA", "data/indicqa.ta.json", repo_type="dataset",

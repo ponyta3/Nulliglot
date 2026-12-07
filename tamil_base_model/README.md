@@ -386,6 +386,39 @@ no model, tokenizer or data with them.
     the passage (72% of answers), and it picks the right piece for about one question in
     five. The other skills fell slightly. The 243 test questions were among the 1,164 that
     the first model was tested on and read from; no setting was chosen on them.
+- **6 Dec 2026: search for more instruction data.** Web and Hugging Face were searched for
+  Tamil data that fits the rules and could help the weak points. Nothing large exists.
+  Possible, both to be checked by the user first: chaii (about 364 Tamil questions written by
+  speakers about Wikipedia articles; licence must be read on Kaggle) and MILU (AI4Bharat,
+  CC BY 4.0, gated; 6,372 Tamil exam questions, 1,524 of them marked as translated). Rejected:
+  Tamil SQuAD, Extended chaii and `vazhi` (machine-translated); `videxpulse-tamil-wiki-qa-200k`
+  and the Tamil agriculture advisory set (written by a model); IndicGenBench XQuAD-IN (human
+  translation from English, card forbids training); `Srini99/TamilQA`, a TNPSC set and
+  `AswiN037/tamil-question-answering-dataset` (no licence, unknown origin, or mixed with
+  translated SQuAD). Not used so far.
+- **6 Dec 2026: two fixes that need no new data (decided by the user).**
+  - Repetition: `scripts/gen_settings.py` generated answers to the 244 Aya validation
+    questions with `b_qa_rep10_lr5e-5_ep3` under six settings
+    (`runs_instruct/b_qa_rep10_lr5e-5_ep3/gen_settings/`):
+
+    | Setting | Answers that repeat a 4-word run | Short expected answer found (103) |
+    |---|---|---|
+    | no penalty | 62.3% | 15.5% |
+    | repetition penalty 1.1 (used in the tests above) | 47.5% | 15.5% |
+    | repetition penalty 1.2 | 25.4% | 16.5% |
+    | repetition penalty 1.3 | 8.6% | 13.6% |
+    | no repeated 4-token run | 4.1% | 8.7% |
+    | penalty 1.1 and no repeated 4-token run | 2.5% | 11.7% |
+
+    Recommended: repetition penalty 1.2. The stronger settings also stop the model from
+    using the words of the question, and the answers drift (read by Claude on the same
+    answers under 1.1, 1.2 and 1.3).
+  - "Last three words" (51% exact; the wrong answers mostly have 2 or 4 words): the task had
+    2,000 training rows, the fewest. `make_passage_tasks.py --extra last_words=6000` wrote
+    6,000 more from training documents (`train_extra_last_words.jsonl`; the other files are
+    unchanged, same md5), and `make_instruct_set.py --indicqa-train --passage-extra ...
+    --out set_qa2` made `data/instruct/set_qa2/` (validation and test files identical to
+    `set_qa`). The run `c_qa_rep10_lw8k_lr5e-5_ep3` on this set is waiting in the Hopper queue.
 
 ## Not decided yet
 

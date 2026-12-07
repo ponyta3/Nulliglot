@@ -235,6 +235,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("final_dir"); ap.add_argument("tokenizer_dir"); ap.add_argument("out_dir")
     ap.add_argument("--limit-docs", type=int, default=0)
+    ap.add_argument("--extra", default="", help="more training rows of one task, as task=rows (for example last_words=6000); "
+                    "written to train_extra_<task>.jsonl, the other files stay the same")
     a = ap.parse_args()
     from tokenizers import Tokenizer
     tok = Tokenizer.from_file(os.path.join(a.tokenizer_dir, "tokenizer.json"))
@@ -286,6 +288,25 @@ def main():
             row = {"id": rid, "task": "headline", "instruction": ins, "input": body, "output": title, "doc": rel}
             row["tokens"] = ntok(ins) + ntok(body) + ntok(title)
             if row["tokens"] <= MAX_TOKENS: rows.append(row)
+        if sp == "train" and a.extra:
+            # More rows of one task, from passages of training documents that do not carry this
+            # task yet. Own random numbers, so the rows above do not change.
+            task, want = a.extra.split("="); want = int(want)
+            used = {row["id"] for row in rows}
+            rng2 = random.Random(SEED + 1000 + len(task)); extra = []
+            for r in range(PER_DOC[sp]):
+                for rel, wins in order:
+                    rid = "%s-%s-%d" % (task, rel, r)
+                    if r >= len(wins) or rid in used or len(extra) >= want: continue
+                    b = build(task, wins[r], rng2)
+                    if b is None: continue
+                    ins = INSTRUCTIONS[task][h(rid) % 2].replace("{x}", b[0])
+                    row = {"id": rid, "task": task, "instruction": ins, "input": b[1], "output": b[2], "doc": rel}
+                    row["tokens"] = ntok(ins) + ntok(row["input"]) + ntok(row["output"])
+                    if row["tokens"] <= MAX_TOKENS: extra.append(row)
+            with open(os.path.join(a.out_dir, "train_extra_%s.jsonl" % task), "w", encoding="utf-8") as o:
+                for row in extra: o.write(json.dumps(row, ensure_ascii=False) + "\n")
+            stats[("train_extra", task, "all")] = len(extra)
         rng.shuffle(rows)
         with open(os.path.join(a.out_dir, sp + ".jsonl"), "w", encoding="utf-8") as o:
             for row in rows: o.write(json.dumps(row, ensure_ascii=False) + "\n")
