@@ -44,63 +44,85 @@ Downloaded text and model weights stay out of git (`data/`, `models/`).
 
 ## The user's decisions on 7 December 2026
 
-1. Size: take as much text as can be had ("how much ever possible max").
-2. Letters: "only brand name and numbers are allowed" in Latin script. Read here as:
-   Alutiiq written in the Latin alphabet stays out (condition 6), so the corpus is the
-   Alutiiq written in Cyrillic. This reading is ours and is to be confirmed.
-3. Licences: only what can be taken without writing to anyone for permission, that is,
-   public domain or an open licence already given.
+1. Size: take as much text as can be had; a corpus too small for 120M parameters is
+   accepted.
+2. Latin script: only brand names and digits are allowed; everything else in Latin letters
+   is dropped. So Alutiiq written in the Latin alphabet is out, and the corpus is the
+   Alutiiq written in Cyrillic.
+3. Licences: only what can be taken without writing to anyone for permission (public
+   domain, or an open licence already given).
+4. The 14 conditions are applied strictly, as written, without further questions.
+   Condition 4 names translations of an English twin; translations from Church Slavonic
+   are therefore kept, and this is recorded here.
 
 ## The corpus on 7 December 2026
 
-24,775 Alutiiq words in 1,639 paragraphs (a word is a run of Cyrillic letters), after
-removal of repeated paragraphs: `data/final/alutiiq_corpus.txt` (423 KB).
+24,865 Alutiiq words in 1,757 paragraphs (a word is a run of Cyrillic letters), after
+removal of repeated paragraphs: `data/final/alutiiq_corpus.txt`.
 
-| Book | Paragraphs | Alutiiq words |
-|---|---|---|
-| Gospel of St. Matthew, Ilya Tyzhnov, St. Petersburg 1848 | 1,090 | 14,269 |
-| Sacred History and Christian Catechism, Tyzhnov, 1847 | 415 | 8,065 |
-| Aleut-Kodiak Primer, Tyzhnov, 1848 | 38 | 1,012 |
-| Primer and Prayerbook, Constantine Larionov, manuscript 1855-1867 | 105 | 1,548 |
-| Total before duplicate removal | 1,648 | 24,894 |
+| Book | Paragraphs | Alutiiq words | Word types |
+|---|---|---|---|
+| Gospel of St. Matthew, Ilya Tyzhnov, St. Petersburg 1848 | 1,101 | 14,266 | 5,193 |
+| Sacred History and Christian Catechism, Tyzhnov, 1847 | 515 | 8,055 | 3,380 |
+| Aleut-Kodiak Primer, Tyzhnov, 1848 | 38 | 1,012 | 585 |
+| Primer and Prayerbook, Constantine Larionov, manuscript 1855-1867 | 105 | 1,548 | 921 |
+| Gospel of St. John 1:1-17, Gregory Terent'ev, printed 1846 | 17 | 152 | 115 |
+| Total before duplicate removal | 1,776 | 25,033 | |
 
-All four are in the public domain by age. The files are the typed editions of asna.ca
+All five are in the public domain by age. The files are the typed editions of asna.ca
 (All Saints of North America Orthodox Church, "Alaskan Texts"), so no OCR is involved
 (condition 5) and no model of any kind (condition 2).
 
-What this means for the conditions:
+The conditions on this corpus:
 
-- **Condition 14 is not met.** 24,775 words is about 4,000 times less than the 100 million
-  words the other projects aim at. A 120M-parameter model cannot be trained on it; no model
-  size has been chosen.
-- **Condition 4, to be decided.** The Gospel and most of the catechism and prayers are
-  translations from Church Slavonic and Russian. The condition names English twins only, so
-  they were kept; without them almost nothing is left.
-- **Condition 11** holds as written: every kept paragraph is Cyrillic.
-- **Condition 12:** one verse or one paragraph of the book per paragraph, 15 words on
-  average, 150 at most.
+- **Condition 14 is not met.** 24,865 words is about 4,000 times less than the 100 million
+  words the other projects aim at. A 120M-parameter model cannot be trained on it. The
+  second search (below) found no further usable text, so this is the whole corpus under
+  the conditions.
+- **Condition 4:** the Gospels and most of the catechism and prayers are translations from
+  Church Slavonic and Russian, not from English; kept (decision 4 above).
+- **Condition 11:** every paragraph passes; no Latin letter is left (`survey/validation.md`).
+- **Condition 12:** one verse or one paragraph of the book per paragraph, 14 words on
+  average, 132 at most.
 
 ## Rules added for Alutiiq
 
 - The Tyzhnov books are set in a Church Slavonic font in which digits are accents and Latin
-  keys are old letters. `scripts/clean_asna.py` decodes it (table in the script, checked
-  against page images): stress and breathing marks are removed; the special letters become
-  ҟ, ҥ, ў, ӆ, ҳ, ӷ. Larionov's own marks for the same sounds are written with the same
-  letters. The two books still spell differently (Tyzhnov has no о, с, в; Larionov has).
+  keys are old letters, with further marks taken from a second font. `scripts/clean_asna.py`
+  decodes them (table at the top of the script). Stress and breathing marks are removed.
+  The letters of the result: ҟ, ҥ, ў, ӆ, ӷ, ҳ, ӓ, ӣ, and a consonant with a mark above
+  (U+0313, U+0311 or U+0304) where the book has one.
+- Larionov's marks for the same sounds are written with the same letters (ӆ, ӷ, ҳ, ҟ, ҥ).
+  The books still spell differently: Tyzhnov has no о, с, в; Larionov has.
 - Not taken from the books: the Church Slavonic and Russian parallel text, verse and item
   numbers, headings, alphabet and syllable tables, word lists with Russian glosses, and
   words with a gap in the manuscript.
-- Not checked: nobody who reads Alutiiq has looked at the result. The decoding was compared
-  with page images for the letter table only, not page by page.
+- The Lord's Prayer of 1816 is left out: about 50 words, printed word by word between
+  Russian glosses.
+
+## Checks done
+
+- Page proofreading: the decoded text of five pages (Matthew pages 6, 101 and 201,
+  catechism page 51, primer page 16) and two Larionov pages was compared with the page
+  images. This found three marks the first version lost (the tail of ӷ, the dots of ӓ, the
+  bar of ӣ) and the lost question marks; all are now decoded. After the fix the sampled
+  pages agree with the images, as far as the image resolution shows.
+- Limits: the three second-font marks were identified on images of Matthew only; in the
+  catechism and the primer they are recognised by the letter they follow. Nobody who reads
+  Alutiiq has looked at the result.
+- `survey/validation.md`: counts, character inventory, commonest words and samples per book.
 
 ## Scripts
 
 | Script | What it does |
 |---|---|
-| `clean_asna.py` | the four PDFs in `data/raw/asna/` to one text file per book in `data/clean/asna/`, the log `data/clean/asna.log` and the final corpus |
+| `clean_asna.py` | the five PDFs in `data/raw/asna/` to one text file per book in `data/clean/asna/`, the log `data/clean/asna.log` and the final corpus `data/final/alutiiq_corpus.txt` |
+| `corpus_validate.py` | the validation report `survey/validation.md` |
 
 ## Status
 
 - 7 Dec 2026: folder created in the three places; first source survey.
 - 7 Dec 2026: after the user's three decisions, the four Cyrillic books were downloaded,
   decoded and joined: 24,775 words. No tokenizer or model is built.
+- 7 Dec 2026: John 1:1-17 added; decoder corrected after page proofreading; validation
+  report written; second search round done (nothing usable found). Corpus: 24,865 words.

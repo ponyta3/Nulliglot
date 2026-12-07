@@ -52,12 +52,12 @@ under condition 10, the same books would have to be typed again from scans.
 
 | Book | Basis | Alutiiq words | Verdict |
 |---|---|---|---|
-| Gospel of St. Matthew, Tyzhnov, 1848 | public domain (1848) | 14,269 | in; translation from Church Slavonic |
-| Sacred History and Christian Catechism, Tyzhnov, 1847 | public domain | 8,065 | in |
+| Gospel of St. Matthew, Tyzhnov, 1848 | public domain (1848) | 14,266 | in; translation from Church Slavonic |
+| Sacred History and Christian Catechism, Tyzhnov, 1847 | public domain | 8,055 | in |
 | Aleut-Kodiak Primer, Tyzhnov, 1848 | public domain | 1,012 | in |
 | Primer and Prayerbook, Larionov, manuscript 1855-1867 | public domain (author died over 70 years ago; death year not looked up) | 1,548 | in |
-| Pascha Gospel reading, Terent'ev, 1846 | public domain | not measured, about one page | not processed, too small |
-| Lord's Prayer, Gideon, 1816 | public domain | a few dozen words | not processed |
+| Gospel of St. John 1:1-17 (Pascha reading), Terent'ev, printed 1846 in Veniaminov's Observations | public domain | 152 | in |
+| Lord's Prayer, Gideon, 1816 | public domain | about 50 | out: printed word by word between Russian glosses |
 | Liturgical translations, Emil Kosbruk, manuscript 1953 | not public domain | - | out (8) |
 | Thrice-Holy Prayers and Little Litany, Leer and Moonin, 1981 | not public domain | - | out (8) |
 
@@ -66,3 +66,18 @@ Also checked: incubator.wikimedia.org has no page under `Wp/ems` (API query, 7 D
 Left out by the user's decisions: everything in the Latin alphabet (Alutiiq Museum, Alaska
 Native Language Archive, dictionaries, textbooks), which also fails condition 8 without a
 permission request.
+
+## Second search, 7 December 2026 (web search results only)
+
+Looked for more Alutiiq in Cyrillic that is in the public domain.
+
+| Lead | What it is | Verdict |
+|---|---|---|
+| Library of Congress, Alaskan Russian Church Archives: Larionov, notes on the Kodiak-Aleut language and primer, about 1865 | handwritten manuscripts (page images in the exhibit "In the Beginning Was the Word") | not usable: handwriting would have to be typed by a reader of the language; no OCR passes conditions 2 and 5. The primer is the one already taken from asna.ca |
+| archive.org "Kodiak (2005) Matthew" | the same asna.ca edition of Matthew | already in |
+| Pinart papers, 1871-1872 (Bancroft Library) | manuscript notes and texts, in Latin letters | out (Latin script; manuscripts) |
+| Kodiak tales collected by Golder, Pinart, Holmberg, Lisiansky (Lantis 1938) | published in English, French, Russian, not in Alutiiq | not Alutiiq text |
+| Glottolog entries for Tyzhnov | confirm the 1847-1848 books, made with Kosma Uchilishchev and Gerasim Zyrianov | no further title |
+
+Result: no further usable text. Under the conditions and the user's decisions the corpus
+is complete at 24,865 words.

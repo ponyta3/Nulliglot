@@ -9,6 +9,7 @@ Two kinds of file:
   * Tyzhnov 1847-1848 (Gospel of Matthew, catechism, primer): the Alutiiq text is set in a Church
     Slavonic font at 18 pt, with the "HIP" key layout (digits are accents, Latin letters are old
     letters). The Church Slavonic parallel text is the same font at 12 pt and is not taken.
+  * Terent'ev 1846 (John 1:1-17 inside Veniaminov's book): typed in Unicode, two pages.
   * Larionov 1855-1867 (primer and prayer book): typed in Unicode in two columns, Alutiiq on the
     left, Russian on the right. Only the left column at 14 pt is taken.
 
@@ -16,8 +17,10 @@ Decoding (checked against page images):
   stress and breathing marks (1 2 4 5 ~ @ $ and 3 # after a vowel) are removed;
   y Y -> у,  z s S љ -> я,  h -> ы,  Ѓ Ґ -> А,  i -> і,  { -> ў;
   к + small raised mark -> ҟ,   ¬ -> ҥ,   у + breve -> ў;
-  3 or # after л х г (Tyzhnov) and ] after л х г (Larionov) -> ӆ ҳ ӷ  (one letter for both books);
-  6 after г -> г + U+0311 (kept as printed);
+  л + 3 (Л + #) -> ӆ;  Larionov's л] -> ӆ (the same word is spelled with it in both);
+  г + tail (Tyzhnov, second font) and Larionov's г] -> ӷ;  Larionov's х] -> ҳ;
+  any other consonant + 3 keeps the mark as U+0313, + 6 as U+0311;
+  а + two dots -> ӓ,  и + bar -> ӣ,  х + bar -> х + U+0304;
   verse and item numbers (Slavonic numerals with a titlo) and footnote stars are removed.
 No model is used anywhere (condition 2).
 """
@@ -25,6 +28,7 @@ import collections
 import pathlib
 import re
 import sys
+import unicodedata
 
 import pymupdf
 
@@ -37,10 +41,12 @@ BOOKS = [  # file, kind, title
     ("catechism_1847", "hip", "Sacred History and Christian Catechism, Ilya Tyzhnov, St. Petersburg 1847"),
     ("primer_1848", "hip", "Aleut-Kodiak Primer, Ilya Tyzhnov, St. Petersburg 1848"),
     ("larionov_primer_1855", "uni", "Primer and Prayerbook, Constantine Larionov, manuscript 1855-1867"),
+    ("pascha_gospel_1846", "john", "Gospel of St. John 1:1-17, Gregory Terent'ev, in Veniaminov, "
+                                   "Observations about the Tlingit and Kodiak Languages, St. Petersburg 1846"),
 ]
 
 CYR = "Ѐ-ҁҊ-ԯ"
-WORD = re.compile(f"[{CYR}̑]+")
+WORD = re.compile(f"[{CYR}\u0304\u0308\u0311\u0313]+")
 VOWELS = "аеиоуыэюяіАЕИОУЫЭЮЯІўЎ"
 HOOK = {"л": "ӆ", "х": "ҳ", "г": "ӷ", "Л": "Ӆ", "Х": "Ҳ", "Г": "Ӷ"}
 SIMPLE = {"y": "у", "Y": "у", "z": "я", "Z": "Я", "s": "я", "S": "я", "љ": "я", "Љ": "Я", "h": "ы",
@@ -49,6 +55,11 @@ SIMPLE = {"y": "у", "Y": "у", "z": "я", "Z": "Я", "s": "я", "S": "я", "љ"
 # a Slavonic numeral: letters with a titlo (7) or one of the ready-made titlo letters, then a full stop
 NUMERAL = re.compile(r"(?<!\S)(?:[а-яА-Яіiєѕfl]{0,2}[7№G}‹l][7а-яіiєѕf]{0,3}|[взєѕf])\.(?=\s|$)")
 ENDS = ".!?"
+# Marks that the Tyzhnov editions take from a second font; the key differs from book to book
+# (Matthew C k q, catechism D h T, primer p r v). Identified on page images of Matthew; for the
+# other two books by the letter they follow and by their frequency.
+TAIL, DOTS, BAR = "CDp", "khr", "qTv"
+CONSONANT = "бвгджзклмнпрстфхцчшщҟҥӷӆҳ"
 
 
 def hip_line(spans, unknown):
@@ -67,6 +78,19 @@ def hip_line(spans, unknown):
                     out.append(" ")
                 out.extend("ҥ" for ch in text if ch == "¬")
                 end = s["bbox"][2]
+            continue
+        if font.endswith("4D24B0t00"):
+            if size >= 14.5 and out and re.match(f"[{CYR}12]", out[-1]):
+                for ch in text:
+                    if ch == "?":
+                        out.append("?")
+                    elif ch in TAIL and out[-1] in "гГ":           # г with a tail
+                        out[-1] = "ӷ" if out[-1] == "г" else "Ӷ"
+                    elif ch in DOTS and out[-1] in "аА":           # а with two dots
+                        out.append("\u0308")
+                    elif ch in BAR and out[-1] in "иИхХ":          # и, х with a bar above
+                        out.append("\u0304")
+                end = max(end or 0, s["bbox"][2])
             continue
         if not font.endswith("484830t00"):
             continue
@@ -89,20 +113,22 @@ def hip_decode(raw, unknown):
     out = []
     for ch in raw:
         prev = out[-1] if out else ""
-        if ch in "3#":
-            if prev in HOOK:
+        if ch in "3#":                                       # breathing on a vowel: dropped
+            if prev and prev in "лЛ":
                 out[-1] = HOOK[prev]
+            elif prev and prev.lower() in CONSONANT:
+                out.append("\u0313")
         elif ch == "6":
-            if prev in "гГ":
-                out.append("̑")
+            if prev and prev.lower() in CONSONANT:
+                out.append("\u0311")
         elif ch in SIMPLE:
             out.append(SIMPLE[ch])
         else:
-            if not (re.match(f"[{CYR}]", ch) or ch in " .,;:!?()-–…„\u00a0"):
+            if not (re.match(f"[{CYR}\u0304\u0308]", ch) or ch in " .,;:!?()-–…„\u00a0"):
                 unknown[ch] += 1
                 continue
             out.append(ch)
-    return re.sub(r"\s+", " ", "".join(out)).strip()
+    return unicodedata.normalize("NFC", re.sub(r"\s+", " ", "".join(out)).strip())
 
 
 def join_lines(lines):
@@ -115,7 +141,7 @@ def join_lines(lines):
             continue
         if text.endswith("-") and not text.endswith(("ъ-", "ь-")):
             text = text[:-1] + ln
-        elif text.endswith("-"):
+        elif text.endswith(("-", "–")):
             text += ln
         else:
             text += (" " if text else "") + ln
@@ -186,6 +212,35 @@ def uni_book(pdf, unknown):
     return out
 
 
+
+
+
+def john_book(pdf, unknown):
+    """The trial translation of John 1:1-17 (book pages 40-41 of Veniaminov 1846): typed in Unicode,
+    the mark of a changed consonant is typed as 3 (# after a capital). The rest of the book is
+    Russian and Tlingit and is not taken."""
+    text = ""
+    for page in pdf:
+        t = page.get_text()
+        if "ОПЫТЪ ПЕРЕВОДА НА КАДЬЯКСКІЙ" in t or text:
+            if "СЛОВАРЬ" in t:
+                break
+            body = t.split(")", 2)[2] if t.count(")") >= 2 else t     # after the header and page number
+            text += " " + body.split("*) Г. Терентьева")[0]
+    text = re.sub("[\x80-\x9f]", "", text.split("глава І.", 1)[1])   # invisible control characters
+    text = re.sub(r"-\s*\n\s*", "", text)
+    pars = [re.sub(r"\s+", " ", v).strip() for v in re.split(r"(?<!\S)\d{1,2}\.\s", text)]
+    out = []
+    for v in pars:
+        v = re.sub(r"([лЛ])[3#]", lambda m: HOOK[m.group(1)], v)
+        v = re.sub(f"(?i)(?<=[{CONSONANT}])[3#]", "\u0313", v)
+        for ch in set(re.findall(f"[^{CYR}\u0313\\s.,;:!?()–-]", v)):
+            unknown[ch] += v.count(ch)
+        if v:
+            out.append(v)
+    return out
+
+
 RUSSIAN = re.compile("[ѣщцфѢЩЦФ]|ій\\b|ія\\b")
 # Tyzhnov writes Alutiiq without these letters; a word that has one is Russian or Church Slavonic
 NOT_TYZHNOV = re.compile("[осрбцщфёэѣџќєѕОСРБЦЩФЁЭѢ]")
@@ -216,11 +271,11 @@ def main():
     for name, kind, title in BOOKS:
         unknown = collections.Counter()
         pdf = pymupdf.open(RAW / f"{name}.pdf")
-        pars = hip_book(pdf, unknown) if kind == "hip" else uni_book(pdf, unknown)
+        pars = {"hip": hip_book, "uni": uni_book, "john": john_book}[kind](pdf, unknown)
         dropped = collections.Counter()
         kept = []
         for p in pars:
-            why = keep(p, kind)
+            why = "" if kind == "john" else keep(p, kind)
             if why:
                 dropped[why] += 1
                 dropped[why + " (words)"] += len(WORD.findall(p))
