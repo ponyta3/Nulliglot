@@ -1,0 +1,28 @@
+12:08:36 ===  wikimedia
+12:08:51 bewikisource pages-articles.xml.bz2 64476264 bytes, sha1 matches
+12:08:53 bewikisource page.sql.gz 3803432 bytes, sha1 matches
+12:08:54 bewikisource page_props.sql.gz 604512 bytes, sha1 matches
+12:08:55 bewikisource categorylinks.sql.gz 1899454 bytes, sha1 matches
+12:08:57 bewikisource linktarget.sql.gz 2105340 bytes, sha1 matches
+12:08:59 bewikibooks pages-articles.xml.bz2 452581 bytes, sha1 matches
+12:09:01 bewikiquote pages-articles.xml.bz2 687511 bytes, sha1 matches
+12:09:28 be_x_oldwiki pages-articles.xml.bz2 125364163 bytes, sha1 matches
+12:09:31 be_x_oldwiki page.sql.gz 9391631 bytes, sha1 matches
+12:09:32 be_x_oldwiki page_props.sql.gz 3143124 bytes, sha1 matches
+12:09:34 be_x_oldwiki change_tag_def.sql.gz 1819 bytes, sha1 matches
+12:09:35 be_x_oldwiki change_tag.sql.gz 4563033 bytes, sha1 matches
+12:09:38 be_x_oldwiki linktarget.sql.gz 10871793 bytes, sha1 matches
+12:09:41 be_x_oldwiki categorylinks.sql.gz 9461143 bytes, sha1 matches
+12:09:43 be_x_oldwiki user_groups.sql.gz 1275 bytes, sha1 matches
+12:10:30 be_x_oldwiki stub-meta-history.xml.gz 236207083 bytes, sha1 matches
+12:11:38 bewiki pages-articles.xml.bz2 328069625 bytes, sha1 matches
+12:11:44 bewiki page.sql.gz 24706592 bytes, sha1 matches
+12:11:47 bewiki page_props.sql.gz 8079531 bytes, sha1 matches
+12:11:48 bewiki change_tag_def.sql.gz 2239 bytes, sha1 matches
+12:11:52 bewiki change_tag.sql.gz 12127629 bytes, sha1 matches
+12:11:59 bewiki linktarget.sql.gz 32193905 bytes, sha1 matches
+12:12:05 bewiki categorylinks.sql.gz 27446538 bytes, sha1 matches
+12:12:06 bewiki user_groups.sql.gz 2517 bytes, sha1 matches
+12:13:38 bewiki stub-meta-history.xml.gz 456651474 bytes, sha1 matches
+12:13:38 wikimedia: all files verified
+12:13:38 finished

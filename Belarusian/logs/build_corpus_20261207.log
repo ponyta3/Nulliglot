@@ -1,0 +1,76 @@
+=== 1. download (skipped for files already present)
+12:28:13 ===  wikimedia
+12:28:13 bewikisource pages-articles.xml.bz2 64476264 bytes, sha1 matches
+12:28:13 bewikisource page.sql.gz 3803432 bytes, sha1 matches
+12:28:13 bewikisource page_props.sql.gz 604512 bytes, sha1 matches
+12:28:13 bewikisource categorylinks.sql.gz 1899454 bytes, sha1 matches
+12:28:13 bewikisource linktarget.sql.gz 2105340 bytes, sha1 matches
+12:28:13 bewikibooks pages-articles.xml.bz2 452581 bytes, sha1 matches
+12:28:13 bewikiquote pages-articles.xml.bz2 687511 bytes, sha1 matches
+12:28:13 be_x_oldwiki pages-articles.xml.bz2 125364163 bytes, sha1 matches
+12:28:13 be_x_oldwiki page.sql.gz 9391631 bytes, sha1 matches
+12:28:13 be_x_oldwiki page_props.sql.gz 3143124 bytes, sha1 matches
+12:28:13 be_x_oldwiki change_tag_def.sql.gz 1819 bytes, sha1 matches
+12:28:13 be_x_oldwiki change_tag.sql.gz 4563033 bytes, sha1 matches
+12:28:13 be_x_oldwiki linktarget.sql.gz 10871793 bytes, sha1 matches
+12:28:13 be_x_oldwiki categorylinks.sql.gz 9461143 bytes, sha1 matches
+12:28:13 be_x_oldwiki user_groups.sql.gz 1275 bytes, sha1 matches
+12:28:13 be_x_oldwiki stub-meta-history.xml.gz 236207083 bytes, sha1 matches
+12:28:13 bewiki pages-articles.xml.bz2 328069625 bytes, sha1 matches
+12:28:13 bewiki page.sql.gz 24706592 bytes, sha1 matches
+12:28:13 bewiki page_props.sql.gz 8079531 bytes, sha1 matches
+12:28:13 bewiki change_tag_def.sql.gz 2239 bytes, sha1 matches
+12:28:13 bewiki change_tag.sql.gz 12127629 bytes, sha1 matches
+12:28:13 bewiki linktarget.sql.gz 32193905 bytes, sha1 matches
+12:28:13 bewiki categorylinks.sql.gz 27446538 bytes, sha1 matches
+12:28:13 bewiki user_groups.sql.gz 2517 bytes, sha1 matches
+12:28:13 bewiki stub-meta-history.xml.gz 456651474 bytes, sha1 matches
+12:28:13 wikimedia: all files verified
+12:28:13 finished
+=== 2. Wikisource
+kept 4397
+kept works: words dropped by the language rule 75442
+kept works: words dropped by the script rule 15361
+words kept 4157509
+words kept, basis: author died by 1973 3739642
+words kept, basis: folk work, no author 125217
+words kept, basis: no author, dated 24029
+words kept, basis: official document 268621
+words kept, scan 1589803
+words kept, typed 2567706
+=== 3. the two Wikipedias (official spelling: bewiki; classical spelling: be_x_oldwiki)
+item	documents	belarusian_words
+pages read (main namespace, not redirects)	277019	39463731
+kept	132226	31253805
+item	documents	belarusian_words
+pages read (main namespace, not redirects)	91663	14998234
+kept	54223	14198980
+=== 4. Wikibooks, Wikiquote (cleaned and counted, not part of the corpus: corpus_sources.tsv)
+=== 5. selection and duplicate removal
+wikisource: 4397 documents, 4166567 words; drop lists take 0 documents, 0 paragraphs, 0 words
+wikipedia: 132226 documents, 31566331 words; drop lists take 0 documents, 0 paragraphs, 0 words
+wikipedia_tarask: 54223 documents, 14316861 words; drop lists take 0 documents, 0 paragraphs, 0 words
+documents 190846 words 50049759
+exact copies of a whole document: 197
+document pairs that share text: 141887
+source	documents_before	words_before	documents_removed_exact_copy	words_removed_exact_copy	documents_removed_near_copy	words_removed_near_copy	documents_with_removed_passages	words_removed_passages_other_document	words_removed_passages_same_document	documents_after	words_after
+wikipedia	132226	31566331	118	7017	3128	318880	2129	383054	5960	128980	30851415
+wikipedia_tarask	54223	14316861	77	4584	4514	468244	3789	734533	5521	49632	13103978
+wikisource	4397	4166567	2	159	244	49321	96	59363	1605	4151	4056119
+TOTAL	190846	50049759	197	11760	7886	836445	6014	1176950	13086	182763	48011512
+
+words dropped, by (source of the dropped copy <- source of the kept copy):
+  wikipedia	<- wikipedia	704429
+  wikipedia_tarask	<- wikipedia_tarask	690529
+  wikipedia_tarask	<- wikipedia	513678
+  wikisource	<- wikisource	108843
+  wikipedia	<- wikisource	4522
+  wikipedia_tarask	<- wikisource	3154
+=== 6. summary
+source	documents	paragraphs	belarusian_words	other_script_words_pct	function_word_pct	bad_shape_words_pct	words_per_paragraph	longest_paragraph_words	megabytes
+wikipedia	128980	1072150	30851415	0.40	23.5	0.020	29	2046	430.0
+wikipedia_tarask	49632	431007	13103978	0.37	22.3	0.044	30	990	184.0
+wikisource	4151	146583	4056119	0.08	30.0	0.010	28	2421	48.6
+TOTAL	182763	1649740	48011512	0.36	23.7	0.025	29	2421	662.7
+=== 7. checksum (two runs must print the same line)
+data/final: 3f552c6dbaebd5ab1f4de08eaa92db5c1970295c941b05dc6aaa5be5ec607ad8

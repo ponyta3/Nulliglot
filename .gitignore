@@ -36,3 +36,7 @@ __pycache__/
 # Hindi base model: downloaded text and weights stay out of git.
 /Hindi/data/
 /Hindi/models/
+
+# Belarusian base model: downloaded text and weights stay out of git.
+/Belarusian/data/
+/Belarusian/models/
