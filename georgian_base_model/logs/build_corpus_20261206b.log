@@ -1,0 +1,133 @@
+=== 1. Wikiquote copyright filter
+wikiquote copyright filter: 356 pages, 85604 words read
+  kind film: pages	24
+  kind film: pages in	0
+  kind film: words before	4517
+  kind film: words in	0
+  kind person: pages	122
+  kind person: pages in	35
+  kind person: words before	43627
+  kind person: words in	11980
+  kind proverbs: pages	1
+  kind proverbs: pages in	1
+  kind proverbs: words before	3890
+  kind proverbs: words in	3890
+  kind theme: pages	185
+  kind theme: pages in	66
+  kind theme: words before	24941
+  kind theme: words in	4375
+  kind work: pages	24
+  kind work: pages in	8
+  kind work: words before	8629
+  kind work: words in	3132
+  pages in	110
+  pages out	246
+  paragraphs dropped inside kept pages	739
+  words in	23377
+  words out (paragraphs in kept pages)	9675
+  words out (whole pages)	52552
+  persons by verdict	copyright 90, folk 1, foreign 1, old 6, pd 42, unknown 4
+=== 1b. Legislative Herald documents with personal numbers
+documents with an 11-digit number: 194, Georgian words 195951
+damaged text (replacement character U+FFFD): 230 documents dropped whole, 287940 words; 142 paragraphs dropped in other documents, 2674 words
+=== 2. selection and duplicate removal
+wikisource: 1517 documents, 1720348 words; drop lists take 10 documents, 0 paragraphs, 273809 words
+journals: 977 documents, 2529717 words; drop lists take 0 documents, 0 paragraphs, 0 words
+voa: 4129 documents, 2662076 words; drop lists take 0 documents, 0 paragraphs, 0 words
+laws: 787 documents, 4359128 words; drop lists take 6 documents, 0 paragraphs, 120300 words
+acts_government: 13877 documents, 8236100 words; drop lists take 249 documents, 71 paragraphs, 85254 words
+acts_ministers: 9324 documents, 15316271 words; drop lists take 154 documents, 71 paragraphs, 368551 words
+acts_concourt: 1096 documents, 3425048 words; drop lists take 1 documents, 0 paragraphs, 881 words
+acts_municipal: 13584 documents, 16265389 words; drop lists take 18 documents, 0 paragraphs, 26234 words
+wikipedia: 112580 documents, 26851840 words; drop lists take 0 documents, 0 paragraphs, 0 words
+wikibooks: 377 documents, 202516 words; drop lists take 0 documents, 0 paragraphs, 0 words
+wikiquote: 356 documents, 85604 words; drop lists take 246 documents, 739 paragraphs, 62227 words
+geostat: 1224 documents, 386119 words; drop lists take 0 documents, 0 paragraphs, 0 words
+documents 159144 words 81102900
+exact copies of a whole document: 86
+document pairs that share text: 690511
+source	documents_before	words_before	documents_removed_exact_copy	words_removed_exact_copy	documents_removed_near_copy	words_removed_near_copy	documents_with_removed_passages	words_removed_passages_other_document	words_removed_passages_same_document	documents_after	words_after
+wikipedia	112580	26851840	15	832	1996	167595	1277	225485	16843	110569	26441066
+acts_municipal	13566	16239155	0	0	4534	3223868	6343	9069888	312743	9032	3632656
+acts_ministers	9170	14947720	0	0	1249	989543	4802	4322555	666538	7921	8969084
+acts_government	13628	8150846	0	0	3243	418286	2458	1362448	197280	10385	6172832
+laws	781	4238828	0	0	14	1706	406	568932	153350	767	3514840
+acts_concourt	1095	3424167	0	0	22	21290	1045	1341913	40655	1073	2020309
+voa	4129	2662076	0	0	3	412	215	26028	3581	4126	2632055
+journals	977	2529717	3	3862	4	7685	157	6217	17496	970	2494457
+wikisource	1507	1446539	7	9427	6	456	2	0	26809	1494	1409847
+geostat	1224	386119	61	8723	805	191375	89	77973	461	358	107587
+wikibooks	377	202516	0	0	20	23168	29	53828	1177	357	124343
+wikiquote	110	23377	0	0	11	3033	8	1526	0	99	18818
+TOTAL	159144	81102900	86	22844	11907	5048417	16831	17056793	1436933	147151	57537894
+
+words dropped, by (source of the dropped copy <- source of the kept copy):
+  acts_municipal	<- acts_municipal	11713699
+  acts_ministers	<- acts_ministers	4627380
+  acts_government	<- acts_government	1691754
+  acts_concourt	<- acts_concourt	1211219
+  laws	<- laws	557482
+  acts_ministers	<- acts_government	442585
+  wikipedia	<- wikipedia	359077
+  acts_municipal	<- acts_ministers	300697
+  geostat	<- geostat	275401
+  acts_ministers	<- laws	233803
+  acts_municipal	<- laws	180939
+  acts_municipal	<- acts_government	92459
+  acts_government	<- laws	86721
+  acts_concourt	<- laws	77601
+  acts_concourt	<- acts_ministers	51204
+  wikibooks	<- wikibooks	46833
+  wikibooks	<- wikipedia	30163
+  voa	<- voa	26373
+  journals	<- journals	17694
+  wikipedia	<- laws	17056
+  acts_concourt	<- journals	16664
+  laws	<- journals	12650
+  wikisource	<- wikisource	9883
+  acts_concourt	<- acts_government	6515
+  wikipedia	<- acts_government	5486
+  wikipedia	<- acts_municipal	5052
+  wikipedia	<- acts_ministers	4102
+  wikiquote	<- wikisource	3329
+  wikipedia	<- journals	2284
+  acts_municipal	<- acts_concourt	1942
+  acts_ministers	<- journals	1862
+  wikiquote	<- wikipedia	1183
+  geostat	<- wikipedia	1128
+  acts_government	<- journals	1033
+  geostat	<- acts_ministers	692
+  geostat	<- laws	619
+  laws	<- voa	506
+  wikipedia	<- voa	450
+  wikipedia	<- wikisource	239
+  wikipedia	<- acts_concourt	166
+  acts_municipal	<- journals	155
+  geostat	<- acts_government	148
+  acts_government	<- voa	87
+  acts_ministers	<- wikisource	83
+  geostat	<- acts_municipal	83
+  journals	<- wikisource	70
+  voa	<- journals	67
+  wikiquote	<- wikiquote	47
+=== 3. summary
+source	documents	paragraphs	georgian_words	other_script_words_pct	old_spelling_words_pct	sister_letter_words_pct	old_alphabet_words_pct	megabytes
+wikipedia	110569	882823	26441066	0.62	0.018	0.001	0.004	616.3
+acts_ministers	7921	567797	8969084	0.18	0.000	0.000	0.000	231.5
+acts_government	10385	340581	6172832	0.28	0.000	0.000	0.000	161.0
+acts_municipal	9032	236677	3632656	0.10	0.000	0.000	0.000	96.1
+laws	767	187404	3514840	0.05	0.000	0.000	0.000	91.1
+voa	4126	74899	2632055	0.18	0.000	0.000	0.000	60.1
+journals	970	49868	2494457	0.63	0.037	0.004	0.001	61.1
+acts_concourt	1073	31054	2020309	0.10	0.000	0.000	0.000	52.2
+wikisource	1494	41887	1409847	0.02	0.003	0.000	0.000	27.3
+wikibooks	357	5209	124343	1.89	0.016	0.000	0.000	2.9
+geostat	358	4335	107587	0.39	0.000	0.000	0.000	2.7
+wikiquote	99	1733	18818	0.01	0.005	0.000	0.000	0.4
+TOTAL	147151	2424267	57537894	0.40	0.010	0.001	0.002	1402.8
+=== 4. validation
+../survey/corpus_validation.md: 550 lines; details in ../survey/corpus_validation/
+=== 5. checksum
+data/final: 666b8ac1b0fa84d69bf9b427f486c1843f39563f8b6de6a78b620648a287b235
+validation: c498bbc60d8f2db348b5553c8afe5a0f4ab9606ae09997864a43e1a14863a97b
+exclusions: 5711b3f3d6863756ec6265e530121e29d4deedad798a21bd49d15333bb8b1f37

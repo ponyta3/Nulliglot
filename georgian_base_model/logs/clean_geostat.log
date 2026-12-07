@@ -1,0 +1,158 @@
+500 of 1696 documents read
+1000 of 1696 documents read
+1500 of 1696 documents read
+part	item	documents	georgian_words
+download manifest	home: saved	1	
+download manifest	methodology_file: saved	89	
+download manifest	methodology_file: skipped: T1 international or foreign body in the title or file name	57	
+download manifest	methodology_file: skipped: T2 manual, recommendations, glossary, classification, code or standard in the title	12	
+download manifest	methodology_file: skipped: classification lists (section rule)	23	
+download manifest	methodology_file: skipped: type	29	
+download manifest	methodology_page: saved	25	
+download manifest	news_file: saved	1018	
+download manifest	news_list: saved	130	
+download manifest	news_page: saved	1058	
+download manifest	publication_file: saved	150	
+download manifest	publication_file: skipped: type	14	
+download manifest	publication_list: saved	48	
+download manifest	publication_page: saved	159	
+download manifest	terms: saved	1	
+kept	news page	221	34029
+kept	news release pdf	916	150820
+kept	methodology page	0	0
+kept	methodology file	23	27836
+kept	publication	64	165734
+kept	all kinds	1224	378419
+excluded document (Georgian words of the source text)	methodology file: PDF with a broken character table	5	19
+excluded document (Georgian words of the source text)	methodology file: classification lists (section rule)	23	0
+excluded document (Georgian words of the source text)	methodology file: mostly forms, tables or lists (under 30% of the words are prose)	9	10739
+excluded document (Georgian words of the source text)	methodology file: not Georgian (under half of the words in Georgian script)	1	0
+excluded document (Georgian words of the source text)	methodology file: questionnaire (form number on the first pages)	19	22339
+excluded document (Georgian words of the source text)	methodology file: questionnaire (title or file name)	21	28581
+excluded document (Georgian words of the source text)	methodology file: translated or third-party: T1 international or foreign body in the title or file name	9	0
+excluded document (Georgian words of the source text)	methodology file: translated or third-party: T1 international or foreign body in the title or file name (not fetched)	57	0
+excluded document (Georgian words of the source text)	methodology file: translated or third-party: T2 manual, recommendations, glossary, classification, code or standard in the title (not fetched)	12	0
+excluded document (Georgian words of the source text)	methodology file: translated or third-party: T3 copyright line of another body on the first pages	1	0
+excluded document (Georgian words of the source text)	methodology file: type (not fetched)	29	0
+excluded document (Georgian words of the source text)	methodology file: under 40 Georgian words	1	313
+excluded document (Georgian words of the source text)	methodology page: under 40 Georgian words	25	31
+excluded document (Georgian words of the source text)	news page: exact duplicate	2	348
+excluded document (Georgian words of the source text)	news page: under 40 Georgian words	3	255
+excluded document (Georgian words of the source text)	news page: under 40 Georgian words (teaser without a PDF)	53	34
+excluded document (Georgian words of the source text)	news release pdf: PDF without a text layer (no OCR used)	1	0
+excluded document (Georgian words of the source text)	news release pdf: not Georgian (under half of the words in Georgian script)	18	374
+excluded document (Georgian words of the source text)	news release pdf: under 40 Georgian words	83	28328
+excluded document (Georgian words of the source text)	publication: PDF with a broken character table	14	86776
+excluded document (Georgian words of the source text)	publication: PDF without a text layer (no OCR used)	1	0
+excluded document (Georgian words of the source text)	publication: exact duplicate	4	27586
+excluded document (Georgian words of the source text)	publication: not Georgian (under half of the words in Georgian script)	32	167277
+excluded document (Georgian words of the source text)	publication: old-font text not converted cleanly	14	89170
+excluded document (Georgian words of the source text)	publication: translated or third-party: T3 copyright line of another body on the first pages	18	91657
+excluded document (Georgian words of the source text)	publication: translated or third-party: T3 translation named on the first pages	1	19039
+excluded document (Georgian words of the source text)	publication: type (not fetched)	14	0
+excluded document (Georgian words of the source text)	publication: under 40 Georgian words	2	14979
+removed inside kept documents	caption of a figure or table		7507
+removed inside kept documents	contact line or web address		4976
+removed inside kept documents	contents line or form field		2674
+removed inside kept documents	follows an unfinished paragraph or list		32084
+removed inside kept documents	footnote		9540
+removed inside kept documents	fragment (under 5 words)		2362
+removed inside kept documents	header or footer		76940
+removed inside kept documents	hyphen at a line end that cannot be resolved		3318
+removed inside kept documents	not a sentence (label, list item, table row)		233490
+removed inside kept documents	not georgian		36084
+removed inside kept documents	page number or number line		0
+removed inside kept documents	paragraph repeated in the document		1754
+removed inside kept documents	small print (note under a table or figure)		70595
+removed inside kept documents	source or note line		21227
+removed inside kept documents	table row or figure label		70463
+removed inside kept documents	text inside a ruled table		151402
+removed inside kept documents	unit that lost its raised digit (მ for მ³)		2025
+removed inside kept documents	unreadable font text (U+FFFD)		1723
+removed inside kept documents, by kind	news page: contact line or web address		319
+removed inside kept documents, by kind	news page: follows an unfinished paragraph or list		148
+removed inside kept documents, by kind	news page: fragment (under 5 words)		32
+removed inside kept documents, by kind	news page: not a sentence (label, list item, table row)		396
+removed inside kept documents, by kind	news page: not georgian		1070
+removed inside kept documents, by kind	news release pdf: caption of a figure or table		1172
+removed inside kept documents, by kind	news release pdf: contact line or web address		2862
+removed inside kept documents, by kind	news release pdf: follows an unfinished paragraph or list		16643
+removed inside kept documents, by kind	news release pdf: footnote		7509
+removed inside kept documents, by kind	news release pdf: fragment (under 5 words)		253
+removed inside kept documents, by kind	news release pdf: header or footer		27320
+removed inside kept documents, by kind	news release pdf: hyphen at a line end that cannot be resolved		600
+removed inside kept documents, by kind	news release pdf: not a sentence (label, list item, table row)		99832
+removed inside kept documents, by kind	news release pdf: not georgian		2067
+removed inside kept documents, by kind	news release pdf: page number or number line		0
+removed inside kept documents, by kind	news release pdf: small print (note under a table or figure)		63312
+removed inside kept documents, by kind	news release pdf: source or note line		2748
+removed inside kept documents, by kind	news release pdf: table row or figure label		5455
+removed inside kept documents, by kind	news release pdf: text inside a ruled table		69538
+removed inside kept documents, by kind	news release pdf: unit that lost its raised digit (მ for მ³)		676
+removed inside kept documents, by kind	methodology file: caption of a figure or table		8
+removed inside kept documents, by kind	methodology file: contact line or web address		202
+removed inside kept documents, by kind	methodology file: contents line or form field		2
+removed inside kept documents, by kind	methodology file: follows an unfinished paragraph or list		787
+removed inside kept documents, by kind	methodology file: footnote		2
+removed inside kept documents, by kind	methodology file: fragment (under 5 words)		84
+removed inside kept documents, by kind	methodology file: header or footer		187
+removed inside kept documents, by kind	methodology file: hyphen at a line end that cannot be resolved		425
+removed inside kept documents, by kind	methodology file: not a sentence (label, list item, table row)		6187
+removed inside kept documents, by kind	methodology file: not georgian		244
+removed inside kept documents, by kind	methodology file: page number or number line		0
+removed inside kept documents, by kind	methodology file: paragraph repeated in the document		220
+removed inside kept documents, by kind	methodology file: small print (note under a table or figure)		5
+removed inside kept documents, by kind	methodology file: source or note line		38
+removed inside kept documents, by kind	methodology file: table row or figure label		93
+removed inside kept documents, by kind	methodology file: text inside a ruled table		486
+removed inside kept documents, by kind	publication: caption of a figure or table		6327
+removed inside kept documents, by kind	publication: contact line or web address		1593
+removed inside kept documents, by kind	publication: contents line or form field		2672
+removed inside kept documents, by kind	publication: follows an unfinished paragraph or list		14506
+removed inside kept documents, by kind	publication: footnote		2029
+removed inside kept documents, by kind	publication: fragment (under 5 words)		1993
+removed inside kept documents, by kind	publication: header or footer		49433
+removed inside kept documents, by kind	publication: hyphen at a line end that cannot be resolved		2293
+removed inside kept documents, by kind	publication: not a sentence (label, list item, table row)		127075
+removed inside kept documents, by kind	publication: not georgian		32703
+removed inside kept documents, by kind	publication: page number or number line		0
+removed inside kept documents, by kind	publication: paragraph repeated in the document		1534
+removed inside kept documents, by kind	publication: small print (note under a table or figure)		7278
+removed inside kept documents, by kind	publication: source or note line		18441
+removed inside kept documents, by kind	publication: table row or figure label		64915
+removed inside kept documents, by kind	publication: text inside a ruled table		81378
+removed inside kept documents, by kind	publication: unit that lost its raised digit (მ for მ³)		1349
+removed inside kept documents, by kind	publication: unreadable font text (U+FFFD)		1723
+repetition: words in paragraphs found in 3 or more documents (digits as 0)	news page		4672
+repetition: share of the kept words	news page		0.1373
+repetition: words in paragraphs found in 3 or more documents (digits as 0)	news release pdf		60669
+repetition: share of the kept words	news release pdf		0.4023
+repetition: words in paragraphs found in 3 or more documents (digits as 0)	methodology page		0
+repetition: share of the kept words	methodology page		0.0000
+repetition: words in paragraphs found in 3 or more documents (digits as 0)	methodology file		3
+repetition: share of the kept words	methodology file		0.0001
+repetition: words in paragraphs found in 3 or more documents (digits as 0)	publication		122969
+repetition: share of the kept words	publication		0.7420
+repetition: words in paragraphs found in 3 or more documents (digits as 0)	all kinds		188313
+repetition: share of the kept words	all kinds		0.4976
+repetition: documents equal to another kept document but for digits	news page	0	0
+repetition: documents equal to another kept document but for digits	news release pdf	163	14552
+repetition: documents equal to another kept document but for digits	methodology page	0	0
+repetition: documents equal to another kept document but for digits	methodology file	0	0
+repetition: documents equal to another kept document but for digits	publication	8	1898
+kept, year 2011	all kinds	1	481
+kept, year 2014	all kinds	2	7053
+kept, year 2015	all kinds	3	12152
+kept, year 2016	all kinds	3	5795
+kept, year 2017	all kinds	4	11818
+kept, year 2018	all kinds	6	12907
+kept, year 2019	all kinds	5	13433
+kept, year 2020	all kinds	3	10102
+kept, year 2021	all kinds	8	20293
+kept, year 2022	all kinds	70	23253
+kept, year 2023	all kinds	292	66773
+kept, year 2024	all kinds	284	57031
+kept, year 2025	all kinds	268	57659
+kept, year 2026	all kinds	253	52050
+kept, year unknown	all kinds	22	27619
+

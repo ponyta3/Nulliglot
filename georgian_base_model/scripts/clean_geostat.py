@@ -38,12 +38,13 @@ Documents left out, in this order (each counted once, under the first that appli
     pages carry a form number ("კითხვარი N ...");
   - a document left with fewer than --min-words Georgian words;
   - a methodology file of which less than 30% of the words are left (forms, tables, lists);
-  - an exact duplicate of a document already kept (same letters).
+  - an exact duplicate of a document already kept (the same text, spaces aside; a text that
+    differs in a single digit is not a duplicate).
 
 Removed inside a document (prose only):
   - PDF: text inside ruled tables (found from the ruled lines only: the layout model that
     PyMuPDF's find_tables would otherwise use is switched off, see `extract`); lines in the top
-    or bottom 9% of a page that occur on two or more pages (headers, footers), page numbers;
+    20% or bottom 12% of a page that occur on two or more pages (headers, footers), page numbers;
     contents lines and form fields (dot leaders); rows whose parts stand apart on one baseline
     (table rows, figure labels); footnotes; lines set more than 1.5 points smaller than the
     body text (notes under tables and figures); a paragraph with a hyphen at a line end when
@@ -51,12 +52,16 @@ Removed inside a document (prose only):
   - HTML: tables, scripts, navigation;
   - captions of figures and tables, "source:" and "note:" lines, contact lines (e-mail, web
     address, telephone);
+  - PDF: a paragraph in which the unit "მ" stands alone before a word (the PDF reader takes
+    raised digits out as footnote marks, so "მ³" comes out as "მ");
   - paragraphs with U+FFFD or unreadable font text; paragraphs that are not Georgian
     (textutil.is_georgian, 90% of the words);
   - every paragraph that is not a sentence (does not end in . ! ? …), except a short heading
-    that stands directly above a kept sentence paragraph (in a PDF: bold or larger type);
-  - a sentence paragraph that directly follows an unfinished paragraph or a list item ending
-    in ";" or "," (it is the end of a list or of a paragraph that was cut);
+    (10 words at most, no digits, brackets or % sign) that stands directly above a kept
+    sentence paragraph (in a PDF: bold or larger than that paragraph);
+  - a sentence paragraph that follows a list item ending in ";" or ",", or (PDF) a paragraph of
+    the same type that was left open (no sentence end, last line full) with no finished
+    paragraph in between: it is the end of a list or of a paragraph cut by a figure or a page;
   - a paragraph that occurs twice in one document.
 Paragraphs that repeat between documents are NOT removed; SUMMARY.tsv gives the measure (share
 of words in paragraphs that occur in 3 or more kept documents after digits are replaced by 0).
@@ -67,7 +72,7 @@ depends only on the saved files: two runs give identical files.
 import argparse, collections, glob, gzip, hashlib, html, json, os, re, subprocess, sys, urllib.parse
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from textutil import KA, KAW, OTHERW, is_georgian, nwords, tidy, html_paragraphs
-from download_geostat import region, media_links, methodology_files, page_title, title_rule, SECTION_OUT
+from download_geostat import region, media_links, news_teaser_words, methodology_files, page_title, title_rule, SECTION_OUT
 
 MASK = re.compile(r"\d+")
 SENT_END = re.compile(r"[.!?…][)\]\"“”»'’]*$")
@@ -76,8 +81,10 @@ SOURCE = re.compile(r"^\W*(?:წყარო|წყაროები|შენ�
 CONTACT = re.compile(r"@|www\.|https?:|\.ge\b|ტელ\s*[.:]|ტელეფონი|ფაქსი|ელ\.?\s*-?\s*ფოსტა|საკონტაქტო პირი", re.I)
 LEADER = re.compile(r"(?:\.\s?){4,}|…{2,}|_{4,}")
 MODERN_LETTER = re.compile("[ა-ჰ]")
-BULLET = re.compile(r"^[►•▪■●○◦‣➢➤✓✔·\uf0b7\uf0a7\uf0d8\uf0fc]\s*")
+BULLET = re.compile(r"^[►•▪■●○◦‣➢➤✓✔⦁∙·\ue000-\uf8ff]\s*")
+BULLET_IN = re.compile(r"[►•▪■●○◦‣➢➤✓✔⦁∙\ue000-\uf8ff]")
 UNFINISHED = re.compile(r"[;,]$|[^\W_]$|[)\]“”\"]$")
+LOST_EXPONENT = re.compile(r"(?<![ა-ჰ.\-])მ(?=\s+[ა-ჰ(])")       # read_pdf takes raised digits out as footnote marks
 QUESTIONNAIRE = re.compile(r"კითხვარი(?![ა-ჰ])")
 FORM_NO = re.compile(r"კითხვარი\s*(?:N|№|#)\s*\d")
 RIGHTS = re.compile(r"©|ყველა უფლება დაცულია|all rights reserved", re.I)
@@ -143,40 +150,46 @@ def pdf_paragraphs(d):
         seen, prev = set(), None
         for l in p["lines"]:
             x0, y0, x1, y1, size, flag, text = l
-            sizes[size] += len(text)
-            if y1 < 0.09 * p["h"] or y0 > 0.91 * p["h"]: seen.add(MASK.sub("0", tidy(text)))
+            if nwords(text) >= 8 and len(KA.findall(text)) >= 0.8 * len(text.replace(" ", "")) and not any(a <= (x0 + x1) / 2 <= c and b <= (y0 + y1) / 2 <= e for a, b, c, e in p["tables"]):
+                sizes[round(size)] += len(text)                         # the type size of the running text
+            if y1 < 0.2 * p["h"] or y0 > 0.88 * p["h"]: seen.add(MASK.sub("0", tidy(text)))
             if prev and abs(size - prev[4]) <= 0.6 and 0.8 * size <= y0 - prev[1] <= 3 * size and abs(x0 - prev[0]) <= 4 * size:
                 pitch[round(size)][round((y0 - prev[1]) * 2) / 2] += 1
             prev = l
         edge.update(seen)
-    body = sizes.most_common(1)[0][0] if sizes else 10.0
+    # the largest size that sets 30% or more of the long lines of words (notes are often long too)
+    body = float(max([k for k, v in sizes.items() if v >= 0.3 * sum(sizes.values())] or [10]))
     def usual(size):
         c = pitch.get(round(size))
         return min(c.most_common(1)[0][0], 2.2 * size) if c and sum(c.values()) >= 3 else 1.3 * size
     out = []                                             # paragraphs of the document
-    last_body = None                                     # last body paragraph of the previous page, if it runs on
+    pending = None                                       # a paragraph that runs on to the next page
+    EDGE = ("header or footer", "page number or number line", "footnote")
     for p in pages:
         paras, cur, prev = [], None, None
         right = max([l[2] for l in p["lines"] if abs(l[4] - body) <= 0.6] or [p["w"]])
+        rows = []                                        # the parts of one baseline are one line
         for x0, y0, x1, y1, size, flag, text in p["lines"]:
+            if not tidy(text): continue
+            r = rows[-1] if rows else None
+            if r and (abs(y0 - r[1]) < 0.3 * size or abs(y1 - r[3]) < 0.3 * size) and x0 >= r[2] - 0.5 * size:
+                r[7] = r[7] or x0 - r[2] > 2 * size                     # parts standing apart: a table row, labels
+                r[2] = x1; r[5] |= flag & 8; r[6] += " " + text
+            else: rows.append([x0, y0, x1, y1, size, flag, text, False])
+        for x0, y0, x1, y1, size, flag, text, apart in rows:
             t = tidy(text)
-            if not t: continue
             cx, cy = (x0 + x1) / 2, (y0 + y1) / 2
             why = None
             if any(a <= cx <= c and b <= cy <= e for a, b, c, e in p["tables"]): why = "text inside a ruled table"
             elif LEADER.search(t): why = "contents line or form field"
             elif re.fullmatch(r"[\d\s\-–—|/.]+", t): why = "page number or number line"
-            elif (y1 < 0.09 * p["h"] or y0 > 0.91 * p["h"]) and edge[MASK.sub("0", t)] >= 2: why = "header or footer"
+            elif (y1 < 0.2 * p["h"] or y0 > 0.88 * p["h"]) and edge[MASK.sub("0", t)] >= 2: why = "header or footer"
             elif flag & 1: why = "footnote"
             elif cur is not None and cur["why"] == "footnote" and abs(size - prev["size"]) <= 0.6 and 0 < y0 - prev["y0"] <= 1.6 * usual(size):
                 why = "footnote"                                         # the next lines of a footnote
             elif size < body - 1.5: why = "small print (note under a table or figure)"
             line = {"x0": x0, "y0": y0, "x1": x1, "size": size, "bold": bool(flag & 2), "bad": bool(flag & 8), "t": text, "why": why}
-            if cur is not None and why == cur["why"] and abs(y0 - prev["y0"]) < 0.3 * size and x0 >= prev["x1"] - 0.5 * size:
-                if x0 - prev["x1"] > 2 * size: cur["row"] = True          # parts standing apart on one baseline
-                prev["t"] += " " + text; prev["x1"] = x1; cur["x1"] = max(cur["x1"], x1)
-                prev["bad"] = prev["bad"] or line["bad"]
-                continue
+            if why is None and apart: why = "table row or figure label"
             new = cur is None or why != cur["why"] or abs(size - prev["size"]) > 0.6 or line["bold"] != prev["bold"]
             if not new:
                 dy = y0 - prev["y0"]
@@ -186,12 +199,12 @@ def pdf_paragraphs(d):
                 fits = prev["x1"] + 0.25 * size + (x1 - x0) * len(word) / max(len(t), 1) < max(cur["x1"], x1) - 0.5 * size
                 new = not (0 < dy <= 1.3 * usual(size)) or not (left or centred) or (left and fits)
             if new:
-                cur = {"lines": [line], "why": why, "x1": x1, "size": size, "bold": line["bold"], "row": False}
+                cur = {"lines": [line], "why": why, "x1": x1, "size": size, "bold": line["bold"]}
                 paras.append(cur)
             else:
                 cur["lines"].append(line); cur["x1"] = max(cur["x1"], x1)
             prev = line
-        first, tail = True, None
+        recs = []
         for q in paras:
             parts = []
             for l in q["lines"]:
@@ -201,17 +214,26 @@ def pdf_paragraphs(d):
                     parts[-1] = parts[-1][:-1] + "-\x01" + t                                      # decided by resolve_hyphens
                 else: parts.append(t)
             rec = {"text": tidy(" ".join(parts)), "size": q["size"], "bold": q["bold"], "why": q["why"],
-                   "bad": any(l["bad"] for l in q["lines"]), "full": q["lines"][-1]["x1"] >= right - 3 * q["size"]}
-            if rec["why"] is None and q["row"]: rec["why"] = "table row or figure label"
-            is_body = rec["why"] is None and abs(rec["size"] - body) <= 0.6 and not rec["bold"]
-            if is_body and first and last_body is not None:
-                last_body["text"] = tidy(last_body["text"] + " " + rec["text"]); last_body["full"] = rec["full"]
-                last_body["bad"] = last_body["bad"] or rec["bad"]
-                rec = last_body
-            else: out.append(rec)
-            if is_body: first = False; tail = rec
-        # the last body paragraph of the page runs on when it has no sentence end and a full last line
-        last_body = tail if tail is not None and not SENT_END.search(tail["text"]) and tail["full"] and nwords(tail["text"]) >= 6 else None
+                   "bad": any(l["bad"] for l in q["lines"]), "full": q["lines"][-1]["x1"] >= right - 3 * q["size"],
+                   "x0": min(l["x0"] for l in q["lines"]), "x1": q["x1"], "lines": len(q["lines"])}
+            rec["body"] = rec["why"] is None and not rec["bold"]
+            # a paragraph is open when it has no sentence end and its last line is full: it was cut
+            rec["open"] = rec["body"] and rec["full"] and nwords(rec["text"]) >= 6 and not re.search(r"[.!?…:;][)\]\"“”»'’]*$", rec["text"])
+            recs.append(rec)
+        # a paragraph cut by the end of a page is joined with the first paragraph of the next page, when
+        # it has two lines or more, nothing but headers, footers, page numbers and footnotes stands
+        # between them and both have the same type size and the same left and right edge; in every
+        # other case it stays open and `prose` drops what follows
+        inner = [r for r in recs if r["why"] not in EDGE]
+        nxt = inner[0] if inner else None
+        if pending is not None and nxt and nxt["body"] and pending["lines"] >= 2 and abs(nxt["size"] - pending["size"]) <= 0.6 \
+                and abs(nxt["x0"] - pending["x0"]) <= body and nxt["x1"] <= pending["x1"] + body \
+                and (nxt["lines"] == 1 or nxt["x1"] >= pending["x1"] - 1.5 * body):
+            pending["text"] = tidy(pending["text"] + " " + nxt["text"]); pending["bad"] = pending["bad"] or nxt["bad"]
+            pending["full"] = nxt["full"]; pending["open"] = nxt["open"]; pending["lines"] += nxt["lines"]
+            recs.remove(nxt); inner = [pending] + inner[1:]
+        out.extend(recs)
+        pending = inner[-1] if inner and inner[-1]["open"] else None
     return out, body
 
 def resolve_hyphens(p, vocab, compounds):
@@ -243,19 +265,30 @@ def prose(paras, pdf, body=None):
         elif SOURCE.match(p): v = "source or note line"
         elif len(p) < 400 and CONTACT.search(p): v = "contact line or web address"
         elif not is_georgian(p.replace("\x01", "")): v = "not georgian"
+        elif BULLET_IN.search(p): v = NOT                                   # list items run together
+        elif pdf and LOST_EXPONENT.search(p): v = "unit that lost its raised digit (მ for მ³)"
         elif SENT_END.search(p): v = "keep" if w >= 5 else "fragment (under 5 words)"
-        elif 1 <= w <= 14 and not re.search(r"[,;:]$", p) and len(MASK.findall(p)) <= 2 and (not pdf or q["bold"] or q["size"] > body + 0.5): v = "heading?"
+        elif 1 <= w <= 10 and not re.search(r"[,;:]$|[\d()%]", p): v = "heading?"
         else: v = NOT
         verdict.append(v)
     kept, had = [], set()
     for k, (q, v) in enumerate(zip(paras, verdict)):
         if v == "heading?":
-            v = "keep" if k + 1 < len(paras) and verdict[k + 1] == "keep" and SENT_END.search(paras[k + 1]["text"]) else NOT
+            nxt = paras[k + 1] if k + 1 < len(paras) else None
+            v = "keep" if nxt and verdict[k + 1] == "keep" and SENT_END.search(nxt["text"]) and (not pdf or (q["bold"] and not nxt["bold"]) or q["size"] > nxt["size"] + 0.5) else NOT
             verdict[k] = "heading" if v == "keep" else v
-        elif v == "keep" and k and verdict[k - 1] == NOT:
+        elif v == "keep" and not pdf and k and verdict[k - 1] == NOT:
             b = paras[k - 1]
-            if (nwords(b["text"]) >= 6 or b["text"][-1:] in ";,") and UNFINISHED.search(b["text"]) and (not pdf or (abs(b["size"] - q["size"]) <= 0.6 and not b["bold"])):
-                v = "follows an unfinished paragraph or list"
+            if (nwords(b["text"]) >= 6 or b["text"][-1:] in ";,") and UNFINISHED.search(b["text"]): v = "follows an unfinished paragraph or list"
+        elif v == "keep" and pdf:                        # look back to the last finished paragraph of the same type
+            nearest = True
+            for i in range(k - 1, max(-1, k - 400), -1):
+                b = paras[i]
+                if not b["body"] or abs(b["size"] - q["size"]) > 0.6: continue
+                if SENT_END.search(b["text"]): break
+                if b.get("open") or (nearest and b["text"][-1:] in ";,"):
+                    v = "follows an unfinished paragraph or list"; break
+                nearest = False
         if v == "keep":
             key = "".join(KAW.findall(q["text"]))
             if key in had: v = "paragraph repeated in the document"
@@ -293,7 +326,7 @@ def candidates(root, man):
         docs.append(d)
     def num(f): return int(re.search(r"_(\d+)\.html\.gz$", f).group(1))
     for f in sorted(glob.glob(f"{root}/pages/news_[0-9]*.html.gz"), key=num):
-        nid = str(num(f)); seg = region(open_page(root, f"news_{nid}"))
+        nid = str(num(f)); markup = open_page(root, f"news_{nid}"); seg = region(markup)
         m = re.search(r"class='news-items-text'>(.*?)(?:<div class='news-items-price|<div class='social-static-icons|$)", seg, re.S)
         inner = m.group(1) if m else ""
         t = re.search(r"<h3>(.*?)</h3>", inner, re.S); title = text_of(t.group(1)) if t else ""
@@ -301,7 +334,7 @@ def candidates(root, man):
         inner = re.sub(r"<h3>.*?</h3>|<p id='date'>.*?</p>", "", inner, flags=re.S)
         paras = html_paragraphs(inner, skip_tables=True)
         url = f"https://www.geostat.ge/ka/single-news/{nid}"
-        if nwords(" ".join(paras)) >= 40:
+        if news_teaser_words(markup) >= 40:                  # the downloader's test: the attachments were not fetched
             docs.append({"id": f"news_{nid}", "url": url, "kind": "news page", "title": title, "year": year, "paras_html": paras})
             continue
         pdfs = [(mid, u) for mid, u in media_links(seg) if urllib.parse.urlparse(u).path.lower().endswith(".pdf")][:4]
@@ -437,7 +470,7 @@ def main():
         if d["status"] != "kept": continue
         head = [d["title"]] if d["title"] and is_georgian(d["title"]) and not (d["paras"] and "".join(KAW.findall(d["paras"][0])) == "".join(KAW.findall(d["title"]))) else []
         d["out"] = head + d["paras"]
-        h = hashlib.sha1("".join(KAW.findall(" ".join(d["paras"]))).encode()).hexdigest()
+        h = hashlib.sha1(re.sub(r"\s+", "", " ".join(d["paras"])).encode()).hexdigest()       # letters, digits and signs
         if h in seen: d["status"] = "excluded: exact duplicate of " + seen[h]
         else: seen[h] = d["id"]
     kept = [d for d in docs if d["status"] == "kept"]

@@ -177,7 +177,7 @@ is built (tokenizer, pre-training) until the user approves it.
   |---|---|---|---|
   | Wikipedia | 110,569 | 26,441,066 | 0.62% |
   | Official acts: ministers and other state bodies | 7,921 | 8,969,084 | 0.18% |
-  | Official acts: Parliament, President, Government | 10,385 | 6,172,739 | 0.28% |
+  | Official acts: Parliament, President, Government | 10,385 | 6,172,832 | 0.28% |
   | Official acts: municipalities and autonomous republics | 9,032 | 3,632,656 | 0.10% |
   | Laws and codes | 767 | 3,514,840 | 0.05% |
   | Voice of America, original group (text from the live site, fetched 4 to 6 Dec 2026) | 4,126 | 2,632,055 | 0.18% |
@@ -185,19 +185,24 @@ is built (tokenizer, pre-training) until the user approves it.
   | Official acts: Constitutional Court | 1,073 | 2,020,309 | 0.10% |
   | Wikisource, literature | 1,494 | 1,409,847 | 0.02% |
   | Wikibooks | 357 | 124,343 | 1.89% |
+  | Geostat (National Statistics Office): releases, publications, methodology notes | 358 | 107,587 | 0.39% |
   | Wikiquote | 99 | 18,818 | 0.01% |
-  | Total | 146,793 | 57,430,214 | |
+  | Total | 147,151 | 57,537,894 | |
 
-  - Legal text (the five rows from the Legislative Herald, matsne.gov.ge) is 24,309,628 words,
-    42.3% of the corpus. Added on 6 Dec 2026 because the user asked for more words (laws and
+  - Legal text (the five rows from the Legislative Herald, matsne.gov.ge) is 24,309,721 words,
+    42.2% of the corpus. Added on 6 Dec 2026 because the user asked for more words (laws and
     codes first, then every other type of act). All are official documents, not protected
     (Article 8(1)(a)); cleaned by `scripts/clean_matsne.py` into `data/clean/matsne/` (38,668
     documents, 47,061,328 words before the corpus build).
-  - Duplicates: 81.0 million words went into the build and 57.4 million came out. Most of the
+  - Duplicates: 81.1 million words went into the build and 57.5 million came out. Most of the
     difference is official acts repeating each other (municipal acts fall from 16.2 to 3.6
     million words). The copy kept follows a fixed order: Wikisource, journals, Voice of
     America, laws, government acts, ministers' acts, Constitutional Court acts, municipal
-    acts, Wikipedia, Wikibooks, Wikiquote.
+    acts, Wikipedia, Wikibooks, Wikiquote, Geostat.
+  - Geostat (added 6 Dec 2026): the site's terms allow any use, also commercial, with Geostat
+    named as the source. 378,419 words were kept by the cleaner and 107,587 reach the corpus,
+    because monthly releases and yearly editions repeat each other (805 documents removed as
+    near-copies). Translated and third-party documents are left out. See `survey/geostat.md`.
   - Check against the official site (`scripts/matsne_fidelity.py`, 40 pages of all types): the
     crawl copy is identical to the site piece by piece; in the cleaned text 81 words in
     159,814 differ (about 1 in 2,000; mostly a space inside or between words).
@@ -225,7 +230,7 @@ is built (tokenizer, pre-training) until the user approves it.
 
 ## Not decided yet
 
-- Whether the share of legal text (42.3% since 6 Dec 2026) should be capped before training. Common-court and Supreme Court decisions are not used (personal data).
+- Whether the share of legal text (42.2% since 6 Dec 2026) should be capped before training. Common-court and Supreme Court decisions are not used (personal data).
 - Whether to ask the National Library for permission (typed classics, newspaper scans).
 - Where the human-written passage questions for the instruction model come from.
 - Model size, vocabulary size and context length; these follow from the corpus size.

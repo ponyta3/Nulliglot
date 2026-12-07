@@ -18,6 +18,7 @@ acts_municipal	in	8	matsne	matsne/clean_stats.tsv	id	status=kept;type=municipal 
 wikipedia	in	9	wikipedia					Georgian Wikipedia, CC BY-SA 4.0
 wikibooks	in	10	wikibooks					Georgian Wikibooks, CC BY-SA 4.0
 wikiquote	in	11	wikiquote				wikiquote_copyright_drops.tsv	Georgian Wikiquote, CC BY-SA 4.0; quotations of authors still in copyright are dropped (wikiquote_copyright.py)
+geostat	in	12	geostat	geostat/clean_stats.tsv	id	status=kept		National Statistics Office of Georgia (geostat.ge): news, press releases, methodology notes and publications; the site's terms allow any use, also commercial, with Geostat named; translated and third-party documents left out (clean_geostat.py); added 6 Dec 2026
 wikisource_copyright	out		wikisource/b_copyright					author died after 1955 or alive: in copyright
 wikisource_translation	out		wikisource/c_translation					translations into Georgian
 wikisource_archaic	out		wikisource/d_archaic					Old and Middle Georgian (before about 1800): not the modern language

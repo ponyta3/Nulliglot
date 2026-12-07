@@ -1,10 +1,15 @@
 """Fetch the Georgian text of the National Statistics Office of Georgia (Geostat, www.geostat.ge/ka).
 
-    python download_geostat.py <raw_dir> [--pause 1.5] [--max-hours 3] [--phases news,methodology,publications] [--max-mb 80]
+    python download_geostat.py <raw_dir> [--pause 1.5] [--max-hours 3] [--phases news,methodology,publications]
+                               [--max-mb 80] [--list-only]
+
+--list-only: for the publications, fetch the folder pages only and print how many items there
+are (to see what is left); the item pages and their files are not fetched.
 
 <raw_dir> is data/raw. Licence basis and rules: survey/geostat.md.
 
 What is fetched, in this order (the order is the priority when --max-hours ends the run):
+  0. the terms of use page (the licence basis), in every run, whatever --phases says;
   1. the news archive listing (/ka/news?page=N), which names every news item and press release;
   2. the methodology section: the category pages of the menu "მეთოდოლოგია" (read from the home
      page) and the PDF and HTML files they link to;
@@ -39,9 +44,9 @@ Layout under <raw_dir>/geostat/:
   robots.txt            the robots.txt that was obeyed
   manifest.tsv          id, url, kind, status, bytes, sha256, fetched (one line per answer; the
                         last line of an id counts)
-ids: home, news_list_<page>, news_<n>, meth_cat_<n>, pub_root, pub_cat_<n>[_p<page>],
+ids: terms, home, news_list_<page>, news_<n>, meth_cat_<n>, pub_root, pub_cat_<n>[_p<page>],
 pub_item_<n>, file_<media n>.
-kinds: home, news_list, news_page, news_file, methodology_page, methodology_file,
+kinds: terms, home, news_list, news_page, news_file, methodology_page, methodology_file,
 publication_list, publication_page, publication_file.
 Progress is printed (send it to logs/download_geostat.log).
 Exit code: 0 finished, 2 stopped because the site refused, 3 stopped by robots.txt, 4 stopped
@@ -53,6 +58,7 @@ from textutil import nwords
 
 UA = "research-downloader/1.0"
 SITE = "https://www.geostat.ge"
+TERMS = SITE + "/ka/page/monacemta-gamoyenebis-pirobebi"
 REFUSED = (401, 403, 429, 503)
 FETCH_EXT = (".pdf", ".html", ".htm")
 METH_FALLBACK = [121, 120, 122, 809, 119, 552, 125, 124, 123, 555, 730]
@@ -264,7 +270,7 @@ def phase_methodology(f):
             f.get(f"file_{mid}", u, "methodology_file", SECTION_OUT.get(c) or title_rule(title, u)); files += 1
     log(f"methodology: {len(seen)} category pages, {files} linked files")
 
-def phase_publications(f):
+def phase_publications(f, list_only=False):
     root = f.page("pub_root", f"{SITE}/ka/archive", "publication_list")
     if root is None: raise Stop(2, "the publications page could not be read")
     todo = [(x, 1) for x in dict.fromkeys(re.findall(r"/ka/single-categories/(\d+)", region(root)))]
@@ -283,7 +289,9 @@ def phase_publications(f):
             if (c, int(x)) not in seen: todo.append((c, int(x)))
         for x in re.findall(r"/ka/single-archive/(\d+)", seg):
             if x not in items: items.append(x)
-    log(f"publications: {len({c for c, _ in seen})} folders, {len(items)} items")
+    saved = sum(os.path.exists(f"{f.root}/pages/pub_item_{x}.html.gz") for x in items)
+    log(f"publications: {len({c for c, _ in seen})} folders, {len(items)} items, {saved} item pages saved")
+    if list_only: return
     for x in sorted(items, key=int, reverse=True):
         t = f.page(f"pub_item_{x}", f"{SITE}/ka/single-archive/{x}", "publication_page")
         if t is None: continue
@@ -295,17 +303,18 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("raw"); ap.add_argument("--pause", type=float, default=1.5)
     ap.add_argument("--max-hours", type=float, default=3.0); ap.add_argument("--max-mb", type=float, default=80)
-    ap.add_argument("--phases", default="news,methodology,publications")
+    ap.add_argument("--phases", default="news,methodology,publications"); ap.add_argument("--list-only", action="store_true")
     a = ap.parse_args()
     phases = a.phases.split(",")
     f = Fetcher(f"{a.raw}/geostat", max(1.5, a.pause), a.max_hours, a.max_mb)
     log(f"=== start; phases {phases}; {len(f.state)} ids in the manifest")
     code = 0
     try:
+        f.get("terms", TERMS, "terms")
         ids = news_ids(f) if "news" in phases else []
         if "methodology" in phases: phase_methodology(f)
         if "news" in phases: phase_news_pages(f, ids)
-        if "publications" in phases: phase_publications(f)
+        if "publications" in phases: phase_publications(f, a.list_only)
         log(f"finished: {f.fetched} answers saved in this run")
     except Stop as s:
         log(f"STOPPED: {s.why} ({f.fetched} answers saved in this run)"); code = s.code
