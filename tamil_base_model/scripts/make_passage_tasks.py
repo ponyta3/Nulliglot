@@ -15,6 +15,13 @@ Tasks
     next_sentence        the sentence after a given sentence
     prev_sentence        the sentence before a given sentence
     headline             (Wikinews only) the headline of a news item, given its text
+  Only as extra training rows (--extra), added on 7 Dec 2026 so that the model learns to find
+  a short piece of a passage from a question-like line, which is what a free question about a
+  passage needs:
+    fill_blank           a sentence of the passage is given with one to three words replaced
+                         by a line; the answer is the missing words
+    word_after           two words that follow each other in the passage are given; the answer
+                         is the word after them
 
 Each task has two instruction wordings (INSTRUCTIONS); a row takes one of them by a hash.
 
@@ -83,6 +90,10 @@ INSTRUCTIONS = {
                       "கீழே உள்ள பத்தியில் “{x}” என்ற வாக்கியத்திற்குப் பின் எந்த வாக்கியம் வருகிறது? அதை மட்டும் எழுதுக."],
     "prev_sentence": ["பின்வரும் பத்தியில் “{x}” என்ற வாக்கியத்திற்கு முன் வரும் வாக்கியத்தை மட்டும் எழுதுக.",
                       "கீழே உள்ள பத்தியில் “{x}” என்ற வாக்கியத்திற்கு முன் எந்த வாக்கியம் வருகிறது? அதை மட்டும் எழுதுக."],
+    "fill_blank": ["பின்வரும் பத்தியைப் படித்து, இந்த வாக்கியத்தில் கோடிட்ட இடத்தில் வர வேண்டிய சொல்லை அல்லது சொற்களை மட்டும் எழுதுக: “{x}”",
+                   "கீழே உள்ள பத்தியின்படி, இந்த வாக்கியத்தின் கோடிட்ட இடத்தை நிரப்பும் சொல் அல்லது சொற்கள் எவை? அவற்றை மட்டும் எழுதுக: “{x}”"],
+    "word_after": ["பின்வரும் பத்தியில் “{x}” என்ற சொற்களை அடுத்து வரும் சொல்லை மட்டும் எழுதுக.",
+                   "கீழே உள்ள பத்தியில் “{x}” என்ற சொற்களுக்குப் பின் எந்தச் சொல் வருகிறது? அதை மட்டும் எழுதுக."],
     "headline": ["பின்வரும் செய்திக்கு ஒரு தலைப்பு எழுதுக.",
                  "கீழே உள்ள செய்திக்குப் பொருத்தமான தலைப்பை எழுதுக."],
 }
@@ -93,6 +104,8 @@ ALLOWED = re.compile(r"^[஀-௿A-Za-z0-9 ,;:\-–—'\"‘’“”()%/.?!]+$")
 INNER_END = re.compile(r"[.?!…]")
 TITLES = {"திரு", "திருமதி", "செல்வி", "டாக்டர்", "முனைவர்", "பேரா", "புலவர்", "பண்டித", "வித்துவான்", "தோழர்"}
 CUT = re.compile(r"(?<=[.?!])\s+")
+PLAIN_WORD = re.compile(r"^(?:[஀-௿]+|[0-9]+)$")        # a Tamil word or a number, no punctuation
+TRAIL = ",;:.?!'\"’”)"
 
 
 def h(s):
@@ -208,6 +221,32 @@ def answer(task, sents, text, rng):
                 if TAMIL_WORD.match(t) and len(BASE.findall(t)) >= 4 and text.count(t) == 1: cand.append((t, s))
         if not cand: return None
         return rng.choice(sorted(cand))
+    if task == "fill_blank":
+        cand = {1: [], 2: [], 3: []}
+        for s in sents:
+            t = s.split()
+            if len(t) < 6 or text.count(s) != 1: continue
+            for n in (1, 2, 3):
+                for i in range(len(t) - n + 1):
+                    last = t[i + n - 1].rstrip(TRAIL)
+                    words = t[i:i + n - 1] + [last]
+                    if not all(PLAIN_WORD.match(w) for w in words): continue
+                    if not any(w.isdigit() or len(BASE.findall(w)) >= 4 for w in words): continue
+                    span = " ".join(words)
+                    if text.count(span) != 1: continue
+                    blank = " ".join(t[:i] + ["______" + t[i + n - 1][len(last):]] + t[i + n:])
+                    cand[n].append((blank, span))
+        sizes = [n for n in cand if cand[n]]
+        if not sizes: return None
+        return rng.choice(sorted(cand[rng.choice(sizes)]))
+    if task == "word_after":
+        t = " ".join(sents).split(); cand = []
+        for i in range(len(t) - 2):
+            c = t[i + 2].rstrip(TRAIL)
+            if TAMIL_WORD.match(t[i]) and TAMIL_WORD.match(t[i + 1]) and PLAIN_WORD.match(c) \
+                    and text.count(t[i] + " " + t[i + 1]) == 1:
+                cand.append((t[i] + " " + t[i + 1], c))
+        return rng.choice(sorted(cand)) if cand else None
     if len(sents) < 3: return None
     idx = [i for i in range(len(sents) - 1)] if task == "next_sentence" else [i for i in range(1, len(sents))]
     idx = [i for i in idx if len(sents[i].split()) <= 20 and "“" not in sents[i] and "”" not in sents[i]
@@ -235,8 +274,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("final_dir"); ap.add_argument("tokenizer_dir"); ap.add_argument("out_dir")
     ap.add_argument("--limit-docs", type=int, default=0)
-    ap.add_argument("--extra", default="", help="more training rows of one task, as task=rows (for example last_words=6000); "
-                    "written to train_extra_<task>.jsonl, the other files stay the same")
+    ap.add_argument("--extra", default="", help="more training rows of tasks, as task=rows[,task=rows] (for example "
+                    "last_words=6000,fill_blank=10000); written to train_extra_<task>.jsonl, the other files stay the same")
     a = ap.parse_args()
     from tokenizers import Tokenizer
     tok = Tokenizer.from_file(os.path.join(a.tokenizer_dir, "tokenizer.json"))
@@ -288,10 +327,11 @@ def main():
             row = {"id": rid, "task": "headline", "instruction": ins, "input": body, "output": title, "doc": rel}
             row["tokens"] = ntok(ins) + ntok(body) + ntok(title)
             if row["tokens"] <= MAX_TOKENS: rows.append(row)
-        if sp == "train" and a.extra:
+        for spec in (a.extra.split(",") if sp == "train" and a.extra else []):
             # More rows of one task, from passages of training documents that do not carry this
-            # task yet. Own random numbers, so the rows above do not change.
-            task, want = a.extra.split("="); want = int(want)
+            # task yet. Own random numbers per task, so the rows above and the other extra
+            # files do not change.
+            task, want = spec.split("="); want = int(want)
             used = {row["id"] for row in rows}
             rng2 = random.Random(SEED + 1000 + len(task)); extra = []
             for r in range(PER_DOC[sp]):

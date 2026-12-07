@@ -446,6 +446,28 @@ no model, tokenizer or data with them.
     to greedy generation with repetition penalty 1.2 and at most 160 new tokens. The test
     numbers above were made with the test script's own settings (no penalty for the passage
     tasks and IndicQA, 1.1 for questions without a passage).
+- **7 Dec 2026: more data for free questions about a passage (decided by the user: chaii,
+  more template tasks, and government exam papers if they pass).**
+  - Government exam papers: not used, they fail the licence rule. TNPSC (tnpsc.gov.in, web
+    policy): "Contents of this website may not be reproduced partially or fully, without due
+    permission". Directorate of Government Examinations (dge.tn.gov.in): all rights reserved.
+    UPSC: reproduction only "after taking proper permission", and its papers are not in
+    Tamil. With written permission from TNPSC its question papers and answer keys could be
+    used later.
+  - chaii: `scripts/chaii_prepare.py`. 368 Tamil rows; each holds a whole Wikipedia article,
+    so the passage is cut around the answer (at most 250 words, median 229). 333 rows kept
+    (21 passages with too much other script, 6 answers not Tamil, 6 repeats, 2 that overlap
+    an IndicQA validation or test passage). Licence: Apache 2.0, any purpose, by the
+    competition rules as given in a web search result; the rules page itself needs a login
+    and was not read. Wikipedia passages: same exception as IndicQA.
+  - Two new template tasks from the strict corpus, training rows only
+    (`make_passage_tasks.py --extra`): `fill_blank` (a sentence of the passage with one to
+    three words replaced by a line; 10,000 rows) and `word_after` (the word after two given
+    words; 3,000 rows). The Tamil wordings were written by Claude and still have to be read
+    by a Tamil speaker.
+  - `data/instruct/set_qa3/`: 67,386 training rows (8,113 Aya, 58,135 passage tasks, 805
+    IndicQA and 333 chaii questions). Validation and test files are identical to `set_qa2`.
+    One run with all three additions, `d_qa3_rep10_lr5e-5_ep3`, same settings as run c.
 
 ## Not decided yet
 

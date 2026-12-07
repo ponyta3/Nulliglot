@@ -30,8 +30,10 @@ Every row has: id, kind (aya or passage), task, instruction, input (empty for ay
   with kind `indicqa`; test_indicqa.jsonl holds only the test passages. All questions about
   one passage are in one part. --out names the output folder (default `set`; the first set,
   without IndicQA in training, is kept as it is).
-- With --passage-extra FILE the rows of that file (more training rows of one passage task,
-  made by make_passage_tasks.py --extra) are added to train.jsonl.
+- With --passage-extra FILE[,FILE] the rows of those files (more training rows of a passage
+  task, made by make_passage_tasks.py --extra) are added to train.jsonl.
+- With --qa-extra FILE the rows of that file (chaii questions cut to passages by
+  chaii_prepare.py, kind `indicqa`) are added to train.jsonl. Validation and test are unchanged.
 """
 import collections, hashlib, json, os, sys
 
@@ -48,7 +50,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("root"); ap.add_argument("tok_dir")
     ap.add_argument("--indicqa-train", action="store_true"); ap.add_argument("--out", default="set")
-    ap.add_argument("--passage-extra", default="", help="a file in <instruct_dir>/passage/ with more training rows (make_passage_tasks.py --extra)")
+    ap.add_argument("--passage-extra", default="", help="files in <instruct_dir>/passage/ with more training rows (make_passage_tasks.py --extra), separated by commas")
+    ap.add_argument("--qa-extra", default="", help="a file under <instruct_dir> with more training questions about a passage, in the row format of the set (chaii_prepare.py)")
     a = ap.parse_args()
     root, tok_dir = a.root, a.tok_dir
     from tokenizers import Tokenizer
@@ -65,12 +68,14 @@ def main():
         for r in load(os.path.join(root, "passage", sp + ".jsonl")):
             sets[sp].append({"id": r["id"], "kind": "passage", "task": r["task"],
                              "instruction": r["instruction"], "input": r["input"], "output": r["output"]})
-    if a.passage_extra:
-        have = {r["id"] for r in sets["train"]}
-        for r in load(os.path.join(root, "passage", a.passage_extra)):
+    have = {r["id"] for r in sets["train"]}
+    for name in (a.passage_extra.split(",") if a.passage_extra else []):
+        for r in load(os.path.join(root, "passage", name)):
             assert r["id"] not in have
+            have.add(r["id"])
             sets["train"].append({"id": r["id"], "kind": "passage", "task": r["task"],
                                   "instruction": r["instruction"], "input": r["input"], "output": r["output"]})
+    qa_extra = load(os.path.join(root, a.qa_extra)) if a.qa_extra else []
     stats = collections.Counter()
     from huggingface_hub import hf_hub_download
     p = hf_hub_download("ai4bharat/IndicQA", "data/indicqa.ta.json", repo_type="dataset",
@@ -93,6 +98,7 @@ def main():
                 (qa_test if sp == "test" else sets[sp]).append(r)
     with open(os.path.join(out, "test_indicqa.jsonl"), "w", encoding="utf-8") as o:
         for r in qa_test: o.write(json.dumps(r, ensure_ascii=False) + "\n")
+    sets["train"] += qa_extra                              # checked against the held-out passages just below
     held = {r["input"] for r in qa_test}
     assert not any(r["input"] in held for sp in sets for r in sets[sp] if r["kind"] == "indicqa")
     assert not {r["input"] for r in sets["train"] if r["kind"] == "indicqa"} & {r["input"] for r in sets["val"] if r["kind"] == "indicqa"}
