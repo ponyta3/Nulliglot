@@ -1,0 +1,66 @@
+10:45:22 === oai
+10:45:22 host civilizationresearches.journals.humanities.tsu.ge delay 1.0 s
+10:45:22 host eugb.ge delay 1.0 s
+10:45:22 host interpretation.tsu.ge delay 1.0 s
+10:45:25 civres oai: 1 pages
+10:45:28 interpretation oai: 1 pages
+10:45:44 eugb oai: 4 pages
+10:45:44 === pages
+10:45:58 civres pages: 9 of 9
+10:48:03 interpretation pages: 66 of 66
+10:56:31 eugb pages: 361 of 361
+10:56:31 === records
+adr	17	in: CC BY-SA 4.0
+adr	68	out: no licence on the record or its page
+apk	19	in: CC BY 4.0
+apk	36	out: licence CC BY-NC-ND 4.0
+civres	9	in: CC BY 4.0
+constcourt	82	in: CC BY 2.0
+constcourt	1	out: foreign author, translated (author note in Latin script)
+constcourt	8	out: the colophon puts this article under a non-commercial licence (translated foreign author)
+constcourt	5	out: translation (translation note on the first pages)
+dialogue	62	in: CC BY-SA 4.0
+dialogue	16	out: no licence on the record or its page
+dialogue	2	out: translation section
+eeu	17	in: CC BY 4.0
+eeu	25	out: no licence on the record or its page
+eugb	126	in: CC BY-SA 4.0
+eugb	221	out: licence CC BY-NC-SA 4.0
+eugb	14	out: no licence on the record or its page
+healthecosoc	116	in: CC BY 4.0
+healthecosoc	93	in: CC BY-SA 4.0
+hos	118	in: CC BY 4.0
+hos	112	in: CC BY-SA 4.0
+hos	10	out: no licence on the record or its page
+hos	21	out: translation section
+icl	32	in: CC BY 4.0
+icl	1	out: no licence on the record or its page
+interpretation	64	in: CC BY 4.0
+interpretation	2	out: no licence on the record or its page
+kly	73	in: CC BY 4.0
+kly	554	out: no licence on the record; the article page prints only the journal's general licence terms
+lawandworld	427	in: CC BY-SA 4.0
+lawandworld	28	out: no licence on the record or its page
+legalmethods	33	in: CC BY-SA 4.0
+legalmethods	27	out: licence CC BY-NC-ND 4.0
+legalmethods	5	out: translation section
+linguistics	13	in: CC BY 4.0
+linguistics	1	out: translation section
+orbeliani	42	in: CC BY-SA 4.0
+orbeliani	25	out: no licence on the record or its page
+orbeliani	9	out: translation section
+philosophy	24	in: CC BY 4.0
+philosophy	2	out: licence CC BY-NC-ND 4.0
+philosophy	1	out: translation section
+zneni	5	in: CC BY 4.0
+10:56:33 === galleys
+10:56:50 civres galleys: 9 of 9 IN records have a file
+10:56:56 HTTP 404 https://interpretation.tsu.ge/index.php/main/article/download/13/12
+10:57:21 HTTP 404 https://interpretation.tsu.ge/index.php/main/article/download/26/24
+10:57:23 HTTP 404 https://interpretation.tsu.ge/index.php/main/article/download/27/26
+10:57:34 HTTP 404 https://interpretation.tsu.ge/index.php/main/article/download/33/35
+10:57:36 HTTP 404 https://interpretation.tsu.ge/index.php/main/article/download/34/36
+10:57:38 HTTP 404 https://interpretation.tsu.ge/index.php/main/article/download/35/37
+10:58:58 interpretation galleys: 58 of 64 IN records have a file
+11:00:47 eugb galleys: 126 of 126 IN records have a file
+11:00:47 finished

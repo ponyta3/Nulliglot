@@ -52,6 +52,10 @@ JOURNALS = {
     "linguistics": "https://openjournals.ge/index.php/linguistics",
     "zneni": "https://openjournals.ge/index.php/zneni",
     "eeu": "https://journals.eeu.edu.ge/index.php/collection-of-scientific-papers",
+    # added 7 Dec 2026 (fourth search round, survey/search_round4_scholarly.md)
+    "eugb": "https://eugb.ge/index.php/111",
+    "interpretation": "https://interpretation.tsu.ge/index.php/main",
+    "civres": "https://civilizationresearches.journals.humanities.tsu.ge/index.php/civilizationresearches",
 }
 CONSTCOURT = "https://constcourt.ge/ka/journal"
 

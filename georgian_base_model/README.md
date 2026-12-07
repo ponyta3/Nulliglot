@@ -125,10 +125,14 @@ is built (tokenizer, pre-training) until the user approves it.
 
 - 4 Dec 2026: open-access journals fetched and cleaned on the laptop (`scripts/journal_records.py`,
   `download_journals.py`, `extract_journals.py`, `clean_journals.py`; two runs give the same
-  files). The licence is read per article (`survey/exclusions/journal_records.tsv`): of 2,130
-  records in 15 journals, 1,285 carry CC BY or CC BY-SA. Kept: 977 articles, 2,522,179
-  Georgian words. The largest: Law and World 666,421; Herald of Oriental Studies 439,811;
-  Health Policy, Economics and Sociology 356,958; Journal of Constitutional Law 317,028.
+  files). The licence is read per article (`survey/exclusions/journal_records.tsv`): of 2,566
+  records in 18 journals, 1,484 carry CC BY or CC BY-SA. Kept: 1,074 articles, 2,694,812
+  Georgian words. The largest: Law and World 666,422; Herald of Oriental Studies 439,813;
+  Health Policy, Economics and Sociology 356,961; Journal of Constitutional Law 317,030.
+  Three journals were added on 7 Dec 2026 after the fourth search round (Text and
+  Interpretation 85,116; Globalization and Business 60,856, its CC BY-SA articles only;
+  Civilization Researches 26,629). That round found no other source that passes; see
+  `survey/search_round4_scholarly.md` and `survey/search_round4_public_media.md`.
   Left out: 845 records with another licence or none (554 of them in the Yearbook of
   Kartvelian Linguistics, which states its licence for the journal only); 266 English or
   Russian articles; translations; scanned PDFs with no text layer (no OCR). Old fonts
@@ -179,23 +183,23 @@ is built (tokenizer, pre-training) until the user approves it.
   | Official acts: ministers and other state bodies | 7,921 | 8,969,084 | 0.18% |
   | Official acts: Parliament, President, Government | 10,385 | 6,172,832 | 0.28% |
   | Official acts: municipalities and autonomous republics | 9,032 | 3,632,656 | 0.10% |
-  | Laws and codes | 767 | 3,514,840 | 0.05% |
+  | Laws and codes | 767 | 3,514,779 | 0.05% |
   | Voice of America, original group (text from the live site, fetched 4 to 6 Dec 2026) | 4,126 | 2,632,055 | 0.18% |
-  | Journals (15) | 970 | 2,494,457 | 0.63% |
+  | Journals (18) | 1,067 | 2,667,180 | 0.65% |
   | Official acts: Constitutional Court | 1,073 | 2,020,309 | 0.10% |
   | Wikisource, literature | 1,494 | 1,409,847 | 0.02% |
   | Wikibooks | 357 | 124,343 | 1.89% |
   | Geostat (National Statistics Office): releases, publications, methodology notes | 358 | 107,587 | 0.39% |
   | Master's theses, Business and Technology University (Zenodo), 2019 to 2022 | 16 | 126,677 | 2.05% |
   | Wikiquote | 99 | 18,818 | 0.01% |
-  | Total | 147,167 | 57,664,571 | |
+  | Total | 147,264 | 57,837,233 | |
 
-  - Legal text (the five rows from the Legislative Herald, matsne.gov.ge) is 24,309,721 words,
-    42.2% of the corpus. Added on 6 Dec 2026 because the user asked for more words (laws and
+  - Legal text (the five rows from the Legislative Herald, matsne.gov.ge) is 24,309,660 words,
+    42.0% of the corpus. Added on 6 Dec 2026 because the user asked for more words (laws and
     codes first, then every other type of act). All are official documents, not protected
     (Article 8(1)(a)); cleaned by `scripts/clean_matsne.py` into `data/clean/matsne/` (38,668
     documents, 47,061,328 words before the corpus build).
-  - Duplicates: 81.2 million words went into the build and 57.7 million came out. Most of the
+  - Duplicates: 81.4 million words went into the build and 57.8 million came out. Most of the
     difference is official acts repeating each other (municipal acts fall from 16.2 to 3.6
     million words). The copy kept follows a fixed order: Wikisource, journals, Voice of
     America, laws, government acts, ministers' acts, Constitutional Court acts, municipal
@@ -235,7 +239,7 @@ is built (tokenizer, pre-training) until the user approves it.
 
 ## Not decided yet
 
-- Whether the share of legal text (42.2% since 6 Dec 2026) should be capped before training. Common-court and Supreme Court decisions are not used (personal data).
+- Whether the share of legal text (42.0% on 7 Dec 2026) should be capped before training. Common-court and Supreme Court decisions are not used (personal data).
 - The National Library is not asked for permission (user, 6 Dec 2026); its collections stay out.
 - Where the human-written passage questions for the instruction model come from.
 - Model size, vocabulary size and context length; these follow from the corpus size.

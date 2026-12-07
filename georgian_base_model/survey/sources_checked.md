@@ -38,3 +38,21 @@ half of them rulings that an appeal is inadmissible. Not fetched.
 | Voice of America articles about Georgia without a byline (3,822 articles, 939,130 words) | group "cannot be told" | Out: public domain, but not shown to be original |
 | Geostat (geostat.ge) | releases, publications, methodology | In the corpus since 6 Dec 2026: licence passes (terms page: any purpose, also commercial, with Geostat named). 378,419 words cleaned, 107,587 after the removal of repeats; translated and third-party documents out. See `geostat.md` |
 | National Library typed collections | | Out. Usable only with written permission from the library; the user decided on 6 Dec 2026 not to ask. Nothing downloaded |
+
+## Checked on 7 Dec 2026 (fourth round): wide search for non-legal text
+
+Asked for by the user (aim: 50 million non-legal words). Full findings:
+`search_round4_scholarly.md` and `search_round4_public_media.md`.
+
+| Source | Result |
+|---|---|
+| Globalization and Business; Text and Interpretation; Civilization Researches | In (per-article CC BY or CC BY-SA): 97 articles, 172,601 words |
+| Gori State University, three journals (sciencejournals.ge) | Out by the per-article rule: CC BY 4.0 is stated for each journal as a whole and printed on every article page, not in the article's own record. 1.5 to 2.2 million words (estimate). Open for the user to decide |
+| openscience.ge (National Science Library repository) | Out: theses carry no licence; CC BY 4.0 appears only in DOI metadata for 393 items and it is not shown who set it |
+| State Audit Office reports; Public Defender reports | Out: "all rights reserved" on the body's own site; not clearly official documents under Article 8(1)(a) |
+| Journal of Law (TSU), Economic Profile, Herald of Law, Vectors of Social Sciences | Out: licence statements conflict or are journal-wide only |
+| Georgian Wikinews and Wikivoyage test projects, ge.boell.org CC BY posts | Pass, but about 0.06 million words together and partly translated: not added |
+| News sites, NGOs, ministries, National Bank, Parliament records | Out: no licence, all rights reserved, reuse by consent only, or automated access refused |
+
+Note: Zenodo's robots.txt disallows its search address, which `scripts/download_zenodo.py`
+used on 6 Dec. The script is not to be run again as it is.
