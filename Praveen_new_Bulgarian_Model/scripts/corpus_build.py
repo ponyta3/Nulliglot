@@ -5,6 +5,10 @@
 Sources are given in order of priority: when two sources hold the same text, the copy in the
 source named first is kept. A source whose file is missing is reported and skipped.
 
+Before anything else every document is polished (see polish() below): leftover HTML entities,
+control and private-use characters, letter-spaced headings, editorial "see the PDF" notes and,
+in the State Gazette, table rows whose cells ran together.
+
 Steps (text is compared as its sequence of Bulgarian words in lower case, so spacing and
 punctuation do not matter):
   1. A document that is word for word the same as an earlier one is dropped.
@@ -15,12 +19,67 @@ punctuation do not matter):
      alone: set phrases of a sitting ("Моля, гласувайте.") repeat by nature.
   4. A document left with fewer than 30 Bulgarian words is dropped.
 
-Writes <final_dir>/<source>.jsonl (same fields as the input), dedup_stats.tsv (per source) and
+Writes <final_dir>/<source>.jsonl (same fields as the input), polish_stats.tsv, dedup_stats.tsv (per source) and
 dedup_removed.tsv (every dropped document, with the reason, and words lost per trimmed one).
 Deterministic: input order is kept and hashes are SHA-1, not Python's hash().
 """
-import collections, hashlib, json, os, sys
+import collections, hashlib, html, json, os, re, sys, unicodedata
 from bgtext import WORD, is_bg_word
+
+# ---- polish ------------------------------------------------------------------------------
+ENT = re.compile(r"&#(\d{1,6});")
+CTRL = re.compile(r"[\x00-\x09\x0b-\x1f\x7f-\x9f\ufffd\ue000-\uf8ff]")
+# Symbol-font characters stored in the private-use area, and Word's control characters.
+CTRL_MAP = {"\x1e": "-", "\x1f": "", "\x15": "§", "\uf02d": "-", "\uf02b": "+", "\uf026": "&",
+            "\uf0b0": "°", "\uf06f": "°", "\uf0e5": "∑", "\uf00f": "", "\uf009": "", "\uf008": ""}
+ACCENT = {"à": "а", "á": "а", "ò": "о", "ó": "о", "î": "о", "ờ": "о", "ù": "ѝ"}
+ACC_RE = re.compile(r"(?<=[А-Яа-я])[àáòóîờù]|[àáòóîờù](?=[А-Яа-я])|(?<=[А-Яа-я] )ù(?= [А-Яа-я])")
+SPACED = re.compile(r"(?<![^\W\d_])(?:[А-ЯA-Z] ){3,}[А-Я](?![^\W\d_])")
+ORD = ("ПЪРВА|ВТОРА|ТРЕТА|ЧЕТВЪРТА|ПЕТА|ШЕСТА|СЕДМА|ОСМА|ДЕВЕТА|ДЕСЕТА|"
+       "ПЪРВИ|ВТОРИ|ТРЕТИ|ЧЕТВЪРТИ|ПЕТИ|ШЕСТИ|СЕДМИ|ОСМИ|ДЕВЕТИ|ДЕСЕТИ")
+SPLIT = re.compile(rf"^(ЧАСТ|ДЯЛ|ГЛАВА|РАЗДЕЛ)({ORD})$|^(РЕПУБЛИКА)(БЪЛГАРИЯ)$|^(СЛУЖЕБНА)(БЕЛЕЖКА)$|"
+                   r"^(ЗДРАВЕН)(СЕРТИФИКАТ)$|^(КОНСТАТИВЕН)(ПРОТОКОЛ)$|^(ЕВРОПЕЙСКА)(ОБЩНОСТ)$|"
+                   r"^(КОНТРОЛНА)(КАРТА)$|^(ДНЕВЕН)(РЕД)$|^(СОЦИАЛЕН)(ДОКЛАД)$|^(ГОДИШЕН)(ОТЧЕТ)$|"
+                   r"^(ПОЛЕТЕН)(ЛИСТ)$|^(БИЗНЕС)(ПЛАН)$")
+PDF_NOTE = re.compile(r"Забележка на редакцията: виж[^.§\n]{0,80}?PDF-а на броя\.?")
+GLUED = re.compile(r"[А-Яа-я]{36,}")
+pstats = collections.Counter()
+
+def _ent(m, cyr):
+    n = int(m.group(1))
+    if cyr and 192 <= n <= 255: return chr(n + 0x350)      # a windows-1251 letter written as a Latin-1 entity
+    return chr(n) if n < 0x110000 else ""
+
+def _close(m):
+    w = m.group().replace(" ", "")
+    if len(set(w)) < 3: return m.group()                     # Х Х Х Х placeholders
+    s = SPLIT.match(w)
+    return " ".join(g for g in s.groups() if g) if s else w
+
+def polish(name, text):
+    """Return the text of one document with leftover debris repaired or removed."""
+    if "&" in text:
+        cyr = sum(1 for m in ENT.finditer(text) if 192 <= int(m.group(1)) <= 255) >= 20
+        new = html.unescape(ENT.sub(lambda m: _ent(m, cyr), text))
+        if new != text: pstats[name, "documents with HTML entities decoded"] += 1
+        text = new.replace("\u2011", "-").replace("\ufdd3", "-").replace("\u0301", "").replace("\xa0", " ")
+        text = ACC_RE.sub(lambda m: ACCENT[m.group()], text)
+    if CTRL.search(text):
+        pstats[name, "documents with control or private-use characters removed"] += 1
+        text = CTRL.sub(lambda m: CTRL_MAP.get(m.group(), " "), text)
+    out = []
+    for p in text.split("\n\n"):
+        if name == "legislation":
+            if "PDF-а на броя" in p:
+                p = PDF_NOTE.sub(" ", p); pstats[name, "editorial 'see the PDF' notes removed"] += 1
+            if GLUED.search(p):
+                pstats[name, "paragraphs dropped: table cells run together"] += 1; continue
+        if SPACED.search(p):
+            p = SPACED.sub(_close, p); pstats[name, "paragraphs with letter-spaced words closed up"] += 1
+        p = "\n".join(x for x in (re.sub(r"[ \t]+", " ", l).strip() for l in p.split("\n")) if x)
+        if p: out.append(p)
+    return unicodedata.normalize("NFC", "\n\n".join(out))
+# ------------------------------------------------------------------------------------------
 
 FINAL, SRCS = sys.argv[1], [a.split("=", 1) for a in sys.argv[2:]]
 os.makedirs(FINAL, exist_ok=True)
@@ -41,6 +100,7 @@ with open(f"{FINAL}/dedup_stats.tsv", "w") as stats, open(f"{FINAL}/dedup_remove
         with open(path, encoding="utf-8") as src, open(f"{FINAL}/{name}.jsonl", "w", encoding="utf-8") as out:
             for line in src:
                 d = json.loads(line)
+                d["text"] = polish(name, d["text"])
                 paras = [p for p in d["text"].split("\n\n") if p.strip()]
                 keys = [key(p) for p in paras]
                 n = sum(k[0] for k in keys)
@@ -73,3 +133,7 @@ with open(f"{FINAL}/dedup_stats.tsv", "w") as stats, open(f"{FINAL}/dedup_remove
         row = (f"{name}\t{c['docs_in']}\t{c['words_in']}\t{c['docs_out']}\t{c['words_out']}\t{c['same']}\t{c['earlier']}\t"
                f"{c['short']}\t{c['rep_par']}\t{c['rep_words']}")
         stats.write(row + "\n"); stats.flush(); print(row, flush=True)
+
+with open(f"{FINAL}/polish_stats.tsv", "w", encoding="utf-8") as f:
+    f.write("source\twhat\tcount\n")
+    for (name, what), n in sorted(pstats.items()): f.write(f"{name}\t{what}\t{n}\n"); print(name, what, n, sep="\t")
