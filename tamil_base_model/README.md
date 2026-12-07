@@ -418,7 +418,34 @@ no model, tokenizer or data with them.
     6,000 more from training documents (`train_extra_last_words.jsonl`; the other files are
     unchanged, same md5), and `make_instruct_set.py --indicqa-train --passage-extra ...
     --out set_qa2` made `data/instruct/set_qa2/` (validation and test files identical to
-    `set_qa`). The run `c_qa_rep10_lw8k_lr5e-5_ep3` on this set is waiting in the Hopper queue.
+    `set_qa`). The run `c_qa_rep10_lw8k_lr5e-5_ep3` on this set uses the settings of `b_qa_rep10_lr5e-5_ep3`.
+- **6 Dec 2026: run with the extra "last three words" rows, and its final test.** Best
+  checkpoint after 2 epochs (lowest `val_loss`). Validation: `val_loss` 1.5405 (run b:
+  1.5074), "last three words" 83% of 60 rows (b: 50%), mean of the eight passage tasks 92.1%
+  (b: 89.6%), IndicQA exact 12.9% of 116 (b: 18.1%; 15 against 21 questions). The final test
+  (`runs_instruct/c_qa_rep10_lw8k_lr5e-5_ep3/test/`), run once, beside run b:
+
+  | Test | Run b | Run c (extra rows) |
+  |---|---|---|
+  | Last three words (100 rows) | 52.0% | 80.0% |
+  | Passage tasks, all 1,800 rows exact | 89.7% | 91.2% |
+  | Passage tasks, mean of the eight tasks | 87.5% | 91.0% |
+  | Headline word F1 (31 rows) | 0.32 | 0.33 |
+  | IndicQA exact (243 questions) | 18.1% | 16.9% |
+  | IndicQA word F1 | 0.24 | 0.25 |
+  | IndicQA answer is a piece of the passage | 71.6% | 70.4% |
+  | Questions without a passage: loss per answer token | 3.18 | 3.20 |
+  | Questions without a passage: short answer found (87 rows) | 9.2% | 11.5% |
+
+  - Run c is better on the task that was fixed and equal on the rest within what these row
+    counts can show (IndicQA: 41 against 44 questions). Run b has the lower `val_loss`, so the
+    choice of c is made on the task scores, with both test results in view; this is said here
+    because it is not the rule used before.
+  - **Chosen instruction model: `c_qa_rep10_lw8k_lr5e-5_ep3`** (Hopper:
+    `models_instruct/c_qa_rep10_lw8k_lr5e-5_ep3/best/`). Its `generation_config.json` is set
+    to greedy generation with repetition penalty 1.2 and at most 160 new tokens. The test
+    numbers above were made with the test script's own settings (no penalty for the passage
+    tasks and IndicQA, 1.1 for questions without a passage).
 
 ## Not decided yet
 
