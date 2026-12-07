@@ -46,13 +46,34 @@ corpus; it is recorded here because it was checked.
 
 ## The corpus on 7 December 2026
 
-41.7 million Hindi words (a word is a run of Devanagari letters), after duplicate removal.
+47.3 million Hindi words (a word is a run of Devanagari letters), after duplicate removal.
 
 | Source | Documents | Paragraphs | Hindi words | Words not in Devanagari |
 |---|---|---|---|---|
-| Hindi Wikipedia | 79,678 articles | 752,448 | 34,212,799 | 0.34% |
+| Hindi Wikipedia | 79,679 articles | 752,454 | 34,212,947 | 0.34% |
 | Hindi Wikisource | 239 books | 140,918 | 7,509,835 | 0.04% |
-| Total | 79,917 | 893,366 | 41,722,634 | 0.28% |
+| pmindia.gov.in speeches given in Hindi, 2014 to 2026 | 1,617 speeches | 50,965 | 3,541,213 | 1.86% |
+| Allahabad High Court orders written in Hindi, 2019 to 2026 | 4,400 orders | 38,709 | 2,009,251 | 0.00% |
+| Total | 85,935 | 983,046 | 47,273,246 | 0.39% |
+
+The two sources added on 7 December 2026:
+
+- pmindia.gov.in: 2,250 Hindi speech pages downloaded (8 failed). The site does not say in
+  which language a speech was given, and the Hindi text of a speech given in English is a
+  translation. A speech is kept only when it has a form of address used before a
+  Hindi-speaking audience (साथियों, भाइयों और बहनों, देशवासियों): 1,681 speeches, 3.66M
+  words. Left out: 499 speeches without one (0.53M words, mostly summits and visits
+  abroad), 45 with a note that all or part was in Gujarati, 25 under 100 words. The rule is
+  a heuristic. The embedded social-media posts are removed.
+- Allahabad High Court: 6,187 orders written in Hindi found among 19,802 candidate files
+  (3,900 from 2023, 1,639 from 2025; the bucket has almost no 2024 files of the main
+  bench). The PDF text layer stores the Devanagari letters in the wrong order, so the
+  pages were drawn at 300 dpi and read with Tesseract and its Hindi-only model
+  (13,138 pages). Cleaned: 6,004 orders, 3.27M words; duplicate removal takes 1.26M words
+  of repeated standard wording (bail orders). OCR accuracy by proxy: 2.07% of the words
+  are not in the Wikipedia and Wikisource vocabulary, against 1.10% in the pmindia text;
+  no page has been checked by hand yet. The orders name accused persons, victims and
+  witnesses; whether to keep the source is the user's decision (open).
 
 How the number came about:
 
@@ -74,7 +95,7 @@ sources (the level of running Hindi prose); 0.025% of the words have a letter se
 Devanagari does not allow; the average paragraph has 47 words, and 26 paragraphs are longer
 than 2,000 words.
 
-This is a third of the 120 million words aimed at in the other projects. The sources that
+This is 39% of the 120 million words aimed at in the other projects. The sources that
 could add more, and the decision each one needs, are in `survey/sources.md`.
 
 ## Rules added for Hindi
@@ -97,6 +118,8 @@ could add more, and the decision each one needs, are in `survey/sources.md`.
 | `clean_wikisource.py` | proofread pages to one text file per book; drops translations, dictionaries, other languages |
 | `wikipedia_origin.py` | who created each article, translation-tool tags, bot accounts, categories |
 | `clean_wikipedia.py` | one text file per article; page exclusions and paragraph rules (also Wikibooks, Wikiversity) |
+| `download_pmindia.py`, `clean_pmindia.py` | the Hindi speech pages of pmindia.gov.in; speech text only, translations left out |
+| `download_allahabad.py`, `ocr_allahabad.py`, `clean_allahabad.py` | Allahabad High Court orders in Hindi: selection from the metadata, PDFs, Hindi-only OCR, cleaning |
 | `corpus_dedup.py`, `corpus_sources.tsv` | selection of sources and removal of repeated text |
 | `corpus_summary.py` | counts per source |
 | `textutil.py`, `wikitext.py` | shared: word counting, the script and language rules, markup removal |
@@ -111,3 +134,12 @@ The scripts are adapted from `georgian_base_model/scripts/`.
   and joined on the laptop: 41.7M words. Wikibooks and Wikiversity cleaned, counted and left
   out. The corpus validation report of the Georgian project (character inventory, leftover
   markup, samples per source) has not been run for Hindi yet.
+- 7 Dec 2026 (later): the user accepted the pmindia.gov.in reuse wording and chose the
+  Allahabad High Court judgments and the Parliament debates of 1952 to 1965. pmindia and
+  Allahabad downloaded, cleaned and joined: 47.3M words. Parliament: reachable through
+  elibrary.sansad.in (12,457 original-language records for 1952 to 1965), all scans with
+  Hindi and English in two columns; a first test with the Hindi-only OCR model on a 1965
+  page fails condition 5 (the old अ is read as श्र, the columns are merged), so it needs
+  its own OCR pipeline and accuracy test before any text is taken. `build_corpus.sh` has
+  not been run end to end with the new steps.
+
