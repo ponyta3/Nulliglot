@@ -1,0 +1,6 @@
+pages by namespace: [(0, 456745), (4, 8898), (6, 14), (8, 666), (10, 18578), (12, 19), (14, 98796), (100, 1246), (118, 127), (828, 360)]
+redirects: 146494
+main-namespace pages (not redirects): 313422
+Cyrillic words in their raw wikitext: 126964477
+size classes: {'1000+': 23786, '200-999': 146643, 'under 50': 32942, '50-199': 110051}
+

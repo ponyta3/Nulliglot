@@ -1,0 +1,22 @@
+13:18:53 bgwiki pages-articles.xml.bz2 ok
+13:18:54 bgwiki sha1sums.txt ok
+13:18:55 bgwiki sha1 matches
+13:18:57 bgwikisource pages-articles.xml.bz2 ok
+13:18:58 bgwikisource sha1sums.txt ok
+13:18:59 bgwikisource page.sql.gz ok
+13:19:01 bgwikisource page_props.sql.gz ok
+13:19:01 bgwikisource sha1 matches
+13:19:02 bgwikibooks pages-articles.xml.bz2 ok
+13:19:03 bgwikibooks sha1sums.txt ok
+13:19:03 bgwikibooks sha1 matches
+13:19:05 bgwikiquote pages-articles.xml.bz2 ok
+13:19:06 bgwikiquote sha1sums.txt ok
+13:19:06 bgwikiquote sha1 matches
+13:19:07 bgwikinews pages-articles.xml.bz2 ok
+13:19:08 bgwikinews sha1sums.txt ok
+13:19:08 bgwikinews sha1 matches
+13:19:18 parlamint ok
+13:19:19 parlamint md5 matches
+2.5K	data/raw/manifest.tsv
+145M	data/raw/parlamint
+475M	data/raw/wikimedia

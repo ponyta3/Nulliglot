@@ -26,6 +26,16 @@ Re-check of 3 December 2026 (no new training):
 - Results: `adapters/passage_qa_eval_2026-12-03.json`, `adapters/perplexity_eval_2026-12-03.json`
   and `adapters/<run>/recheck_2026-12-03/`.
 
+Continued pre-training of 6 and 7 December 2026 (`bulgarian_pretraining/`, see its README):
+
+- The base model was trained further on 82.7M words of native Bulgarian text (Wikipedia,
+  National Assembly transcripts, Wikisource, Wikinews). Validation perplexity fell from 48.3 to
+  10.7.
+- The new base model still picks the right word from a passage at chance (23%, chance 25%).
+  The passage lowers answer perplexity a little more than before.
+- The adapters here belong to the original `iamshnoo/bul_100m`; no instruction model has been
+  tuned on the new base.
+
 ## Layout
 
 | Path | Content |
@@ -41,6 +51,7 @@ Re-check of 3 December 2026 (no new training):
 | `adapters/<run>/` | per run: settings, training log, samples, evaluation results; weights are release assets |
 | `logs/` | full training and evaluation logs from the laptop |
 | `hopper.sh`, `hopper_jobs/`, `hopper_activity.log` | Slurm jobs and the record of every command run on the Hopper cluster |
+| `bulgarian_pretraining/` | continued Bulgarian-only pre-training of the base model: source survey, cleaners, training script, results |
 | `hopper/` | files copied back from the Hopper cluster: Slurm job logs, results of the runs made there, and the scripts as they ran |
 
 ## Weights and large data files

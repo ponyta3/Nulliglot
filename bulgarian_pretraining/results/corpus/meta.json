@@ -1,0 +1,130 @@
+{
+ "model": "/scratch/pgopalan/project_Praveen/models/bul_100m",
+ "tokenizer_sha256": "6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b",
+ "vocab_size": 128256,
+ "bos": 128000,
+ "eos": 128001,
+ "dtype": "uint32",
+ "seed": 1,
+ "limit_docs": 0,
+ "duplicates": {
+  "parlamint": {
+   "read": 919,
+   "duplicate documents": 0,
+   "duplicate paragraphs": 222,
+   "too short after duplicates": 0,
+   "kept": 919,
+   "words": 25552025
+  },
+  "wikinews": {
+   "read": 389,
+   "duplicate documents": 0,
+   "duplicate paragraphs": 0,
+   "too short after duplicates": 0,
+   "kept": 389,
+   "words": 107711
+  },
+  "wikipedia": {
+   "read": 192208,
+   "duplicate documents": 21,
+   "duplicate paragraphs": 4964,
+   "too short after duplicates": 277,
+   "kept": 191910,
+   "words": 58276968
+  },
+  "wikisource": {
+   "read": 1022,
+   "duplicate documents": 1,
+   "duplicate paragraphs": 9,
+   "too short after duplicates": 0,
+   "kept": 1021,
+   "words": 671642
+  }
+ },
+ "splits": {
+  "train": {
+   "docs": 190330,
+   "tokens": 229925309,
+   "chars": 563460688,
+   "words": 82730687,
+   "sources": {
+    "wikipedia": {
+     "docs": 188052,
+     "tokens": 161772480,
+     "words": 57078233
+    },
+    "wikisource": {
+     "docs": 1003,
+     "tokens": 1670200,
+     "words": 663656
+    },
+    "wikinews": {
+     "docs": 377,
+     "tokens": 278901,
+     "words": 103417
+    },
+    "parlamint": {
+     "docs": 898,
+     "tokens": 66203728,
+     "words": 24885381
+    }
+   }
+  },
+  "val": {
+   "docs": 1922,
+   "tokens": 2192434,
+   "chars": 5379749,
+   "words": 788772,
+   "sources": {
+    "wikipedia": {
+     "docs": 1901,
+     "tokens": 1691085,
+     "words": 598387
+    },
+    "parlamint": {
+     "docs": 7,
+     "tokens": 486855,
+     "words": 184840
+    },
+    "wikinews": {
+     "docs": 6,
+     "tokens": 6967,
+     "words": 2554
+    },
+    "wikisource": {
+     "docs": 8,
+     "tokens": 7527,
+     "words": 2991
+    }
+   }
+  },
+  "test": {
+   "docs": 1987,
+   "tokens": 3007647,
+   "chars": 7396437,
+   "words": 1088887,
+   "sources": {
+    "wikipedia": {
+     "docs": 1957,
+     "tokens": 1698163,
+     "words": 600348
+    },
+    "wikinews": {
+     "docs": 6,
+     "tokens": 4766,
+     "words": 1740
+    },
+    "wikisource": {
+     "docs": 10,
+     "tokens": 12280,
+     "words": 4995
+    },
+    "parlamint": {
+     "docs": 14,
+     "tokens": 1292438,
+     "words": 481804
+    }
+   }
+  }
+ }
+}

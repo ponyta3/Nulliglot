@@ -1,0 +1,45 @@
+{
+ "args": {
+  "model": "/scratch/pgopalan/project_Praveen/models/bul_100m",
+  "system": [],
+  "out": "/scratch/pgopalan/bulgarian_pretraining/eval/results/perplexity_original.json",
+  "max_len": 512,
+  "device": "cpu"
+ },
+ "results": {
+  "base": {
+   "plain": {
+    "alpaca_answers": {
+     "texts": 125,
+     "tokens": 28614,
+     "ppl": 34.968521785861284,
+     "loss": 3.5544482792599474
+    },
+    "passages": {
+     "texts": 230,
+     "tokens": 13463,
+     "ppl": 32.74761468944644,
+     "loss": 3.4888301255187106
+    },
+    "written": {
+     "texts": 30,
+     "tokens": 1165,
+     "ppl": 28.481773305582564,
+     "loss": 3.349264349548602
+    }
+   },
+   "repeat": {
+    "passages": {
+     "tokens": 13463,
+     "ppl_second_copy": 29.1913108897178,
+     "loss": 3.3738710927208846
+    },
+    "written": {
+     "tokens": 1165,
+     "ppl_second_copy": 27.426050581116428,
+     "loss": 3.3114933128520656
+    }
+   }
+  }
+ }
+}

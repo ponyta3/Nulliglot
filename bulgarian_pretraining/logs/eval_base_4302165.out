@@ -1,0 +1,66 @@
+
+Lmod is automatically replacing "gnu9/9.3.0" with "gnu12/12.3.0".
+
+
+Inactive Modules:
+  1) hwloc/2.1.0     2) libfabric     3) ucx
+
+The following have been reloaded with a version change:
+  1) openmpi4/4.0.4 => openmpi4/4.1.6-a2
+
+== original: passage questions
+Loading weights:   0%|          | 0/111 [00:00<?, ?it/s]Loading weights:   1%|          | 1/111 [00:00<00:34,  3.16it/s]Loading weights:  77%|███████▋  | 86/111 [00:00<00:00, 261.94it/s]Loading weights: 100%|██████████| 111/111 [00:00<00:00, 236.15it/s]
+60 questions
+
+system    passage  choice_acc ppl_answer
+base      own           0.250       58.4
+base      swapped       0.233       61.2
+base      none          0.233       63.9
+
+system    passage  rep    exact short_hit    hit  copied  stopped
+
+saved to /scratch/pgopalan/bulgarian_pretraining/eval/results/passage_qa_original.json
+== original: perplexity
+Loading weights:   0%|          | 0/111 [00:00<?, ?it/s]Loading weights:   1%|          | 1/111 [00:00<00:29,  3.72it/s]Loading weights:  78%|███████▊  | 87/111 [00:00<00:00, 296.78it/s]Loading weights: 100%|██████████| 111/111 [00:00<00:00, 276.77it/s]
+plain text perplexity (loss)
+  alpaca_answers   125 texts  28614 tokens base 35.0 (3.554)
+  passages         230 texts  13463 tokens base 32.7 (3.489)
+  written           30 texts   1165 tokens base 28.5 (3.349)
+
+perplexity of the second copy of a repeated passage
+  passages        base 29.2
+  written         base 27.4
+
+answer perplexity per task: own prompt / prompt of another passage
+
+saved to /scratch/pgopalan/bulgarian_pretraining/eval/results/perplexity_original.json
+== bg_cont_v1: passage questions
+Loading weights:   0%|          | 0/111 [00:00<?, ?it/s]Loading weights:  17%|█▋        | 19/111 [00:00<00:00, 177.82it/s]Loading weights: 100%|██████████| 111/111 [00:00<00:00, 756.54it/s]
+60 questions
+
+system    passage  choice_acc ppl_answer
+base      own           0.233       34.7
+base      swapped       0.233       43.0
+base      none          0.200       52.8
+
+system    passage  rep    exact short_hit    hit  copied  stopped
+
+saved to /scratch/pgopalan/bulgarian_pretraining/eval/results/passage_qa_bg_cont_v1.json
+== bg_cont_v1: perplexity
+Loading weights:   0%|          | 0/111 [00:00<?, ?it/s]Loading weights: 100%|██████████| 111/111 [00:00<00:00, 9034.19it/s]
+plain text perplexity (loss)
+  alpaca_answers   125 texts  28614 tokens base 20.2 (3.005)
+  passages         230 texts  13463 tokens base 23.4 (3.152)
+  written           30 texts   1165 tokens base 17.7 (2.876)
+
+perplexity of the second copy of a repeated passage
+  passages        base 19.8
+  written         base 14.0
+
+answer perplexity per task: own prompt / prompt of another passage
+
+saved to /scratch/pgopalan/bulgarian_pretraining/eval/results/perplexity_bg_cont_v1.json
+original {"base": {"own": {"choice_acc": 0.25, "ppl_answer": 58.36296182104008}, "swapped": {"choice_acc": 0.23333333333333334, "ppl_answer": 61.217105965976764}, "none": {"choice_acc": 0.23333333333333334, "ppl_answer": 63.92465100371261}}}
+original {"args": {"model": "/scratch/pgopalan/project_Praveen/models/bul_100m", "system": [], "out": "/scratch/pgopalan/bulgarian_pretraining/eval/results/perplexity_original.json", "max_len": 512, "device": "cpu"}, "results": {"base": {"plain": {"alpaca_answers": {"texts": 125, "tokens": 28614, "ppl": 34.968521785861284, "loss": 3.5544482792599474}, "passages": {"texts": 230, "tokens": 13463, "ppl": 32.74761468944644, "loss": 3.4888301255187106}, "written": {"texts": 30, "tokens": 1165, "ppl": 28.481773305582564, "loss": 3.349264349548602}}, "repeat": {"passages": {"tokens": 13463, "ppl_second_copy": 29.1913108897178, "loss": 3.3738710927208846}, "written": {"tokens": 1165, "ppl_second_copy": 27.426050581116428, "loss": 3.3114933128520656}}}}}
+bg_cont_v1 {"base": {"own": {"choice_acc": 0.23333333333333334, "ppl_answer": 34.702158497700786}, "swapped": {"choice_acc": 0.23333333333333334, "ppl_answer": 42.99337526693307}, "none": {"choice_acc": 0.2, "ppl_answer": 52.767738378423104}}}
+bg_cont_v1 {"args": {"model": "/scratch/pgopalan/bulgarian_pretraining/models/bg_cont_v1/best", "system": [], "out": "/scratch/pgopalan/bulgarian_pretraining/eval/results/perplexity_bg_cont_v1.json", "max_len": 512, "device": "cpu"}, "results": {"base": {"plain": {"alpaca_answers": {"texts": 125, "tokens": 28614, "ppl": 20.183577233322353, "loss": 3.0048692654853446}, "passages": {"texts": 230, "tokens": 13463, "ppl": 23.38926807537213, "loss": 3.1522772879034893}, "written": {"texts": 30, "tokens": 1165, "ppl": 17.735594448416084, "loss": 2.8755736060408563}}, "repeat": {"passages": {"tokens": 13463, "ppl_second_copy": 19.814536381843105, "loss": 2.9864158290355}, "written": {"tokens": 1165, "ppl_second_copy": 13.976536781530527, "loss": 2.637379979473327}}}}}

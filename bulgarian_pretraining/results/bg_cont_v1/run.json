@@ -1,0 +1,47 @@
+{
+ "settings": {
+  "tokens_dir": "/scratch/pgopalan/bulgarian_pretraining/data/tokens/v1",
+  "model_dir": "/scratch/pgopalan/project_Praveen/models/bul_100m",
+  "out_dir": "/scratch/pgopalan/bulgarian_pretraining/models/bg_cont_v1",
+  "context": 512,
+  "epochs": 3,
+  "batch_size": 32,
+  "grad_accum": 2,
+  "lr": 0.0001,
+  "min_lr_ratio": 0.1,
+  "warmup_steps": 500,
+  "weight_decay": 0.1,
+  "beta2": 0.95,
+  "clip": 1.0,
+  "max_steps": 0,
+  "eval_every": 500,
+  "ckpt_every": 250,
+  "log_every": 50,
+  "eval_batch": 32,
+  "seed": 1,
+  "device": "auto",
+  "no_compile": false
+ },
+ "parameters": 310266624,
+ "vocab_size": 128256,
+ "device": "cuda",
+ "gpu": "NVIDIA A100-SXM4-80GB",
+ "train_tokens": 229925309,
+ "val_tokens": 2192434,
+ "windows_per_step": 64,
+ "tokens_per_step": 32768,
+ "steps_per_epoch": [
+  7016,
+  7016,
+  7016
+ ],
+ "total_steps": 21048,
+ "warmup_steps": 500,
+ "tokenizer_sha256": "6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b",
+ "versions": {
+  "torch": "2.15.0+cu132",
+  "transformers": "5.22.2",
+  "numpy": "2.4.6",
+  "python": "3.11.7"
+ }
+}

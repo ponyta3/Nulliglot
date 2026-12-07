@@ -1,0 +1,484 @@
+
+Lmod is automatically replacing "gnu9/9.3.0" with "gnu12/12.3.0".
+
+
+Inactive Modules:
+  1) hwloc/2.1.0     2) libfabric     3) ucx
+
+The following have been reloaded with a version change:
+  1) openmpi4/4.0.4 => openmpi4/4.1.6-a2
+
+node: gpu011.orc.gmu.edu  job: 4293176  run: bg_cont_v1  options:   started: Sun Dec  6 23:57:18 EST 2026
+name, memory.total [MiB], memory.used [MiB]
+NVIDIA A100-SXM4-80GB, 81920 MiB, 0 MiB
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+310.3M parameters; 229925309 training tokens; 32768 tokens per step; 7016 steps per epoch; 21048 steps; warm-up 500; device cuda
+eval step 0 epoch 0.00: val_loss 3.877 val_ppl 48.268 val_bpc 2.279 train_loss 3.897 ctx_1 3.994 ctx_8 3.864 ctx_32 3.794 ctx_128 3.757 ctx_480 3.750 rep_plain 3.729 rep_copy 3.806
+/scratch/pgopalan/project_Praveen/venv/lib/python3.11/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+step 50/21048 epoch 0.01 lr 1.00e-05 loss 3.8852 grad 0.57 32001 tok/s 0.01 h gpu 38.7 GB
+step 100/21048 epoch 0.01 lr 2.00e-05 loss 3.7594 grad 0.41 88035 tok/s 0.02 h gpu 38.7 GB
+step 150/21048 epoch 0.02 lr 3.00e-05 loss 3.6564 grad 0.54 88029 tok/s 0.02 h gpu 38.7 GB
+step 200/21048 epoch 0.03 lr 4.00e-05 loss 3.5221 grad 0.67 88015 tok/s 0.03 h gpu 38.7 GB
+step 250/21048 epoch 0.04 lr 5.00e-05 loss 3.4495 grad 1.97 88006 tok/s 0.03 h gpu 38.7 GB
+step 300/21048 epoch 0.04 lr 6.00e-05 loss 3.3506 grad 0.44 87976 tok/s 0.04 h gpu 38.7 GB
+step 350/21048 epoch 0.05 lr 7.00e-05 loss 3.2613 grad 0.39 88016 tok/s 0.05 h gpu 38.7 GB
+step 400/21048 epoch 0.06 lr 8.00e-05 loss 3.2049 grad 0.29 87994 tok/s 0.05 h gpu 38.7 GB
+step 450/21048 epoch 0.06 lr 9.00e-05 loss 3.1252 grad 0.37 87997 tok/s 0.06 h gpu 38.7 GB
+step 500/21048 epoch 0.07 lr 1.00e-04 loss 3.0734 grad 0.29 87980 tok/s 0.06 h gpu 38.7 GB
+eval step 500 epoch 0.07: val_loss 3.091 val_ppl 21.988 val_bpc 1.817 train_loss 3.073 ctx_1 3.117 ctx_8 3.006 ctx_32 2.980 ctx_128 2.969 ctx_480 2.971 rep_plain 2.961 rep_copy 3.047 (best)
+step 550/21048 epoch 0.08 lr 1.00e-04 loss 3.0460 grad 0.37 87897 tok/s 0.07 h gpu 38.7 GB
+step 600/21048 epoch 0.09 lr 1.00e-04 loss 3.0025 grad 0.33 87916 tok/s 0.08 h gpu 38.7 GB
+step 650/21048 epoch 0.09 lr 1.00e-04 loss 2.9835 grad 0.38 87894 tok/s 0.08 h gpu 38.7 GB
+step 700/21048 epoch 0.10 lr 1.00e-04 loss 2.9518 grad 0.34 87896 tok/s 0.09 h gpu 38.7 GB
+step 750/21048 epoch 0.11 lr 1.00e-04 loss 2.9287 grad 0.24 87902 tok/s 0.10 h gpu 38.7 GB
+step 800/21048 epoch 0.11 lr 1.00e-04 loss 2.9157 grad 0.24 87888 tok/s 0.10 h gpu 38.7 GB
+step 850/21048 epoch 0.12 lr 9.99e-05 loss 2.8860 grad 0.45 87914 tok/s 0.11 h gpu 38.7 GB
+step 900/21048 epoch 0.13 lr 9.99e-05 loss 2.8894 grad 0.43 87907 tok/s 0.11 h gpu 38.7 GB
+step 950/21048 epoch 0.14 lr 9.99e-05 loss 2.8691 grad 0.39 87958 tok/s 0.12 h gpu 38.7 GB
+step 1000/21048 epoch 0.14 lr 9.99e-05 loss 2.8610 grad 0.23 88025 tok/s 0.12 h gpu 38.7 GB
+eval step 1000 epoch 0.14: val_loss 2.906 val_ppl 18.276 val_bpc 1.708 train_loss 2.879 ctx_1 2.945 ctx_8 2.830 ctx_32 2.798 ctx_128 2.784 ctx_480 2.783 rep_plain 2.786 rep_copy 2.882 (best)
+step 1050/21048 epoch 0.15 lr 9.98e-05 loss 2.8352 grad 0.31 87958 tok/s 0.14 h gpu 38.7 GB
+step 1100/21048 epoch 0.16 lr 9.98e-05 loss 2.8428 grad 0.31 88041 tok/s 0.14 h gpu 38.7 GB
+step 1150/21048 epoch 0.16 lr 9.98e-05 loss 2.8159 grad 0.30 88016 tok/s 0.15 h gpu 38.7 GB
+step 1200/21048 epoch 0.17 lr 9.97e-05 loss 2.8160 grad 0.29 88025 tok/s 0.15 h gpu 38.7 GB
+step 1250/21048 epoch 0.18 lr 9.97e-05 loss 2.8141 grad 0.25 88024 tok/s 0.16 h gpu 38.7 GB
+step 1300/21048 epoch 0.19 lr 9.97e-05 loss 2.8046 grad 0.23 87993 tok/s 0.16 h gpu 38.7 GB
+step 1350/21048 epoch 0.19 lr 9.96e-05 loss 2.7892 grad 0.24 88023 tok/s 0.17 h gpu 38.7 GB
+step 1400/21048 epoch 0.20 lr 9.96e-05 loss 2.7824 grad 0.24 88013 tok/s 0.17 h gpu 38.7 GB
+step 1450/21048 epoch 0.21 lr 9.95e-05 loss 2.7739 grad 0.35 88004 tok/s 0.18 h gpu 38.7 GB
+step 1500/21048 epoch 0.21 lr 9.95e-05 loss 2.7824 grad 0.24 88010 tok/s 0.18 h gpu 38.7 GB
+eval step 1500 epoch 0.21: val_loss 2.820 val_ppl 16.777 val_bpc 1.658 train_loss 2.792 ctx_1 2.874 ctx_8 2.758 ctx_32 2.721 ctx_128 2.705 ctx_480 2.703 rep_plain 2.709 rep_copy 2.806 (best)
+step 1550/21048 epoch 0.22 lr 9.94e-05 loss 2.7610 grad 0.26 87981 tok/s 0.20 h gpu 38.7 GB
+step 1600/21048 epoch 0.23 lr 9.94e-05 loss 2.7582 grad 0.35 88018 tok/s 0.20 h gpu 38.7 GB
+step 1650/21048 epoch 0.24 lr 9.93e-05 loss 2.7447 grad 0.28 87991 tok/s 0.21 h gpu 38.7 GB
+step 1700/21048 epoch 0.24 lr 9.92e-05 loss 2.7421 grad 0.31 88012 tok/s 0.21 h gpu 38.7 GB
+step 1750/21048 epoch 0.25 lr 9.92e-05 loss 2.7314 grad 0.34 88007 tok/s 0.22 h gpu 38.7 GB
+step 1800/21048 epoch 0.26 lr 9.91e-05 loss 2.7408 grad 0.35 88017 tok/s 0.22 h gpu 38.7 GB
+step 1850/21048 epoch 0.26 lr 9.90e-05 loss 2.7257 grad 24.69 88019 tok/s 0.23 h gpu 38.7 GB
+step 1900/21048 epoch 0.27 lr 9.90e-05 loss 2.7101 grad 0.23 88006 tok/s 0.23 h gpu 38.7 GB
+step 1950/21048 epoch 0.28 lr 9.89e-05 loss 2.7128 grad 0.23 88012 tok/s 0.24 h gpu 38.7 GB
+step 2000/21048 epoch 0.29 lr 9.88e-05 loss 2.6980 grad 0.27 88005 tok/s 0.24 h gpu 38.7 GB
+eval step 2000 epoch 0.29: val_loss 2.762 val_ppl 15.825 val_bpc 1.624 train_loss 2.731 ctx_1 2.826 ctx_8 2.704 ctx_32 2.664 ctx_128 2.647 ctx_480 2.646 rep_plain 2.654 rep_copy 2.756 (best)
+step 2050/21048 epoch 0.29 lr 9.87e-05 loss 2.7131 grad 0.23 88052 tok/s 0.26 h gpu 38.7 GB
+step 2100/21048 epoch 0.30 lr 9.87e-05 loss 2.6977 grad 0.26 88031 tok/s 0.26 h gpu 38.7 GB
+step 2150/21048 epoch 0.31 lr 9.86e-05 loss 2.6849 grad 0.24 88024 tok/s 0.27 h gpu 38.7 GB
+step 2200/21048 epoch 0.31 lr 9.85e-05 loss 2.6833 grad 0.47 88021 tok/s 0.27 h gpu 38.7 GB
+step 2250/21048 epoch 0.32 lr 9.84e-05 loss 2.6760 grad 0.23 88017 tok/s 0.28 h gpu 38.7 GB
+step 2300/21048 epoch 0.33 lr 9.83e-05 loss 2.6795 grad 0.22 88007 tok/s 0.28 h gpu 38.7 GB
+step 2350/21048 epoch 0.33 lr 9.82e-05 loss 2.6699 grad 0.29 88009 tok/s 0.29 h gpu 38.7 GB
+step 2400/21048 epoch 0.34 lr 9.81e-05 loss 2.6638 grad 0.25 88013 tok/s 0.29 h gpu 38.7 GB
+step 2450/21048 epoch 0.35 lr 9.80e-05 loss 2.6689 grad 0.23 88008 tok/s 0.30 h gpu 38.7 GB
+step 2500/21048 epoch 0.36 lr 9.79e-05 loss 2.6615 grad 0.30 88008 tok/s 0.30 h gpu 38.7 GB
+eval step 2500 epoch 0.36: val_loss 2.716 val_ppl 15.116 val_bpc 1.597 train_loss 2.685 ctx_1 2.791 ctx_8 2.669 ctx_32 2.624 ctx_128 2.606 ctx_480 2.605 rep_plain 2.614 rep_copy 2.715 (best)
+step 2550/21048 epoch 0.36 lr 9.78e-05 loss 2.6625 grad 0.23 87989 tok/s 0.32 h gpu 38.7 GB
+step 2600/21048 epoch 0.37 lr 9.77e-05 loss 2.6505 grad 0.23 88026 tok/s 0.32 h gpu 38.7 GB
+step 2650/21048 epoch 0.38 lr 9.76e-05 loss 2.6316 grad 0.36 88010 tok/s 0.33 h gpu 38.7 GB
+step 2700/21048 epoch 0.38 lr 9.75e-05 loss 2.6342 grad 0.25 88001 tok/s 0.33 h gpu 38.7 GB
+step 2750/21048 epoch 0.39 lr 9.74e-05 loss 2.6309 grad 0.22 88001 tok/s 0.34 h gpu 38.7 GB
+step 2800/21048 epoch 0.40 lr 9.72e-05 loss 2.6194 grad 0.21 87955 tok/s 0.34 h gpu 38.7 GB
+step 2850/21048 epoch 0.41 lr 9.71e-05 loss 2.6241 grad 0.24 88008 tok/s 0.35 h gpu 38.7 GB
+step 2900/21048 epoch 0.41 lr 9.70e-05 loss 2.6126 grad 0.27 88001 tok/s 0.35 h gpu 38.7 GB
+step 2950/21048 epoch 0.42 lr 9.69e-05 loss 2.6205 grad 0.29 88010 tok/s 0.36 h gpu 38.7 GB
+step 3000/21048 epoch 0.43 lr 9.68e-05 loss 2.6134 grad 0.23 88008 tok/s 0.36 h gpu 38.7 GB
+eval step 3000 epoch 0.43: val_loss 2.680 val_ppl 14.581 val_bpc 1.576 train_loss 2.647 ctx_1 2.769 ctx_8 2.642 ctx_32 2.593 ctx_128 2.574 ctx_480 2.573 rep_plain 2.582 rep_copy 2.687 (best)
+step 3050/21048 epoch 0.43 lr 9.66e-05 loss 2.5927 grad 0.27 87936 tok/s 0.38 h gpu 38.7 GB
+step 3100/21048 epoch 0.44 lr 9.65e-05 loss 2.6141 grad 0.22 87989 tok/s 0.38 h gpu 38.7 GB
+step 3150/21048 epoch 0.45 lr 9.64e-05 loss 2.6192 grad 0.26 87985 tok/s 0.39 h gpu 38.7 GB
+step 3200/21048 epoch 0.46 lr 9.62e-05 loss 2.5915 grad 0.23 88014 tok/s 0.39 h gpu 38.7 GB
+step 3250/21048 epoch 0.46 lr 9.61e-05 loss 2.6135 grad 0.21 88020 tok/s 0.40 h gpu 38.7 GB
+step 3300/21048 epoch 0.47 lr 9.59e-05 loss 2.5955 grad 0.22 87982 tok/s 0.40 h gpu 38.7 GB
+step 3350/21048 epoch 0.48 lr 9.58e-05 loss 2.5867 grad 0.22 88013 tok/s 0.41 h gpu 38.7 GB
+step 3400/21048 epoch 0.48 lr 9.57e-05 loss 2.5889 grad 0.27 88006 tok/s 0.41 h gpu 38.7 GB
+step 3450/21048 epoch 0.49 lr 9.55e-05 loss 2.5935 grad 0.25 88001 tok/s 0.42 h gpu 38.7 GB
+step 3500/21048 epoch 0.50 lr 9.54e-05 loss 2.5882 grad 0.41 88008 tok/s 0.43 h gpu 38.7 GB
+eval step 3500 epoch 0.50: val_loss 2.649 val_ppl 14.137 val_bpc 1.557 train_loss 2.617 ctx_1 2.746 ctx_8 2.618 ctx_32 2.567 ctx_128 2.549 ctx_480 2.548 rep_plain 2.553 rep_copy 2.660 (best)
+step 3550/21048 epoch 0.51 lr 9.52e-05 loss 2.5873 grad 0.27 87969 tok/s 0.44 h gpu 38.7 GB
+step 3600/21048 epoch 0.51 lr 9.50e-05 loss 2.5994 grad 0.23 88025 tok/s 0.44 h gpu 38.7 GB
+step 3650/21048 epoch 0.52 lr 9.49e-05 loss 2.5834 grad 0.23 88015 tok/s 0.45 h gpu 38.7 GB
+step 3700/21048 epoch 0.53 lr 9.47e-05 loss 2.5862 grad 0.24 88005 tok/s 0.45 h gpu 38.7 GB
+step 3750/21048 epoch 0.53 lr 9.46e-05 loss 2.5786 grad 0.26 88007 tok/s 0.46 h gpu 38.7 GB
+step 3800/21048 epoch 0.54 lr 9.44e-05 loss 2.5691 grad 0.31 87990 tok/s 0.46 h gpu 38.7 GB
+step 3850/21048 epoch 0.55 lr 9.42e-05 loss 2.5546 grad 0.23 88011 tok/s 0.47 h gpu 38.7 GB
+step 3900/21048 epoch 0.56 lr 9.41e-05 loss 2.5712 grad 0.26 88004 tok/s 0.48 h gpu 38.7 GB
+step 3950/21048 epoch 0.56 lr 9.39e-05 loss 2.5718 grad 0.21 88010 tok/s 0.48 h gpu 38.7 GB
+step 4000/21048 epoch 0.57 lr 9.37e-05 loss 2.5727 grad 0.22 88009 tok/s 0.49 h gpu 38.7 GB
+eval step 4000 epoch 0.57: val_loss 2.623 val_ppl 13.771 val_bpc 1.542 train_loss 2.590 ctx_1 2.727 ctx_8 2.600 ctx_32 2.548 ctx_128 2.527 ctx_480 2.527 rep_plain 2.529 rep_copy 2.636 (best)
+step 4050/21048 epoch 0.58 lr 9.35e-05 loss 2.5479 grad 0.23 87998 tok/s 0.50 h gpu 38.7 GB
+step 4100/21048 epoch 0.58 lr 9.34e-05 loss 2.5448 grad 0.27 88029 tok/s 0.50 h gpu 38.7 GB
+step 4150/21048 epoch 0.59 lr 9.32e-05 loss 2.5699 grad 0.25 88024 tok/s 0.51 h gpu 38.7 GB
+step 4200/21048 epoch 0.60 lr 9.30e-05 loss 2.5556 grad 0.26 88017 tok/s 0.51 h gpu 38.7 GB
+step 4250/21048 epoch 0.61 lr 9.28e-05 loss 2.5367 grad 0.24 88020 tok/s 0.52 h gpu 38.7 GB
+step 4300/21048 epoch 0.61 lr 9.26e-05 loss 2.5367 grad 0.31 88027 tok/s 0.53 h gpu 38.7 GB
+step 4350/21048 epoch 0.62 lr 9.24e-05 loss 2.5277 grad 0.28 88026 tok/s 0.53 h gpu 38.7 GB
+step 4400/21048 epoch 0.63 lr 9.22e-05 loss 2.5371 grad 0.22 88010 tok/s 0.54 h gpu 38.7 GB
+step 4450/21048 epoch 0.63 lr 9.20e-05 loss 2.5327 grad 0.22 88009 tok/s 0.54 h gpu 38.7 GB
+step 4500/21048 epoch 0.64 lr 9.18e-05 loss 2.5565 grad 0.24 88025 tok/s 0.55 h gpu 38.7 GB
+eval step 4500 epoch 0.64: val_loss 2.600 val_ppl 13.459 val_bpc 1.528 train_loss 2.566 ctx_1 2.704 ctx_8 2.574 ctx_32 2.523 ctx_128 2.501 ctx_480 2.501 rep_plain 2.507 rep_copy 2.615 (best)
+step 4550/21048 epoch 0.65 lr 9.16e-05 loss 2.5371 grad 0.31 87980 tok/s 0.56 h gpu 38.7 GB
+step 4600/21048 epoch 0.66 lr 9.14e-05 loss 2.5412 grad 0.37 88030 tok/s 0.56 h gpu 38.7 GB
+step 4650/21048 epoch 0.66 lr 9.12e-05 loss 2.5390 grad 0.28 88009 tok/s 0.57 h gpu 38.7 GB
+step 4700/21048 epoch 0.67 lr 9.10e-05 loss 2.5232 grad 0.39 88023 tok/s 0.57 h gpu 38.7 GB
+step 4750/21048 epoch 0.68 lr 9.08e-05 loss 2.5357 grad 0.23 88014 tok/s 0.58 h gpu 38.7 GB
+step 4800/21048 epoch 0.68 lr 9.06e-05 loss 2.5097 grad 0.24 88029 tok/s 0.59 h gpu 38.7 GB
+step 4850/21048 epoch 0.69 lr 9.04e-05 loss 2.5265 grad 0.22 88013 tok/s 0.59 h gpu 38.7 GB
+step 4900/21048 epoch 0.70 lr 9.02e-05 loss 2.5158 grad 0.24 88012 tok/s 0.60 h gpu 38.7 GB
+step 4950/21048 epoch 0.71 lr 9.00e-05 loss 2.5117 grad 0.24 88018 tok/s 0.60 h gpu 38.7 GB
+step 5000/21048 epoch 0.71 lr 8.98e-05 loss 2.5062 grad 0.36 88009 tok/s 0.61 h gpu 38.7 GB
+eval step 5000 epoch 0.71: val_loss 2.579 val_ppl 13.182 val_bpc 1.516 train_loss 2.545 ctx_1 2.690 ctx_8 2.561 ctx_32 2.506 ctx_128 2.482 ctx_480 2.482 rep_plain 2.487 rep_copy 2.599 (best)
+step 5050/21048 epoch 0.72 lr 8.95e-05 loss 2.5230 grad 0.26 87994 tok/s 0.62 h gpu 38.7 GB
+step 5100/21048 epoch 0.73 lr 8.93e-05 loss 2.5113 grad 0.20 88028 tok/s 0.62 h gpu 38.7 GB
+step 5150/21048 epoch 0.73 lr 8.91e-05 loss 2.5051 grad 0.23 88016 tok/s 0.63 h gpu 38.7 GB
+step 5200/21048 epoch 0.74 lr 8.89e-05 loss 2.5136 grad 0.23 88016 tok/s 0.63 h gpu 38.7 GB
+step 5250/21048 epoch 0.75 lr 8.87e-05 loss 2.5047 grad 0.21 88012 tok/s 0.64 h gpu 38.7 GB
+step 5300/21048 epoch 0.76 lr 8.84e-05 loss 2.5092 grad 0.21 87986 tok/s 0.65 h gpu 38.7 GB
+step 5350/21048 epoch 0.76 lr 8.82e-05 loss 2.4916 grad 0.22 88022 tok/s 0.65 h gpu 38.7 GB
+step 5400/21048 epoch 0.77 lr 8.80e-05 loss 2.5023 grad 0.22 88025 tok/s 0.66 h gpu 38.7 GB
+step 5450/21048 epoch 0.78 lr 8.77e-05 loss 2.4986 grad 0.46 88011 tok/s 0.66 h gpu 38.7 GB
+step 5500/21048 epoch 0.78 lr 8.75e-05 loss 2.4936 grad 0.22 88024 tok/s 0.67 h gpu 38.7 GB
+eval step 5500 epoch 0.78: val_loss 2.560 val_ppl 12.939 val_bpc 1.505 train_loss 2.527 ctx_1 2.675 ctx_8 2.544 ctx_32 2.486 ctx_128 2.466 ctx_480 2.465 rep_plain 2.470 rep_copy 2.579 (best)
+step 5550/21048 epoch 0.79 lr 8.72e-05 loss 2.4771 grad 0.24 88005 tok/s 0.68 h gpu 38.7 GB
+step 5600/21048 epoch 0.80 lr 8.70e-05 loss 2.4867 grad 0.23 88011 tok/s 0.68 h gpu 38.7 GB
+step 5650/21048 epoch 0.81 lr 8.68e-05 loss 2.4898 grad 0.22 88027 tok/s 0.69 h gpu 38.7 GB
+step 5700/21048 epoch 0.81 lr 8.65e-05 loss 2.4956 grad 0.21 88017 tok/s 0.69 h gpu 38.7 GB
+step 5750/21048 epoch 0.82 lr 8.63e-05 loss 2.4798 grad 0.21 88015 tok/s 0.70 h gpu 38.7 GB
+step 5800/21048 epoch 0.83 lr 8.60e-05 loss 2.4931 grad 0.21 87978 tok/s 0.71 h gpu 38.7 GB
+step 5850/21048 epoch 0.83 lr 8.58e-05 loss 2.4831 grad 0.21 88019 tok/s 0.71 h gpu 38.7 GB
+step 5900/21048 epoch 0.84 lr 8.55e-05 loss 2.4962 grad 0.23 88009 tok/s 0.72 h gpu 38.7 GB
+step 5950/21048 epoch 0.85 lr 8.53e-05 loss 2.4835 grad 0.21 88010 tok/s 0.72 h gpu 38.7 GB
+step 6000/21048 epoch 0.86 lr 8.50e-05 loss 2.4740 grad 0.23 88005 tok/s 0.73 h gpu 38.7 GB
+eval step 6000 epoch 0.86: val_loss 2.544 val_ppl 12.725 val_bpc 1.495 train_loss 2.510 ctx_1 2.663 ctx_8 2.530 ctx_32 2.473 ctx_128 2.452 ctx_480 2.451 rep_plain 2.455 rep_copy 2.565 (best)
+step 6050/21048 epoch 0.86 lr 8.48e-05 loss 2.5070 grad 0.21 87996 tok/s 0.74 h gpu 38.7 GB
+step 6100/21048 epoch 0.87 lr 8.45e-05 loss 2.4632 grad 0.22 88016 tok/s 0.74 h gpu 38.7 GB
+step 6150/21048 epoch 0.88 lr 8.42e-05 loss 2.4624 grad 0.23 88017 tok/s 0.75 h gpu 38.7 GB
+step 6200/21048 epoch 0.88 lr 8.40e-05 loss 2.4758 grad 0.23 88011 tok/s 0.76 h gpu 38.7 GB
+step 6250/21048 epoch 0.89 lr 8.37e-05 loss 2.4778 grad 0.28 88012 tok/s 0.76 h gpu 38.7 GB
+step 6300/21048 epoch 0.90 lr 8.34e-05 loss 2.4666 grad 0.27 88018 tok/s 0.77 h gpu 38.7 GB
+step 6350/21048 epoch 0.91 lr 8.32e-05 loss 2.4776 grad 0.22 88024 tok/s 0.77 h gpu 38.7 GB
+step 6400/21048 epoch 0.91 lr 8.29e-05 loss 2.4662 grad 0.24 88014 tok/s 0.78 h gpu 38.7 GB
+step 6450/21048 epoch 0.92 lr 8.26e-05 loss 2.4592 grad 0.25 88016 tok/s 0.78 h gpu 38.7 GB
+step 6500/21048 epoch 0.93 lr 8.24e-05 loss 2.4587 grad 0.23 88011 tok/s 0.79 h gpu 38.7 GB
+eval step 6500 epoch 0.93: val_loss 2.528 val_ppl 12.533 val_bpc 1.487 train_loss 2.494 ctx_1 2.648 ctx_8 2.516 ctx_32 2.458 ctx_128 2.436 ctx_480 2.435 rep_plain 2.440 rep_copy 2.549 (best)
+step 6550/21048 epoch 0.93 lr 8.21e-05 loss 2.4780 grad 0.24 87934 tok/s 0.80 h gpu 38.7 GB
+step 6600/21048 epoch 0.94 lr 8.18e-05 loss 2.4605 grad 0.21 87920 tok/s 0.81 h gpu 38.7 GB
+step 6650/21048 epoch 0.95 lr 8.15e-05 loss 2.4641 grad 0.23 87915 tok/s 0.81 h gpu 38.7 GB
+step 6700/21048 epoch 0.95 lr 8.13e-05 loss 2.4786 grad 0.23 87907 tok/s 0.82 h gpu 38.7 GB
+step 6750/21048 epoch 0.96 lr 8.10e-05 loss 2.4670 grad 0.23 87907 tok/s 0.82 h gpu 38.7 GB
+step 6800/21048 epoch 0.97 lr 8.07e-05 loss 2.4648 grad 0.26 87864 tok/s 0.83 h gpu 38.7 GB
+step 6850/21048 epoch 0.98 lr 8.04e-05 loss 2.4433 grad 0.21 87951 tok/s 0.83 h gpu 38.7 GB
+step 6900/21048 epoch 0.98 lr 8.01e-05 loss 2.4598 grad 0.23 88008 tok/s 0.84 h gpu 38.7 GB
+step 6950/21048 epoch 0.99 lr 7.98e-05 loss 2.4340 grad 0.21 88009 tok/s 0.84 h gpu 38.7 GB
+step 7000/21048 epoch 1.00 lr 7.96e-05 loss 2.4568 grad 1.26 88008 tok/s 0.85 h gpu 38.7 GB
+eval step 7000 epoch 1.00: val_loss 2.514 val_ppl 12.360 val_bpc 1.478 train_loss 2.480 ctx_1 2.638 ctx_8 2.503 ctx_32 2.443 ctx_128 2.422 ctx_480 2.421 rep_plain 2.427 rep_copy 2.538 (best)
+step 7050/21048 epoch 1.00 lr 7.93e-05 loss 2.4457 grad 0.23 87889 tok/s 0.86 h gpu 38.7 GB
+step 7100/21048 epoch 1.01 lr 7.90e-05 loss 2.4446 grad 0.22 87916 tok/s 0.87 h gpu 38.7 GB
+step 7150/21048 epoch 1.02 lr 7.87e-05 loss 2.4532 grad 0.23 87903 tok/s 0.87 h gpu 38.7 GB
+step 7200/21048 epoch 1.03 lr 7.84e-05 loss 2.4287 grad 0.23 87904 tok/s 0.88 h gpu 38.7 GB
+step 7250/21048 epoch 1.03 lr 7.81e-05 loss 2.4595 grad 0.24 87900 tok/s 0.88 h gpu 38.7 GB
+step 7300/21048 epoch 1.04 lr 7.78e-05 loss 2.4308 grad 0.26 87860 tok/s 0.89 h gpu 38.7 GB
+step 7350/21048 epoch 1.05 lr 7.75e-05 loss 2.4348 grad 0.24 87913 tok/s 0.89 h gpu 38.7 GB
+step 7400/21048 epoch 1.05 lr 7.72e-05 loss 2.4336 grad 0.24 87901 tok/s 0.90 h gpu 38.7 GB
+step 7450/21048 epoch 1.06 lr 7.69e-05 loss 2.4303 grad 0.22 87908 tok/s 0.90 h gpu 38.7 GB
+step 7500/21048 epoch 1.07 lr 7.66e-05 loss 2.4401 grad 0.22 87908 tok/s 0.91 h gpu 38.7 GB
+eval step 7500 epoch 1.07: val_loss 2.502 val_ppl 12.207 val_bpc 1.471 train_loss 2.467 ctx_1 2.634 ctx_8 2.500 ctx_32 2.440 ctx_128 2.417 ctx_480 2.413 rep_plain 2.418 rep_copy 2.529 (best)
+step 7550/21048 epoch 1.08 lr 7.63e-05 loss 2.4275 grad 0.25 87925 tok/s 0.92 h gpu 38.7 GB
+step 7600/21048 epoch 1.08 lr 7.60e-05 loss 2.4220 grad 0.22 87915 tok/s 0.93 h gpu 38.7 GB
+step 7650/21048 epoch 1.09 lr 7.57e-05 loss 2.4417 grad 0.26 87908 tok/s 0.93 h gpu 38.7 GB
+step 7700/21048 epoch 1.10 lr 7.54e-05 loss 2.4135 grad 0.24 87903 tok/s 0.94 h gpu 38.7 GB
+step 7750/21048 epoch 1.10 lr 7.51e-05 loss 2.4180 grad 0.33 87899 tok/s 0.94 h gpu 38.7 GB
+step 7800/21048 epoch 1.11 lr 7.48e-05 loss 2.4187 grad 0.24 87905 tok/s 0.95 h gpu 38.7 GB
+step 7850/21048 epoch 1.12 lr 7.45e-05 loss 2.4152 grad 0.21 87920 tok/s 0.95 h gpu 38.7 GB
+step 7900/21048 epoch 1.13 lr 7.41e-05 loss 2.4307 grad 0.23 87907 tok/s 0.96 h gpu 38.7 GB
+step 7950/21048 epoch 1.13 lr 7.38e-05 loss 2.4207 grad 0.24 87916 tok/s 0.96 h gpu 38.7 GB
+step 8000/21048 epoch 1.14 lr 7.35e-05 loss 2.4218 grad 0.23 87909 tok/s 0.97 h gpu 38.7 GB
+eval step 8000 epoch 1.14: val_loss 2.490 val_ppl 12.064 val_bpc 1.464 train_loss 2.456 ctx_1 2.619 ctx_8 2.484 ctx_32 2.419 ctx_128 2.399 ctx_480 2.396 rep_plain 2.404 rep_copy 2.514 (best)
+step 8050/21048 epoch 1.15 lr 7.32e-05 loss 2.4098 grad 0.23 87937 tok/s 0.98 h gpu 38.7 GB
+step 8100/21048 epoch 1.15 lr 7.29e-05 loss 2.4079 grad 0.25 88029 tok/s 0.99 h gpu 38.7 GB
+step 8150/21048 epoch 1.16 lr 7.26e-05 loss 2.4143 grad 0.22 88025 tok/s 0.99 h gpu 38.7 GB
+step 8200/21048 epoch 1.17 lr 7.23e-05 loss 2.4153 grad 0.24 88018 tok/s 1.00 h gpu 38.7 GB
+step 8250/21048 epoch 1.18 lr 7.19e-05 loss 2.4119 grad 0.26 88016 tok/s 1.00 h gpu 38.7 GB
+step 8300/21048 epoch 1.18 lr 7.16e-05 loss 2.4021 grad 0.22 87981 tok/s 1.01 h gpu 38.7 GB
+step 8350/21048 epoch 1.19 lr 7.13e-05 loss 2.4004 grad 0.23 88026 tok/s 1.01 h gpu 38.7 GB
+step 8400/21048 epoch 1.20 lr 7.10e-05 loss 2.4183 grad 0.31 88008 tok/s 1.02 h gpu 38.7 GB
+step 8450/21048 epoch 1.20 lr 7.07e-05 loss 2.4139 grad 0.23 88014 tok/s 1.02 h gpu 38.7 GB
+step 8500/21048 epoch 1.21 lr 7.03e-05 loss 2.4013 grad 0.23 88012 tok/s 1.03 h gpu 38.7 GB
+eval step 8500 epoch 1.21: val_loss 2.480 val_ppl 11.941 val_bpc 1.458 train_loss 2.444 ctx_1 2.612 ctx_8 2.478 ctx_32 2.414 ctx_128 2.391 ctx_480 2.386 rep_plain 2.395 rep_copy 2.505 (best)
+step 8550/21048 epoch 1.22 lr 7.00e-05 loss 2.4064 grad 0.25 88002 tok/s 1.04 h gpu 38.7 GB
+step 8600/21048 epoch 1.23 lr 6.97e-05 loss 2.4076 grad 0.24 88019 tok/s 1.05 h gpu 38.7 GB
+step 8650/21048 epoch 1.23 lr 6.94e-05 loss 2.4141 grad 0.28 88014 tok/s 1.05 h gpu 38.7 GB
+step 8700/21048 epoch 1.24 lr 6.90e-05 loss 2.3953 grad 0.22 88005 tok/s 1.06 h gpu 38.7 GB
+step 8750/21048 epoch 1.25 lr 6.87e-05 loss 2.3964 grad 0.24 88004 tok/s 1.06 h gpu 38.7 GB
+step 8800/21048 epoch 1.25 lr 6.84e-05 loss 2.4053 grad 0.22 87985 tok/s 1.07 h gpu 38.7 GB
+step 8850/21048 epoch 1.26 lr 6.81e-05 loss 2.3889 grad 0.21 88020 tok/s 1.08 h gpu 38.7 GB
+step 8900/21048 epoch 1.27 lr 6.77e-05 loss 2.4026 grad 0.24 88009 tok/s 1.08 h gpu 38.7 GB
+step 8950/21048 epoch 1.28 lr 6.74e-05 loss 2.3984 grad 0.24 88019 tok/s 1.09 h gpu 38.7 GB
+step 9000/21048 epoch 1.28 lr 6.71e-05 loss 2.4038 grad 0.23 88016 tok/s 1.09 h gpu 38.7 GB
+eval step 9000 epoch 1.28: val_loss 2.470 val_ppl 11.825 val_bpc 1.452 train_loss 2.434 ctx_1 2.608 ctx_8 2.472 ctx_32 2.408 ctx_128 2.383 ctx_480 2.379 rep_plain 2.387 rep_copy 2.497 (best)
+step 9050/21048 epoch 1.29 lr 6.67e-05 loss 2.4107 grad 0.23 87995 tok/s 1.10 h gpu 38.7 GB
+step 9100/21048 epoch 1.30 lr 6.64e-05 loss 2.3935 grad 0.24 88023 tok/s 1.11 h gpu 38.7 GB
+step 9150/21048 epoch 1.30 lr 6.61e-05 loss 2.3904 grad 0.22 88015 tok/s 1.11 h gpu 38.7 GB
+step 9200/21048 epoch 1.31 lr 6.57e-05 loss 2.4013 grad 0.24 88015 tok/s 1.12 h gpu 38.7 GB
+step 9250/21048 epoch 1.32 lr 6.54e-05 loss 2.3942 grad 0.25 88007 tok/s 1.12 h gpu 38.7 GB
+step 9300/21048 epoch 1.33 lr 6.51e-05 loss 2.4002 grad 0.24 88030 tok/s 1.13 h gpu 38.7 GB
+step 9350/21048 epoch 1.33 lr 6.47e-05 loss 2.4005 grad 0.60 88013 tok/s 1.14 h gpu 38.7 GB
+step 9400/21048 epoch 1.34 lr 6.44e-05 loss 2.3927 grad 0.25 87991 tok/s 1.14 h gpu 38.7 GB
+step 9450/21048 epoch 1.35 lr 6.41e-05 loss 2.3933 grad 0.26 87989 tok/s 1.15 h gpu 38.7 GB
+step 9500/21048 epoch 1.35 lr 6.37e-05 loss 2.4073 grad 0.24 88011 tok/s 1.15 h gpu 38.7 GB
+eval step 9500 epoch 1.35: val_loss 2.461 val_ppl 11.719 val_bpc 1.447 train_loss 2.425 ctx_1 2.599 ctx_8 2.461 ctx_32 2.395 ctx_128 2.372 ctx_480 2.367 rep_plain 2.375 rep_copy 2.487 (best)
+step 9550/21048 epoch 1.36 lr 6.34e-05 loss 2.4026 grad 1.61 87958 tok/s 1.16 h gpu 38.7 GB
+step 9600/21048 epoch 1.37 lr 6.30e-05 loss 2.3846 grad 0.20 88027 tok/s 1.17 h gpu 38.7 GB
+step 9650/21048 epoch 1.38 lr 6.27e-05 loss 2.3940 grad 0.24 88019 tok/s 1.17 h gpu 38.7 GB
+step 9700/21048 epoch 1.38 lr 6.24e-05 loss 2.3830 grad 0.22 88013 tok/s 1.18 h gpu 38.7 GB
+step 9750/21048 epoch 1.39 lr 6.20e-05 loss 2.3835 grad 0.21 88012 tok/s 1.18 h gpu 38.7 GB
+step 9800/21048 epoch 1.40 lr 6.17e-05 loss 2.4047 grad 0.22 87991 tok/s 1.19 h gpu 38.7 GB
+step 9850/21048 epoch 1.40 lr 6.13e-05 loss 2.3792 grad 0.25 88018 tok/s 1.20 h gpu 38.7 GB
+step 9900/21048 epoch 1.41 lr 6.10e-05 loss 2.3822 grad 0.50 88005 tok/s 1.20 h gpu 38.7 GB
+step 9950/21048 epoch 1.42 lr 6.07e-05 loss 2.3934 grad 0.23 88011 tok/s 1.21 h gpu 38.7 GB
+step 10000/21048 epoch 1.43 lr 6.03e-05 loss 2.3713 grad 0.24 88010 tok/s 1.21 h gpu 38.7 GB
+eval step 10000 epoch 1.43: val_loss 2.452 val_ppl 11.616 val_bpc 1.442 train_loss 2.417 ctx_1 2.593 ctx_8 2.454 ctx_32 2.389 ctx_128 2.365 ctx_480 2.361 rep_plain 2.369 rep_copy 2.480 (best)
+step 10050/21048 epoch 1.43 lr 6.00e-05 loss 2.3814 grad 0.29 87974 tok/s 1.22 h gpu 38.7 GB
+step 10100/21048 epoch 1.44 lr 5.96e-05 loss 2.3894 grad 0.23 88023 tok/s 1.23 h gpu 38.7 GB
+step 10150/21048 epoch 1.45 lr 5.93e-05 loss 2.3673 grad 0.25 88015 tok/s 1.23 h gpu 38.7 GB
+step 10200/21048 epoch 1.45 lr 5.90e-05 loss 2.3783 grad 0.23 88012 tok/s 1.24 h gpu 38.7 GB
+step 10250/21048 epoch 1.46 lr 5.86e-05 loss 2.3837 grad 0.21 88006 tok/s 1.24 h gpu 38.7 GB
+step 10300/21048 epoch 1.47 lr 5.83e-05 loss 2.3812 grad 0.25 87976 tok/s 1.25 h gpu 38.7 GB
+step 10350/21048 epoch 1.48 lr 5.79e-05 loss 2.3887 grad 0.26 88025 tok/s 1.26 h gpu 38.7 GB
+step 10400/21048 epoch 1.48 lr 5.76e-05 loss 2.3740 grad 0.34 88013 tok/s 1.26 h gpu 38.7 GB
+step 10450/21048 epoch 1.49 lr 5.72e-05 loss 2.3619 grad 0.21 88013 tok/s 1.27 h gpu 38.7 GB
+step 10500/21048 epoch 1.50 lr 5.69e-05 loss 2.3842 grad 0.27 88014 tok/s 1.27 h gpu 38.7 GB
+eval step 10500 epoch 1.50: val_loss 2.445 val_ppl 11.528 val_bpc 1.437 train_loss 2.409 ctx_1 2.589 ctx_8 2.448 ctx_32 2.382 ctx_128 2.356 ctx_480 2.352 rep_plain 2.360 rep_copy 2.473 (best)
+step 10550/21048 epoch 1.50 lr 5.65e-05 loss 2.3829 grad 0.22 87996 tok/s 1.28 h gpu 38.7 GB
+step 10600/21048 epoch 1.51 lr 5.62e-05 loss 2.3770 grad 0.25 88025 tok/s 1.29 h gpu 38.7 GB
+step 10650/21048 epoch 1.52 lr 5.59e-05 loss 2.3662 grad 0.21 88016 tok/s 1.29 h gpu 38.7 GB
+step 10700/21048 epoch 1.53 lr 5.55e-05 loss 2.3587 grad 0.23 88016 tok/s 1.30 h gpu 38.7 GB
+step 10750/21048 epoch 1.53 lr 5.52e-05 loss 2.3723 grad 0.23 88017 tok/s 1.31 h gpu 38.7 GB
+step 10800/21048 epoch 1.54 lr 5.48e-05 loss 2.3786 grad 0.23 87982 tok/s 1.31 h gpu 38.7 GB
+step 10850/21048 epoch 1.55 lr 5.45e-05 loss 2.3867 grad 0.23 88021 tok/s 1.32 h gpu 38.7 GB
+step 10900/21048 epoch 1.55 lr 5.41e-05 loss 2.3686 grad 0.23 88012 tok/s 1.32 h gpu 38.7 GB
+step 10950/21048 epoch 1.56 lr 5.38e-05 loss 2.3797 grad 0.23 88006 tok/s 1.33 h gpu 38.7 GB
+step 11000/21048 epoch 1.57 lr 5.35e-05 loss 2.3704 grad 0.24 88010 tok/s 1.33 h gpu 38.7 GB
+eval step 11000 epoch 1.57: val_loss 2.437 val_ppl 11.442 val_bpc 1.433 train_loss 2.401 ctx_1 2.581 ctx_8 2.438 ctx_32 2.373 ctx_128 2.346 ctx_480 2.342 rep_plain 2.353 rep_copy 2.464 (best)
+step 11050/21048 epoch 1.57 lr 5.31e-05 loss 2.3704 grad 0.24 87985 tok/s 1.34 h gpu 38.7 GB
+step 11100/21048 epoch 1.58 lr 5.28e-05 loss 2.3684 grad 0.23 88031 tok/s 1.35 h gpu 38.7 GB
+step 11150/21048 epoch 1.59 lr 5.24e-05 loss 2.3776 grad 0.25 88015 tok/s 1.36 h gpu 38.7 GB
+step 11200/21048 epoch 1.60 lr 5.21e-05 loss 2.3658 grad 0.23 88013 tok/s 1.36 h gpu 38.7 GB
+step 11250/21048 epoch 1.60 lr 5.17e-05 loss 2.3550 grad 0.26 88005 tok/s 1.37 h gpu 38.7 GB
+step 11300/21048 epoch 1.61 lr 5.14e-05 loss 2.3689 grad 0.27 87923 tok/s 1.37 h gpu 38.7 GB
+step 11350/21048 epoch 1.62 lr 5.10e-05 loss 2.3585 grad 0.22 87911 tok/s 1.38 h gpu 38.7 GB
+step 11400/21048 epoch 1.62 lr 5.07e-05 loss 2.3561 grad 0.28 87908 tok/s 1.38 h gpu 38.7 GB
+step 11450/21048 epoch 1.63 lr 5.04e-05 loss 2.3591 grad 0.22 87906 tok/s 1.39 h gpu 38.7 GB
+step 11500/21048 epoch 1.64 lr 5.00e-05 loss 2.3620 grad 0.23 87904 tok/s 1.39 h gpu 38.7 GB
+eval step 11500 epoch 1.64: val_loss 2.431 val_ppl 11.369 val_bpc 1.429 train_loss 2.394 ctx_1 2.576 ctx_8 2.434 ctx_32 2.366 ctx_128 2.341 ctx_480 2.336 rep_plain 2.346 rep_copy 2.458 (best)
+step 11550/21048 epoch 1.65 lr 4.97e-05 loss 2.3462 grad 0.23 87993 tok/s 1.41 h gpu 38.7 GB
+step 11600/21048 epoch 1.65 lr 4.93e-05 loss 2.3645 grad 0.21 88022 tok/s 1.41 h gpu 38.7 GB
+step 11650/21048 epoch 1.66 lr 4.90e-05 loss 2.3698 grad 0.23 88024 tok/s 1.42 h gpu 38.7 GB
+step 11700/21048 epoch 1.67 lr 4.87e-05 loss 2.3542 grad 0.22 88016 tok/s 1.42 h gpu 38.7 GB
+step 11750/21048 epoch 1.67 lr 4.83e-05 loss 2.3691 grad 0.23 88014 tok/s 1.43 h gpu 38.7 GB
+step 11800/21048 epoch 1.68 lr 4.80e-05 loss 2.3536 grad 0.23 87974 tok/s 1.43 h gpu 38.7 GB
+step 11850/21048 epoch 1.69 lr 4.76e-05 loss 2.3669 grad 0.21 88026 tok/s 1.44 h gpu 38.7 GB
+step 11900/21048 epoch 1.70 lr 4.73e-05 loss 2.3730 grad 0.23 88016 tok/s 1.44 h gpu 38.7 GB
+step 11950/21048 epoch 1.70 lr 4.70e-05 loss 2.3448 grad 0.22 88015 tok/s 1.45 h gpu 38.7 GB
+step 12000/21048 epoch 1.71 lr 4.66e-05 loss 2.3637 grad 0.24 88013 tok/s 1.45 h gpu 38.7 GB
+eval step 12000 epoch 1.71: val_loss 2.425 val_ppl 11.297 val_bpc 1.426 train_loss 2.388 ctx_1 2.571 ctx_8 2.430 ctx_32 2.358 ctx_128 2.335 ctx_480 2.331 rep_plain 2.340 rep_copy 2.453 (best)
+step 12050/21048 epoch 1.72 lr 4.63e-05 loss 2.3612 grad 0.23 88021 tok/s 1.47 h gpu 38.7 GB
+step 12100/21048 epoch 1.72 lr 4.59e-05 loss 2.3433 grad 0.29 88032 tok/s 1.47 h gpu 38.7 GB
+step 12150/21048 epoch 1.73 lr 4.56e-05 loss 2.3578 grad 0.24 88027 tok/s 1.48 h gpu 38.7 GB
+step 12200/21048 epoch 1.74 lr 4.53e-05 loss 2.3583 grad 0.26 88020 tok/s 1.48 h gpu 38.7 GB
+step 12250/21048 epoch 1.75 lr 4.49e-05 loss 2.3440 grad 0.22 88022 tok/s 1.49 h gpu 38.7 GB
+step 12300/21048 epoch 1.75 lr 4.46e-05 loss 2.3609 grad 0.24 87975 tok/s 1.49 h gpu 38.7 GB
+step 12350/21048 epoch 1.76 lr 4.43e-05 loss 2.3489 grad 0.22 88025 tok/s 1.50 h gpu 38.7 GB
+step 12400/21048 epoch 1.77 lr 4.39e-05 loss 2.3329 grad 0.23 88018 tok/s 1.50 h gpu 38.7 GB
+step 12450/21048 epoch 1.77 lr 4.36e-05 loss 2.3431 grad 0.23 88015 tok/s 1.51 h gpu 38.7 GB
+step 12500/21048 epoch 1.78 lr 4.33e-05 loss 2.3735 grad 0.21 88011 tok/s 1.51 h gpu 38.7 GB
+eval step 12500 epoch 1.78: val_loss 2.419 val_ppl 11.237 val_bpc 1.422 train_loss 2.383 ctx_1 2.567 ctx_8 2.425 ctx_32 2.353 ctx_128 2.330 ctx_480 2.325 rep_plain 2.334 rep_copy 2.447 (best)
+step 12550/21048 epoch 1.79 lr 4.29e-05 loss 2.3648 grad 0.21 88002 tok/s 1.53 h gpu 38.7 GB
+step 12600/21048 epoch 1.80 lr 4.26e-05 loss 2.3484 grad 0.24 88030 tok/s 1.53 h gpu 38.7 GB
+step 12650/21048 epoch 1.80 lr 4.23e-05 loss 2.3532 grad 0.21 88019 tok/s 1.54 h gpu 38.7 GB
+step 12700/21048 epoch 1.81 lr 4.19e-05 loss 2.3523 grad 0.28 88018 tok/s 1.54 h gpu 38.7 GB
+step 12750/21048 epoch 1.82 lr 4.16e-05 loss 2.3481 grad 0.24 88017 tok/s 1.55 h gpu 38.7 GB
+step 12800/21048 epoch 1.82 lr 4.13e-05 loss 2.3459 grad 0.23 88014 tok/s 1.55 h gpu 38.7 GB
+step 12850/21048 epoch 1.83 lr 4.10e-05 loss 2.3544 grad 0.24 88023 tok/s 1.56 h gpu 38.7 GB
+step 12900/21048 epoch 1.84 lr 4.06e-05 loss 2.3325 grad 0.23 88020 tok/s 1.56 h gpu 38.7 GB
+step 12950/21048 epoch 1.85 lr 4.03e-05 loss 2.3345 grad 0.23 88019 tok/s 1.57 h gpu 38.7 GB
+step 13000/21048 epoch 1.85 lr 4.00e-05 loss 2.3387 grad 0.24 88021 tok/s 1.57 h gpu 38.7 GB
+eval step 13000 epoch 1.85: val_loss 2.414 val_ppl 11.178 val_bpc 1.419 train_loss 2.379 ctx_1 2.566 ctx_8 2.423 ctx_32 2.351 ctx_128 2.329 ctx_480 2.323 rep_plain 2.330 rep_copy 2.442 (best)
+step 13050/21048 epoch 1.86 lr 3.97e-05 loss 2.3382 grad 0.26 88017 tok/s 1.59 h gpu 38.7 GB
+step 13100/21048 epoch 1.87 lr 3.93e-05 loss 2.3409 grad 0.22 88031 tok/s 1.59 h gpu 38.7 GB
+step 13150/21048 epoch 1.87 lr 3.90e-05 loss 2.3394 grad 0.23 88030 tok/s 1.60 h gpu 38.7 GB
+step 13200/21048 epoch 1.88 lr 3.87e-05 loss 2.3352 grad 0.79 88030 tok/s 1.60 h gpu 38.7 GB
+step 13250/21048 epoch 1.89 lr 3.84e-05 loss 2.3597 grad 0.22 88029 tok/s 1.61 h gpu 38.7 GB
+step 13300/21048 epoch 1.90 lr 3.81e-05 loss 2.3371 grad 0.23 88030 tok/s 1.61 h gpu 38.7 GB
+step 13350/21048 epoch 1.90 lr 3.77e-05 loss 2.3428 grad 0.25 88014 tok/s 1.62 h gpu 38.7 GB
+step 13400/21048 epoch 1.91 lr 3.74e-05 loss 2.3345 grad 0.25 88027 tok/s 1.62 h gpu 38.7 GB
+step 13450/21048 epoch 1.92 lr 3.71e-05 loss 2.3331 grad 0.24 88027 tok/s 1.63 h gpu 38.7 GB
+step 13500/21048 epoch 1.92 lr 3.68e-05 loss 2.3339 grad 0.24 88022 tok/s 1.63 h gpu 38.7 GB
+eval step 13500 epoch 1.92: val_loss 2.409 val_ppl 11.122 val_bpc 1.416 train_loss 2.372 ctx_1 2.560 ctx_8 2.421 ctx_32 2.347 ctx_128 2.324 ctx_480 2.320 rep_plain 2.325 rep_copy 2.437 (best)
+step 13550/21048 epoch 1.93 lr 3.65e-05 loss 2.3481 grad 0.22 87937 tok/s 1.65 h gpu 38.7 GB
+step 13600/21048 epoch 1.94 lr 3.62e-05 loss 2.3380 grad 0.23 87929 tok/s 1.65 h gpu 38.7 GB
+step 13650/21048 epoch 1.95 lr 3.59e-05 loss 2.3425 grad 0.26 87942 tok/s 1.66 h gpu 38.7 GB
+step 13700/21048 epoch 1.95 lr 3.55e-05 loss 2.3546 grad 0.26 88019 tok/s 1.66 h gpu 38.7 GB
+step 13750/21048 epoch 1.96 lr 3.52e-05 loss 2.3349 grad 0.22 88015 tok/s 1.67 h gpu 38.7 GB
+step 13800/21048 epoch 1.97 lr 3.49e-05 loss 2.3284 grad 0.23 87918 tok/s 1.67 h gpu 38.7 GB
+step 13850/21048 epoch 1.97 lr 3.46e-05 loss 2.3389 grad 0.24 87919 tok/s 1.68 h gpu 38.7 GB
+step 13900/21048 epoch 1.98 lr 3.43e-05 loss 2.3419 grad 0.22 87912 tok/s 1.68 h gpu 38.7 GB
+step 13950/21048 epoch 1.99 lr 3.40e-05 loss 2.3367 grad 0.24 87917 tok/s 1.69 h gpu 38.7 GB
+step 14000/21048 epoch 2.00 lr 3.37e-05 loss 2.3343 grad 0.23 87910 tok/s 1.70 h gpu 38.7 GB
+eval step 14000 epoch 2.00: val_loss 2.405 val_ppl 11.078 val_bpc 1.414 train_loss 2.368 ctx_1 2.558 ctx_8 2.415 ctx_32 2.343 ctx_128 2.319 ctx_480 2.315 rep_plain 2.322 rep_copy 2.434 (best)
+step 14050/21048 epoch 2.00 lr 3.34e-05 loss 2.3390 grad 0.25 87902 tok/s 1.71 h gpu 38.7 GB
+step 14100/21048 epoch 2.01 lr 3.31e-05 loss 2.3235 grad 0.38 87931 tok/s 1.71 h gpu 38.7 GB
+step 14150/21048 epoch 2.02 lr 3.28e-05 loss 2.3434 grad 0.24 87920 tok/s 1.72 h gpu 38.7 GB
+step 14200/21048 epoch 2.02 lr 3.25e-05 loss 2.3125 grad 0.24 87917 tok/s 1.72 h gpu 38.7 GB
+step 14250/21048 epoch 2.03 lr 3.22e-05 loss 2.3322 grad 0.22 87907 tok/s 1.73 h gpu 38.7 GB
+step 14300/21048 epoch 2.04 lr 3.19e-05 loss 2.3459 grad 0.23 87909 tok/s 1.74 h gpu 38.7 GB
+step 14350/21048 epoch 2.05 lr 3.16e-05 loss 2.3210 grad 0.24 87922 tok/s 1.74 h gpu 38.7 GB
+step 14400/21048 epoch 2.05 lr 3.13e-05 loss 2.3284 grad 0.22 87914 tok/s 1.75 h gpu 38.7 GB
+step 14450/21048 epoch 2.06 lr 3.10e-05 loss 2.3298 grad 0.24 87913 tok/s 1.75 h gpu 38.7 GB
+step 14500/21048 epoch 2.07 lr 3.07e-05 loss 2.3342 grad 0.24 87910 tok/s 1.76 h gpu 38.7 GB
+eval step 14500 epoch 2.07: val_loss 2.401 val_ppl 11.036 val_bpc 1.412 train_loss 2.365 ctx_1 2.554 ctx_8 2.412 ctx_32 2.341 ctx_128 2.316 ctx_480 2.312 rep_plain 2.319 rep_copy 2.430 (best)
+step 14550/21048 epoch 2.07 lr 3.04e-05 loss 2.3301 grad 0.23 87948 tok/s 1.77 h gpu 38.7 GB
+step 14600/21048 epoch 2.08 lr 3.02e-05 loss 2.3268 grad 0.23 87929 tok/s 1.77 h gpu 38.7 GB
+step 14650/21048 epoch 2.09 lr 2.99e-05 loss 2.3236 grad 0.25 87919 tok/s 1.78 h gpu 38.7 GB
+step 14700/21048 epoch 2.10 lr 2.96e-05 loss 2.3235 grad 0.24 87925 tok/s 1.78 h gpu 38.7 GB
+step 14750/21048 epoch 2.10 lr 2.93e-05 loss 2.3250 grad 0.24 87918 tok/s 1.79 h gpu 38.7 GB
+step 14800/21048 epoch 2.11 lr 2.90e-05 loss 2.3260 grad 0.26 87882 tok/s 1.80 h gpu 38.7 GB
+step 14850/21048 epoch 2.12 lr 2.87e-05 loss 2.3246 grad 0.22 87919 tok/s 1.80 h gpu 38.7 GB
+step 14900/21048 epoch 2.12 lr 2.85e-05 loss 2.3238 grad 0.24 87912 tok/s 1.81 h gpu 38.7 GB
+step 14950/21048 epoch 2.13 lr 2.82e-05 loss 2.3368 grad 0.24 87913 tok/s 1.81 h gpu 38.7 GB
+step 15000/21048 epoch 2.14 lr 2.79e-05 loss 2.3287 grad 0.24 87908 tok/s 1.82 h gpu 38.7 GB
+eval step 15000 epoch 2.14: val_loss 2.397 val_ppl 10.996 val_bpc 1.410 train_loss 2.360 ctx_1 2.552 ctx_8 2.409 ctx_32 2.340 ctx_128 2.315 ctx_480 2.310 rep_plain 2.316 rep_copy 2.429 (best)
+step 15050/21048 epoch 2.15 lr 2.76e-05 loss 2.3120 grad 0.22 87892 tok/s 1.83 h gpu 38.7 GB
+step 15100/21048 epoch 2.15 lr 2.74e-05 loss 2.3267 grad 0.24 87922 tok/s 1.83 h gpu 38.7 GB
+step 15150/21048 epoch 2.16 lr 2.71e-05 loss 2.3167 grad 0.24 87915 tok/s 1.84 h gpu 38.7 GB
+step 15200/21048 epoch 2.17 lr 2.68e-05 loss 2.3137 grad 0.23 87903 tok/s 1.84 h gpu 38.7 GB
+step 15250/21048 epoch 2.17 lr 2.66e-05 loss 2.3224 grad 0.23 87909 tok/s 1.85 h gpu 38.7 GB
+step 15300/21048 epoch 2.18 lr 2.63e-05 loss 2.3199 grad 0.22 87878 tok/s 1.86 h gpu 38.7 GB
+step 15350/21048 epoch 2.19 lr 2.60e-05 loss 2.3138 grad 0.22 87909 tok/s 1.86 h gpu 38.7 GB
+step 15400/21048 epoch 2.19 lr 2.58e-05 loss 2.3129 grad 0.23 87937 tok/s 1.87 h gpu 38.7 GB
+step 15450/21048 epoch 2.20 lr 2.55e-05 loss 2.3260 grad 0.22 88014 tok/s 1.87 h gpu 38.7 GB
+step 15500/21048 epoch 2.21 lr 2.52e-05 loss 2.3274 grad 0.25 88011 tok/s 1.88 h gpu 38.7 GB
+eval step 15500 epoch 2.21: val_loss 2.394 val_ppl 10.959 val_bpc 1.408 train_loss 2.357 ctx_1 2.550 ctx_8 2.408 ctx_32 2.335 ctx_128 2.311 ctx_480 2.305 rep_plain 2.312 rep_copy 2.425 (best)
+step 15550/21048 epoch 2.22 lr 2.50e-05 loss 2.3075 grad 0.22 88040 tok/s 1.89 h gpu 38.7 GB
+step 15600/21048 epoch 2.22 lr 2.47e-05 loss 2.3163 grad 0.24 88020 tok/s 1.89 h gpu 38.7 GB
+step 15650/21048 epoch 2.23 lr 2.45e-05 loss 2.3117 grad 0.24 88002 tok/s 1.90 h gpu 38.7 GB
+step 15700/21048 epoch 2.24 lr 2.42e-05 loss 2.3202 grad 0.26 88014 tok/s 1.90 h gpu 38.7 GB
+step 15750/21048 epoch 2.24 lr 2.40e-05 loss 2.3118 grad 0.24 88018 tok/s 1.91 h gpu 38.7 GB
+step 15800/21048 epoch 2.25 lr 2.37e-05 loss 2.3162 grad 0.26 87982 tok/s 1.92 h gpu 38.7 GB
+step 15850/21048 epoch 2.26 lr 2.35e-05 loss 2.3233 grad 0.24 88022 tok/s 1.92 h gpu 38.7 GB
+step 15900/21048 epoch 2.27 lr 2.32e-05 loss 2.3238 grad 0.22 88018 tok/s 1.93 h gpu 38.7 GB
+step 15950/21048 epoch 2.27 lr 2.30e-05 loss 2.3116 grad 0.23 88021 tok/s 1.93 h gpu 38.7 GB
+step 16000/21048 epoch 2.28 lr 2.28e-05 loss 2.3246 grad 0.26 88017 tok/s 1.94 h gpu 38.7 GB
+eval step 16000 epoch 2.28: val_loss 2.391 val_ppl 10.929 val_bpc 1.406 train_loss 2.355 ctx_1 2.547 ctx_8 2.406 ctx_32 2.333 ctx_128 2.308 ctx_480 2.302 rep_plain 2.310 rep_copy 2.422 (best)
+step 16050/21048 epoch 2.29 lr 2.25e-05 loss 2.3134 grad 0.26 88003 tok/s 1.95 h gpu 38.7 GB
+step 16100/21048 epoch 2.29 lr 2.23e-05 loss 2.3177 grad 0.22 88030 tok/s 1.95 h gpu 38.7 GB
+step 16150/21048 epoch 2.30 lr 2.20e-05 loss 2.3128 grad 0.24 88024 tok/s 1.96 h gpu 38.7 GB
+step 16200/21048 epoch 2.31 lr 2.18e-05 loss 2.3171 grad 0.23 88022 tok/s 1.97 h gpu 38.7 GB
+step 16250/21048 epoch 2.32 lr 2.16e-05 loss 2.3184 grad 0.23 88021 tok/s 1.97 h gpu 38.7 GB
+step 16300/21048 epoch 2.32 lr 2.13e-05 loss 2.3160 grad 0.25 87967 tok/s 1.98 h gpu 38.7 GB
+step 16350/21048 epoch 2.33 lr 2.11e-05 loss 2.3118 grad 0.22 88018 tok/s 1.98 h gpu 38.7 GB
+step 16400/21048 epoch 2.34 lr 2.09e-05 loss 2.3014 grad 0.23 88014 tok/s 1.99 h gpu 38.7 GB
+step 16450/21048 epoch 2.34 lr 2.07e-05 loss 2.3109 grad 0.25 88008 tok/s 1.99 h gpu 38.7 GB
+step 16500/21048 epoch 2.35 lr 2.05e-05 loss 2.3132 grad 0.27 88014 tok/s 2.00 h gpu 38.7 GB
+eval step 16500 epoch 2.35: val_loss 2.389 val_ppl 10.899 val_bpc 1.404 train_loss 2.351 ctx_1 2.546 ctx_8 2.404 ctx_32 2.331 ctx_128 2.307 ctx_480 2.302 rep_plain 2.309 rep_copy 2.420 (best)
+step 16550/21048 epoch 2.36 lr 2.02e-05 loss 2.3206 grad 0.23 88024 tok/s 2.01 h gpu 38.7 GB
+step 16600/21048 epoch 2.37 lr 2.00e-05 loss 2.3218 grad 0.23 88021 tok/s 2.02 h gpu 38.7 GB
+step 16650/21048 epoch 2.37 lr 1.98e-05 loss 2.3121 grad 0.23 88011 tok/s 2.02 h gpu 38.7 GB
+step 16700/21048 epoch 2.38 lr 1.96e-05 loss 2.2956 grad 0.21 88014 tok/s 2.03 h gpu 38.7 GB
+step 16750/21048 epoch 2.39 lr 1.94e-05 loss 2.3072 grad 0.29 88012 tok/s 2.03 h gpu 38.7 GB
+step 16800/21048 epoch 2.39 lr 1.92e-05 loss 2.3140 grad 0.25 88022 tok/s 2.04 h gpu 38.7 GB
+step 16850/21048 epoch 2.40 lr 1.90e-05 loss 2.3062 grad 0.24 88021 tok/s 2.04 h gpu 38.7 GB
+step 16900/21048 epoch 2.41 lr 1.88e-05 loss 2.3120 grad 0.25 88012 tok/s 2.05 h gpu 38.7 GB
+step 16950/21048 epoch 2.42 lr 1.86e-05 loss 2.3077 grad 0.22 88015 tok/s 2.05 h gpu 38.7 GB
+step 17000/21048 epoch 2.42 lr 1.84e-05 loss 2.3110 grad 0.25 88016 tok/s 2.06 h gpu 38.7 GB
+eval step 17000 epoch 2.42: val_loss 2.386 val_ppl 10.875 val_bpc 1.403 train_loss 2.349 ctx_1 2.544 ctx_8 2.403 ctx_32 2.329 ctx_128 2.304 ctx_480 2.300 rep_plain 2.306 rep_copy 2.418 (best)
+step 17050/21048 epoch 2.43 lr 1.82e-05 loss 2.3049 grad 0.23 87967 tok/s 2.07 h gpu 38.7 GB
+step 17100/21048 epoch 2.44 lr 1.80e-05 loss 2.3003 grad 0.21 88024 tok/s 2.08 h gpu 38.7 GB
+step 17150/21048 epoch 2.44 lr 1.78e-05 loss 2.3119 grad 0.24 88024 tok/s 2.08 h gpu 38.7 GB
+step 17200/21048 epoch 2.45 lr 1.76e-05 loss 2.3106 grad 0.23 88011 tok/s 2.09 h gpu 38.7 GB
+step 17250/21048 epoch 2.46 lr 1.74e-05 loss 2.3108 grad 0.21 88011 tok/s 2.09 h gpu 38.7 GB
+step 17300/21048 epoch 2.47 lr 1.72e-05 loss 2.3304 grad 0.22 87983 tok/s 2.10 h gpu 38.7 GB
+step 17350/21048 epoch 2.47 lr 1.70e-05 loss 2.3085 grad 0.25 88020 tok/s 2.10 h gpu 38.7 GB
+step 17400/21048 epoch 2.48 lr 1.68e-05 loss 2.3165 grad 0.23 88019 tok/s 2.11 h gpu 38.7 GB
+step 17450/21048 epoch 2.49 lr 1.66e-05 loss 2.3124 grad 0.25 88020 tok/s 2.11 h gpu 38.7 GB
+step 17500/21048 epoch 2.49 lr 1.65e-05 loss 2.3061 grad 0.25 88016 tok/s 2.12 h gpu 38.7 GB
+eval step 17500 epoch 2.49: val_loss 2.384 val_ppl 10.850 val_bpc 1.402 train_loss 2.347 ctx_1 2.541 ctx_8 2.400 ctx_32 2.327 ctx_128 2.301 ctx_480 2.297 rep_plain 2.303 rep_copy 2.416 (best)
+step 17550/21048 epoch 2.50 lr 1.63e-05 loss 2.3073 grad 0.22 87962 tok/s 2.13 h gpu 38.7 GB
+step 17600/21048 epoch 2.51 lr 1.61e-05 loss 2.3137 grad 0.27 88019 tok/s 2.14 h gpu 38.7 GB
+step 17650/21048 epoch 2.52 lr 1.59e-05 loss 2.3171 grad 0.25 88014 tok/s 2.14 h gpu 38.7 GB
+step 17700/21048 epoch 2.52 lr 1.58e-05 loss 2.3189 grad 0.23 88011 tok/s 2.15 h gpu 38.7 GB
+step 17750/21048 epoch 2.53 lr 1.56e-05 loss 2.3015 grad 0.22 88007 tok/s 2.15 h gpu 38.7 GB
+step 17800/21048 epoch 2.54 lr 1.54e-05 loss 2.3117 grad 0.23 87982 tok/s 2.16 h gpu 38.7 GB
+step 17850/21048 epoch 2.54 lr 1.53e-05 loss 2.3084 grad 0.24 88026 tok/s 2.16 h gpu 38.7 GB
+step 17900/21048 epoch 2.55 lr 1.51e-05 loss 2.3008 grad 0.25 88010 tok/s 2.17 h gpu 38.7 GB
+step 17950/21048 epoch 2.56 lr 1.50e-05 loss 2.3038 grad 0.22 88007 tok/s 2.17 h gpu 38.7 GB
+step 18000/21048 epoch 2.57 lr 1.48e-05 loss 2.2998 grad 0.24 88002 tok/s 2.18 h gpu 38.7 GB
+eval step 18000 epoch 2.57: val_loss 2.382 val_ppl 10.831 val_bpc 1.401 train_loss 2.345 ctx_1 2.542 ctx_8 2.399 ctx_32 2.325 ctx_128 2.300 ctx_480 2.295 rep_plain 2.301 rep_copy 2.414 (best)
+step 18050/21048 epoch 2.57 lr 1.46e-05 loss 2.3124 grad 0.23 87976 tok/s 2.19 h gpu 38.7 GB
+step 18100/21048 epoch 2.58 lr 1.45e-05 loss 2.3162 grad 0.24 88029 tok/s 2.20 h gpu 38.7 GB
+step 18150/21048 epoch 2.59 lr 1.43e-05 loss 2.3190 grad 0.22 88016 tok/s 2.20 h gpu 38.7 GB
+step 18200/21048 epoch 2.59 lr 1.42e-05 loss 2.3208 grad 0.22 88016 tok/s 2.21 h gpu 38.7 GB
+step 18250/21048 epoch 2.60 lr 1.41e-05 loss 2.3044 grad 0.23 88011 tok/s 2.21 h gpu 38.7 GB
+step 18300/21048 epoch 2.61 lr 1.39e-05 loss 2.3057 grad 0.22 88002 tok/s 2.22 h gpu 38.7 GB
+step 18350/21048 epoch 2.62 lr 1.38e-05 loss 2.3323 grad 0.23 88014 tok/s 2.22 h gpu 38.7 GB
+step 18400/21048 epoch 2.62 lr 1.36e-05 loss 2.3049 grad 0.23 88009 tok/s 2.23 h gpu 38.7 GB
+step 18450/21048 epoch 2.63 lr 1.35e-05 loss 2.3124 grad 0.22 88019 tok/s 2.23 h gpu 38.7 GB
+step 18500/21048 epoch 2.64 lr 1.34e-05 loss 2.3075 grad 0.23 88014 tok/s 2.24 h gpu 38.7 GB
+eval step 18500 epoch 2.64: val_loss 2.381 val_ppl 10.812 val_bpc 1.400 train_loss 2.343 ctx_1 2.540 ctx_8 2.396 ctx_32 2.324 ctx_128 2.297 ctx_480 2.292 rep_plain 2.300 rep_copy 2.412 (best)
+step 18550/21048 epoch 2.64 lr 1.32e-05 loss 2.3147 grad 0.24 88016 tok/s 2.25 h gpu 38.7 GB
+step 18600/21048 epoch 2.65 lr 1.31e-05 loss 2.2993 grad 0.24 88032 tok/s 2.26 h gpu 38.7 GB
+step 18650/21048 epoch 2.66 lr 1.30e-05 loss 2.3153 grad 0.23 88020 tok/s 2.26 h gpu 38.7 GB
+step 18700/21048 epoch 2.67 lr 1.29e-05 loss 2.2988 grad 0.23 88017 tok/s 2.27 h gpu 38.7 GB
+step 18750/21048 epoch 2.67 lr 1.28e-05 loss 2.3019 grad 0.25 88016 tok/s 2.27 h gpu 38.7 GB
+step 18800/21048 epoch 2.68 lr 1.26e-05 loss 2.3070 grad 0.22 88005 tok/s 2.28 h gpu 38.7 GB
+step 18850/21048 epoch 2.69 lr 1.25e-05 loss 2.3025 grad 0.23 88027 tok/s 2.28 h gpu 38.7 GB
+step 18900/21048 epoch 2.69 lr 1.24e-05 loss 2.2918 grad 0.23 88009 tok/s 2.29 h gpu 38.7 GB
+step 18950/21048 epoch 2.70 lr 1.23e-05 loss 2.3258 grad 0.22 88014 tok/s 2.29 h gpu 38.7 GB
+step 19000/21048 epoch 2.71 lr 1.22e-05 loss 2.2953 grad 0.23 88033 tok/s 2.30 h gpu 38.7 GB
+eval step 19000 epoch 2.71: val_loss 2.379 val_ppl 10.797 val_bpc 1.399 train_loss 2.341 ctx_1 2.538 ctx_8 2.395 ctx_32 2.320 ctx_128 2.295 ctx_480 2.290 rep_plain 2.298 rep_copy 2.410 (best)
+step 19050/21048 epoch 2.72 lr 1.21e-05 loss 2.3051 grad 0.25 87982 tok/s 2.31 h gpu 38.7 GB
+step 19100/21048 epoch 2.72 lr 1.20e-05 loss 2.3026 grad 0.24 88033 tok/s 2.32 h gpu 38.7 GB
+step 19150/21048 epoch 2.73 lr 1.19e-05 loss 2.3099 grad 0.26 88033 tok/s 2.32 h gpu 38.7 GB
+step 19200/21048 epoch 2.74 lr 1.18e-05 loss 2.3045 grad 0.23 88026 tok/s 2.33 h gpu 38.7 GB
+step 19250/21048 epoch 2.74 lr 1.17e-05 loss 2.2846 grad 0.22 88025 tok/s 2.33 h gpu 38.7 GB
+step 19300/21048 epoch 2.75 lr 1.16e-05 loss 2.3061 grad 0.23 87988 tok/s 2.34 h gpu 38.7 GB
+step 19350/21048 epoch 2.76 lr 1.15e-05 loss 2.2948 grad 0.23 88010 tok/s 2.34 h gpu 38.7 GB
+step 19400/21048 epoch 2.77 lr 1.14e-05 loss 2.3011 grad 0.21 88017 tok/s 2.35 h gpu 38.7 GB
+step 19450/21048 epoch 2.77 lr 1.13e-05 loss 2.3192 grad 0.25 88018 tok/s 2.36 h gpu 38.7 GB
+step 19500/21048 epoch 2.78 lr 1.13e-05 loss 2.2988 grad 0.23 88014 tok/s 2.36 h gpu 38.7 GB
+eval step 19500 epoch 2.78: val_loss 2.378 val_ppl 10.783 val_bpc 1.398 train_loss 2.340 ctx_1 2.537 ctx_8 2.394 ctx_32 2.320 ctx_128 2.294 ctx_480 2.289 rep_plain 2.297 rep_copy 2.410 (best)
+step 19550/21048 epoch 2.79 lr 1.12e-05 loss 2.2965 grad 0.31 87953 tok/s 2.37 h gpu 38.7 GB
+step 19600/21048 epoch 2.79 lr 1.11e-05 loss 2.2991 grad 0.23 88026 tok/s 2.38 h gpu 38.7 GB
+step 19650/21048 epoch 2.80 lr 1.10e-05 loss 2.3016 grad 0.24 88024 tok/s 2.38 h gpu 38.7 GB
+step 19700/21048 epoch 2.81 lr 1.10e-05 loss 2.3124 grad 0.26 88028 tok/s 2.39 h gpu 38.7 GB
+step 19750/21048 epoch 2.81 lr 1.09e-05 loss 2.2991 grad 0.22 88027 tok/s 2.39 h gpu 38.7 GB
+step 19800/21048 epoch 2.82 lr 1.08e-05 loss 2.3018 grad 0.27 87976 tok/s 2.40 h gpu 38.7 GB
+step 19850/21048 epoch 2.83 lr 1.08e-05 loss 2.3137 grad 0.25 88027 tok/s 2.41 h gpu 38.7 GB
+step 19900/21048 epoch 2.84 lr 1.07e-05 loss 2.3106 grad 0.27 88014 tok/s 2.41 h gpu 38.7 GB
+step 19950/21048 epoch 2.84 lr 1.06e-05 loss 2.2976 grad 0.23 88012 tok/s 2.42 h gpu 38.7 GB
+step 20000/21048 epoch 2.85 lr 1.06e-05 loss 2.2933 grad 0.23 88013 tok/s 2.42 h gpu 38.7 GB
+eval step 20000 epoch 2.85: val_loss 2.377 val_ppl 10.769 val_bpc 1.397 train_loss 2.339 ctx_1 2.535 ctx_8 2.393 ctx_32 2.319 ctx_128 2.293 ctx_480 2.287 rep_plain 2.295 rep_copy 2.408 (best)
+step 20050/21048 epoch 2.86 lr 1.05e-05 loss 2.3125 grad 0.22 88043 tok/s 2.43 h gpu 38.7 GB
+step 20100/21048 epoch 2.86 lr 1.05e-05 loss 2.3125 grad 0.23 88029 tok/s 2.44 h gpu 38.7 GB
+step 20150/21048 epoch 2.87 lr 1.04e-05 loss 2.2983 grad 0.26 88017 tok/s 2.44 h gpu 38.7 GB
+step 20200/21048 epoch 2.88 lr 1.04e-05 loss 2.3088 grad 0.24 88024 tok/s 2.45 h gpu 38.7 GB
+step 20250/21048 epoch 2.89 lr 1.03e-05 loss 2.3150 grad 0.24 88020 tok/s 2.45 h gpu 38.7 GB
+step 20300/21048 epoch 2.89 lr 1.03e-05 loss 2.3026 grad 0.26 88000 tok/s 2.46 h gpu 38.7 GB
+step 20350/21048 epoch 2.90 lr 1.03e-05 loss 2.3021 grad 0.24 88036 tok/s 2.47 h gpu 38.7 GB
+step 20400/21048 epoch 2.91 lr 1.02e-05 loss 2.3086 grad 0.23 88020 tok/s 2.47 h gpu 38.7 GB
+step 20450/21048 epoch 2.91 lr 1.02e-05 loss 2.3063 grad 0.24 88023 tok/s 2.48 h gpu 38.7 GB
+step 20500/21048 epoch 2.92 lr 1.02e-05 loss 2.2877 grad 0.25 88023 tok/s 2.48 h gpu 38.7 GB
+eval step 20500 epoch 2.92: val_loss 2.375 val_ppl 10.755 val_bpc 1.397 train_loss 2.338 ctx_1 2.536 ctx_8 2.393 ctx_32 2.319 ctx_128 2.291 ctx_480 2.286 rep_plain 2.295 rep_copy 2.407 (best)
+step 20550/21048 epoch 2.93 lr 1.01e-05 loss 2.3090 grad 0.23 88031 tok/s 2.49 h gpu 38.7 GB
+step 20600/21048 epoch 2.94 lr 1.01e-05 loss 2.3021 grad 0.24 88030 tok/s 2.50 h gpu 38.7 GB
+step 20650/21048 epoch 2.94 lr 1.01e-05 loss 2.2970 grad 0.22 88022 tok/s 2.50 h gpu 38.7 GB
+step 20700/21048 epoch 2.95 lr 1.01e-05 loss 2.3066 grad 0.29 88027 tok/s 2.51 h gpu 38.7 GB
+step 20750/21048 epoch 2.96 lr 1.00e-05 loss 2.2986 grad 0.24 88024 tok/s 2.51 h gpu 38.7 GB
+step 20800/21048 epoch 2.96 lr 1.00e-05 loss 2.2952 grad 0.24 87985 tok/s 2.52 h gpu 38.7 GB
+step 20850/21048 epoch 2.97 lr 1.00e-05 loss 2.3087 grad 0.23 88019 tok/s 2.53 h gpu 38.7 GB
+step 20900/21048 epoch 2.98 lr 1.00e-05 loss 2.3072 grad 0.24 88017 tok/s 2.53 h gpu 38.7 GB
+step 20950/21048 epoch 2.99 lr 1.00e-05 loss 2.3014 grad 0.25 88015 tok/s 2.54 h gpu 38.7 GB
+step 21000/21048 epoch 2.99 lr 1.00e-05 loss 2.2960 grad 0.28 88018 tok/s 2.54 h gpu 38.7 GB
+eval step 21000 epoch 2.99: val_loss 2.374 val_ppl 10.744 val_bpc 1.396 train_loss 2.336 ctx_1 2.534 ctx_8 2.392 ctx_32 2.317 ctx_128 2.291 ctx_480 2.285 rep_plain 2.294 rep_copy 2.406 (best)
+step 21048/21048 epoch 3.00 lr 1.00e-05 loss 2.2975 grad 0.23 87985 tok/s 2.55 h gpu 38.7 GB
+eval step 21048 epoch 3.00: val_loss 2.374 val_ppl 10.742 val_bpc 1.396 train_loss 2.336 ctx_1 2.535 ctx_8 2.392 ctx_32 2.316 ctx_128 2.291 ctx_480 2.285 rep_plain 2.294 rep_copy 2.405 (best)
+done: 21048 steps, 2.56 h; best val_loss 2.3742 at step 21048; models in /scratch/pgopalan/bulgarian_pretraining/models/bg_cont_v1/best and /scratch/pgopalan/bulgarian_pretraining/models/bg_cont_v1/final
+finished: Mon Dec  7 02:31:52 EST 2026
