@@ -42,7 +42,7 @@ KEEP_LAST = {
     "lang-be", "lang-be-tarask", "няма пераносу", "мова-be", "мова-бел", "мова-be-old", "мова-наркамаўка",
     "разьбіўка", "разбіўка", "разрадка", "капітэль", "падкрэсьліваньне", "падкрэсліванне", "драбнейшы шрыфт",
     "буйнейшы шрыфт", "цёмна-чырвоны", "гранатавы", "зялёны", "чырвоны", "колер", "ініцыял", "ініцыял2",
-    "спасылка на вікіпедыю", "спасылка на вікіпэдыю", "2ў",
+    "2ў",
 }
 BLOCK = {
     "center", "c", "centre", "block center", "bc", "center block", "centered box", "box", "border",
@@ -58,7 +58,7 @@ LIST = {"bulleted list", "ordered list", "unbulleted list", "plainlist", "flatli
         "plain list", "ublist", "unbulleted"}   # one paragraph per item
 INVISIBLE = {"white", "hidden", "invisible"}
 RIGHT = {"right", "float right", "block right", "r", "справа"}
-FIRST = {"sic", "tooltip", "largeinitial", "dropinitial", "drop initial", "di", "reconstruct", "abbr", "comment",
+FIRST = {"спасылка на вікіпедыю", "спасылка на вікіпэдыю", "sic", "tooltip", "largeinitial", "dropinitial", "drop initial", "di", "reconstruct", "abbr", "comment",
          "ruby", "explain", "h:title", "hover title", "mvar", "var", "nts", "ntsh", "formatnum", "ucfirst", "lcfirst",
          "lc", "uc", "nobold", "noitalic", "linktext", "no", "yes", "partial", "visible anchor", "vanchor", "nihongo",
          "nihongo2", "citation needed span", "cns", "f1", "ill", "interlanguage link", "ill-wd", "link-interwiki"}

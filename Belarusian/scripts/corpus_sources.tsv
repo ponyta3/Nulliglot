@@ -8,7 +8,8 @@
 # A changed or new source needs only a changed or new row here, then build_corpus.sh.
 source	use	rank	folder	list	id	where	drops	reason
 wikisource	in	1	wikisource	wikisource/clean_stats.tsv	file	status=kept		Belarusian Wikisource: original Belarusian works of authors who died in 1973 or earlier (public domain in Belarus), folk works, official documents; proofread scan pages and typed texts; translations left out
-wikipedia	in	2	wikipedia	wikipedia/clean_stats.tsv	id	status=kept		Belarusian Wikipedia (official spelling), CC BY-SA 4.0 from its authors; articles made with the translation tool, by bots, by batch filling or from a sentence pattern left out
-wikipedia_tarask	in	3	wikipedia_tarask	wikipedia_tarask/clean_stats.tsv	id	status=kept		Belarusian Wikipedia in the classical spelling (be-tarask), CC BY-SA 4.0 from its authors; same exclusions
+knihi	in	2	knihi	knihi/clean_stats.tsv	file	status=kept		knihi.com (Belaruskaja Palichka): original Belarusian works of authors who died in 1973 or earlier, by our own death-year list (survey/knihi_authors.tsv), and folk works; translations left out; the Wikisource copy of a work is preferred
+wikipedia	in	3	wikipedia	wikipedia/clean_stats.tsv	id	status=kept		Belarusian Wikipedia (official spelling), CC BY-SA 4.0 from its authors; articles made with the translation tool, by bots, by batch filling or from a sentence pattern left out
+wikipedia_tarask	in	4	wikipedia_tarask	wikipedia_tarask/clean_stats.tsv	id	status=kept		Belarusian Wikipedia in the classical spelling (be-tarask), CC BY-SA 4.0 from its authors; same exclusions
 wikibooks	out		wikibooks	wikibooks/clean_stats.tsv	id	status=kept		Belarusian Wikibooks: small; pages not reviewed for pasted third-party text (conditions 7, 10)
 wikiquote	out		wikiquote	wikiquote/clean_stats.tsv	id	status=kept		Belarusian Wikiquote: quotations, many translated (condition 4); not running text

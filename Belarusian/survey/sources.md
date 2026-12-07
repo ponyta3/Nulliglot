@@ -32,19 +32,18 @@ See `../README.md` for the counts after duplicate removal.
 
 | Source | Licence basis | What is taken | What is left out |
 |---|---|---|---|
-| Belarusian Wikisource (dump of 1 Dec 2026) | public domain: authors who died by 1973 (death year read from the author page); folk works; official documents | work pages with a header; scan pages only when proofread or validated (20,165 of 87,032 scan pages); typed texts | translations (1.83M words); works with a scan page still raw OCR (0.56M); authors with no death year (about 30,000 words) or who died after 1973; texts in Latin letters, Russian or Old Belarusian; edition lists |
+| Belarusian Wikisource (dump of 1 Dec 2026) | public domain: authors who died by 1973 (death year read from the author page); folk works; official documents | work pages with a header; scan pages only when proofread or validated (20,165 of 87,032 scan pages); typed texts | translations (1.83M words), and 53,000 words more by authors and states that did not write in Belarusian where the page names no translator (Pushkin, Shevchenko, acts of the Commonwealth, the Grand Duchy, the USSR and the BSSR constitution of 1978); works with a scan page still raw OCR (0.56M); authors with no death year (about 31,000 words) or who died after 1973, whatever licence tag the uploader put on the page (`PD-Беларусь`, CC BY-SA); texts in Latin letters, Russian or Old Belarusian; edition lists |
 | Belarusian Wikipedia, official spelling (be.wikipedia.org) | CC BY-SA 4.0 from the authors | see the README table | translation tool, bots, batch-filled pages (`{{Заліўка ...}}`), sentence-pattern stubs, pages with a machine-translation, spelling or copyright notice, year, date and list pages; inside kept pages the reference sections, lists, tables, formulas and non-Belarusian paragraphs |
 | Belarusian Wikipedia, classical spelling (be-tarask.wikipedia.org) | CC BY-SA 4.0 from the authors | same | same |
 
-## Needs the user's decision
+## Decided by the user on 7 December 2026
 
-| Source | Estimate | Point to settle |
+| Source | Decision | State |
 |---|---|---|
-| Nasha Niva, Belarusian originals | 40 to 80M words (not measured; 400,000 articles in three languages, short news items) | A publisher's reprint permission with a required link, under "all rights reserved". It is not a named open licence and says nothing about datasets or models. It is the publisher's own statement (conditions 9, 10 hold) and the Belarusian text is the original (condition 4). Agency reprints, reader comments and the Latin-letter version must be removed. The outlet's channels were declared extremist by a Minsk court in 2021. A written confirmation from the editors would settle it. A polite crawl takes weeks at 10 seconds per page. |
-| Novy Chas (novychas.online) | 10 to 30M words (not measured) | Footer: "Выкарыстанне матэрыялаў дазваляецца пры ўмове спасылкі (для інтэрнэт-рэсурсаў — гiперспасылкi) на https://novychas.online". The same kind of permission as Nasha Niva; Belarusian original, text from 2008. |
-| knihi.com (Belaruskaja Palichka), authors who died by 1973 only | 5 to 15M words before overlap with Wikisource | The site asks only for a link; it is not the rights holder, so only public-domain authors could be taken, by our own list of death years (the rule used for Chitanka). Source editions are not cited (condition 7 is weaker than on Wikisource). |
-| Legal acts adopted in Belarusian (pravo.by, etalonline.by) | a few million words | Free under article 7. The sites did not answer from this network. Most acts are Russian; codes translated into Belarusian would stay out (condition 4), so acts adopted in Belarusian must be told apart. |
-| CC BY journals with Belarusian articles (Studia Białorutenistyczne, UMCS Lublin, 2013 to 2025, and four others in DOAJ) | 1 to 2M words | Multilingual journals: Belarusian articles must be picked one by one from PDF. |
+| Nasha Niva, Novy Chas | Dropped. Both give a publisher's reprint permission with a required link under "all rights reserved" (Novy Chas footer: "Выкарыстанне матэрыялаў дазваляецца пры ўмове спасылкі (для інтэрнэт-рэсурсаў — гiперспасылкi) на https://novychas.online"), not an open licence (condition 8). | not downloaded |
+| knihi.com (Belaruskaja Palichka), authors who died by 1973 only | Used. The site asks only for a link and is not the rights holder, so nothing rests on its word: authors are selected by our own death-year list (`knihi_authors.tsv`: 151 of the 1,368 authors of the site, death years from the Wikisource author pages and the two Wikipedias), plus the folk-works section (0.43M words, mostly tales from the Academy of Sciences series "Беларуская народная творчасць"; folk art with no known author, article 7). Each page carries the library's record (author, edition, translator, original language, spelling), copied to `knihi_works.tsv`. Works with a translator or an original language are dropped. Prefaces and commentaries of the modern editors inside a kept work are removed (a commentary heading, or a signature dated after 1973). | 3,631 works, 6.21M words; 4.78M after duplicate removal (1.44M are the same texts as Wikisource or a second edition) |
+| Legal acts adopted in Belarusian (pravo.by) | Checked, not worth a download. The site answers from Hopper only; etalonline.by refuses (403). In a sample of 140 act numbers of 2024 (40 laws, 100 Council of Ministers resolutions; 112 pages exist), no law is in Belarusian and 9 resolutions are, all of them one-sentence appointments, dismissals and award certificates ("Аб назначэнні В.В.Бірука"). At that rate the whole register holds on the order of 0.1M words of repeated formulas. robots.txt also forbids the paged lists. A few laws adopted in Belarusian exist (the Culture Code of 2016 and a small number of others) and could be fetched one by one. | not downloaded |
+| CC BY journals with Belarusian articles (Studia Białorutenistyczne, UMCS Lublin, 2013 to 2025, and four others in DOAJ) | open: 1 to 2M words; multilingual journals, Belarusian articles must be picked one by one from PDF | not started |
 
 ## Cleaned and counted, left out
 
@@ -65,7 +64,7 @@ See `../README.md` for the counts after duplicate removal.
 
 ## Not reached (to check from another network)
 
-pravo.by, etalonline.by, zviazda.by, lim.by, e-padruchnik.adu.by (school textbooks),
+etalonline.by (refuses from Hopper too), zviazda.by, lim.by, e-padruchnik.adu.by (school textbooks),
 elib.bsu.by, nlb.by, kamunikat.org, euroradio.fm, belsat.eu, vershy.ru. Textbooks and news
 are not official documents, so each needs its own explicit licence.
 
@@ -74,7 +73,9 @@ are not official documents, so each needs its own explicit licence.
 - Only labelled machine translation is removed from Wikipedia (translation-tool tags,
   notices, batch markers). Many Belarusian articles were translated by hand from the
   Russian Wikipedia; there is no marker to find them.
-- Wikisource works were judged by header fields, licence templates and author pages, not by
-  reading each work.
+- Wikisource and knihi.com works were judged by their records and author pages; the kept
+  lists (`wikisource_works.tsv`, `knihi_works.tsv`) were reviewed by author and by title,
+  not by reading each work. Authors who wrote in another language were found by name; one
+  that is not well known can have been missed.
 - Nobody has read a random sample of the final text in full; the checks are by script and
   by spot reading.

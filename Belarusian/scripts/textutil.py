@@ -40,18 +40,22 @@ def nwords(s):
 # are typing or conversion errors (most often a Latin i for і) and are replaced.
 _LOOK = str.maketrans("aceiopxyABCEHIKMOPTXY", "асеіорхуАВСЕНІКМОРТХУ")
 _MIXED = re.compile(f"(?<![A-Za-z])(?:[aceiopxyABCEHIKMOPTXY]*[{_CYR}]+[aceiopxyABCEHIKMOPTXY]*)+(?![A-Za-z])")
+# A Roman numeral typed partly or wholly with the Cyrillic letters Х and І (ХVІІІ, ХІХ) is written in Latin letters.
+_ROMAN_CYR = re.compile(r"(?<![\w'])(?=[IVXLCDMХІ]*[ХІ])(?=[IVXLCDMХІ]{2,})[IVXLCDMХІ]+(?![\w'])")
+_TO_LATIN = str.maketrans("ХІ", "XI")
 _LONE_I = re.compile(f"(?<=[{_CYR}][ ,])i(?= [{_CYR}])")        # the word і typed as a Latin i
 _STRESS = re.compile(f"(?<=[{_CYR}])[\u0300\u0301]")           # stress marks of dictionaries and encyclopedias
 _APOS = re.compile(f"(?<=[{_CYR}])[{_APO}](?=[{_CYR}])")
 
 def tidy(s):
     """Unicode NFC; stress marks removed (Мі́нск -> Мінск); the apostrophe inside a word written
-    as '; Latin look-alike letters inside a Cyrillic word replaced by the Cyrillic letter;
+    as '; Roman numerals typed with Cyrillic Х and І written in Latin letters; Latin look-alike letters inside a Cyrillic word replaced by the Cyrillic letter;
     stray zero-width characters removed; runs of spaces collapsed."""
     s = unicodedata.normalize("NFC", s)
     s = re.sub("[\u200b-\u200d\u2060\u00ad\ufeff]", "", s)
     s = unicodedata.normalize("NFC", _STRESS.sub("", unicodedata.normalize("NFD", s))) if ("\u0301" in s or "\u0300" in s) else s
     s = _APOS.sub("'", s)
+    s = _ROMAN_CYR.sub(lambda m: m.group(0).translate(_TO_LATIN), s)
     s = _MIXED.sub(lambda m: m.group(0).translate(_LOOK), s)
     s = _LONE_I.sub("і", s)
     return re.sub("[ \t\u00a0\u2000-\u200a\u202f\u3000]+", " ", s).strip()

@@ -13,7 +13,8 @@ book with <pages index=... from=... to=... />.
   - fromsection, tosection and onlysection are followed, so a poem that shares a scan page
     with other poems gets only its own lines.
   - Wiki markup is removed (wikitext.py). A word split over two pages is joined, a marked
-    misprint is replaced by its correction, running titles and page numbers are dropped.
+    misprint is replaced by its correction, running titles and page numbers are dropped,
+    footnote numbers typed as [1] and lines made only of dots or dashes are removed.
   - The tail sections with notes and links are cut (STOP below).
   - A paragraph is kept when it passes textutil.is_belarusian: at least 90% of its words in
     Cyrillic (condition 11) and written with Belarusian letters (condition 1).
@@ -21,17 +22,20 @@ Dropped works (the first reason that applies)
   - listed in <flags.tsv> (columns: page title or root title, reason);
   - no header; list of the editions of a work; disambiguation page;
   - translation: the header names a translator or an original, the page or its book carries
-    the translation licence template or a "Пераклады" category (condition 4);
+    the translation licence template or a "Пераклады" category, or the author is in
+    NOT_BELARUSIAN: people and states whose texts were written in another language and
+    stand here in a translation the page does not mark (condition 4);
   - scan pages not proofread;
   - licence (conditions 8 to 10). Kept are: authors who died in --pd-year or earlier (public
     domain in Belarus: life plus 50 years for deaths up to 1973; the term became life plus 70
     on 19 November 2024 without reviving expired rights), with the death year read from the
-    author page of Wikisource; official documents (templates PD-Беларусь, BelGov, БелУрад:
-    article 7 of the copyright law); works released by their author (CC BY-SA, PD-author
-    templates); folk works (author given as "народ": article 7 leaves folk art with no known
+    author page of Wikisource; official documents (templates BelGov, БелУрад: article 7 of
+    the copyright law); folk works (author given as "народ": article 7 leaves folk art with no known
     author unprotected); acts of state bodies named as the author; works without an author
     dated --pd-year or earlier.
-    Everything else is dropped as "author died after ..." or "death year unknown".
+    Everything else is dropped as "author died after ..." or "death year unknown". The
+    templates PD-Беларусь and CC BY-SA are the uploader's statement and decide nothing
+    (condition 10).
   - not Belarusian: over 15% of the Cyrillic words have a letter Belarusian does not have
     (Russian, Ukrainian, Old Belarusian in church letters). Belarusian in Latin letters
     falls out by the script rule (condition 6);
@@ -56,15 +60,22 @@ YEAR = re.compile(r"(?<!\d)(\d{4})(?!\d)")
 REDIRECT = re.compile(r"#\s*(?:redirect|перанакіраванне|перанакіраваньне)\s*\[\[\s*([^\]|#]+)", re.I)
 CAT = re.compile(r"\[\[\s*(?:катэгорыя|category)\s*:\s*([^\]|]+)", re.I)
 TRANS_TPL = re.compile(r"\{\{\s*пераклад-ліцэнзія", re.I)
-OFFICIAL = re.compile(r"\{\{\s*(?:pd-беларусь|pd-белапусь|belgov|белурад)\s*[|}]", re.I)
-RELEASED = re.compile(r"\{\{\s*(?:cc-by-sa|cc-by-|cc-zero|cc0|pd-author|pd-self)", re.I)
+OFFICIAL = re.compile(r"\{\{\s*(?:belgov|белурад|pd-белурад)\s*[|}]", re.I)
 DISAMBIG = re.compile(r"\{\{\s*(?:неадназначнасьць|неадназначнасць|disambig)", re.I)
 # state bodies named as the author: their acts are official documents (article 7)
 BODIES = {"урад бнр", "рада бнр", "вс бсср", "рада народных міністраў бнр", "беларуская вайсковая камісія"}
+# wrote in Russian, Ukrainian, Polish or German, or issued acts in Polish, Latin or Russian:
+# their texts here are translations, also where the page names no translator
+NOT_BELARUSIAN = {"аляксандр сяргеевіч пушкін", "тарас шаўчэнка", "майк йогансен", "вільгельм кубэ", "язэп пілсудскі",
+                  "фелікс кон", "яўхім карскі", "рэч паспалітая", "вялікае княства літоўскае",
+                  "саюз савецкіх сацыялістычных рэспублік", "вярхоўны савет бсср"}
 STOP = {"зноскі", "увагі", "заўвагі", "гл. таксама", "глядзіце таксама", "глядзі таксама", "крыніцы", "спасылкі",
         "вонкавыя спасылкі", "заўвагі перакладчыка", "літаратура", "примечания", "нататкі"}
 HEAD = re.compile(r"^(={2,6})\s*(.*?)\s*\1\s*$", re.M)
 BOLDHEAD = re.compile(r"^-{4,}\s*\n'''(?:Глядзіце таксама|Гл\. таксама)'''.*", re.S | re.M)
+
+REFNUM = re.compile(r"\s*\[\d{1,3}\]")                 # footnote numbers typed by hand: [1]
+ONLY_MARKS = re.compile(r"^[\W_]+$")                     # a line of dots or dashes (lines left out in the print)
 
 def norm(t):
     return re.sub(r"\s+", " ", t.replace("_", " ")).strip()
@@ -142,14 +153,14 @@ def main():
     for pid, title, text in works:
         if "/" not in title:
             root_info[norm(title)] = (bool(TRANS_TPL.search(text) or any("перакла" in c.lower() for c in CAT.findall(text))),
-                                      bool(OFFICIAL.search(text)), bool(RELEASED.search(text)))
+                                      bool(OFFICIAL.search(text)))
     tot = collections.Counter(); lost = collections.Counter()
     with open(f"{a.out}/clean_stats.tsv", "w", encoding="utf-8") as rep:
         rep.write("file\tstatus\tkind\tparas\twords\tverse_share\tfunction_word_share\tforeign_letter_share\t"
                   "words_dropped_script\twords_dropped_language\tscan_pages\tunproofread_pages\tlicence_basis\t"
                   "death_year\tyear\tauthor\ttranslator\tsection\troot\ttitle\n")
         for pid, title, text in works:
-            fid = f"ws_{pid}"; root = norm(title.split("/")[0]); rt = root_info.get(root, (False, False, False))
+            fid = f"ws_{pid}"; root = norm(title.split("/")[0]); rt = root_info.get(root, (False, False))
             m = HDR.search(text)
             f = {k.strip().lower(): v.strip() for k, v in FIELD.findall(m.group(1))} if m else {}
             cats = [c.strip().lower() for c in CAT.findall(text)]
@@ -182,7 +193,7 @@ def main():
             bullets = sum(nwords(l) for l in lines if l.lstrip().startswith(("*", "#")))
             paras = []
             for p in wikitext.strip(cut_sections(body), lost, title=title):
-                p = "\n".join(x for x in (tidy(l) for l in p.split("\n")) if x)
+                p = "\n".join(x for x in (tidy(REFNUM.sub("", l)) for l in p.split("\n")) if x and not ONLY_MARKS.match(x))
                 p = wikitext.tidy_brackets(p)
                 if p: paras.append(p)
             script = [p for p in paras if is_script(p, a.min_script)]
@@ -196,7 +207,6 @@ def main():
             if authors and all(x.lower() in BODIES for x in authors): basis = "official document"
             elif authors == ["народ"]: basis = "folk work, no author"
             elif OFFICIAL.search(text) or rt[1]: basis = "official document"
-            elif RELEASED.search(text) or rt[2]: basis = "released by the author"
             elif not authors: basis = "no author, dated" if year and year <= a.pd_year else ""
             elif all(isinstance(y, int) and y <= a.pd_year for y in dy): basis = "author died by %d" % a.pd_year
             else: basis = ""
@@ -205,6 +215,7 @@ def main():
             elif not m: status = "dropped: no header"
             elif "спісы рэдакцый" in cats or DISAMBIG.search(text): status = "dropped: list of editions or disambiguation"
             elif tr or orig or TRANS_TPL.search(text) or rt[0] or any("перакла" in c for c in cats): status = "dropped: translation"
+            elif any(x.lower() in NOT_BELARUSIAN for x in authors): status = "dropped: translation (author did not write in Belarusian)"
             elif bad: status = "dropped: scan pages not proofread"
             elif not basis:
                 if not authors: status = "dropped: no author and no date up to %d" % a.pd_year

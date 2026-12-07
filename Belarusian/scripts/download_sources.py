@@ -3,7 +3,7 @@
     python download_sources.py <out_dir> [source ...]
 
 Sources: wikimedia (the Belarusian Wikisource, Wikibooks, Wikiquote and the two Wikipedias,
-dumps of 1 December 2026). With no source named, only wikimedia is fetched. Files that are already
+dumps of 1 December 2026), knihi (public-domain authors of knihi.com). With no source named, only wikimedia is fetched. Files that are already
 present are skipped, so the script can be run again after a failure.
 
 A source is a function of this file with the same name and no arguments (see SOURCE FUNCTIONS
@@ -25,7 +25,7 @@ Per wiki:
                   categorylinks.sql.gz, linktarget.sql.gz (categories),
                   user_groups.sql.gz (accounts with the bot flag)
 """
-import hashlib, os, sys, time, urllib.error, urllib.request
+import hashlib, os, sys, time, urllib.error, urllib.parse, urllib.request
 
 UA = "research-downloader/1.0"          # generic on purpose: no personal details
 OUT = sys.argv[1] if len(sys.argv) > 1 else "."
@@ -52,7 +52,8 @@ def fetch(url, path, source, tries=4, pause=1.0):
             have = os.path.getsize(part) if os.path.exists(part) else 0
             h = {"User-Agent": UA}
             if have: h["Range"] = f"bytes={have}-"
-            with urllib.request.urlopen(urllib.request.Request(url, headers=h), timeout=120) as r:
+            safe = urllib.parse.quote(url, safe=":/?&=%#,()'!*@+;~")     # page names with Cyrillic letters
+            with urllib.request.urlopen(urllib.request.Request(safe, headers=h), timeout=120) as r:
                 mode = "ab" if have and r.status == 206 else "wb"
                 with open(part, mode) as o:
                     while True:
@@ -122,6 +123,29 @@ def wikimedia():
                 state = f"sha1 WRONG (list has {exp}, file has {got}); renamed to .bad"
             log(w, n, os.path.getsize(f) if os.path.exists(f) else 0, "bytes,", state)
     log("wikimedia:", "all files verified" if not bad else f"{bad} files failed or not verified")
+
+def knihi():
+    """knihi.com (Belaruskaja Palichka): the text pages of the authors marked take=yes in
+    survey/knihi_authors.tsv (died in 1973 or earlier; made by knihi_authors.py) and of the
+    folk-works section. Only items offered as text (the list shows an epub link) are taken;
+    scans (pdf, djvu) and audio are not. robots.txt forbids only /php/; one request every
+    1.5 seconds."""
+    import csv, re
+    d = f"{OUT}/knihi"; here = os.path.dirname(os.path.abspath(__file__))
+    slugs = [r["slug"] for r in csv.DictReader(open(f"{here}/../survey/knihi_authors.tsv", encoding="utf-8"), delimiter="\t")
+             if r["take"] == "yes"] + ["Bielaruskaja_Narodnaja_Tvorcasc"]
+    item = re.compile(r'href="/([A-Za-z0-9_\-]+)/([^"/]+)\.epub"')
+    pages = fails = 0
+    for n, slug in enumerate(slugs):
+        idx = f"{d}/{slug}/index.html"
+        if not fetch(f"https://knihi.com/{slug}/", idx, "knihi", pause=1.5):
+            log(slug, "author page FAILED"); fails += 1; continue
+        names = sorted({m.group(2) for m in item.finditer(open(idx, encoding="utf-8", errors="replace").read()) if m.group(1) == slug})
+        for name in names:
+            if fetch(f"https://knihi.com/{slug}/{name}.html", f"{d}/{slug}/{name}.html", "knihi", pause=1.5): pages += 1
+            else: fails += 1
+        log(f"{n + 1}/{len(slugs)}", slug, len(names), "texts")
+    log("knihi:", pages, "text pages present,", fails, "failed")
 
 # (other sources: add a function here, named as the source is named on the command line)
 
