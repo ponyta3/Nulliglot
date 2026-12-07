@@ -1,7 +1,7 @@
 # Alutiiq sources checked against the 14 conditions
 
-First search, 7 December 2026 (web search results only; no page was opened and read in
-full, and nothing was downloaded or measured). Conditions: `../README.md`.
+First search, 7 December 2026 (web search results only). The section "Taken on 7 December
+2026" at the end is measured from downloaded files. Conditions: `../README.md`.
 
 ## The language
 
@@ -42,3 +42,27 @@ No word count exists yet. Our estimate from the list above: the whole written re
 the language is well under one million words, and the part that passes conditions 8 and 9
 today (the public-domain church books) is in the tens of thousands of words. This is
 several thousand times less than the corpora of the other projects.
+
+## Taken on 7 December 2026 (measured)
+
+Source: asna.ca/alaskan-texts, "Kodiak-Aleut (Alutiiq) Orthodox Language Texts", typed PDF
+editions ("Digital Typography www.asna.ca 2005"). The typing of a public-domain text is not
+a new work; the site states no licence for its editions. If this basis is not accepted
+under condition 10, the same books would have to be typed again from scans.
+
+| Book | Basis | Alutiiq words | Verdict |
+|---|---|---|---|
+| Gospel of St. Matthew, Tyzhnov, 1848 | public domain (1848) | 14,269 | in; translation from Church Slavonic |
+| Sacred History and Christian Catechism, Tyzhnov, 1847 | public domain | 8,065 | in |
+| Aleut-Kodiak Primer, Tyzhnov, 1848 | public domain | 1,012 | in |
+| Primer and Prayerbook, Larionov, manuscript 1855-1867 | public domain (author died over 70 years ago; death year not looked up) | 1,548 | in |
+| Pascha Gospel reading, Terent'ev, 1846 | public domain | not measured, about one page | not processed, too small |
+| Lord's Prayer, Gideon, 1816 | public domain | a few dozen words | not processed |
+| Liturgical translations, Emil Kosbruk, manuscript 1953 | not public domain | - | out (8) |
+| Thrice-Holy Prayers and Little Litany, Leer and Moonin, 1981 | not public domain | - | out (8) |
+
+Also checked: incubator.wikimedia.org has no page under `Wp/ems` (API query, 7 Dec 2026).
+
+Left out by the user's decisions: everything in the Latin alphabet (Alutiiq Museum, Alaska
+Native Language Archive, dictionaries, textbooks), which also fails condition 8 without a
+permission request.

@@ -42,27 +42,65 @@ Downloaded text and model weights stay out of git (`data/`, `models/`).
 14. A large amount of freely available text suitable for a 120M-parameter model (a
     condition on the language).
 
-## Three conditions do not fit Alutiiq as written
+## The user's decisions on 7 December 2026
 
-These need the user's decision before any collection starts (details in
-`survey/sources.md`).
+1. Size: take as much text as can be had ("how much ever possible max").
+2. Letters: "only brand name and numbers are allowed" in Latin script. Read here as:
+   Alutiiq written in the Latin alphabet stays out (condition 6), so the corpus is the
+   Alutiiq written in Cyrillic. This reading is ours and is to be confirmed.
+3. Licences: only what can be taken without writing to anyone for permission, that is,
+   public domain or an open licence already given.
 
-- **Condition 14 is not met and cannot be met.** Alutiiq has between about 20 and a few
-  hundred speakers, depending on the count, and no Wikipedia, Wikisource or newspaper. The
-  written record is a few 19th-century church books, a dictionary, a grammar, textbooks and
-  transcribed stories. Our estimate (not measured) is well under one million words in
-  total, before the licence conditions remove most of it. The other projects aim at about
-  100 million words for 120M parameters.
-- **Condition 6 and condition 11.** Modern Alutiiq is written in Latin letters; that is its
-  own alphabet, not a romanisation. Read literally, condition 6 leaves out all modern
-  Alutiiq and keeps only the 19th-century Cyrillic church texts. And with a Latin alphabet
-  the script rule of condition 11 cannot tell Alutiiq from English, so a letter-pattern
-  rule would be needed (as for Belarusian against Russian).
-- **Conditions 8 and 9.** The largest holder of Alutiiq text, the Alaska Native Language
-  Archive, releases its files under CC BY-NC-ND 3.0 US (non-commercial), which fails
-  condition 8. The Alutiiq Museum's free downloads carry no open licence that we found.
+## The corpus on 7 December 2026
+
+24,775 Alutiiq words in 1,639 paragraphs (a word is a run of Cyrillic letters), after
+removal of repeated paragraphs: `data/final/alutiiq_corpus.txt` (423 KB).
+
+| Book | Paragraphs | Alutiiq words |
+|---|---|---|
+| Gospel of St. Matthew, Ilya Tyzhnov, St. Petersburg 1848 | 1,090 | 14,269 |
+| Sacred History and Christian Catechism, Tyzhnov, 1847 | 415 | 8,065 |
+| Aleut-Kodiak Primer, Tyzhnov, 1848 | 38 | 1,012 |
+| Primer and Prayerbook, Constantine Larionov, manuscript 1855-1867 | 105 | 1,548 |
+| Total before duplicate removal | 1,648 | 24,894 |
+
+All four are in the public domain by age. The files are the typed editions of asna.ca
+(All Saints of North America Orthodox Church, "Alaskan Texts"), so no OCR is involved
+(condition 5) and no model of any kind (condition 2).
+
+What this means for the conditions:
+
+- **Condition 14 is not met.** 24,775 words is about 4,000 times less than the 100 million
+  words the other projects aim at. A 120M-parameter model cannot be trained on it; no model
+  size has been chosen.
+- **Condition 4, to be decided.** The Gospel and most of the catechism and prayers are
+  translations from Church Slavonic and Russian. The condition names English twins only, so
+  they were kept; without them almost nothing is left.
+- **Condition 11** holds as written: every kept paragraph is Cyrillic.
+- **Condition 12:** one verse or one paragraph of the book per paragraph, 15 words on
+  average, 150 at most.
+
+## Rules added for Alutiiq
+
+- The Tyzhnov books are set in a Church Slavonic font in which digits are accents and Latin
+  keys are old letters. `scripts/clean_asna.py` decodes it (table in the script, checked
+  against page images): stress and breathing marks are removed; the special letters become
+  ҟ, ҥ, ў, ӆ, ҳ, ӷ. Larionov's own marks for the same sounds are written with the same
+  letters. The two books still spell differently (Tyzhnov has no о, с, в; Larionov has).
+- Not taken from the books: the Church Slavonic and Russian parallel text, verse and item
+  numbers, headings, alphabet and syllable tables, word lists with Russian glosses, and
+  words with a gap in the manuscript.
+- Not checked: nobody who reads Alutiiq has looked at the result. The decoding was compared
+  with page images for the letter table only, not page by page.
+
+## Scripts
+
+| Script | What it does |
+|---|---|
+| `clean_asna.py` | the four PDFs in `data/raw/asna/` to one text file per book in `data/clean/asna/`, the log `data/clean/asna.log` and the final corpus |
 
 ## Status
 
-- 7 Dec 2026: folder created in the three places. First source survey written
-  (`survey/sources.md`). Nothing downloaded.
+- 7 Dec 2026: folder created in the three places; first source survey.
+- 7 Dec 2026: after the user's three decisions, the four Cyrillic books were downloaded,
+  decoded and joined: 24,775 words. No tokenizer or model is built.
