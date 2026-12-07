@@ -17,7 +17,15 @@ plus 70 years, so authors who died in 1955 or earlier are in the public domain.
 | National Assembly plenary transcripts, 2014-2022 (ParlaMint-BG 5.0) | government public documents; CC BY 4.0 | 25.6M cleaned | cleaned on 6 Dec |
 | National Assembly plenary transcripts, 1990s to 2026 (parliament.bg, `api/v1/pl-sten/{id}`) | government public documents | about 110M in all, so about 85M beyond ParlaMint | not downloaded; estimate from a sample of 155 of about 11,600 records; the site shows no reuse notice |
 | National Assembly committee transcripts (parliament.bg, `api/v1/com-steno/bg/{id}`) | government public documents | tens of millions | not downloaded; sample still partial (about 8,700 words per record over the first 1,650 records) |
-| State Gazette legislation (MARCELL, from `DCL-IBL/IfGPT-OPEN-Dataset` on Hugging Face, published by the Bulgarian Academy of Sciences institute that built it) | not copyrightable, Art. 4(1); marked public domain | about 45M tokens, 25,000 texts | not downloaded (772 MB); ratified treaties and other translations to be dropped |
+| State Gazette legislation (MARCELL, from `DCL-IBL/IfGPT-OPEN-Dataset` on Hugging Face, published by the Bulgarian Academy of Sciences institute that built it) | not copyrightable, Art. 4(1); marked public domain | 41.6M cleaned | cleaned on 7 Dec: 27,549 documents kept; 1,331 treaties, agreements, conventions and memoranda (3.6M words) dropped as translations; ratification laws are kept, they are short Bulgarian acts without the treaty text |
+
+Public-domain Bulgarian literature (approved by the user on 7 Dec 2026): Chitanka as a
+whole stays out, but original Bulgarian works by authors who died in 1955 or earlier are
+taken from it. Two tests must both hold: the author is on our own list with the year of
+death (`scripts/pd_authors.tsv`), and the work's page is marked "Обществено достояние" with
+no "Пълни авторски права" mark and no translation. Works of these authors that the site
+still marks as copyrighted (often with an unknown year) are skipped; they are counted in
+`works.tsv`. 45 of the 76 listed authors have a page on the site.
 
 Measured so far: 85M words. With the rest of the plenary archive and the legislation the
 total would be about 200M words before duplicates are removed, more with committees.
@@ -30,7 +38,6 @@ not counted above and would need a Bulgarian-only OCR test against condition 5.
 | Source | Point to settle |
 |---|---|
 | Court acts (legalacts.justice.bg, Supreme Judicial Council) | Not copyrightable under Art. 4(1), and very large. The portal has only a search form: no bulk download, no reuse notice found. Personal data is a second point to check. |
-| Public-domain Bulgarian literature (Vazov, Yovkov, Elin Pelin and others who died by 1955) | Wikisource holds only 0.7M words. Chitanka marks such works "Обществено достояние" in the year field, but it was left out on 6 Dec (volunteer uploads, mixed catalogue). Using only original Bulgarian works by authors dead 70 years would add literary text; this needs the user's decision. Slovo.bg could not be reached. |
 | CURLICAT Bulgarian (22.8M tokens, same Hugging Face repository) | Mixed CC BY, CC BY-SA and CC BY-NC, recorded per document; much of it comes from the Bulgarian National Corpus. Only CC BY and CC BY-SA documents whose licence comes from the author or publisher could pass. |
 | CC BY journals with Bulgarian articles (DOAJ) | 20 journals with CC BY or CC BY-SA; the ones mostly in Bulgarian are small (Българска кардиология 321 articles, Педагогически форум 266, Езиков свят 238, Българска неврология 213, Икономика и компютърни науки 141). PDF extraction; a few million words at most. |
 | Zenodo records in Bulgarian | 3,281 open records, 3,135 with PDFs, mostly history and archaeology; licence must be read per record. |

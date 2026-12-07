@@ -45,3 +45,23 @@ Downloaded text and model weights stay out of git (`data/`, `models/`).
 
 - 7 Dec 2026: folder created on the laptop, Hopper and GitHub. Source survey written:
   `survey/sources.md`.
+- 7 Dec 2026: the user approved the downloads on Hopper and a narrow use of Chitanka
+  (original Bulgarian works by authors dead for 70 years only). Download jobs started for
+  the plenary and committee transcripts, the State Gazette corpus and the public-domain
+  literature; cleaners written and tested on samples.
+
+## Scripts
+
+| Script | What it does |
+|---|---|
+| `download_parliament.py` | plenary and committee transcripts from parliament.bg, one JSON record per sitting |
+| `download_chitanka_pd.py`, `pd_authors.tsv` | public-domain works: the author must be on our list (dead by 1955) and the work's page must be marked public domain, with no copyright mark and no translation |
+| `download.slurm` | runs one download per Slurm job (`WHAT=plenary`, `committee`, `marcell`, `chitanka`) |
+| `clean_parliament.py`, `clean_marcell.py`, `clean_chitanka.py` | one JSON line per document in `data/clean/<source>/pages.jsonl`, with the 90% paragraph filter |
+| `clean.slurm` | runs one cleaning step per Slurm job |
+| `bgtext.py` | the shared paragraph filter (same file as in `bulgarian_pretraining/scripts/`) |
+
+Wikipedia, Wikisource and Wikinews were cleaned on 6 December in
+`/scratch/pgopalan/bulgarian_pretraining/data/clean/` and are reused from there. The
+ParlaMint copy of the 2014-2022 plenary transcripts is not used here, because the same
+sittings come from parliament.bg in one format.
