@@ -1,0 +1,20 @@
+10:47:31 ===  wikimedia
+10:47:57 hiwikisource pages-articles.xml.bz2 124030034 bytes, sha1 matches
+10:47:59 hiwikisource page.sql.gz 4923149 bytes, sha1 matches
+10:48:00 hiwikisource page_props.sql.gz 580540 bytes, sha1 matches
+10:48:01 hiwikisource categorylinks.sql.gz 2493449 bytes, sha1 matches
+10:48:02 hiwikisource linktarget.sql.gz 1468895 bytes, sha1 matches
+10:48:06 hiwikibooks pages-articles.xml.bz2 8319083 bytes, sha1 matches
+10:48:09 hiwikiquote pages-articles.xml.bz2 3728224 bytes, sha1 matches
+10:48:11 hiwikiversity pages-articles.xml.bz2 1762056 bytes, sha1 matches
+10:48:59 hiwiki pages-articles.xml.bz2 243023433 bytes, sha1 matches
+10:49:09 hiwiki page.sql.gz 42347749 bytes, sha1 matches
+10:49:11 hiwiki page_props.sql.gz 4381252 bytes, sha1 matches
+10:49:12 hiwiki change_tag_def.sql.gz 2944 bytes, sha1 matches
+10:49:21 hiwiki change_tag.sql.gz 39010017 bytes, sha1 matches
+10:49:28 hiwiki linktarget.sql.gz 28255257 bytes, sha1 matches
+10:49:31 hiwiki categorylinks.sql.gz 10580306 bytes, sha1 matches
+10:49:32 hiwiki user_groups.sql.gz 1660 bytes, sha1 matches
+10:51:11 hiwiki stub-meta-history.xml.gz 508708830 bytes, sha1 matches
+10:51:11 wikimedia: all files verified
+10:51:11 finished

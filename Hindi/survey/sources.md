@@ -1,0 +1,80 @@
+# Hindi sources checked against the 14 conditions
+
+Searched and measured 7 December 2026. Conditions: `../README.md`. Word counts marked
+"measured" come from the cleaned files; the others are estimates.
+
+Legal basis used below (Indian Copyright Act, 1957): an author's works are protected for
+life plus 60 years, so authors who died in 1965 or earlier are in the public domain in 2026;
+government works are protected for 60 years from publication; section 52(1)(q) lets anyone
+reproduce Acts and court judgments. It does not cover legislature debates.
+
+## The four sources named by the user
+
+All four fail, for the reasons the table itself gave. None was downloaded.
+
+| Source | Condition |
+|---|---|
+| hiTenTen17 (1,228M words) | 9: web crawl, no licence from the publishers; not freely downloadable |
+| COSH (about 200M words) | 8: research and education only, redistribution prohibited |
+| IndicCorp Hindi | 8, 9: CC BY-NC, and a collector's licence on a web crawl |
+| Hindi Legal Documents Corpus | 8, 10: CC BY-NC from the collector; processed with named-entity models (condition 2 not shown) |
+
+## In the corpus (measured)
+
+See `../README.md` for the counts after duplicate removal.
+
+| Source | Licence basis | What is taken | What is left out |
+|---|---|---|---|
+| Hindi Wikisource (dump of 1 Dec 2026) | public domain (authors dead by 1965), a few books released by their authors | proofread and validated scan pages only (80,375 of 178,247 pages), grouped into books | raw OCR pages; 105 books with a translator or source notes (Gandhi's collected works alone are 45 volumes, about 8.5M words, translated from English and Gujarati and still a government copyright for volumes printed after 1965); 89 more books found by reading the list: unmarked translations, authors who died after 1965, editions of Braj and Awadhi verse; dictionaries |
+| Hindi Wikipedia (dump of 1 Dec 2026) | CC BY-SA 4.0 from the authors | 83,226 of 176,320 articles | 14,668 made with the translation tool; 14,334 created by bots; 35,302 written from a shared sentence pattern (villages, stations); 1,212 with a translation, not-Hindi or copy notice; year, date and list pages; pages under 30 words; inside kept pages the reference sections, lists, tables, formulas and non-Hindi paragraphs |
+
+## Cleaned and counted, left out
+
+| Source | Words (measured) | Why |
+|---|---|---|
+| Hindi Wikibooks | 2.80M | Conditions 7 and 10. Many pages are pasted third-party text: full stories and poems by authors still in copyright (course readers), exam notes, Reserve Bank leaflets, a translated UN charter. The page licence is the uploader's. A book-by-book review could recover part of it. |
+| Hindi Wikiversity | 0.10M | Same kind of pages; small. |
+| Hindi Wikiquote, Wiktionary, Wikivoyage | not cleaned | Quotations are mostly translated; dictionary entries are not running text; Wikivoyage pages are translated from English. |
+
+## Passes on licence, needs a decision or more work
+
+| Source | Estimate | Point to settle |
+|---|---|---|
+| Allahabad High Court judgments written in Hindi (public AWS bucket `indian-high-court-judgments`, files taken from the eCourts site) | 5 to 25M words | Judgments are free to reproduce under s.52(1)(q)(iv). About 4,800 Hindi orders a year among 440,000; other Hindi-belt High Courts have almost none. The PDFs may be Unicode, old-font or scans: a sample must be tested first. Personal names in judgments are a second point. |
+| Lok Sabha and Rajya Sabha debates, 1952 to 1965, speeches made in Hindi | 20 to 30M words | Public domain as government works older than 60 years. Later debates need the Speaker's or Chairman's permission (read on sansad.in). The archive site did not answer from this network; likely scans, so a Hindi-only OCR test against condition 5 and a split of Hindi from English speeches. |
+| pmindia.gov.in: speeches delivered in Hindi, Mann Ki Baat | 3 to 8M words | Site policy: "Material featured on this website may be reproduced free of charge ... reproduced accurately ... source must be prominently acknowledged." A government permission, not a named open licence; silent on commercial use. Press releases in the Hindi section are translations and would stay out. |
+| Hindi Samay (hindisamay.com), authors dead by 1965 only | 5 to 10M words before overlap with Wikisource | The site has no open licence; only public-domain authors could be taken, by our own list of death years (the rule used for Chitanka in the Bulgarian project). Clean Unicode text. |
+| Alt News Hindi | 2 to 3M words | Publisher states CC BY 3.0. Many posts are Hindi versions of English fact-checks (condition 4) and quote social-media posts (condition 6); both would have to be removed, as was done for Factly Telugu. |
+| Internet Archive / Digital Library of India scans of Hindi books by authors dead by 1965 | large (53,000 Hindi items in the collection) | The OCR route used for Telugu: a Hindi-only OCR system, an accuracy test against condition 5, and an author list. |
+| StoryWeaver Hindi originals; three CC BY journals in DOAJ (Dev Sanskriti, Yagya Research, Prachi Prajna) | under 1M words together | Small. StoryWeaver marks translations per story. |
+
+## Fails
+
+| Source | Condition |
+|---|---|
+| Lok Sabha and Rajya Sabha debates after 1965 | 8, 9: permission of the Speaker or Chairman required |
+| State assemblies: Bihar (non-commercial only), Uttar Pradesh, Delhi, Madhya Pradesh (rights reserved or no policy), Haryana (permission by mail) | 8 |
+| President of India site, Rajbhasha, Central Hindi Directorate, Vikaspedia | 8: reproduction only with permission |
+| MyGov | 8, 6: personal use only; user-submitted content |
+| All India Radio news, Publications Division magazines (Yojana, Kurukshetra, Aajkal) | 8: all rights reserved |
+| PIB Hindi, Supreme Court judgments in Hindi, Global Voices Hindi, OPUS | 4: translations (the Supreme Court's are machine translations) |
+| eGyanKosh / IGNOU, NCERT textbooks, Bharatkosh, Kavita Kosh, Gadya Kosh | 8: rights reserved |
+| India Water Portal Hindi, Junputh, NIScPR Hindi science magazines, NIOS | 8: non-commercial licences (the last two from search results, not read directly) |
+| Down To Earth, Gaon Connection, Khabar Lahariya, The Wire Hindi, Newslaundry, BBC Hindi, Dainik Jagran and other news sites | 8: rights reserved |
+| Sangraha, FineWeb-2, CulturaX, HPLT, Zenodo scrape of Parliament | 9: collector's licence |
+| District-court judgments (eCourts) | free to reproduce, but the site is behind a captcha and no bulk source exists |
+
+## Not reached (to check from another network)
+
+Parliament digital library (eparlib.sansad.in), NOPR, NIOS, Vigyan Prasar, the Rajasthan,
+Jharkhand, Himachal Pradesh and Uttarakhand assembly sites, and the text of the Government
+Open Data Licence (it covers datasets on data.gov.in, not website prose, as far as known).
+
+## Limits
+
+- Only labelled machine translation is removed from Wikipedia (translation-tool tags and
+  notices). Some kept articles still read like edited machine translation; there is no
+  marker to find them.
+- Wikisource books were judged by title, author and index data, not by reading each book.
+- Nobody has read a random sample of the final text in full; the checks are by script and
+  by spot reading.

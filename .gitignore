@@ -32,3 +32,7 @@ __pycache__/
 # New Bulgarian base model: downloaded text and weights stay out of git.
 /Praveen_new_Bulgarian_Model/data/
 /Praveen_new_Bulgarian_Model/models/
+
+# Hindi base model: downloaded text and weights stay out of git.
+/Hindi/data/
+/Hindi/models/

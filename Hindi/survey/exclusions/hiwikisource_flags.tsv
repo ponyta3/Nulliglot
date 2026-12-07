@@ -1,0 +1,91 @@
+# Hindi Wikisource books left out by hand (read by clean_wikisource.py). Checked by title and author on 7 Dec 2026.
+# index name	reason	author	title
+10354 2013 16 1501 43893 Judgement 25-Apr-2023 HIN.pdf	machine translation (condition 4): Supreme Court judgment in the court's Hindi translation	भारतीय सर्वोच्च न्यायालय	शांति भूषण (मृत) द्वारा विधिक प्रतिनिधि एवं अन्य बनाम उ॰प्र॰ राज्य एवं अन्य
+19270101 HindiNatak Hindi PDF.pdf	in copyright or rights not shown (conditions 8, 9): Bachchan Singh died 2008	Bacchan Singh	Hindi Natak
+Gyan Kosh vol 1.pdf	translation (condition 4): Hindi edition of Ketkar's Marathi encyclopedia	श्रीधर व्यंकटेश केतकर	ज्ञान कोश भाग १
+Kabir Granthavali.pdf	not modern standard Hindi (condition 1): Kabir	कबीर	कबीर ग्रन्थावली
+Ramanama.pdf	translation (condition 4): Gandhi, compiled from English and Gujarati writings	मोहनदास करमचंद गाँधी	रामनाम
+Sakuntala in Hindi.pdf	translation (condition 4): Lakshman Singh's Hindi version of Kalidasa's Shakuntala	लक्ष्मण सिंह	शकुन्तला
+Vivekananda - Jnana Yoga, Hindi.djvu	translation (condition 4): Vivekananda's Jnana Yoga, from English	स्वामी विवेकानंद	ज्ञानयोग
+अर्ध कथानक.pdf	not modern standard Hindi (condition 1): Banarasidas, 1641	बनारसीदास	अर्ध कथानक
+अहंकार.pdf	translation (condition 4): Premchand's version of Anatole France's Thais	प्रेमचंद	
+अहिंसा Ahimsa, by M. K. Gandhi.pdf	translation (condition 4): Gandhi, from Gujarati or English	लेखक:मोहनदास करमचंद गाँधी	अहिंसा
+आर्थिक भूगोल.djvu	in copyright or rights not shown (conditions 8, 9): author's year of death not established	शंकर सहाय सक्सेना	आर्थिक भूगोल
+आलम-केलि.djvu	not modern standard Hindi (condition 1): Alam	आलम	आलम-केलि
+कबीर वचनावली.djvu	not modern standard Hindi (condition 1): Kabir		कबीर वचनावली
+कला और आधुनिक प्रवृत्तियाँ.djvu	in copyright or rights not shown (conditions 8, 9): author's year of death not established	रामचंद्र शुक्ल	कला और आधुनिक प्रवृत्तियाँ
+कवि-प्रिया.djvu	not modern standard Hindi (condition 1): Keshavdas	केशवदास	कवि-प्रिया
+कविता-कौमुदी 1.pdf	not modern standard Hindi (condition 1): anthology of old poets	रामनरेश त्रिपाठी	कविता-कौमुदी
+कवितावली.pdf	not modern standard Hindi (condition 1): Tulsidas	तुलसीदास	कवितावली
+कार्ल मार्क्स पूंजी २.djvu	translation (condition 4): Marx, Capital	कार्ल मार्क्स	कार्ल मार्क्स पूंजी २
+कार्ल मार्क्स, फ्रेडरिक एंगेल्स.djvu	translation (condition 4): Lenin	लेनिन	कार्ल मार्क्स, फ्रेडरिक एंगेल्स
+काव्य-निर्णय.djvu	not modern standard Hindi (condition 1): Bhikharidas	भिखारीदास	काव्य-निर्णय
+कुमारसम्भवसार.djvu	translation (condition 4): verse summary of Kalidasa's Kumarasambhava	महावीर प्रसाद द्विवेदी	कुमारसम्भवसार
+कोड स्वराज.pdf	translation (condition 4): Code Swaraj, written in English	कार्ल मालामुद	कोड स्वराज
+चंदायन.djvu	not modern standard Hindi (condition 1): Mulla Daud	मुल्ला दाऊद	चंदायन
+जातिवाद का उच्छेद - भीम राव अंबेडकर.pdf	translation (condition 4): Ambedkar, Annihilation of Caste, written in English	भीमराव आम्बेडकर	जातिभेद का उच्छेद
+जायसी ग्रंथावली.djvu	not modern standard Hindi (condition 1): Jayasi	मलिक मुहम्मद जायसी	जायसी ग्रंथावली
+ज्ञानकोश भाग 1.pdf	translation (condition 4): Hindi edition of Ketkar's Marathi encyclopedia		ज्ञानकोश
+टोबा टेकसिंह.djvu	translation (condition 4): Manto, written in Urdu	सआदत हसन मंटो	टोबा टेकसिंह
+ठाकुर-ठसक.djvu	not modern standard Hindi (condition 1): Thakur	ठाकुर	ठाकुर-ठसक
+तिलस्माती मुँदरी.djvu	translation (condition 4): adapted from an English tale	श्रीधर पाठक	तिलिस्माती मुँदरी
+दुखी भारत.pdf	translation (condition 4): Lajpat Rai, Unhappy India, written in English	लाला लाजपत राय	दुखी भारत
+देव-सुधा.djvu	not modern standard Hindi (condition 1): Dev	गणेश बिहारी मिश्र	देव-सुधा
+नागरी प्रचारिणी पत्रिका.djvu	in copyright or rights not shown (conditions 8, 9): journal issue of 1946, several authors		नागरी प्रचारिणी पत्रिका
+नारी समस्या.djvu	in copyright or rights not shown (conditions 8, 9): author's year of death not established	श्रीमती राधादेवी गोयनका	नारी समस्या
+पदुमावति.djvu	not modern standard Hindi (condition 1): Jayasi	मलिक मुहम्मद जायसी	पदुमावति
+परिवार, निजी सम्पत्ति और राज्य की उत्पत्ति.djvu	translation (condition 4): Engels	फ्रेडरिक़ एंगेल्स	परिवार, निजी सम्पत्ति और राज्य की उत्पत्ति
+प्रिया-प्रकाश.pdf	not modern standard Hindi (condition 1): Keshavdas	लाला भगवानदीन	प्रिया-प्रकाश
+प्रेमसागर.pdf	translation (condition 4): Lallu Lal's 1803 rendering of the Bhagavata story from Braj	लल्लूलाल जी	प्रेमसागर
+बाणभट्ट की आत्मकथा.pdf	in copyright or rights not shown (conditions 8, 9): Hazari Prasad Dwivedi died 1979		
+बिहारी-रत्नाकर.djvu	not modern standard Hindi (condition 1): Bihari	बिहारी	बिहारी-रत्नाकर
+बिहारी-सतसई.djvu	not modern standard Hindi (condition 1): Bihari	बिहारी लाल	बिहारी-सतसई
+बेकन-विचाररत्नावली.djvu	translation (condition 4): Bacon's essays	महावीरप्रसाद द्विवेदी	बेकन-विचाररत्नावली
+भक्तभावन.pdf	not modern standard Hindi (condition 1): Gwal	ग्वाल	भक्तभावन
+भामिनी विलास.djvu	translation (condition 4): Jagannatha's Sanskrit Bhamini Vilasa	महावीर प्रसाद द्विवेदी	भामिनी विलास
+भारत के प्राचीन राजवंश.pdf	in copyright or rights not shown (conditions 8, 9): Vishweshwarnath Reu died 1966	विश्वेश्वरनाथ रेउ	भारत के प्राचीन राजवंश
+भारत में अंगरेज़ी राज (दूसरी जिल्द).djvu	in copyright or rights not shown (conditions 8, 9): Sundarlal died 1981	सुंदरलाल	भारत में अंगरेज़ी राज
+भारत में अंगरेज़ी राज - पहली जिल्द.djvu	in copyright or rights not shown (conditions 8, 9): Sundarlal died 1981	सुंदरलाल	भारत में अंगरेज़ी राज
+भारत में अंगरेज़ी राज.pdf	in copyright or rights not shown (conditions 8, 9): Sundarlal died 1981	सुंदरलाल	भारत में अंगरेज़ी राज
+भारतवर्ष का इतिहास.djvu	translation (condition 4): Marsden's History of India	ई॰ मार्सडेन	भारतवर्ष का इतिहास
+भारतेन्दु हरिश्चन्द्र.djvu	in copyright or rights not shown (conditions 8, 9): author's year of death not established	ब्रजरत्नदास	भारतेन्दु हरिश्चन्द्र
+भाव-विलास.djvu	not modern standard Hindi (condition 1): Dev	देव	भाव-विलास
+भूषणग्रंथावली.djvu	not modern standard Hindi (condition 1): Bhushan	भूषण	भूषण ग्रंथावली
+भ्रमरगीत-सार.djvu	not modern standard Hindi (condition 1): Surdas, Bhramargit	रामचंद्र शुक्ल	भ्रमरगीत-सार
+मतिराम-ग्रंथावली.djvu	not modern standard Hindi (condition 1): Matiram	मतिराम	मतिराम-ग्रंथावली
+मुद्राराक्षस नाटक.djvu	translation (condition 4): Vishakhadatta's Sanskrit play	विशाखदत्त	मुद्राराक्षस नाटक
+यंग इण्डिया.djvu	translation (condition 4): Gandhi's Young India articles, from English	मोहनदास करमचंद गाँधी	यंग इण्डिया
+योगवाशिष्ठ भाषा प्रथम भाग.djvu	translation (condition 4): 1741 Hindi rendering of the Sanskrit Yoga Vasistha	रामप्रसाद निरंजनी	योगवाशिष्ठ भाषा भाग 1
+योगवासिष्ठ भाषा (दूसरा भाग).pdf	translation (condition 4): 1741 Hindi rendering of the Sanskrit Yoga Vasistha	रामप्रसाद निरंजनी	योगवासिष्ठ भाषा
+रहीम-कवितावली.djvu	not modern standard Hindi (condition 1): Rahim	रहीम	रहीम-कवितावली
+रामचरित मानस रामनरेश त्रिपाठी.pdf	not modern standard Hindi (condition 1): Tulsidas	तुलसीदास	श्रीरामचरित मानस
+रामचरितमानस.pdf	not modern standard Hindi (condition 1): Tulsidas	तुलसीदास	रामचरितमानस
+रेवातट (पृथ्वीराज-रासो).pdf	not modern standard Hindi (condition 1): Prithviraj Raso	चंद वरदाई	रेवातट (पृथ्वीराज-रासो)
+विचित्र प्रबंध.pdf	translation (condition 4): Tagore, from Bengali	रवीन्द्रनाथ ठाकुर	विचित्र-प्रबन्ध
+विश्व प्रपंच.pdf	translation (condition 4): Haeckel's Riddle of the Universe	रामचंद्र शुक्ल	विश्व प्रपंच
+शिवसिंह सरोज.djvu	not modern standard Hindi (condition 1): anthology of old poets	शिवसिंह सेंगर	शिवसिंह सरोज
+शिवा-बावनी.djvu	not modern standard Hindi (condition 1): Bhushan	भूषण	शिवा-बावनी
+संक्षिप्त रामस्वयंवर.djvu	not modern standard Hindi (condition 1): old verse		संक्षिप्त रामस्वयंवर
+संगीत विशारद.djvu	in copyright or rights not shown (conditions 8, 9): author's year of death not established	वसंत	संगीत विशारद
+संगीत-परिचय भाग १.djvu	in copyright or rights not shown (conditions 8, 9): author's year of death not established	रामावतार 'वीर'	संगीत-परिचय भाग १
+संगीत-परिचय भाग २.djvu	in copyright or rights not shown (conditions 8, 9): author's year of death not established	रामावतार 'वीर'	संगीत-परिचय भाग २
+संत काव्य.pdf	in copyright or rights not shown (conditions 8, 9): Parashuram Chaturvedi died 1979	परशुराम चतुर्वेदी	संत-काव्य
+समाजवाद पूंजीवाद.djvu	translation (condition 4): Shaw's Intelligent Woman's Guide	शोभालाल गुप्त	समाजवाद : पूंजीवाद
+सर्वोदय Sarvodaya, by M. K. Gandhi.pdf	translation (condition 4): Gandhi's Gujarati paraphrase of Ruskin	मोहनदास करमचंद गाँधी	सर्वोदय
+साम्राज्यवाद, पूंजीवाद की चरम अवस्था.djvu	translation (condition 4): Lenin	लेनिन	साम्राज्यवाद, पूंजीवाद की चरम अवस्था
+साहित्यलहरी सटीक.djvu	not modern standard Hindi (condition 1): Surdas	सूरदास	साहित्यलहरी सटीक
+स्वाधीनता.djvu	translation (condition 4): Mill's On Liberty	महावीर प्रसाद द्विवेदी	स्वाधीनता
+हवा के घोड़े.djvu	translation (condition 4): Manto, written in Urdu	सआदत हसन मंटो	हवा के घोड़े
+हिंदी रस गंगाधर.djvu	translation (condition 4): Jagannatha's Sanskrit Rasagangadhara	श्रीगोकुलनाथ	हिंदी रसगंगाधर
+हिंदी राष्ट्र या सूबा हिंदुस्तान.pdf	in copyright or rights not shown (conditions 8, 9): Dhirendra Verma died 1973	धीरेन्द्र वर्मा	हिन्दी-राष्ट्र या सूबा हिन्दुस्तान
+हिंदी विश्वकोष भाग ३.djvu	translation (condition 4): Hindi edition of the Bengali encyclopedia Bishwakosh		हिंदी विश्वकोश भाग ३
+हिंदी शब्दानुशासन.pdf	in copyright or rights not shown (conditions 8, 9): Kishoridas Vajpeyi died 1981	किशोरीदास वाजपेयी	हिन्दी शब्दानुशासन
+हिंदी साहित्य की भूमिका.pdf	in copyright or rights not shown (conditions 8, 9): Hazari Prasad Dwivedi died 1979		
+हिंदू राज्यतंत्र.djvu	translation (condition 4): Jayaswal's Hindu Polity, written in English	काशीप्रसाद जायसवाल	हिंदू राज्यतंत्र
+हिन्दी विश्वकोष अष्टम भाग.djvu	translation (condition 4): Hindi edition of the Bengali encyclopedia Bishwakosh		हिन्दी विश्वकोष
+हिन्दी विश्वकोष नवम भाग.djvu	translation (condition 4): Hindi edition of the Bengali encyclopedia Bishwakosh		हिन्दी विश्वकोष नवम भाग
+हिन्दी विश्वकोष पंचदश भाग.djvu	translation (condition 4): Hindi edition of the Bengali encyclopedia Bishwakosh		हिन्दी विश्वकोष
+हिन्दी विश्वकोष भाग 1.djvu	translation (condition 4): Hindi edition of the Bengali encyclopedia Bishwakosh	नगेंद्रनाथ वसु	हिन्दी विश्वकोष भाग 1
+हिन्दी विश्वकोष भाग 4.djvu	translation (condition 4): Hindi edition of the Bengali encyclopedia Bishwakosh	नगेंद्रनाथ वसु	हिन्दी विश्वकोष
+हिन्दी विश्वकोष विंशति भाग.djvu	translation (condition 4): Hindi edition of the Bengali encyclopedia Bishwakosh		हिन्दी विश्वकोष
+हिन्दी विश्वकोष षष्ठ भाग.djvu	translation (condition 4): Hindi edition of the Bengali encyclopedia Bishwakosh		हिन्दी विश्वकोष
