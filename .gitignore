@@ -40,7 +40,3 @@ __pycache__/
 # Belarusian base model: downloaded text and weights stay out of git.
 /Belarusian/data/
 /Belarusian/models/
-
-# Alutiiq base model: downloaded text and weights stay out of git.
-/Alutiiq/data/
-/Alutiiq/models/
