@@ -28,3 +28,7 @@ __pycache__/
 # Georgian base model: downloaded text and weights stay out of git.
 /georgian_base_model/data/
 /georgian_base_model/models/
+
+# New Bulgarian base model: downloaded text and weights stay out of git.
+/Praveen_new_Bulgarian_Model/data/
+/Praveen_new_Bulgarian_Model/models/
