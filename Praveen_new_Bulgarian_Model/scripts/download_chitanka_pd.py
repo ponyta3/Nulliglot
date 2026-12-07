@@ -4,11 +4,10 @@
 
 Chitanka as a whole does not pass the corpus conditions (volunteer uploads, mixed catalogue).
 Only this narrow part is taken: works whose author is on our own list of Bulgarian authors
-dead for 70 years (pd_authors.tsv, the legal basis), and whose page on the site
-  - is marked "Обществено достояние" (public domain),
-  - carries no "Пълни авторски права" (full copyright) mark, e.g. of an editor or translator,
-  - is not a translation (no "Превод от", no "Оригинално заглавие").
-The site's public-domain mark alone is not relied on; both tests must hold.
+dead for 70 years (pd_authors.tsv; the year of death is the legal basis, copyright act
+Art. 27), whose page names that author in its title, and which are not translations (no
+"Превод от", no "Оригинално заглавие"). The site's own rights mark is not used: it is often
+out of date for these authors (decision of 7 Dec 2026).
 
 Steps: the list of Bulgarian authors gives each author's page; the author's page gives the ids
 of the works; each work's page is tested; the plain text is fetched for the works that pass.
@@ -66,7 +65,8 @@ log("author pages found:", len(slug), "of", len(want), "| not on the site:", sor
 done = set()
 wpath = f"{OUT}/works.tsv"
 if os.path.exists(wpath):
-    done = {l.split("\t")[0] for l in open(wpath, encoding="utf-8") if "\tfailed" not in l}   # failures are tried again
+    done = {l.split("\t")[0] for l in open(wpath, encoding="utf-8") if "\tfailed" not in l and "copyright mark" not in l and "public-domain mark" not in l}
+    # failures are tried again; so are works skipped under the earlier rule (the site's mark)
 with open(wpath, "a", encoding="utf-8") as works, open(f"{OUT}/authors.tsv", "a", encoding="utf-8") as au:
     for name in sorted(slug):
         t = get(slug[name])
@@ -83,8 +83,6 @@ with open(wpath, "a", encoding="utf-8") as works, open(f"{OUT}/authors.tsv", "a"
             head = p[:p.find('id="textstart"')] if 'id="textstart"' in p else p
             meta = strip(head)
             if "Превод от" in meta or "Оригинално заглавие" in meta: st = "dropped: translation"
-            elif "Пълни авторски права" in meta: st = "dropped: full copyright mark"
-            elif "Обществено достояние" not in meta: st = "dropped: no public-domain mark"
             elif name not in title: st = "dropped: author not in the title"     # e.g. listed as editor
             else:
                 txt = get(f"/text/{i}.txt")

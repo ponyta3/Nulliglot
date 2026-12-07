@@ -21,11 +21,10 @@ plus 70 years, so authors who died in 1955 or earlier are in the public domain.
 
 Public-domain Bulgarian literature (approved by the user on 7 Dec 2026): Chitanka as a
 whole stays out, but original Bulgarian works by authors who died in 1955 or earlier are
-taken from it. Two tests must both hold: the author is on our own list with the year of
-death (`scripts/pd_authors.tsv`), and the work's page is marked "Обществено достояние" with
-no "Пълни авторски права" mark and no translation. Works of these authors that the site
-still marks as copyrighted (often with an unknown year) are skipped; they are counted in
-`works.tsv`. 45 of the 76 listed authors have a page on the site.
+taken from it. The test is our own list of authors with the year of death
+(`scripts/pd_authors.tsv`); the work's page must name that author and must not be a
+translation. The site's own rights mark is not used, because it is out of date for many of
+these authors (user's decision, 7 Dec 2026). 45 of the 76 listed authors have a page on the site.
 
 Measured so far: 85M words. With the rest of the plenary archive and the legislation the
 total would be about 200M words before duplicates are removed, more with committees.
