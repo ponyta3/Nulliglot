@@ -463,8 +463,8 @@ no model, tokenizer or data with them.
   - Two new template tasks from the strict corpus, training rows only
     (`make_passage_tasks.py --extra`): `fill_blank` (a sentence of the passage with one to
     three words replaced by a line; 10,000 rows) and `word_after` (the word after two given
-    words; 3,000 rows). The Tamil wordings were written by Claude and still have to be read
-    by a Tamil speaker.
+    words; 3,000 rows). The Tamil wordings were written by Claude and read by the user, a Tamil
+    speaker, on 7 Dec 2026: accepted as they are.
   - `data/instruct/set_qa3/`: 67,386 training rows (8,113 Aya, 58,135 passage tasks, 805
     IndicQA and 333 chaii questions). Validation and test files are identical to `set_qa2`.
     One run with all three additions, `d_qa3_rep10_lr5e-5_ep3`, same settings as run c.
