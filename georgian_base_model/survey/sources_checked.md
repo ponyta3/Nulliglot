@@ -47,7 +47,7 @@ Asked for by the user (aim: 50 million non-legal words). Full findings:
 | Source | Result |
 |---|---|
 | Globalization and Business; Text and Interpretation; Civilization Researches | In (per-article CC BY or CC BY-SA): 97 articles, 172,601 words |
-| Gori State University, three journals (sciencejournals.ge) | Out by the per-article rule: CC BY 4.0 is stated for each journal as a whole and printed on every article page, not in the article's own record. 1.5 to 2.2 million words (estimate). Open for the user to decide |
+| Gori State University, three journals (sciencejournals.ge) | Out by the per-article rule: CC BY 4.0 is stated for each journal as a whole and printed on every article page, not in the article's own record. 1.5 to 2.2 million words (estimate). Dropped by the user on 7 Dec 2026 |
 | openscience.ge (National Science Library repository) | Out: theses carry no licence; CC BY 4.0 appears only in DOI metadata for 393 items and it is not shown who set it |
 | State Audit Office reports; Public Defender reports | Out: "all rights reserved" on the body's own site; not clearly official documents under Article 8(1)(a) |
 | Journal of Law (TSU), Economic Profile, Herald of Law, Vectors of Social Sciences | Out: licence statements conflict or are journal-wide only |
@@ -56,3 +56,21 @@ Asked for by the user (aim: 50 million non-legal words). Full findings:
 
 Note: Zenodo's robots.txt disallows its search address, which `scripts/download_zenodo.py`
 used on 6 Dec. The script is not to be run again as it is.
+
+Decided by the user on 7 Dec 2026: the Gori journals, the State Audit Office and Public Defender
+reports, and the theses without a licence are dropped. The conditions are not loosened.
+
+## Checked on 7 Dec 2026 (fifth round): public-domain literature, other repositories, datasets
+
+Full findings: `search_round5.md`.
+
+| Source | Result |
+|---|---|
+| ELTeC-geo (Georgian Novel Corpus) and GeorgDraCor on GitHub | In, by the user's decision of 7 Dec 2026: public-domain authors (died 1854 to 1944), released by the two projects without any claim (public domain statement, CC0). The projects name the National Library e-books as the origin of the typed text; nothing was taken from the library's site. Cleaned by `scripts/clean_github_lit.py`: 35 works, 756,991 words before the removal of works already in Wikisource. One play is out (Kakabadze, died 1972) |
+| Ilia State University library e-books | Out: refuses automated access (403) |
+| Other literature sites (aura.ge, litklubi.ge, el.ge, lib.ge, poetry.ge, mcvane.ge, eon.ge, library.accept.ge) | Out: access refused, gone, rights reserved, AI training refused in robots.txt, or undocumented user copies |
+| Georgian National Corpus, Georgian Language Corpus (Ilia State), TITUS / ARMAZI | Out: no download, no licence, or non-commercial |
+| Hugging Face Georgian datasets (601 entries), ParlaMint, UD treebanks | Out: crawls, Wikipedia copies, translations, synthetic, or tiny |
+| dspace.tsu.ge, eprints.iliauni.edu.ge, GTU e-library, georgianencyclopedia.ge | Out: no licence on any item, or access refused |
+
+Result of rounds 4 and 5: no further non-legal source of any size passes the conditions.

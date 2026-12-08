@@ -191,19 +191,27 @@ is built (tokenizer, pre-training) until the user approves it.
   | Wikibooks | 357 | 124,343 | 1.89% |
   | Geostat (National Statistics Office): releases, publications, methodology notes | 358 | 107,587 | 0.39% |
   | Master's theses, Business and Technology University (Zenodo), 2019 to 2022 | 16 | 126,677 | 2.05% |
+  | Literature from ELTeC-geo and GeorgDraCor (GitHub), works not in Wikisource | 17 | 220,002 | 0.04% |
   | Wikiquote | 99 | 18,818 | 0.01% |
-  | Total | 147,264 | 57,837,233 | |
+  | Total | 147,281 | 58,057,235 | |
 
   - Legal text (the five rows from the Legislative Herald, matsne.gov.ge) is 24,309,660 words,
-    42.0% of the corpus. Added on 6 Dec 2026 because the user asked for more words (laws and
+    41.9% of the corpus. Added on 6 Dec 2026 because the user asked for more words (laws and
     codes first, then every other type of act). All are official documents, not protected
     (Article 8(1)(a)); cleaned by `scripts/clean_matsne.py` into `data/clean/matsne/` (38,668
     documents, 47,061,328 words before the corpus build).
-  - Duplicates: 81.4 million words went into the build and 57.8 million came out. Most of the
+  - Duplicates: 82.2 million words went into the build and 58.1 million came out. Most of the
     difference is official acts repeating each other (municipal acts fall from 16.2 to 3.6
     million words). The copy kept follows a fixed order: Wikisource, journals, Voice of
     America, laws, government acts, ministers' acts, Constitutional Court acts, municipal
-    acts, Wikipedia, Wikibooks, Wikiquote, Geostat, theses.
+    acts, Wikipedia, Wikibooks, Wikiquote, Geostat, theses, literature.
+  - Literature (added 7 Dec 2026, user's decision): the Georgian Novel Corpus (ELTeC-geo) and
+    the Georgian Drama Corpus (GeorgDraCor) on GitHub, 35 novels and plays by authors who died
+    1854 to 1944 (public domain); both projects release their text without any claim. They
+    name the National Library e-books as the origin of the typed text; nothing was fetched
+    from the library. 757,059 words cleaned (`scripts/clean_github_lit.py`), 220,002 reach the
+    corpus: 18 works are already there from Wikisource. Years of death come from a table in
+    the script, not checked one by one against a reference.
   - Theses (added 6 Dec 2026): 16 master's theses that the university deposited in its own
     Zenodo community under CC BY 4.0, dated 2019 to 2022. The 110 theses dated 2023 or later
     are left out, because it cannot be shown that they were written without a text generator.
@@ -239,7 +247,7 @@ is built (tokenizer, pre-training) until the user approves it.
 
 ## Not decided yet
 
-- Whether the share of legal text (42.0% on 7 Dec 2026) should be capped before training. Common-court and Supreme Court decisions are not used (personal data).
+- Whether the share of legal text (41.9% on 7 Dec 2026) should be capped before training. Common-court and Supreme Court decisions are not used (personal data).
 - The National Library is not asked for permission (user, 6 Dec 2026); its collections stay out.
 - Where the human-written passage questions for the instruction model come from.
 - Model size, vocabulary size and context length; these follow from the corpus size.

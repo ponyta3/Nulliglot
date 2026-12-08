@@ -20,6 +20,7 @@ wikibooks	in	10	wikibooks					Georgian Wikibooks, CC BY-SA 4.0
 wikiquote	in	11	wikiquote				wikiquote_copyright_drops.tsv	Georgian Wikiquote, CC BY-SA 4.0; quotations of authors still in copyright are dropped (wikiquote_copyright.py)
 geostat	in	12	geostat	geostat/clean_stats.tsv	id	status=kept		National Statistics Office of Georgia (geostat.ge): news, press releases, methodology notes and publications; the site's terms allow any use, also commercial, with Geostat named; translated and third-party documents left out (clean_geostat.py); added 6 Dec 2026
 theses	in	13	zenodo/*				theses_drops.tsv	master's theses of Business and Technology University on Zenodo (its own community), CC BY 4.0, dated 2019 to 2022 only; later ones are out (cannot be shown to be written without a text generator); added 6 Dec 2026
+literature	in	14	github_lit	github_lit/clean_stats.tsv	id	status=kept		ELTeC-geo (Georgian Novel Corpus) and GeorgDraCor on GitHub: novels and plays by authors who died 1854 to 1944 (public domain); the projects claim no rights (public domain statement, CC0); works already in Wikisource are kept from Wikisource; added 7 Dec 2026 (user)
 wikisource_copyright	out		wikisource/b_copyright					author died after 1955 or alive: in copyright
 wikisource_translation	out		wikisource/c_translation					translations into Georgian
 wikisource_archaic	out		wikisource/d_archaic					Old and Middle Georgian (before about 1800): not the modern language
