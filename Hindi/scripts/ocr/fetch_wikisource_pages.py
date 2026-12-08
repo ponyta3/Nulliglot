@@ -8,7 +8,8 @@ API; pages marked proofread or validated (quality 3 or 4) are the candidates, an
 <pages_per_book> of them (default 40), spread evenly over the book, are taken:
   <out_dir>/text/<book>/<page>.wiki   the page as the volunteers typed it (markup not removed)
   <out_dir>/img/<book>/<page>.jpg     the scan of that page, 1920 pixels wide, as Wikimedia serves it
-One picture every 10 seconds (the rate Wikimedia accepts). Pages already saved are skipped, so
+One picture every 10 seconds and one listing request every 5 seconds (Wikimedia refuses faster
+requests with HTTP 429; a refused request is tried again after a growing wait). Pages already saved are skipped, so
 the job can be run again. Writes <out_dir>/pages.tsv: book, scan file, page, quality, status.
 Books are taken in turn so that an early stop still leaves pages from many books.
 User-Agent research-downloader/1.0.
@@ -17,13 +18,13 @@ import csv, json, os, sys, time, urllib.parse, urllib.request
 
 API = "https://hi.wikisource.org/w/api.php"; UA = {"User-Agent": "research-downloader/1.0"}
 
-def get(url, raw=False, tries=6):
+def get(url, raw=False, tries=10):
     for k in range(tries):
         try:
             b = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=120).read()
             return b if raw else json.loads(b)
         except Exception as e:
-            print("retry", url[:110], e, flush=True); time.sleep(30 * (k + 1))
+            print("retry", url[:110], e, flush=True); time.sleep(60 * (k + 1))
     return None
 
 def api(**q):
@@ -31,7 +32,7 @@ def api(**q):
 
 def book_pages(name):
     """Scan address and the proofread pages of one scan file: [(page number, quality, text)]."""
-    j = api(titles="File:" + name, prop="imageinfo", iiprop="url")
+    j = api(titles="File:" + name, prop="imageinfo", iiprop="url"); time.sleep(5)
     try: url = j["query"]["pages"][0]["imageinfo"][0]["url"].split("?")[0]
     except Exception: return None, []
     pages = []; cont = {}
@@ -46,7 +47,7 @@ def book_pages(name):
             except Exception: continue
             if q in (3, 4): pages.append((n, q, text))
         if "continue" not in j: break
-        cont = j["continue"]; time.sleep(1)
+        cont = j["continue"]; time.sleep(5)
     return url, sorted(pages)
 
 def thumb(url, page, width=1920):
@@ -67,13 +68,13 @@ def main():
         for n, q, text in chosen:
             open(f"{out}/text/{b}/{n:04d}.wiki", "w", encoding="utf-8").write(text)
         plan.append((b, r["index"], url, [(n, q) for n, q, _ in chosen]))
-        print("listed", b, len(pages), "proofread,", len(chosen), "taken", flush=True); time.sleep(1)
+        print("listed", b, len(pages), "proofread,", len(chosen), "taken", flush=True); time.sleep(5)
     for k in range(per):
         for b, name, url, chosen in plan:
             if k >= len(chosen): continue
             n, q = chosen[k]; fn = f"{out}/img/{b}/{n:04d}.jpg"
             if os.path.exists(fn): continue
-            data = get(thumb(url, n), raw=True, tries=4)
+            data = get(thumb(url, n), raw=True, tries=5)
             ok = bool(data) and data[:2] == b"\xff\xd8"
             if ok: open(fn + ".part", "wb").write(data); os.replace(fn + ".part", fn)
             log.write(f"{b}\t{name}\t{n}\t{q}\t{'ok' if ok else 'failed'}\n"); log.flush(); time.sleep(10)
