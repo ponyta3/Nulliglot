@@ -149,6 +149,8 @@ def main():
     sel.write("source\tuse\tdocuments\thindi_words\tdropped_documents\tdropped_paragraphs\tdropped_words\treason\n")
     before = collections.defaultdict(collections.Counter)
     for row in cfg:
+        if row["use"] != "in" and not os.path.isdir(os.path.join(a.clean, row["folder"].rstrip("*/"))):
+            sel.write(f"{row['source']}\tout\tnot on disk\t\t\t\t\t{row['reason']}\n"); continue
         files = select(a.clean, row)
         if row["use"] != "in":
             w = sum(len(KAW.findall(open(p, encoding="utf-8").read())) for _, p in files)

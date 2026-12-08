@@ -5,9 +5,8 @@
 #                         data/clean/wikipedia_origin.tsv, survey/exclusions/*_excluded.tsv
 #                      -> data/final/<source>/<doc>.txt, dedup_*.tsv, selection.tsv, SUMMARY.tsv
 # Nothing is downloaded unless a dump file is missing (download_sources.py skips files that
-# are present). Python standard library plus numpy; the Allahabad steps also need pandas,
-# pyarrow, pymupdf and the tesseract program. The web sources (4b, 4c) change over time, so
-# a later run will not give the same text as the run of 7 December 2026.
+# are present). Python standard library plus numpy. The web source (4b) changes over time, so a later
+# run will not give the same text as the run of 7 December 2026.
 #   bash build_corpus.sh [python] [jobs]
 set -euo pipefail
 cd "$(dirname "$0")"
@@ -40,10 +39,12 @@ echo "=== 4b. pmindia.gov.in speeches (about 2.5 hours for the first download: o
 $PY download_pmindia.py $R/data/raw > "$C/pmindia_download.log" 2>&1
 $PY clean_pmindia.py $R/data/raw/pmindia "$C/pmindia" | tee "$C/pmindia.log"
 
-echo "=== 4c. Allahabad High Court orders in Hindi (download 2 GB of metadata and 1.8 GB of PDFs, then OCR: about 1 hour)"
-$PY download_allahabad.py $R/data/raw --years 2019-2026 --jobs "$J" > "$C/allahabad_download.log" 2>&1
-$PY ocr_allahabad.py $R/data/raw --jobs "$J" > "$C/allahabad_ocr.log" 2>&1
-$PY clean_allahabad.py $R/data/raw/allahabad "$C/allahabad" | tee "$C/allahabad.log"
+# 4c. Allahabad High Court orders in Hindi: not part of the corpus (the orders name accused
+# persons, victims and witnesses; user's decision of 7 Dec 2026). The three scripts are kept
+# for the record; corpus_sources.tsv counts the cleaned folder when it is on disk.
+#   $PY download_allahabad.py $R/data/raw --years 2019-2026 --jobs "$J"
+#   $PY ocr_allahabad.py $R/data/raw --jobs "$J"
+#   $PY clean_allahabad.py $R/data/raw/allahabad "$C/allahabad"
 
 echo "=== 5. selection and duplicate removal"
 rm -rf "$F"; mkdir -p "$F"
