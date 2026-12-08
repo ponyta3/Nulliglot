@@ -44,16 +44,17 @@ Hindi does not meet condition 13: it is one of the most studied languages in NLP
 condition is about the choice of language, not about any text, so it does not change the
 corpus; it is recorded here because it was checked.
 
-## The corpus on 7 December 2026
+## The corpus on 8 December 2026
 
-45.3 million Hindi words (a word is a run of Devanagari letters), after duplicate removal.
+48.0 million Hindi words (a word is a run of Devanagari letters), after duplicate removal.
 
 | Source | Documents | Paragraphs | Hindi words | Words not in Devanagari |
 |---|---|---|---|---|
 | Hindi Wikipedia | 79,679 articles | 752,454 | 34,212,947 | 0.34% |
 | Hindi Wikisource | 239 books | 140,918 | 7,509,835 | 0.04% |
 | pmindia.gov.in speeches given in Hindi, 2014 to 2026 | 1,617 speeches | 50,965 | 3,541,213 | 1.86% |
-| Total | 81,535 | 944,337 | 45,263,995 | 0.41% |
+| Hindi Samay, 11 writers who died in 1965 or earlier | 181 works | 71,542 | 2,729,639 | 0.04% |
+| Total | 81,716 | 1,015,879 | 47,993,634 | 0.39% |
 
 The two sources worked on on 7 December 2026 (the second was taken out again the same day):
 
@@ -75,6 +76,29 @@ The two sources worked on on 7 December 2026 (the second was taken out again the
   the user decided on 7 December 2026 to leave the source out. It is listed as "out" in
   `scripts/corpus_sources.tsv`, and its three scripts are kept for the record.
 
+The two sources checked on 8 December 2026:
+
+- Hindi Samay (hindisamay.com, the literature site of a central university): the site has
+  no open licence, so only writers in the public domain are taken, by the birth and death
+  years on the site's own writer pages. Of 2,034 writer pages, 37 give a death year; 11
+  are Hindi writers who died in 1965 or earlier (Premchand, Bharatendu Harishchandra,
+  Hariaudh, Jaishankar Prasad, Guleri, Muktibodh, Ramchandra Shukla, Nirala, Lala
+  Shrinivas Das, Sahajanand Saraswati, Rahul Sankrityayan), with 322 works. Kept after
+  cleaning: 216 works, 4.55M words. Left out: 16 works with a translator named (0.37M
+  words), 11 on a hand list (0.76M: translations by these writers, four collected-works
+  volumes with font-conversion damage), 3 more with damaged text found by the letter
+  check (0.26M, among them रंगभूमि), 11 that are verse or not Hindi prose, 50 under 100
+  words (most of them offered as PDF only), and 17 that the site fails to serve.
+  Duplicate removal then takes 1.82M words, mostly texts that Wikisource also has; 181
+  works and 2.73M words remain. Not checked: translations with no credit on the page,
+  and Premchand stories first written in Urdu.
+- Alt News Hindi (not in the corpus): the publisher's CC BY 3.0 licence passes, but 4,872
+  of the 5,189 posts are Hindi versions of English posts on the same site (same address,
+  a translation credit, or the same outside links and pictures within 45 days), which
+  condition 4 rules out. The 305 posts with no English twin hold 0.23M words, and
+  posts of 2026 carry traces of a translation tool in the page code. Left out; the table
+  is `survey/exclusions/altnews_twins.tsv`.
+
 How the number came about:
 
 | Step | Wikipedia | Wikisource |
@@ -95,7 +119,7 @@ sources (the level of running Hindi prose); 0.025% of the words have a letter se
 Devanagari does not allow; the average paragraph has 47 words, and 26 paragraphs are longer
 than 2,000 words.
 
-This is 38% of the 120 million words aimed at in the other projects. The sources that
+This is 40% of the 120 million words aimed at in the other projects. The sources that
 could add more, and the decision each one needs, are in `survey/sources.md`.
 
 ## Rules added for Hindi
@@ -120,6 +144,8 @@ could add more, and the decision each one needs, are in `survey/sources.md`.
 | `clean_wikipedia.py` | one text file per article; page exclusions and paragraph rules (also Wikibooks, Wikiversity) |
 | `download_pmindia.py`, `clean_pmindia.py` | the Hindi speech pages of pmindia.gov.in; speech text only, translations left out |
 | `download_allahabad.py`, `ocr_allahabad.py`, `clean_allahabad.py` | Not used in the corpus (source left out). Allahabad High Court orders in Hindi: selection from the metadata, PDFs, Hindi-only OCR, cleaning |
+| `download_hindisamay.py`, `clean_hindisamay.py` | Hindi Samay: writer pages, selection by death year, the works; translations, damaged and short works left out |
+| `download_altnews.py`, `altnews_twins.py` | Not used in the corpus (source left out). Alt News posts in Hindi and English, and the test for Hindi posts that have an English twin |
 | `corpus_dedup.py`, `corpus_sources.tsv` | selection of sources and removal of repeated text |
 | `corpus_summary.py` | counts per source |
 | `textutil.py`, `wikitext.py` | shared: word counting, the script and language rules, markup removal |
@@ -148,4 +174,6 @@ The scripts are adapted from `georgian_base_model/scripts/`.
   column splitting and the Hindi-only Tesseract model: about 13M Hindi words could be
   there, but 10% of the words read are not Hindi words (clean text: 1 to 2%), so the text
   fails condition 5 and none was taken. Details in `survey/sources.md`.
-
+- 8 Dec 2026: Hindi Samay and Alt News Hindi checked. Hindi Samay: works of 11
+  public-domain Hindi writers added, 2.73M words after duplicate removal. Alt News Hindi
+  left out (94% of the posts are versions of English posts). Corpus: 48.0M words.

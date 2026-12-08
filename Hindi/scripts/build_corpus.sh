@@ -5,7 +5,7 @@
 #                         data/clean/wikipedia_origin.tsv, survey/exclusions/*_excluded.tsv
 #                      -> data/final/<source>/<doc>.txt, dedup_*.tsv, selection.tsv, SUMMARY.tsv
 # Nothing is downloaded unless a dump file is missing (download_sources.py skips files that
-# are present). Python standard library plus numpy. The web source (4b) changes over time, so a later
+# are present). Python standard library plus numpy. The web sources (4b, 4d) change over time, so a later
 # run will not give the same text as the run of 7 December 2026.
 #   bash build_corpus.sh [python] [jobs]
 set -euo pipefail
@@ -45,6 +45,15 @@ $PY clean_pmindia.py $R/data/raw/pmindia "$C/pmindia" | tee "$C/pmindia.log"
 #   $PY download_allahabad.py $R/data/raw --years 2019-2026 --jobs "$J"
 #   $PY ocr_allahabad.py $R/data/raw --jobs "$J"
 #   $PY clean_allahabad.py $R/data/raw/allahabad "$C/allahabad"
+
+echo "=== 4d. Hindi Samay, public-domain Hindi writers (about 1 hour for the first download: one request per second)"
+$PY download_hindisamay.py $R/data/raw writers > "$C/hindisamay_writers.log" 2>&1
+$PY download_hindisamay.py $R/data/raw works > "$C/hindisamay_works.log" 2>&1
+$PY clean_hindisamay.py $R/data/raw/hindisamay "$C/hindisamay" "$X/hindisamay_flags.tsv" | tee "$C/hindisamay.log"
+
+# Alt News Hindi: not part of the corpus (94% of its posts are versions of English posts).
+# For the record:  $PY download_altnews.py $R/data/raw
+#                  $PY altnews_twins.py $R/data/raw/altnews "$X/altnews_twins.tsv"
 
 echo "=== 5. selection and duplicate removal"
 rm -rf "$F"; mkdir -p "$F"

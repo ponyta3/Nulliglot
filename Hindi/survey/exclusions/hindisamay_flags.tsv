@@ -1,0 +1,15 @@
+work	action	value	reason
+232	drop		Premchand, अलंकार: his Hindi version of Anatole France, Thaïs (translation)
+111	drop		Premchand, सृष्टि: his Hindi version of Bernard Shaw, Back to Methuselah (translation)
+4698	drop		Ramchandra Shukla, विश्वप्रपंच: translation of Haeckel, The Riddle of the Universe
+11	drop		Bharatendu, कर्पूर मंजरी: translated from the Prakrit of Rajashekhara
+12	drop		Bharatendu, दुर्लभ बन्धु: translation of Shakespeare, The Merchant of Venice
+84	drop		Bharatendu, मुद्राराक्षस: translated from the Sanskrit of Vishakhadatta
+62	drop		Bharatendu, विद्यासुंदर: adapted from a Bengali play
+1164	drop		Hariaudh collected works vol. 3: text damaged by a font conversion (stray vowel signs, e.g. प्रवृत्तिा for प्रवृत्ति), condition 5
+1218	drop		Hariaudh collected works vol. 4: same damage; the introduction is by the modern editor
+1219	drop		Hariaudh collected works vol. 6: same damage
+1220	drop		Hariaudh collected works vol. 7: same damage
+1089	skip_part	1	Sahajanand Saraswati collected works vol. 1: part 1 is the introduction by the modern editor (in copyright)
+11957	start	^भाषा की गति और हिन्दी की शैली \(1923\)	Nirala, चयन: the publisher note and the compiler preface before the first essay are in copyright
+4646	skip_part	2	Ramchandra Shukla collected works vol. 3: कल्पना का आनन्द is his translation of Addison, Pleasures of the Imagination
