@@ -41,8 +41,8 @@ See `../README.md` for the counts after duplicate removal.
 | Source | Decision | State |
 |---|---|---|
 | Nasha Niva, Novy Chas | Dropped. Both give a publisher's reprint permission with a required link under "all rights reserved" (Novy Chas footer: "Выкарыстанне матэрыялаў дазваляецца пры ўмове спасылкі (для інтэрнэт-рэсурсаў — гiперспасылкi) на https://novychas.online"), not an open licence (condition 8). | not downloaded |
-| knihi.com (Belaruskaja Palichka), authors who died by 1973 only | Used. The site asks only for a link and is not the rights holder, so nothing rests on its word: authors are selected by our own death-year list (`knihi_authors.tsv`: 151 of the 1,368 authors of the site, death years from the Wikisource author pages and the two Wikipedias), plus the folk-works section (0.43M words, mostly tales from the Academy of Sciences series "Беларуская народная творчасць"; folk art with no known author, article 7). Each page carries the library's record (author, edition, translator, original language, spelling), copied to `knihi_works.tsv`. Works with a translator or an original language are dropped. Prefaces and commentaries of the modern editors inside a kept work are removed (a commentary heading, or a signature dated after 1973). | 3,631 works, 6.21M words; 4.78M after duplicate removal (1.44M are the same texts as Wikisource or a second edition) |
-| Legal acts adopted in Belarusian (pravo.by) | Checked, not worth a download. The site answers from Hopper only; etalonline.by refuses (403). In a sample of 140 act numbers of 2024 (40 laws, 100 Council of Ministers resolutions; 112 pages exist), no law is in Belarusian and 9 resolutions are, all of them one-sentence appointments, dismissals and award certificates ("Аб назначэнні В.В.Бірука"). At that rate the whole register holds on the order of 0.1M words of repeated formulas. robots.txt also forbids the paged lists. A few laws adopted in Belarusian exist (the Culture Code of 2016 and a small number of others) and could be fetched one by one. | not downloaded |
+| knihi.com (Belaruskaja Palichka), authors who died by 1973 only | Used. The site asks only for a link and is not the rights holder, so nothing rests on its word: authors are selected by our own death-year list (`knihi_authors.tsv`: 173 of the 1,368 authors of the site; death years from the Wikisource author pages and the two Wikipedias; 22 of them found in a second search and checked one by one, `knihi_authors_checked.tsv`), plus the folk-works section (0.43M words, mostly tales from the Academy of Sciences series "Беларуская народная творчасць"; folk art with no known author, article 7). Each page carries the library's record (author, edition, translator, original language, spelling), copied to `knihi_works.tsv`. Works with a translator or an original language are dropped. Prefaces and commentaries of the modern editors inside a kept work are removed (a commentary heading, or a signature dated after 1973). | 3,963 works, 7.29M words; 5.31M after duplicate removal (1.99M are the same texts as Wikisource or a second edition) |
+| Legal acts adopted in Belarusian (pravo.by) | Checked, not worth a download. The site answers from Hopper only; etalonline.by refuses (403). In a sample of 140 act numbers of 2024 (40 laws, 100 Council of Ministers resolutions; 112 pages exist), no law is in Belarusian and 9 resolutions are, all of them one-sentence appointments, dismissals and award certificates ("Аб назначэнні В.В.Бірука"). At that rate the whole register holds on the order of 0.1M words of repeated formulas. robots.txt also forbids the paged lists. A second sample of Supreme Soviet acts of 1991 to 1995 (when Belarusian was the only state language) shows the register keeps them in Russian ("Закон Республики Беларусь от 29.10.1991 г. № 1202-XII «Об образовании»"). A few laws adopted in Belarusian exist (the Culture Code of 2016 and a small number of others) and could be fetched one by one. | not downloaded |
 | CC BY journals with Belarusian articles (Studia Białorutenistyczne, UMCS Lublin, 2013 to 2025, and four others in DOAJ) | open: 1 to 2M words; multilingual journals, Belarusian articles must be picked one by one from PDF | not started |
 
 ## Cleaned and counted, left out
@@ -67,6 +67,21 @@ See `../README.md` for the counts after duplicate removal.
 etalonline.by (refuses from Hopper too), zviazda.by, lim.by, e-padruchnik.adu.by (school textbooks),
 elib.bsu.by, nlb.by, kamunikat.org, euroradio.fm, belsat.eu, vershy.ru. Textbooks and news
 are not official documents, so each needs its own explicit licence.
+
+## What would be needed for 60 to 70 million words
+
+53.2M words pass today. Still open under the conditions: the CC BY journals (1 to 2M words).
+Everything larger fails a condition as written:
+
+| Source | Words | Condition it fails |
+|---|---|---|
+| Wikipedia articles made with the translation tool | 4.5M | 4 (machine translation) |
+| Wikipedia articles created by bots or filled from data tables | 2.0M | 4 (synthetic) |
+| Translations on Wikisource and knihi.com (many by translators who died by 1973) | 2.2M | 4 as applied in these projects: native text only |
+| Wikisource works with raw OCR pages | 0.56M | 5 |
+| knihi.com authors who died after 1973 or have no known death year (1,195 authors) | not measured, by far the largest part of the library | 8, 9 |
+| Nasha Niva, Novy Chas | tens of millions | 8 (dropped by the user) |
+| N-korpus | 177M | 7, 8, 9, 4 |
 
 ## Limits
 

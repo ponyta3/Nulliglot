@@ -61,7 +61,7 @@ Alaksandar_Arciseuski	Арцішэўскі Аляксандар			no match	no
 Ales_Asipienka	Асіпенка Алесь			no match	no
 Ales_Astapienka	Астапенка Алесь	1970	1920	wikisource author page	yes
 Anatol_Astapienka	Астапенка Анатоль			no match	no
-Zmitrok_Astapienka	Астапенка Зьмітрок		1910	wikipedia (classical)	no
+Zmitrok_Astapienka	Астапенка Зьмітрок	1944	1910	checked by hand (knihi_authors_checked.tsv)	yes
 Ales_Astasonak	Асташонак Алесь			no match	no
 Ales_Astraucou	Астраўцоў Алесь			no match	no
 Alaksandar_Astrouski	Астроўскі Аляксандар			no match	no
@@ -94,9 +94,9 @@ Maryja_Baravik	Баравік Марыя			no match	no
 Raisa_Baravikova	Баравікова Раіса			no match	no
 Siarhiej_Baradzin	Барадзін Сяргей			no match	no
 Ryhor_Baradulin	Барадулін Рыгор			no match	no
-Lavon_Barazna	Баразна Лявон			no match	no
+Lavon_Barazna	Баразна Лявон	1972	1929	checked by hand (knihi_authors_checked.tsv)	yes
 Symon_Baranavych	Баранавых Сымон	1942	1900	wikisource author page	yes
-Ilaryjon_Baraska	Барашка Іларыён			no match	no
+Ilaryjon_Baraska	Барашка Іларыён	1968	1905	checked by hand (knihi_authors_checked.tsv)	yes
 Alaksandr_Barbasou	Барбашоў Аляксандр			no match	no
 Jury_Barodkin	Бародкін Юры			no match	no
 Anatol_Barouski	Бароўскі Анатоль			no match	no
@@ -135,7 +135,7 @@ Piatro_Bitel	Бітэль Пятро			no match	no
 Paviel_Bic	Біч Павел			no match	no
 Danuta_Bicel-Zahnietava	Бічэль-Загнетава Данута			no match	no
 Valancin_Blakit	Блакіт Валянцін			no match	no
-Symon_Blatun	Блатун Сымон			no match	no
+Symon_Blatun	Блатун Сымон	1970	1937	checked by hand (knihi_authors_checked.tsv)	yes
 Andrej_Bliniec	Блінец Андрэй			no match	no
 Tamara_Blinova	Блінова Тамара			no match	no
 Boha	Бога			no match	no
@@ -181,7 +181,7 @@ Vasil_Bykau	Быкаў Васіль			no match	no
 Janka_Bylina	Быліна Янка	1956	1883	wikisource author page	yes
 Marharyta_Byckova	Бычкова Маргарыта			no match	no
 Jadviha_Biahanskaja	Бяганская Ядвіга			no match	no
-Zmitrok_Biadula	Бядуля Зьмітрок			no match	no
+Zmitrok_Biadula	Бядуля Зьмітрок	1941	1886	checked by hand (knihi_authors_checked.tsv)	yes
 Aksana_Biazlepkina	Бязлепкіна Аксана			no match	no
 Sviatlana_Biazlepkina	Бязлепкіна Святлана			no match	no
 Anton_Bialevic	Бялевіч Антон			no match	no
@@ -238,7 +238,7 @@ Artur_Volski	Вольскі Артур			no match	no
 Vital_Volski	Вольскі Віталь			no match	no
 Lavon_Volski	Вольскі Лявон			no match	no
 Juzef_Volf	Вольф Юзэф			no match	no
-Iosif_Vouk-Levanovic	Воўк-Левановіч Іосіф			no match	no
+Iosif_Vouk-Levanovic	Воўк-Левановіч Іосіф	1943	1891	checked by hand (knihi_authors_checked.tsv)	yes
 Nadzieja_Vysockaja	Высоцкая Надзея			no match	no
 Francisak_Viadzmak-Lysahorski	Вядзьмак-Лысагорскі Францішак			no match	no
 Anatol_Vialuhin	Вялюгін Анатоль			no match	no
@@ -330,7 +330,7 @@ Nina_Hudzien	Гудзень Ніна			no match	no
 Alaksandr_Huzalouski	Гужалоўскі Аляксандр			no match	no
 Dzmitryj_Hulecki	Гулецкі Дзмітрый			no match	no
 Ales_Hurlo	Гурло Алесь	1938	1892	wikisource author page	yes
-Illa_Hurski	Гурскі Ільля			no match	no
+Illa_Hurski	Гурскі Ільля	1972	1899	checked by hand (knihi_authors_checked.tsv)	yes
 Michail_Huryn	Гурын Міхаіл			no match	no
 Adam_Hurynovic	Гурыновіч Адам	1894	1869	wikisource author page	yes
 Fryda_Hurevic	Гурэвіч Фрыда			no match	no
@@ -522,7 +522,7 @@ Anna_Kaminski	Камінскі Анна			no match	no
 Ibrahim_Kanapacki	Канапацкі Ібрагім			no match	no
 Ala_Kanapielka	Канапелька Ала			no match	no
 Anatol_Kanapielka	Канапелька Анатоль			no match	no
-Symon_Kandybovic	Кандыбовіч Сымон			no match	no
+Symon_Kandybovic	Кандыбовіч Сымон	1972	1891	checked by hand (knihi_authors_checked.tsv)	yes
 Natalla_Kanstancinava	Канстанцінава Наталля			no match	no
 Ihnat_Kanceuski	Канчэўскі Ігнат	1923	1896	wikisource author page	yes
 Edmund_Kapicki	Капіцкі Эдмунд			no match	no
@@ -549,7 +549,7 @@ Ales_Kasko	Каско Алесь			no match	no
 Taras_Kasminka	Касмінка Тарас			no match	no
 Valeryj_Kasmylou	Касмылёў Валерый			no match	no
 Mikola_Kasciukievic	Касцюкевіч Мікола			no match	no
-Mikalaj_Kaspiarovic	Касьпяровіч Мікалай			no match	no
+Mikalaj_Kaspiarovic	Касьпяровіч Мікалай	1937	1900	checked by hand (knihi_authors_checked.tsv)	yes
 Andrej_Katlarcuk	Катлярчук Андрэй		1968	wikipedia (classical)	no
 Alaksiej_Kauka	Каўка Аляксей			no match	no
 Ales_Kaurus	Каўрус Алесь			no match	no
@@ -691,7 +691,7 @@ B_Libierman	Ліберман Б.			no match	no
 Rajner_Lindner	Лінднэр Райнэр			no match	no
 Uladzimir_Lipski	Ліпскі Уладзімір			no match	no
 Arsien_Lis	Ліс Арсень			no match	no
-Uladzimir_Lisicyn	Лісіцын Уладзімір			no match	no
+Uladzimir_Lisicyn	Лісіцын Уладзімір	1973	1944	checked by hand (knihi_authors_checked.tsv)	yes
 Ihar_Litvin	Літвін Ігар			no match	no
 Uladzimir_Lichadziedau	Ліхадзедаў Уладзімір			no match	no
 Albert_Lichanau	Ліханаў Альбэрт			no match	no
@@ -746,7 +746,7 @@ Mikola_Malauka	Маляўка Мікола			no match	no
 Hienadz_Mamlin	Мамлін Генадзь			no match	no
 Siarhiej_Manvad	Манвад Сяргей			no match	no
 Mikalaj_Manochin	Манохін Мікалай			no match	no
-Valery_Marakou	Маракоў Валеры			no match	no
+Valery_Marakou	Маракоў Валеры	1937	1909	checked by hand (knihi_authors_checked.tsv)	yes
 Leanid_Marakou	Маракоў Леанід	2016	1958	wikipedia (classical)	no
 Kajatan_Maraseuski	Марашэўскі Каятан	1811		wikisource author page	yes
 Judal_Marholin	Марголін Юдаль			no match	no
@@ -827,7 +827,7 @@ Nastassia_Narejka	Нарэйка Настасся			no match	no
 Viacaslau_Nasievic	Насевіч Вячаслаў		1957	wikipedia (classical)	no
 Ivan_Nasovic	Насовіч Іван	1877	1788	wikisource author page	yes
 Ales_Naurocki	Наўроцкі Алесь			no match	no
-Sciapan_Niekrasevic	Некрашэвіч Сьцяпан			no match	no
+Sciapan_Niekrasevic	Некрашэвіч Сьцяпан	1937	1883	checked by hand (knihi_authors_checked.tsv)	yes
 Janka_Niomanski	Нёманскі Янка	1937	1890	wikisource author page	yes
 Jauhienij_Niemirouski	Неміроўскі Яўгеній			no match	no
 Alaksiej_Nienadaviec	Ненадавец Аляксей		1958	wikipedia (classical)	no
@@ -878,7 +878,7 @@ Volha_Paulava	Паўлава Вольга			no match	no
 Zmicier_Paulaviec	Паўлавец Зьміцер			no match	no
 Mikalaj_Paulenka	Паўленка Мікалай			no match	no
 Ludmila_Paulikava	Паўлікава Людміла			no match	no
-Albert_Paulovic	Паўловіч Альбэрт			no match	no
+Albert_Paulovic	Паўловіч Альбэрт	1951	1875	checked by hand (knihi_authors_checked.tsv)	yes
 Siarhiej_Paulovic	Паўловіч Сяргей	1940	1875	wikisource author page	yes
 Juras_Paciupa	Пацюпа Юрась		1965	wikipedia	no
 Balaslau_Pacopka	Пачопка Баляслаў	1940	1884	wikisource author page	yes
@@ -944,7 +944,7 @@ Ales_Razanau	Разанаў Алесь			no match	no
 Arkadz_Rakitnicki	Ракітніцкі Аркадзь			no match	no
 Mikola_Rakitny	Ракітны Мікола			no match	no
 Viacaslau_Rakicki	Ракіцкі Вячаслаў			no match	no
-Symon_Rak	Рак Сымон			no match	no
+Symon_Rak	Рак Сымон	1938	1885	checked by hand (knihi_authors_checked.tsv)	yes
 Vasilij_Ramanau	Раманаў Васілій			no match	no
 Jeudakim_Ramanau	Раманаў Еўдакім	1922	1855	wikisource author page	yes
 Michas_Ramaniuk	Раманюк Міхась			no match	no
@@ -974,7 +974,7 @@ Ales_Rybak	Рыбак Алесь		1934	wikipedia (classical)	no
 A_Rybakou	Рыбакоў А.			no match	no
 Jakau_Ryjer	Рыер Якаў			no match	no
 Vital_Ryzkou	Рыжкоў Віталь			no match	no
-Ales_Rylko	Рылько Алесь			no match	no
+Ales_Rylko	Рылько Алесь	1967	1923	checked by hand (knihi_authors_checked.tsv)	yes
 Alaksandr_Rypinski	Рыпінскі Аляксандр	1886	1809	wikisource author page	yes
 Tacciana_Reviaka	Рэвяка Тацьцяна			no match	no
 Tamara_Reutovic	Рэўтовіч Тамара			no match	no
@@ -1111,7 +1111,7 @@ Uladzislau_Syrakomla	Сыракомля Уладзіслаў	1862	1823	wikisourc
 Anatol_Sys	Сыс Анатоль			no match	no
 Uladzimir_Sysou	Сысоў Уладзімір			no match	no
 Siarzuk_Sys	Сыс Сяржук			no match	no
-Piotra_Syc	Сыч Пётра			no match	no
+Piotra_Syc	Сыч Пётра	1964	1912	checked by hand (knihi_authors_checked.tsv)	yes
 Zmicier_Svirski	Сьвірскі Зьміцер			no match	no
 Inesa_Slunkova	Сьлюнькова Інэса			no match	no
 Palina_Sciepanienka	Сьцепаненка Паліна		1968	wikipedia (classical)	no
@@ -1221,7 +1221,7 @@ Viktar_Ciemusau	Цемушаў Віктар			no match	no
 Alena_Cieraskova	Церашкова Алена			no match	no
 Paviel_Cieraskovic	Церашковіч Павел			no match	no
 Rascislau_Cierpilouski	Церпілоўскі Расціслаў			no match	no
-Ciotka	Цётка			no match	no
+Ciotka	Цётка	1916	1876	checked by hand (knihi_authors_checked.tsv)	yes
 Andzej_Ciechanaviecki	Цеханавецкі Анджэй			no match	no
 Halina_Civanova	Ціванова Галіна			no match	no
 Ludmila_Ciniakova	Цінякова Людміла			no match	no
@@ -1231,7 +1231,7 @@ Vital_Cyhankou	Цыганкоў Віталь			no match	no
 Navum_Cypis	Цыпіс Навум			no match	no
 Apanas_Cychun	Цыхун Апанас			no match	no
 Hienadz_Cychun	Цыхун Генадзь			no match	no
-Alaksandar_Cvikievic	Цьвікевіч Аляксандар			no match	no
+Alaksandar_Cvikievic	Цьвікевіч Аляксандар	1937	1888	checked by hand (knihi_authors_checked.tsv)	yes
 Michal_Cedryk	Цэдрык Міхал			no match	no
 Mikola_Celes	Цэлеш Мікола			no match	no
 Zmitryj_Ciabut	Цябут Зьмітрый			no match	no
@@ -1281,13 +1281,13 @@ Ivan_Samiakin	Шамякін Іван			no match	no
 Fabijan_Santyr	Шантыр Фабіян	1920	1887	wikisource author page	yes
 M_Sapira	Шапіра М.			no match	no
 Uladzimir_Sarpila	Шарпіла Уладзімір			no match	no
-Mikola_Saternik	Шатэрнік Мікола			no match	no
+Mikola_Saternik	Шатэрнік Мікола	1934	1890	checked by hand (knihi_authors_checked.tsv)	yes
 Maryja_Sauconak	Шаўчонак Марыя			no match	no
 Halina_Saucenka	Шаўчэнка Галіна			no match	no
 Sviatlana_Sachouskaja	Шахоўская Святлана			no match	no
 Ales_Saskou	Шашкоў Алесь			no match	no
 Viacaslau_Svied	Швед Вячаслаў			no match	no
-Mikola_Skialonak	Шкялёнак Мікола			no match	no
+Mikola_Skialonak	Шкялёнак Мікола	1946	1899	checked by hand (knihi_authors_checked.tsv)	yes
 Ales_Sleh	Шлег Алесь			no match	no
 U_Slykau	Шлыкаў У.			no match	no
 Alaksandar_Slubski	Шлюбскі Аляксандар	1941	1897	wikipedia (classical)	yes
@@ -1310,7 +1310,7 @@ Stanislau_P_Suskievic	Шушкевіч, Станіслаў П.			no match	no
 Stanislau_S_Suskievic	Шушкевіч, Станіслаў С.			no match	no
 Michas_Suskievic	Шушкевіч Міхась			no match	no
 Natalla_Scavieleva	Шчавелева Наталля			no match	no
-Mikola_Scakacichin	Шчакаціхін Мікола			no match	no
+Mikola_Scakacichin	Шчакаціхін Мікола	1940	1896	checked by hand (knihi_authors_checked.tsv)	yes
 Halina_Scarbakova	Шчарбакова Галіна			no match	no
 I_Scarbovic	Шчарбовіч І.			no match	no
 Maryja_Scauconak	Шчаўчонак Марыя			no match	no
@@ -1349,7 +1349,7 @@ Maryja_Jakalcevic	Якалцэвіч Марыя			no match	no
 Uladzimir_Jakimienka	Якіменка Уладзімір			no match	no
 Ales_Jakimovic	Якімовіч Алесь			no match	no
 Jury_Jakimovic	Якімовіч Юры			no match	no
-Leanid_Jakubovic	Якубовіч Леанід			no match	no
+Leanid_Jakubovic	Якубовіч Леанід	1970	1948	checked by hand (knihi_authors_checked.tsv)	yes
 Lidzija_Jakunina	Якуніна Лідзія			no match	no
 Halina_Jaksuk	Якшук Галіна			no match	no
 Ernest_Jaluhin	Ялугін Эрнэст			no match	no

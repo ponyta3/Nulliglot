@@ -1,32 +1,32 @@
 === 1. download (skipped for files already present)
-15:35:34 ===  wikimedia
-15:35:34 bewikisource pages-articles.xml.bz2 64476264 bytes, sha1 matches
-15:35:34 bewikisource page.sql.gz 3803432 bytes, sha1 matches
-15:35:34 bewikisource page_props.sql.gz 604512 bytes, sha1 matches
-15:35:34 bewikisource categorylinks.sql.gz 1899454 bytes, sha1 matches
-15:35:34 bewikisource linktarget.sql.gz 2105340 bytes, sha1 matches
-15:35:34 bewikibooks pages-articles.xml.bz2 452581 bytes, sha1 matches
-15:35:34 bewikiquote pages-articles.xml.bz2 687511 bytes, sha1 matches
-15:35:34 be_x_oldwiki pages-articles.xml.bz2 125364163 bytes, sha1 matches
-15:35:34 be_x_oldwiki page.sql.gz 9391631 bytes, sha1 matches
-15:35:34 be_x_oldwiki page_props.sql.gz 3143124 bytes, sha1 matches
-15:35:34 be_x_oldwiki change_tag_def.sql.gz 1819 bytes, sha1 matches
-15:35:34 be_x_oldwiki change_tag.sql.gz 4563033 bytes, sha1 matches
-15:35:34 be_x_oldwiki linktarget.sql.gz 10871793 bytes, sha1 matches
-15:35:34 be_x_oldwiki categorylinks.sql.gz 9461143 bytes, sha1 matches
-15:35:34 be_x_oldwiki user_groups.sql.gz 1275 bytes, sha1 matches
-15:35:34 be_x_oldwiki stub-meta-history.xml.gz 236207083 bytes, sha1 matches
-15:35:34 bewiki pages-articles.xml.bz2 328069625 bytes, sha1 matches
-15:35:34 bewiki page.sql.gz 24706592 bytes, sha1 matches
-15:35:34 bewiki page_props.sql.gz 8079531 bytes, sha1 matches
-15:35:34 bewiki change_tag_def.sql.gz 2239 bytes, sha1 matches
-15:35:34 bewiki change_tag.sql.gz 12127629 bytes, sha1 matches
-15:35:34 bewiki linktarget.sql.gz 32193905 bytes, sha1 matches
-15:35:34 bewiki categorylinks.sql.gz 27446538 bytes, sha1 matches
-15:35:34 bewiki user_groups.sql.gz 2517 bytes, sha1 matches
-15:35:35 bewiki stub-meta-history.xml.gz 456651474 bytes, sha1 matches
-15:35:35 wikimedia: all files verified
-15:35:35 finished
+21:22:11 ===  wikimedia
+21:22:11 bewikisource pages-articles.xml.bz2 64476264 bytes, sha1 matches
+21:22:11 bewikisource page.sql.gz 3803432 bytes, sha1 matches
+21:22:11 bewikisource page_props.sql.gz 604512 bytes, sha1 matches
+21:22:11 bewikisource categorylinks.sql.gz 1899454 bytes, sha1 matches
+21:22:11 bewikisource linktarget.sql.gz 2105340 bytes, sha1 matches
+21:22:11 bewikibooks pages-articles.xml.bz2 452581 bytes, sha1 matches
+21:22:11 bewikiquote pages-articles.xml.bz2 687511 bytes, sha1 matches
+21:22:11 be_x_oldwiki pages-articles.xml.bz2 125364163 bytes, sha1 matches
+21:22:11 be_x_oldwiki page.sql.gz 9391631 bytes, sha1 matches
+21:22:11 be_x_oldwiki page_props.sql.gz 3143124 bytes, sha1 matches
+21:22:11 be_x_oldwiki change_tag_def.sql.gz 1819 bytes, sha1 matches
+21:22:11 be_x_oldwiki change_tag.sql.gz 4563033 bytes, sha1 matches
+21:22:11 be_x_oldwiki linktarget.sql.gz 10871793 bytes, sha1 matches
+21:22:11 be_x_oldwiki categorylinks.sql.gz 9461143 bytes, sha1 matches
+21:22:11 be_x_oldwiki user_groups.sql.gz 1275 bytes, sha1 matches
+21:22:11 be_x_oldwiki stub-meta-history.xml.gz 236207083 bytes, sha1 matches
+21:22:11 bewiki pages-articles.xml.bz2 328069625 bytes, sha1 matches
+21:22:11 bewiki page.sql.gz 24706592 bytes, sha1 matches
+21:22:11 bewiki page_props.sql.gz 8079531 bytes, sha1 matches
+21:22:11 bewiki change_tag_def.sql.gz 2239 bytes, sha1 matches
+21:22:12 bewiki change_tag.sql.gz 12127629 bytes, sha1 matches
+21:22:12 bewiki linktarget.sql.gz 32193905 bytes, sha1 matches
+21:22:12 bewiki categorylinks.sql.gz 27446538 bytes, sha1 matches
+21:22:12 bewiki user_groups.sql.gz 2517 bytes, sha1 matches
+21:22:12 bewiki stub-meta-history.xml.gz 456651474 bytes, sha1 matches
+21:22:12 wikimedia: all files verified
+21:22:12 finished
 === 2. Wikisource
 kept 4359
 kept works: words dropped by the language rule 74740
@@ -39,11 +39,11 @@ words kept, basis: official document 37657
 words kept, scan 1578140
 words kept, typed 2518317
 === 2b. knihi.com (public-domain authors; pages fetched by: download_sources.py data/raw knihi)
-kept 3631
-kept works: words dropped by the language rule 102162
-kept works: words dropped by the script rule 3470
+kept 3963
+kept works: words dropped by the language rule 115430
+kept works: words dropped by the script rule 4454
 kept works: words of the modern editors removed 9902
-words kept 6208476
+words kept 7293682
 === 3. the two Wikipedias (official spelling: bewiki; classical spelling: be_x_oldwiki)
 item	documents	belarusian_words
 pages read (main namespace, not redirects)	277019	39456586
@@ -54,36 +54,36 @@ kept	54222	14194190
 === 4. Wikibooks, Wikiquote (cleaned and counted, not part of the corpus: corpus_sources.tsv)
 === 5. selection and duplicate removal
 wikisource: 4359 documents, 4105350 words; drop lists take 0 documents, 0 paragraphs, 0 words
-knihi: 3631 documents, 6217457 words; drop lists take 0 documents, 0 paragraphs, 0 words
+knihi: 3963 documents, 7303641 words; drop lists take 0 documents, 0 paragraphs, 0 words
 wikipedia: 132227 documents, 31560700 words; drop lists take 0 documents, 0 paragraphs, 0 words
 wikipedia_tarask: 54222 documents, 14312067 words; drop lists take 0 documents, 0 paragraphs, 0 words
-documents 194439 words 56195574
-exact copies of a whole document: 331
-document pairs that share text: 144141
+documents 194771 words 57281758
+exact copies of a whole document: 335
+document pairs that share text: 144306
 source	documents_before	words_before	documents_removed_exact_copy	words_removed_exact_copy	documents_removed_near_copy	words_removed_near_copy	documents_with_removed_passages	words_removed_passages_other_document	words_removed_passages_same_document	documents_after	words_after
-wikipedia	132227	31560700	118	7014	3127	318724	2143	385376	5959	128982	30843622
-wikipedia_tarask	54222	14312067	77	4584	4516	468159	3796	736231	5520	49629	13097572
-knihi	3631	6217457	134	323754	724	871118	210	237490	5376	2773	4779719
+wikipedia	132227	31560700	118	7014	3128	318780	2145	385662	5959	128981	30843280
+wikipedia_tarask	54222	14312067	77	4584	4516	468159	3797	736577	5520	49629	13097226
+knihi	3963	7303641	138	328823	736	1112499	236	543571	5860	3089	5312888
 wikisource	4359	4105350	2	159	244	49318	94	59045	1605	4113	3995223
-TOTAL	194439	56195574	331	335511	8611	1707319	6243	1418142	18460	185497	52716136
+TOTAL	194771	57281758	335	340580	8624	1948756	6272	1724855	18944	185812	53248617
 
 words dropped, by (source of the dropped copy <- source of the kept copy):
-  knihi	<- wikisource	1183935
+  knihi	<- wikisource	1634308
   wikipedia	<- wikipedia	704441
   wikipedia_tarask	<- wikipedia_tarask	690383
   wikipedia_tarask	<- wikipedia	514987
-  knihi	<- knihi	248427
+  knihi	<- knihi	350585
   wikisource	<- wikisource	108522
   wikipedia	<- wikisource	4191
   wikipedia_tarask	<- wikisource	3154
-  wikipedia	<- knihi	2482
-  wikipedia_tarask	<- knihi	450
+  wikipedia	<- knihi	2824
+  wikipedia_tarask	<- knihi	796
 === 6. summary
 source	documents	paragraphs	belarusian_words	other_script_words_pct	function_word_pct	bad_shape_words_pct	words_per_paragraph	longest_paragraph_words	megabytes
-wikipedia	128982	1072087	30843622	0.40	23.5	0.020	29	2046	430.0
-wikipedia_tarask	49629	430917	13097572	0.37	22.3	0.044	30	990	184.0
-knihi	2773	208080	4779719	0.01	32.5	0.009	23	3905	53.9
+wikipedia	128981	1072075	30843280	0.40	23.5	0.020	29	2046	430.0
+wikipedia_tarask	49629	430913	13097226	0.37	22.3	0.044	30	990	184.0
+knihi	3089	231417	5312888	0.01	32.2	0.009	23	3905	60.3
 wikisource	4113	145173	3995223	0.07	30.1	0.010	28	2421	47.8
-TOTAL	185497	1856257	52716136	0.33	24.5	0.024	28	3905	715.7
+TOTAL	185812	1879578	53248617	0.33	24.6	0.024	28	3905	722.1
 === 7. checksum (two runs must print the same line)
-data/final: 1878ae6bc72576bece653b15da50dd45d923793aa6f0f2e6298f98ded79aadd7
+data/final: 45ae83fa85b4ff855e4c3f9badee4ec7756c354ef86fe3d57a4af49498de0531

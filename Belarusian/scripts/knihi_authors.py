@@ -13,6 +13,10 @@ The site lists "Surname Given-names"; the wikis title "Given-names Surname". Bot
 and ё/е are tried. A name that matches nothing, or matches a person with no death year, is
 not taken. The table is meant to be read by eye before the download: a namesake (same name,
 other person) shows as an odd birth year or description.
+The name match misses authors whose name is spelled differently on the site (Зьмітрок for
+Змітрок, a pen name, a patronymic in the article title). Those found by a second search of
+the same dumps and checked by eye one by one are listed, with the evidence, in
+knihi_authors_checked.tsv next to <out.tsv>; that file overrides the name match.
 Writes one row per author of the site: slug, name, death_year, birth_year, source, take
 (yes when the death year is --pd-year or earlier).
 """
@@ -50,13 +54,20 @@ for wiki, label in (("bewiki", "wikipedia"), ("be_x_oldwiki", "wikipedia (classi
         new = (int(d.group(1)) if d else None, int(b.group(1)) if b else None, label)
         if old is None or (old[0] is None and new[0] is not None): people[k] = new
 
+checked = {}
+CHECKED = OUT.rsplit("/", 1)[0] + "/knihi_authors_checked.tsv"
+try:
+    for l in list(open(CHECKED, encoding="utf-8"))[1:]:
+        c = l.rstrip("\n").split("\t")
+        if len(c) >= 3: checked[c[0]] = (int(c[1]), int(c[2]) if c[2] else None, "checked by hand (knihi_authors_checked.tsv)")
+except FileNotFoundError: pass
 html = open(INDEX, encoding="utf-8").read()
 rows = re.findall(r'<a href="/([A-Za-z0-9_\-]+)/">([^<]+)</a>', html)
 n = 0
 with open(OUT, "w", encoding="utf-8") as o:
     o.write("slug\tname\tdeath_year\tbirth_year\tsource\ttake\n")
     for slug, name in rows:
-        p = people.get(key(name))
+        p = checked.get(slug) or people.get(key(name))
         d, b, src = p if p else (None, None, "no match")
         take = "yes" if d is not None and d <= PD_YEAR else "no"
         n += take == "yes"

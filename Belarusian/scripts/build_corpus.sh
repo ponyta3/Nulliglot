@@ -49,4 +49,5 @@ echo "=== 6. summary"
 $PY corpus_summary.py "$F" > "$F/SUMMARY.tsv"; cat "$F/SUMMARY.tsv"
 
 echo "=== 7. checksum (two runs must print the same line)"
-echo "data/final: $(cd "$F" && find . -type f | LC_ALL=C sort | xargs shasum -a 256 | shasum -a 256 | cut -d' ' -f1)"
+SUM="shasum -a 256"; command -v shasum > /dev/null || SUM=sha256sum        # same digests on macOS and Linux
+echo "data/final: $(cd "$F" && find . -type f | LC_ALL=C sort | xargs $SUM | $SUM | cut -d' ' -f1)"

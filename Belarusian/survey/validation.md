@@ -1,6 +1,6 @@
 # Validation of the assembled Belarusian corpus
 
-Written by `scripts/corpus_validate.py` from `data/final/`: 185,497 documents, 52,716,136 Belarusian words, 1,532,541 distinct word forms. Independent of the cleaners: it reads only the final text.
+Written by `scripts/corpus_validate.py` from `data/final/`: 185,812 documents, 53,248,617 Belarusian words, 1,540,382 distinct word forms. Independent of the cleaners: it reads only the final text.
 
 "Words affected" = Belarusian words of the paragraphs that hold the problem (for the glued-word test and the character classes: see the table). Shares are of the source's words.
 
@@ -8,9 +8,9 @@ Written by `scripts/corpus_validate.py` from `data/final/`: 185,497 documents, 5
 
 | Source | Documents | Belarusian words | min | 5% | 25% | median | 75% | 95% | max | mean | under 30 words | under 50 words |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| wikipedia | 128,982 | 30,843,622 | 30 | 40 | 71 | 124 | 235 | 721 | 29,598 | 239 | 0 | 14,886 |
-| wikipedia_tarask | 49,629 | 13,097,572 | 30 | 38 | 70 | 134 | 279 | 853 | 21,656 | 264 | 0 | 6,722 |
-| knihi | 2,773 | 4,779,719 | 22 | 47 | 90 | 193 | 924 | 5631 | 261,781 | 1724 | 15 | 165 |
+| wikipedia | 128,981 | 30,843,280 | 30 | 40 | 71 | 124 | 235 | 721 | 29,598 | 239 | 0 | 14,886 |
+| wikipedia_tarask | 49,629 | 13,097,226 | 30 | 38 | 70 | 134 | 279 | 853 | 21,656 | 264 | 0 | 6,722 |
+| knihi | 3,089 | 5,312,888 | 22 | 45 | 88 | 186 | 943 | 5631 | 261,781 | 1720 | 21 | 214 |
 | wikisource | 4,113 | 3,995,223 | 20 | 40 | 85 | 161 | 568 | 3489 | 116,931 | 971 | 99 | 322 |
 
 ## Characters (a)
@@ -19,20 +19,20 @@ Written by `scripts/corpus_validate.py` from `data/final/`: 185,497 documents, 5
 
 | Class | Total | wikipedia | wikipedia_tarask | knihi | wikisource |
 |---|---|---|---|---|---|
-| Belarusian letter | 315,599,521 | 189,800,680 (128,982) | 81,324,082 (49,629) | 23,470,521 (2,773) | 21,004,238 (4,113) |
-| space, line break | 57,242,479 | 33,643,857 (128,982) | 14,297,765 (49,629) | 5,098,164 (2,773) | 4,202,693 (4,113) |
-| punctuation, expected | 14,314,415 | 8,245,105 (128,982) | 3,350,424 (49,629) | 1,516,668 (2,773) | 1,202,218 (4,113) |
-| digit | 7,925,754 | 5,455,498 (118,945) | 2,394,956 (44,991) | 14,562 (627) | 60,738 (1,385) |
-| Latin letter (basic) | 1,295,671 | 915,788 (50,992) | 351,998 (20,336) | 5,977 (267) | 21,908 (730) |
-| Cyrillic letter of Russian or Ukrainian (и щ ъ ї є) | 55,454 | 28,658 (6,315) | 11,691 (2,478) | 1,076 (101) | 14,029 (499) |
-| symbol, expected | 45,537 | 30,741 (13,117) | 13,535 (4,927) | 414 (96) | 847 (249) |
+| Belarusian letter | 318,376,070 | 189,798,557 (128,981) | 81,321,820 (49,629) | 26,251,455 (3,089) | 21,004,238 (4,113) |
+| space, line break | 57,812,434 | 33,643,508 (128,981) | 14,297,416 (49,629) | 5,668,817 (3,089) | 4,202,693 (4,113) |
+| punctuation, expected | 14,489,592 | 8,245,015 (128,981) | 3,350,370 (49,629) | 1,691,989 (3,089) | 1,202,218 (4,113) |
+| digit | 7,932,953 | 5,455,482 (118,944) | 2,394,952 (44,991) | 21,781 (663) | 60,738 (1,385) |
+| Latin letter (basic) | 1,296,014 | 915,788 (50,992) | 351,998 (20,336) | 6,320 (287) | 21,908 (730) |
+| Cyrillic letter of Russian or Ukrainian (и щ ъ ї є) | 55,543 | 28,658 (6,315) | 11,691 (2,478) | 1,165 (115) | 14,029 (499) |
+| symbol, expected | 45,579 | 30,741 (13,117) | 13,535 (4,927) | 456 (102) | 847 (249) |
 | number, not ASCII (raised digits, fractions, other digits) | 21,139 | 15,935 (9,913) | 5,137 (3,265) | 2 (2) | 65 (45) |
-| Latin letter (extended) | 12,133 | 7,528 (3,453) | 4,139 (1,842) | 43 (7) | 423 (131) |
+| Latin letter (extended) | 12,138 | 7,528 (3,453) | 4,139 (1,842) | 48 (9) | 423 (131) |
 | letter, Greek | 8,157 | 5,341 (785) | 2,807 (401) | 0 | 9 (4) |
 | Cyrillic letter ґ (classical spelling) | 8,149 | 198 (35) | 7,897 (1,349) | 0 | 54 (5) |
 | symbol, other | 6,321 | 4,917 (291) | 1,380 (168) | 12 (4) | 12 (3) |
 | punctuation, other | 4,314 | 2,374 (1,149) | 1,361 (895) | 0 | 579 (42) |
-| Cyrillic letter, other (old or other languages) | 4,131 | 1,310 (374) | 1,066 (229) | 8 (3) | 1,747 (126) |
+| Cyrillic letter, other (old or other languages) | 4,147 | 1,310 (374) | 1,066 (229) | 24 (4) | 1,747 (126) |
 | letter, Arabic | 2,232 | 1,686 (214) | 546 (52) | 0 | 0 |
 | letter, other script | 1,701 | 1,239 (251) | 445 (81) | 1 (1) | 16 (3) |
 | combining mark | 1,618 | 1,004 (674) | 572 (415) | 0 | 42 (3) |
@@ -44,7 +44,7 @@ Written by `scripts/corpus_validate.py` from `data/final/`: 185,497 documents, 5
 | letter, Devanagari | 251 | 166 (39) | 85 (18) | 0 | 0 |
 | letter, Cyrillic | 97 | 45 (18) | 51 (13) | 0 | 1 (1) |
 | letter, Hangul | 66 | 46 (14) | 20 (5) | 0 | 0 |
-| BAD replacement character U+FFFD | 5 | 0 | 0 | 2 (2) | 3 (2) |
+| BAD replacement character U+FFFD | 6 | 0 | 0 | 3 (3) | 3 (2) |
 
 Unexpected classes: the characters, and the documents that hold most of them.
 
@@ -52,7 +52,7 @@ Unexpected classes: the characters, and the documents that hold most of them.
 |---|---|---|---|
 | Cyrillic letter of Russian or Ukrainian (и щ ъ ї є) | wikipedia | U+0438 и (25031), U+044A ъ (1218), U+0418 И (1179), U+0449 щ (833), U+0457 ї (183), U+0454 є (83), U+042A Ъ (48), U+0429 Щ (47) ... | 14647 (206), 536190 (129), 566119 (111), 20435 (110) |
 | Cyrillic letter of Russian or Ukrainian (и щ ъ ї є) | wikipedia_tarask | U+0438 и (9711), U+044A ъ (827), U+0449 щ (378), U+0418 И (375), U+0457 ї (219), U+0454 є (103), U+0429 Щ (27), U+0404 Є (22) ... | 2308 (820), 1011 (196), 41905 (178), 71584 (81) |
-| Cyrillic letter of Russian or Ukrainian (и щ ъ ї є) | knihi | U+0438 и (927), U+0449 щ (89), U+0418 И (46), U+044A ъ (13), U+0429 Щ (1) | Janka_Maur__Slach_z_ciemry (119), Francisak_Alachnovic__U_kapciuroch_HPU (114), Jakub_Kolas__Na_rostaniach (113), Jakub_Kolas__Mietodyka_rodnaj_movy_druhoje_vydannie (98) |
+| Cyrillic letter of Russian or Ukrainian (и щ ъ ї є) | knihi | U+0438 и (1002), U+0449 щ (92), U+0418 И (47), U+044A ъ (23), U+0429 Щ (1) | Janka_Maur__Slach_z_ciemry (119), Francisak_Alachnovic__U_kapciuroch_HPU (114), Jakub_Kolas__Na_rostaniach (113), Jakub_Kolas__Mietodyka_rodnaj_movy_druhoje_vydannie (98) |
 | Cyrillic letter of Russian or Ukrainian (и щ ъ ї є) | wikisource | U+0438 и (6886), U+0418 И (5903), U+0429 Щ (439), U+044A ъ (374), U+0449 щ (372), U+042A Ъ (25), U+0457 ї (22), U+0454 є (7) ... | ws_99126 (1575), ws_97315 (573), ws_98328 (547), ws_99619 (544) |
 | letter, Greek | wikipedia | U+03B1 α (477), U+03BF ο (382), U+03C2 ς (305), U+03BD ν (263), U+03B9 ι (258), U+03C1 ρ (249), U+03B3 γ (242), U+03BB λ (219) ... | 791234 (253), 764872 (99), 107220 (58), 666748 (45) |
 | letter, Greek | wikipedia_tarask | U+03B1 α (260), U+03BF ο (230), U+03C2 ς (176), U+03C1 ρ (152), U+03B9 ι (136), U+03BD ν (132), U+03C4 τ (106), U+03B5 ε (102) ... | 76193 (76), 3774 (58), 162356 (43), 263410 (40) |
@@ -66,7 +66,7 @@ Unexpected classes: the characters, and the documents that hold most of them.
 | punctuation, other | wikisource | U+2015 ― (323), U+05F4 ״ (207), U+05BE ־ (44), U+2020 † (5) |  |
 | Cyrillic letter, other (old or other languages) | wikipedia | U+0463 ѣ (206), U+0458 ј (99), U+0450 ѐ (66), U+0467 ѧ (60), U+04AF ү (54), U+049B қ (47), U+04D9 ә (45), U+045C ќ (41) ... | 803215 (74), 805388 (41), 71903 (40), 17067 (31) |
 | Cyrillic letter, other (old or other languages) | wikipedia_tarask | U+0463 ѣ (190), U+0458 ј (120), U+0467 ѧ (55), U+04C0 Ӏ (31), U+04D9 ә (29), U+04A3 ң (27), U+049B қ (26), U+04E9 ө (24) ... | 2308 (161), 227312 (51), 227693 (44), 215149 (24) |
-| Cyrillic letter, other (old or other languages) | knihi | U+0463 ѣ (8) | Francisak_Alachnovic__Bielaruski_teatr (4), Arkadz_Smolic__Hieohrafija_Bielarusi (3), Maksim_Harecki__Anton (1) |
+| Cyrillic letter, other (old or other languages) | knihi | U+0463 ѣ (24) | Zmitrok_Biadula__Viera,_panscyna_i_vola_u_bielaruskich_narodnych_piesniach_i_kazkach (16), Francisak_Alachnovic__Bielaruski_teatr (4), Arkadz_Smolic__Hieohrafija_Bielarusi (3), Maksim_Harecki__Anton (1) |
 | Cyrillic letter, other (old or other languages) | wikisource | U+0462 Ѣ (1194), U+0458 ј (286), U+0463 ѣ (179), U+04EE Ӯ (39), U+045A њ (7), U+0408 Ј (6), U+0472 Ѳ (6), U+04D9 ә (6) ... | ws_118215 (286), ws_99126 (250), ws_99619 (142), ws_96532 (132) |
 | letter, Arabic | wikipedia | U+0627 ا (229), U+0644 ل (144), U+0631 ر (116), U+064A ي (115), U+0646 ن (111), U+0648 و (98), U+0645 م (88), U+0628 ب (82) ... | 2726 (36), 63866 (36), 64228 (33), 151504 (23) |
 | letter, Arabic | wikipedia_tarask | U+0627 ا (84), U+0631 ر (44), U+0644 ل (39), U+0645 م (31), U+0646 ن (30), U+064A ي (25), U+06CC ی (23), U+0628 ب (20) ... | 279899 (52), 156461 (34), 15190 (29), 10304 (23) |
@@ -94,7 +94,7 @@ Unexpected classes: the characters, and the documents that hold most of them.
 | letter, Cyrillic | wikisource | U+A657 ꙗ (1) | ws_14089 (1) |
 | letter, Hangul | wikipedia | U+AE40 김 (3), U+BBFC 민 (2), U+C0BC 삼 (2), U+C120 선 (2), U+C804 전 (2), U+CC9C 천 (2), U+CCB4 체 (2), U+AC1C 개 (1) ... | 353012 (6), 775225 (5), 753340 (4), 828053 (4) |
 | letter, Hangul | wikipedia_tarask | U+C5B4 어 (2), U+D55C 한 (2), U+3134 ㄴ (1), U+3143 ㅃ (1), U+314E ㅎ (1), U+314F ㅏ (1), U+3179 ㅹ (1), U+AC04 간 (1) ... | 67023 (6), 247803 (5), 90694 (4), 137301 (3) |
-| BAD replacement character U+FFFD | knihi | U+FFFD � (2) | Julijana_Vitan-Dubiejkauskaja__Maje_uspaminy (1), Maksim_Harecki__Dzvie_dusy (1) |
+| BAD replacement character U+FFFD | knihi | U+FFFD � (3) | Julijana_Vitan-Dubiejkauskaja__Maje_uspaminy (1), Maksim_Harecki__Dzvie_dusy (1), Symon_Kandybovic__Razhrom_nacyjanalnaha_ruchu_u_Bielarusi (1) |
 | BAD replacement character U+FFFD | wikisource | U+FFFD � (3) | ws_13868 (2), ws_14475 (1) |
 
 ## Checks on words, lines and leftover markup (b, c, d)
@@ -115,21 +115,21 @@ Per check and source: occurrences / documents / words affected (share of the sou
 | ISBN or ISSN | 85 | 4,060 (0.008%) | 58 / 32 / 2,448 (0.008%) | 27 / 21 / 1,612 (0.012%) | 0 | 0 |
 | reference number in brackets [12] | 4 | 104 (0.000%) | 3 / 2 / 68 (0.000%) | 1 / 1 / 36 (0.000%) | 0 | 0 |
 | paragraph that is only a number (page number) | 0 | 0 (0.000%) | 0 | 0 | 0 | 0 |
-| digits glued to the end of a Belarusian word (footnote number) | 4,799 | 209,737 (0.398%) | 3,150 / 1,638 / 122,175 (0.396%) | 1,495 / 624 / 74,248 (0.567%) | 9 / 7 / 598 (0.013%) | 145 / 62 / 12,716 (0.318%) |
+| digits glued to the end of a Belarusian word (footnote number) | 4,799 | 209,737 (0.394%) | 3,150 / 1,638 / 122,175 (0.396%) | 1,495 / 624 / 74,248 (0.567%) | 9 / 7 / 598 (0.011%) | 145 / 62 / 12,716 (0.318%) |
 | digits after closing punctuation (footnote number) | 352 | 15,542 (0.029%) | 248 / 214 / 10,209 (0.033%) | 63 / 42 / 3,447 (0.026%) | 6 / 3 / 147 (0.003%) | 35 / 17 / 1,739 (0.044%) |
-| hyphen and space inside a word (line-break hyphenation) | 1,105 | 92,790 (0.176%) | 525 / 480 / 31,975 (0.104%) | 179 / 168 / 11,300 (0.086%) | 68 / 16 / 5,161 (0.108%) | 333 / 141 / 44,354 (1.110%) |
-| letters spaced out (Б Е Л А Р У С Ь) | 222 | 19,808 (0.038%) | 4 / 2 / 180 (0.001%) | 8 / 2 / 150 (0.001%) | 203 / 6 / 18,747 (0.392%) | 7 / 7 / 731 (0.018%) |
+| hyphen and space inside a word (line-break hyphenation) | 1,107 | 92,972 (0.175%) | 525 / 480 / 31,975 (0.104%) | 179 / 168 / 11,300 (0.086%) | 70 / 18 / 5,343 (0.101%) | 333 / 141 / 44,354 (1.110%) |
+| letters spaced out (Б Е Л А Р У С Ь) | 222 | 19,808 (0.037%) | 4 / 2 / 180 (0.001%) | 8 / 2 / 150 (0.001%) | 203 / 6 / 18,747 (0.353%) | 7 / 7 / 731 (0.018%) |
 | same letter 4 or more times in a row | 15 | 464 (0.001%) | 5 / 4 / 148 (0.000%) | 3 / 3 / 225 (0.002%) | 3 / 3 / 49 (0.001%) | 4 / 2 / 42 (0.001%) |
-| same punctuation mark 6 or more times in a row | 134 | 4,453 (0.008%) | 17 / 4 / 476 (0.002%) | 1 / 1 / 6 (0.000%) | 6 / 3 / 153 (0.003%) | 110 / 20 / 3,818 (0.096%) |
+| same punctuation mark 6 or more times in a row | 135 | 4,478 (0.008%) | 17 / 4 / 476 (0.002%) | 1 / 1 / 6 (0.000%) | 7 / 4 / 178 (0.003%) | 110 / 20 / 3,818 (0.096%) |
 | Belarusian word over 30 letters | 16 | 744 (0.001%) | 9 / 7 / 488 (0.002%) | 4 / 2 / 60 (0.000%) | 0 | 3 / 2 / 196 (0.005%) |
 | unbroken string over 45 characters | 69 | 4,660 (0.009%) | 41 / 31 / 3,142 (0.010%) | 18 / 16 / 1,106 (0.008%) | 3 / 1 / 53 (0.001%) | 7 / 5 / 359 (0.009%) |
-| paragraph starts with a closing mark (, . ; : ) cut fragment) | 753 | 23,652 (0.045%) | 15 / 15 / 460 (0.001%) | 10 / 9 / 101 (0.001%) | 342 / 153 / 13,601 (0.285%) | 386 / 74 / 9,490 (0.238%) |
+| paragraph starts with a closing mark (, . ; : ) cut fragment) | 998 | 28,359 (0.053%) | 15 / 15 / 460 (0.001%) | 10 / 9 / 101 (0.001%) | 587 / 188 / 18,308 (0.345%) | 386 / 74 / 9,490 (0.238%) |
 | unbalanced or empty brackets ( ) [ ] () | 0 | 0 (0.000%) | 0 | 0 | 0 | 0 |
 | line of 30 or more characters with no space | 11 | 53 (0.000%) | 5 / 5 / 23 (0.000%) | 4 / 4 / 16 (0.000%) | 2 / 1 / 14 (0.000%) | 0 |
-| Cyrillic and Latin letters in one word | 2,090 | 115,673 (0.219%) | 870 / 645 / 43,743 (0.142%) | 819 / 481 / 41,256 (0.315%) | 30 / 14 / 1,497 (0.031%) | 371 / 119 / 29,177 (0.730%) |
+| Cyrillic and Latin letters in one word | 2,093 | 115,801 (0.217%) | 870 / 645 / 43,743 (0.142%) | 819 / 481 / 41,256 (0.315%) | 33 / 16 / 1,625 (0.031%) | 371 / 119 / 29,177 (0.730%) |
 | Cyrillic and another script or mark in one word | 225 | 11,013 (0.021%) | 159 / 75 / 5,708 (0.019%) | 49 / 23 / 3,639 (0.028%) | 1 / 1 / 90 (0.002%) | 16 / 3 / 1,576 (0.039%) |
-| glued words (word-list test) | 77,620 | 4,862,303 (9.224%) | 42,828 / 25,796 / 2,528,718 (8.199%) | 18,717 / 10,692 / 1,241,740 (9.481%) | 7,750 / 1,314 / 511,447 (10.700%) | 8,325 / 1,833 / 580,398 (14.527%) |
-| short paragraph repeated 3 or more times in one document (running head, refrain) | 2,300 | 7,960 (0.015%) | 250 / 44 / 1,063 (0.003%) | 103 / 17 / 545 (0.004%) | 1,422 / 113 / 4,614 (0.097%) | 525 / 59 / 1,738 (0.044%) |
+| glued words (word-list test) | 78,473 | 4,910,582 (9.222%) | 42,989 / 25,886 / 2,537,103 (8.226%) | 18,786 / 10,718 / 1,245,253 (9.508%) | 8,456 / 1,442 / 549,608 (10.345%) | 8,242 / 1,829 / 578,618 (14.483%) |
+| short paragraph repeated 3 or more times in one document (running head, refrain) | 2,353 | 8,112 (0.015%) | 250 / 44 / 1,063 (0.003%) | 103 / 17 / 545 (0.004%) | 1,475 / 124 / 4,766 (0.090%) | 525 / 59 / 1,738 (0.044%) |
 
 Examples (first three in file order) and the documents with most occurrences (count; words of the document):
 
@@ -213,7 +213,7 @@ Examples (first three in file order) and the documents with most occurrences (co
 
 - wikipedia: 10572: `чохі, берэт і скураны гаманок ??????, які вісіць на вузкай папружц`; 20394: `\|, то лік 6 будзе запісаны як \|\|\|\|\|\|. Галоўны недахоп гэтай сістэм`; 73425: `ах Рэспублікі Беларусь. / «.. .»……………………199 года`. Most: 179461 (14; 1,050 w), 10572 (1; 2,987 w), 20394 (1; 317 w), 73425 (1; 500 w)
 - wikipedia_tarask: 267834: `«У месьце М*******, у 19** годзе, ** кастрычніка`. Most: 267834 (1; 282 w)
-- knihi: Jakub_Kolas__Mietodyka_rodnaj_movy_druhoje_vydannie: `«Штрэйкбэхэр» ............ Жыццё працоўных у мінулым.`; Jakub_Kolas__Mietodyka_rodnaj_movy_druhoje_vydannie: `Узор: 1 асоба. Я чытаю, іду..............`; Jakub_Kolas__Mietodyka_rodnaj_movy_druhoje_vydannie: `Бяроза расце каля (ручай) ..............`. Most: Jakub_Kolas__Mietodyka_rodnaj_movy_druhoje_vydannie (3; 35,867 w), Michas_Zarecki__42_dakumienty (2; 4,535 w), Maksim_Harecki__Na_impieryjalistycnaj_vajnie (1; 36,894 w)
+- knihi: Jakub_Kolas__Mietodyka_rodnaj_movy_druhoje_vydannie: `«Штрэйкбэхэр» ............ Жыццё працоўных у мінулым.`; Jakub_Kolas__Mietodyka_rodnaj_movy_druhoje_vydannie: `Узор: 1 асоба. Я чытаю, іду..............`; Jakub_Kolas__Mietodyka_rodnaj_movy_druhoje_vydannie: `Бяроза расце каля (ручай) ..............`. Most: Jakub_Kolas__Mietodyka_rodnaj_movy_druhoje_vydannie (3; 35,867 w), Michas_Zarecki__42_dakumienty (2; 4,535 w), Maksim_Harecki__Na_impieryjalistycnaj_vajnie (1; 36,894 w), Zmitrok_Biadula__Jazep_Krusynski_Kniha_I_1929 (1; 25,856 w)
 - wikisource: ws_8801: `ніва?.. / ::::Доля-ж мая, доля! / :::::::::::(Ідзе далей).`; ws_8801: `кавом). / :::::Эх, труды, труды / :::::::Непазбытые! / :::::Эх, каса, кас`; ws_8801: `І калі-ж с табой / :::::::Мы, сталёвая, / :::::Здабываць п`. Most: ws_8801 (30; 3,489 w), ws_95459 (19; 16,815 w), ws_37653 (14; 5,542 w), ws_16223 (8; 95 w), ws_13922 (6; 522 w)
 
 **Belarusian word over 30 letters**
@@ -233,7 +233,7 @@ Examples (first three in file order) and the documents with most occurrences (co
 
 - wikipedia: 17911: `] Паводле афіцыйных даных перап`; 19426: `] Царэвіч Фёдар увайшоў у гісто`; 19574: `) Вялікая літара. Малая літара `. Most: 159290 (1; 1,090 w), 17911 (1; 1,272 w), 19426 (1; 815 w), 194285 (1; 2,660 w), 19574 (1; 2,549 w)
 - wikipedia_tarask: 5959: `); Нямеччына, Баўгарыя і Турэчч`; 18809: `?-люты 1944 В. І. Іваноў, першы`; 18809: `?-люты 1944 Ю.Тамбіеў, старшыня`. Most: 18809 (2; 2,141 w), 154453 (1; 2,703 w), 160325 (1; 81 w), 171305 (1; 102 w), 171599 (1; 67 w)
-- knihi: Ales_Harun__Listy_spz: `...Нягледзячы на тое, што страш`; Ales_Harun__Maladoje_spz: `...Было гэта... Калі?.. Ат! Ды `; Ales_Harun__Pan_Sabunievic_spz: `...З панам Шабуневічам са стара`. Most: Michas_Zarecki__Viazmo (37; 88,831 w), Janka_Maur__TVT (12; 25,157 w), Janka_Maur__Slach_z_ciemry (11; 66,468 w), Jauhien_Vasilonak__Piersy_strecny (11; 22,023 w), Uladzislau_Halubok__Z_miemuarau (11; 652 w)
+- knihi: Ales_Harun__Listy_spz: `...Нягледзячы на тое, што страш`; Ales_Harun__Maladoje_spz: `...Было гэта... Калі?.. Ат! Ды `; Ales_Harun__Pan_Sabunievic_spz: `...З панам Шабуневічам са стара`. Most: Zmitrok_Biadula__Jazep_Krusynski_Kniha_II_1932 (80; 30,564 w), Zmitrok_Biadula__Jazep_Krusynski_Kniha_I_1929 (63; 25,856 w), Michas_Zarecki__Viazmo (37; 88,831 w), Zmitrok_Biadula__Tavarys_Minkin (28; 10,017 w), Janka_Maur__TVT (12; 25,157 w)
 - wikisource: ws_200: `...За акном маім шуміць сталіца`; ws_635: `...Тутэйшыя людзі лічаць: вёска`; ws_661: `...На месцы Крайска, на беразе `. Most: ws_13948 (113; 106,964 w), ws_18522 (66; 99,206 w), ws_13926 (37; 43,541 w), ws_114167 (23; 6,250 w), ws_13925 (19; 30,054 w)
 
 **line of 30 or more characters with no space**
@@ -260,8 +260,8 @@ Examples (first three in file order) and the documents with most occurrences (co
 
 - wikipedia: 1099: `Марцінканца`; 1099: `Юстыняка`; 1099: `расфармавацца`. Most: 128227 (43; 20,502 w), 799482 (43; 11,438 w), 202641 (39; 29,598 w), 23265 (39; 20,810 w), 23598 (35; 17,481 w)
 - wikipedia_tarask: 812: `Менского`; 812: `высокапрафэсійных`; 812: `Аўтакінатэатар`. Most: 2308 (36; 21,656 w), 1891 (24; 5,407 w), 238855 (24; 8,221 w), 195187 (23; 9,967 w), 152441 (22; 4,396 w)
-- knihi: Adam_Babareka__Jak_krasnazorcy_ziamli_scuralisia: `красназорцы`; Adam_Babareka__Jak_krasnazorcy_ziamli_scuralisia: `багатшыя`; Adam_Babareka__Jak_krasnazorcy_ziamli_scuralisia: `пераплачваць`. Most: Ciska_Hartny__Soki_caliny (610; 261,781 w), Jakub_Kolas__Na_rostaniach (207; 199,719 w), Lukas_Kaluha__Ni_hosc_ni_haspadar (143; 53,067 w), Bielaruskaja_Narodnaja_Tvorcasc__Kazki_pra_zyviol_i_caradziejnyja_kazki (138; 81,483 w), Michas_Zarecki__Viazmo (114; 88,831 w)
-- wikisource: ws_48: `Прасочыць`; ws_68: `бруссем`; ws_68: `пракінуўся`. Most: ws_99126 (250; 17,764 w), ws_13948 (166; 106,964 w), ws_99275 (117; 6,551 w), ws_18522 (116; 99,206 w), ws_13889 (113; 64,786 w)
+- knihi: Adam_Babareka__Jak_krasnazorcy_ziamli_scuralisia: `красназорцы`; Adam_Babareka__Jak_krasnazorcy_ziamli_scuralisia: `багатшыя`; Adam_Babareka__Jak_krasnazorcy_ziamli_scuralisia: `пераплачваць`. Most: Ciska_Hartny__Soki_caliny (620; 261,781 w), Jakub_Kolas__Na_rostaniach (204; 199,719 w), Lukas_Kaluha__Ni_hosc_ni_haspadar (143; 53,067 w), Bielaruskaja_Narodnaja_Tvorcasc__Kazki_pra_zyviol_i_caradziejnyja_kazki (137; 81,483 w), Michas_Zarecki__Viazmo (122; 88,831 w)
+- wikisource: ws_48: `Прасочыць`; ws_68: `бруссем`; ws_68: `пракінуўся`. Most: ws_99126 (250; 17,764 w), ws_13948 (137; 106,964 w), ws_99275 (118; 6,551 w), ws_13889 (110; 64,786 w), ws_18522 (101; 99,206 w)
 
 **short paragraph repeated 3 or more times in one document (running head, refrain)**
 
@@ -274,17 +274,17 @@ Most frequent mixed-script words:
 
 - wikipedia: `tпл` (25), `БМАgroup` (21), `ºС` (19), `tкіп` (9), `МакSім` (7), `θст` (6), `UltraВожык` (5), `ЖалудОk` (5), `хDSL` (5), `θдын` (5), `SLБ` (4), `SuperПерцы` (4), `Vр` (4), `Духless` (4), `ЮFM` (4), `танкí` (4), `γал` (4), `FloriДа` (3), `Mіodej` (3), `jь` (3), `mкр` (3), `ëн` (3), `Антологиjа` (3), `Масk` (3), `Тōрум` (3)
 - wikipedia_tarask: `UltraВожык` (10), `VіrusTotal` (10), `mergіtur` (9), `БМАgroup` (8), `АGМ` (7), `Wіndows` (6), `ºС` (5), `Fіve` (4), `Nіghts` (4), `Wіleńskі` (4), `Алéна` (4), `Кd` (4), `Сяргéй` (4), `Kurіer` (3), `Lietuvа` (3), `Mіlіtarі` (3), `Tygodnіk` (3), `Vіrtutі` (3), `Zемфира` (3), `Zмены` (3), `fіlіoque` (3), `hАйкакан` (3), `hАнрапетутюн` (3), `jь` (3), `Іlustrowany` (3)
-- knihi: `ltамуністычнай` (2), `ltасці` (2), `fіхе` (1), `gадзівіце` (1), `gамагаў` (1), `libertatі` (1), `ltаботніцы` (1), `ltартыяй` (1), `ltартыі` (1), `ltета` (1), `ltзакр` (1), `morі` (1), `ryтарка` (1), `Аu` (1), `Багýт` (1), `Коmedya` (1), `Мýка` (1), `Моmento` (1), `Пятрушý` (1), `еt` (1), `зáпагадзь` (1), `кáня` (1), `мýка` (1), `палýкашкаў` (1), `самаuj` (1)
+- knihi: `ltамуністычнай` (2), `ltасці` (2), `dо` (1), `fіхе` (1), `gадзівіце` (1), `gамагаў` (1), `libertatі` (1), `ltаботніцы` (1), `ltартыяй` (1), `ltартыі` (1), `ltета` (1), `ltзакр` (1), `morі` (1), `nіе` (1), `ryтарка` (1), `Іeruschalim` (1), `Аu` (1), `Багýт` (1), `Коmedya` (1), `Мýка` (1), `Моmento` (1), `Пятрушý` (1), `еt` (1), `зáпагадзь` (1), `кáня` (1)
 - wikisource: `жыцьцë` (10), `наʻт` (8), `ëн` (7), `Коnrаdа` (7), `сеlа` (7), `сеlі` (7), `іn` (6), `folіo` (4), `Коnradа` (4), `авëс` (4), `Lіtwy` (3), `Кrуnіса` (3), `настраëвасьці` (3), `сваë` (3), `іb` (3), `моʻ` (3), `Biaіoruњ` (2), `Dzіаdасh` (2), `Lіt` (2), `Sperrbrіgade` (2), `Wileсski` (2), `wіara` (2), `ëй` (2), `Віеlаr` (2), `Кrуnісу` (2)
 
-Glued-word test: 61,380 word forms of the corpus are flagged. Part of these are real compound words; the rate per source is what matters.
+Glued-word test: 62,016 word forms of the corpus are flagged. Part of these are real compound words; the rate per source is what matters.
 
 | Source | Flagged occurrences | per 10,000 words | Documents |
 |---|---|---|---|
-| wikipedia | 42,828 | 13.89 | 25,796 |
-| wikipedia_tarask | 18,717 | 14.29 | 10,692 |
-| knihi | 7,750 | 16.21 | 1,314 |
-| wikisource | 8,325 | 20.84 | 1,833 |
+| wikipedia | 42,989 | 13.94 | 25,886 |
+| wikipedia_tarask | 18,786 | 14.34 | 10,718 |
+| knihi | 8,456 | 15.92 | 1,442 |
+| wikisource | 8,242 | 20.63 | 1,829 |
 
 ## Paragraphs (e)
 
@@ -292,14 +292,14 @@ The first paragraph of a document (its title, where the cleaner writes one) is n
 
 | Source | Body paragraphs | Not ending in sentence punctuation | Words in them | Under 3 words | Under 5 words | Words in paragraphs under 5 words | With line breaks (verse) |
 |---|---|---|---|---|---|---|---|
-| wikipedia | 943,105 | 203,728 (21.602%) | 487,681 (1.581%) | 168,875 (17.906%) | 205,391 (21.778%) | 341,895 (1.108%) | 1,484 |
-| wikipedia_tarask | 381,288 | 91,802 (24.077%) | 198,607 (1.516%) | 77,243 (20.258%) | 92,227 (24.188%) | 146,982 (1.122%) | 428 |
-| knihi | 205,307 | 10,344 (5.038%) | 52,862 (1.106%) | 15,415 (7.508%) | 36,712 (17.882%) | 98,720 (2.065%) | 19,780 |
+| wikipedia | 943,094 | 203,725 (21.602%) | 487,676 (1.581%) | 168,872 (17.906%) | 205,388 (21.778%) | 341,890 (1.108%) | 1,484 |
+| wikipedia_tarask | 381,284 | 91,801 (24.077%) | 198,605 (1.516%) | 77,242 (20.258%) | 92,226 (24.188%) | 146,980 (1.122%) | 428 |
+| knihi | 228,328 | 10,613 (4.648%) | 54,778 (1.031%) | 16,867 (7.387%) | 40,358 (17.675%) | 108,814 (2.048%) | 20,404 |
 | wikisource | 141,060 | 6,363 (4.511%) | 60,576 (1.516%) | 8,247 (5.846%) | 25,888 (18.352%) | 75,594 (1.892%) | 12,432 |
 
 ## Most frequent paragraphs and lines (f)
 
-Most frequent paragraphs (up to 300 characters). Those found 20 times or more: 994 distinct, 200,401 occurrences, 270,229 words (0.513%).
+Most frequent paragraphs (up to 300 characters). Those found 20 times or more: 998 distinct, 200,558 occurrences, 270,460 words (0.508%).
 
 | Count | Words in all | By source | Text |
 |---|---|---|---|
@@ -309,7 +309,7 @@ Most frequent paragraphs (up to 300 characters). Those found 20 times or more: 9
 | 4,375 | 4,375 | wikipedia 4369, wikipedia_tarask 6 | Творчасць |
 | 4,365 | 4,365 | wikipedia 3069, wikipedia_tarask 1296 | Геаграфія |
 | 3,709 | 3,709 | wikipedia 2602, wikipedia_tarask 1107 | Архітэктура |
-| 3,454 | 3,454 | wikipedia 2992, wikipedia_tarask 462 | Узнагароды |
+| 3,453 | 3,453 | wikipedia 2991, wikipedia_tarask 462 | Узнагароды |
 | 3,273 | 3,273 | wikipedia 792, wikipedia_tarask 2480, knihi 1 | Кар'ера |
 | 3,017 | 3,017 | wikipedia 1589, wikipedia_tarask 1428 | Насельніцтва |
 | 2,898 | 2,898 | wikipedia 2, wikipedia_tarask 2896 | Жыцьцяпіс |
@@ -367,7 +367,7 @@ Most frequent paragraphs (up to 300 characters). Those found 20 times or more: 9
 | 428 | 428 | wikipedia 358, wikipedia_tarask 70 | Мова |
 | 428 | 428 | wikipedia 332, wikipedia_tarask 96 | Наступствы |
 | 424 | 424 | wikipedia 283, wikipedia_tarask 141 | Вынікі |
-| 418 | 836 | wikipedia 418 | Ушанаванне памяці |
+| 417 | 834 | wikipedia 417 | Ушанаванне памяці |
 | 377 | 377 | wikipedia 377 | Размяшчэнне |
 | 376 | 376 | wikipedia 261, wikipedia_tarask 115 | Ацэнкі |
 | 375 | 375 | wikipedia 375 | Распаўсюджанне |
@@ -413,8 +413,8 @@ Most frequent lines inside paragraphs with line breaks. Those found 20 times or 
 
 15 documents per source, chosen with a fixed seed, as head / middle / tail excerpts: `validation/samples_<source>.txt`.
 
-- wikipedia: 20523, 86406, 100056, 103662, 123388, 155920, 160489, 176405, 204252, 232163, 322640, 577008, 705617, 765105, 774936
+- wikipedia: 20523, 86406, 100056, 103662, 123388, 155920, 160489, 176405, 204252, 232163, 322640, 577008, 705617, 765106, 774944
 - wikipedia_tarask: 12122, 56590, 67036, 69982, 80962, 83860, 95792, 112297, 115400, 125722, 145486, 154287, 164371, 181446, 243197
-- knihi: Ales_Harun__Pryvitannie_spz, Jadvihin_S__Nahrada, Jakub_Kolas__Carskija_hrosy, Jakub_Kolas__Dacakausia, Jakub_Kolas__Kala_paroha, Jakub_Kolas__Kon_i_sabaka, Jakub_Kolas__Padsluchany_zal, Jakub_Kolas__Tryvoha, Jakub_Kolas__Viasna_sa_zbornika, Janka_Kupala__Catyry_kryzy, Janka_Kupala__Nakarmilisia_panskaju_laskaj, Janka_Kupala__Praz_hultajstva, Janka_Kupala__Uryvak_z_dramatycnaj_paemy_9t, Jauhien_Vasilonak__Chavaj,_jak_ja_chavaju, Maksim_Harecki__U_lazni
+- knihi: Ales_Harun__Pryvitannie_spz, Illa_Hurski__Letniaju_noccu, Jakub_Kolas__Ahatka, Jakub_Kolas__Bunt, Jakub_Kolas__Hol, Jakub_Kolas__Jak_pop_zrabiusia_avijataram, Jakub_Kolas__Ni_krasak,_ni_zykau_Zamierla_pryroda, Jakub_Kolas__Spatkannie_i_znajomstva, Jakub_Kolas__Tudy,_na_zachad, Janka_Kupala__Adplata_kachannia_9t, Janka_Kupala__Mozna, Janka_Kupala__Pamiaci_T_Saucenki, Janka_Kupala__Sumic_sumnienka_hajok, Janka_Maur__Na_kryzie, Maksim_Bahdanovic__Cioply_viecar,_cichi_viecier
 - wikisource: ws_1161, ws_11976, ws_13413, ws_13638, ws_14751, ws_14930, ws_18201, ws_25007, ws_25423, ws_32335, ws_41805, ws_48451, ws_53465, ws_70254, ws_121267
 
