@@ -49,16 +49,50 @@ Downloaded text and model weights stay out of git (`data/`, `models/`).
   (original Bulgarian works by authors dead for 70 years only). Download jobs started for
   the plenary and committee transcripts, the State Gazette corpus and the public-domain
   literature; cleaners written and tested on samples.
+- 7 Dec 2026: all downloads and cleaning finished. Literature rule settled with the user:
+  a work is taken when its author is Bulgarian and died by 1955 and the work is not a
+  translation; the site's own rights mark is not used.
+- 7 Dec 2026: corpus assembled in `data/final/` on Hopper (one file per source), duplicates
+  across sources removed, validation written to `survey/corpus_validation.md`.
+  No tokenizer or model has been built.
+
+## Corpus (7 Dec 2026)
+
+| Source | Documents | Bulgarian words |
+|---|---|---|
+| Plenary transcripts, parliament.bg | 4,382 | 116,605,677 |
+| Committee transcripts, parliament.bg | 10,087 | 83,202,267 |
+| Wikipedia | 192,035 | 58,209,820 |
+| State Gazette (MARCELL), treaties left out | 27,424 | 38,766,639 |
+| Literature, public-domain authors (Chitanka) | 4,562 | 5,278,149 |
+| Wikisource | 474 | 344,601 |
+| Wikinews | 388 | 107,644 |
+| **Total** | 239,352 | **302,514,797** |
+
+- When two sources hold the same text, the copy is kept in this order: literature,
+  Wikisource, State Gazette, plenary, committee, Wikinews, Wikipedia. About half of
+  Wikisource is the same works as the literature source. Figures: `survey/dedup_stats.tsv`.
+- Repairs made while assembling (leftover HTML codes, control characters, letter-spaced
+  headings, run-together Gazette table rows, the library's emphasis marks):
+  `survey/polish_stats.tsv`.
+- Known leftovers: 2 Wikipedia paragraphs under the 90% rule (the script is corrected; they
+  go at the next build); about 0.6% of literature paragraphs keep old-spelling letters
+  (ѣ, ѫ) from works in their original orthography.
+- Open decisions: whether to cap the parliament share (two thirds of the corpus), the
+  optional sources in `survey/sources.md`, and the train/validation/test split.
 
 ## Scripts
 
 | Script | What it does |
 |---|---|
 | `download_parliament.py` | plenary and committee transcripts from parliament.bg, one JSON record per sitting |
-| `download_chitanka_pd.py`, `pd_authors.tsv` | public-domain works: the author must be on our list (dead by 1955) and the work's page must be marked public domain, with no copyright mark and no translation |
+| `download_chitanka_pd.py`, `pd_authors.tsv` | public-domain works: the author must be on our list (dead by 1955) and the work must not be a translation |
 | `download.slurm` | runs one download per Slurm job (`WHAT=plenary`, `committee`, `marcell`, `chitanka`) |
 | `clean_parliament.py`, `clean_marcell.py`, `clean_chitanka.py` | one JSON line per document in `data/clean/<source>/pages.jsonl`, with the 90% paragraph filter |
 | `clean.slurm` | runs one cleaning step per Slurm job |
+| `corpus_build.py` | repairs leftover debris, removes text held twice across sources, writes `data/final/<source>.jsonl` |
+| `corpus_validate.py` | checks the final text against the conditions and writes the report and samples |
+| `build_corpus.slurm` | runs the two scripts above as one Slurm job |
 | `bgtext.py` | the shared paragraph filter (same file as in `bulgarian_pretraining/scripts/`) |
 
 Wikipedia, Wikisource and Wikinews were cleaned on 6 December in

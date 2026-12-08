@@ -1,0 +1,18 @@
+source	what	count
+committee	documents with HTML entities decoded	9
+committee	documents with control or private-use characters removed	38
+committee	paragraphs with letter-spaced words closed up	84
+legislation	documents with control or private-use characters removed	3558
+legislation	editorial 'see the PDF' notes removed	3811
+legislation	paragraphs dropped: table cells run together	199
+legislation	paragraphs dropped: under the 90% rule after the repairs	577
+legislation	paragraphs with letter-spaced words closed up	1117
+literature	documents with the library's emphasis and stress marks removed	817
+plenary	documents with HTML entities decoded	55
+plenary	documents with control or private-use characters removed	18
+plenary	paragraphs dropped: under the 90% rule after the repairs	3
+plenary	paragraphs with letter-spaced words closed up	6
+wikipedia	documents with HTML entities decoded	2
+wikipedia	documents with control or private-use characters removed	2
+wikipedia	paragraphs with letter-spaced words closed up	11
+wikisource	paragraphs with letter-spaced words closed up	1

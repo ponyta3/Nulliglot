@@ -6,7 +6,7 @@ Sources are given in order of priority: when two sources hold the same text, the
 source named first is kept. A source whose file is missing is reported and skipped.
 
 Before anything else every document is polished (see polish() below): leftover HTML entities,
-control and private-use characters, letter-spaced headings, editorial "see the PDF" notes and,
+control and private-use characters, letter-spaced headings, the literature library's emphasis marks, editorial "see the PDF" notes and,
 in the State Gazette, table rows whose cells ran together.
 
 Steps (text is compared as its sequence of Bulgarian words in lower case, so spacing and
@@ -24,7 +24,7 @@ dedup_removed.tsv (every dropped document, with the reason, and words lost per t
 Deterministic: input order is kept and hashes are SHA-1, not Python's hash().
 """
 import collections, hashlib, html, json, os, re, sys, unicodedata
-from bgtext import WORD, is_bg_word
+from bgtext import WORD, is_bg_word, is_bulgarian
 
 # ---- polish ------------------------------------------------------------------------------
 ENT = re.compile(r"&#(\d{1,6});")
@@ -43,6 +43,10 @@ SPLIT = re.compile(rf"^(ЧАСТ|ДЯЛ|ГЛАВА|РАЗДЕЛ)({ORD})$|^(РЕ�
                    r"^(ПОЛЕТЕН)(ЛИСТ)$|^(БИЗНЕС)(ПЛАН)$")
 PDF_NOTE = re.compile(r"Забележка на редакцията: виж[^.§\n]{0,80}?PDF-а на броя\.?")
 GLUED = re.compile(r"[А-Яа-я]{36,}")
+# The library's own text marks: _emphasis_, a stress mark typed after the vowel (на`, алма´) and two
+# legacy codes for a stressed vowel (ґ = а, µ = о).
+LIT_MARK = re.compile(r"_|(?<=[А-Яа-я])[`´]|\\(?=\*)")
+LIT_LEGACY = re.compile(r"(?<=[А-Яа-я])[ґµ]|[ґµ](?=[А-Яа-я])")
 pstats = collections.Counter()
 
 def _ent(m, cyr):
@@ -67,6 +71,11 @@ def polish(name, text):
     if CTRL.search(text):
         pstats[name, "documents with control or private-use characters removed"] += 1
         text = CTRL.sub(lambda m: CTRL_MAP.get(m.group(), " "), text)
+    if name == "literature":
+        new = LIT_LEGACY.sub(lambda m: "а" if m.group() == "ґ" else "о", LIT_MARK.sub("", text))
+        if new != text: pstats[name, "documents with the library's emphasis and stress marks removed"] += 1
+        text = new
+    text = unicodedata.normalize("NFC", text)
     out = []
     for p in text.split("\n\n"):
         if name == "legislation":
@@ -77,7 +86,10 @@ def polish(name, text):
         if SPACED.search(p):
             p = SPACED.sub(_close, p); pstats[name, "paragraphs with letter-spaced words closed up"] += 1
         p = "\n".join(x for x in (re.sub(r"[ \t]+", " ", l).strip() for l in p.split("\n")) if x)
-        if p: out.append(p)
+        if not p: continue
+        if not is_bulgarian(p):
+            pstats[name, "paragraphs dropped: under the 90% rule after the repairs"] += 1; continue
+        out.append(p)
     return unicodedata.normalize("NFC", "\n\n".join(out))
 # ------------------------------------------------------------------------------------------
 
