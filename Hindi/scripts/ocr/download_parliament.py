@@ -53,7 +53,7 @@ def main():
                         if status == "ok":
                             open(f"{out}/{fn}.part", "wb").write(data); os.replace(f"{out}/{fn}.part", f"{out}/{fn}")
                         row = [year, io["id"], md.get("dc.date.issued", [{}])[0].get("value", ""), md.get("dc.type", [{}])[0].get("value", ""),
-                               " ".join(io["name"].split())[:150], " ".join(bs["name"].split()), bs["sizeBytes"], fn, status]
+                               " ".join((io.get("name") or "").split())[:150], " ".join((bs.get("name") or "").split()), bs.get("sizeBytes", ""), fn, status]
                         log.write("\t".join(map(str, row)) + "\n"); log.flush(); n += 1
                 time.sleep(1)
             page += 1
