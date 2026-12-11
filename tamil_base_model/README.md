@@ -474,10 +474,41 @@ no model, tokenizer or data with them.
   tokenizer with its chat template, and `model_card_instruct.md` as its README. The example in
   the card was run on the laptop copy before the upload. The laptop copy is in
   `models_instruct/`, which is not in git.
-  - Still open: run `d_qa3_rep10_lr5e-5_ep3` was trained on 8 Dec and tested on 9 Dec on
-    Hopper (`models_instruct/d_qa3_rep10_lr5e-5_ep3/test/`); its results are not written here
-    yet and no choice between c and d is made. If d is chosen, the repository gets its
-    weights and a new card.
+- **10 Dec 2026: run d (chaii, `fill_blank`, `word_after`), and its final test.** The run
+  `d_qa3_rep10_lr5e-5_ep3` on `set_qa3` was trained on 8 Dec (2,844 steps, 21 minutes; an
+  epoch has 77,628 rows because the 1,138 IndicQA and chaii questions are used 10 times) and
+  tested once on 9 Dec. Files in `runs_instruct/d_qa3_rep10_lr5e-5_ep3/`. Best checkpoint
+  after 2 epochs. Validation: `val_loss` 1.5217 (run c: 1.5405; run b: 1.5074), mean of the
+  eight passage tasks 92.7% (c: 92.1%), IndicQA exact 20.7% of 116 (c: 12.9%; 24 against 15
+  questions), Aya loss 3.116 (c: 3.063). The final test, beside run c:
+
+  | Test | Run c | Run d |
+  |---|---|---|
+  | IndicQA exact (243 questions) | 16.9% | 20.6% |
+  | IndicQA word F1 | 0.25 | 0.27 |
+  | IndicQA answer contains an expected answer | 22.6% | 24.7% |
+  | IndicQA answer is a piece of the passage | 70.4% | 81.1% |
+  | Passage tasks, all 1,800 rows exact | 91.2% | 91.0% |
+  | Passage tasks, mean of the eight tasks | 91.0% | 91.4% |
+  | Last three words (100 rows) | 80.0% | 87.0% |
+  | Headline word F1 (31 rows) | 0.33 | 0.35 |
+  | Questions without a passage: loss per answer token | 3.20 | 3.24 |
+  | Questions without a passage: short answer found (87 rows) | 11.5% | 10.3% |
+
+  - IndicQA question by question: both runs right on 27, only d on 23, only c on 14. The
+    gain of 9 questions is within what chance can give with 243 questions. Read by Claude,
+    12 IndicQA answers and 12 answers without a passage: the behaviour is the same as run c
+    (one or two words taken from the passage, often the wrong ones; without a passage fluent
+    Tamil on the topic with invented facts and some repetition).
+  - Run d is better than run c on `val_loss`, on the validation scores and on the test for
+    free questions about a passage and "last three words", and equal on the rest. No task
+    for the two new templates is in the validation or test files, so they are not measured.
+  - **Chosen instruction model: `d_qa3_rep10_lr5e-5_ep3`, on one condition** (recommended by
+    Claude, accepted by the user on 10 Dec 2026): the chaii licence must first be read by the
+    user on the Kaggle rules page, which needs a login. Until then the Hugging Face
+    repository keeps run c. If the licence is as stated (Apache 2.0, any purpose), the
+    repository gets run d's weights and a new card; if not, run c stays and run d is dropped.
+  - TNPSC papers stay out; no permission is asked for (same decision).
 
 ## Not decided yet
 

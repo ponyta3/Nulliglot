@@ -1,0 +1,44 @@
+{
+ "model": "/scratch/pgopalan/tamil_base_model/models_instruct/d_qa3_rep10_lr5e-5_ep3/best",
+ "limit": 0,
+ "passage": {
+  "rows": 1831,
+  "rows_too_long": 0,
+  "loss": 0.04950954472566256,
+  "em_copy": 0.91,
+  "n_copy": 200,
+  "em_first_sentence": 0.975,
+  "n_first_sentence": 200,
+  "em_last_sentence": 0.885,
+  "n_last_sentence": 200,
+  "em_first_words": 0.94,
+  "n_first_words": 100,
+  "em_last_words": 0.87,
+  "n_last_words": 100,
+  "em_sentence_with_word": 0.88,
+  "n_sentence_with_word": 500,
+  "em_next_sentence": 0.964,
+  "n_next_sentence": 250,
+  "em_prev_sentence": 0.888,
+  "n_prev_sentence": 250,
+  "em_all": 0.9139999999999999,
+  "em_rows": 0.91,
+  "f1_headline": 0.3481542321100895,
+  "n_headline": 31
+ },
+ "aya": {
+  "rows": 258,
+  "rows_too_long": 0,
+  "loss": 3.2381633668143035,
+  "short_answer_rows": 87,
+  "aya_short_contains": 0.10344827586206896
+ },
+ "indicqa": {
+  "rows": 243,
+  "rows_too_long": 0,
+  "exact": 0.205761316872428,
+  "f1": 0.27367234959827547,
+  "contains": 0.24691358024691357,
+  "from_passage": 0.8106995884773662
+ }
+}
