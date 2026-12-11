@@ -20,6 +20,7 @@ __pycache__/
 # Tamil base model: downloaded text and weights stay out of git.
 /tamil_base_model/data/
 /tamil_base_model/models/
+/tamil_base_model/models_instruct/
 
 # Telugu base model: downloaded text and weights stay out of git.
 /telugu_base_model/data/
@@ -40,3 +41,14 @@ __pycache__/
 # Belarusian base model: downloaded text and weights stay out of git.
 /Belarusian/data/
 /Belarusian/models/
+
+# Backup copies from Hopper (10 Dec 2026): data, weights and replaced files stay out of git.
+/bulgarian_pretraining/data/
+/bulgarian_pretraining/models/
+/tamil_base_model/models_instruct/
+/georgian_base_model/transfer/
+_laptop_files_replaced_*/
+/hopper/data/
+/hopper/models/
+/hopper/home_project_praveen/
+/hopper/tools/

@@ -468,6 +468,16 @@ no model, tokenizer or data with them.
   - `data/instruct/set_qa3/`: 67,386 training rows (8,113 Aya, 58,135 passage tasks, 805
     IndicQA and 333 chaii questions). Validation and test files are identical to `set_qa2`.
     One run with all three additions, `d_qa3_rep10_lr5e-5_ep3`, same settings as run c.
+- **10 Dec 2026: instruction model uploaded to Hugging Face (asked by the user).** The chosen
+  model `c_qa_rep10_lw8k_lr5e-5_ep3` (checkpoint `best/`, copied from Hopper, same md5) is the
+  private repository `pgopalan/tamil-instruct-251m`: weights, config, generation settings,
+  tokenizer with its chat template, and `model_card_instruct.md` as its README. The example in
+  the card was run on the laptop copy before the upload. The laptop copy is in
+  `models_instruct/`, which is not in git.
+  - Still open: run `d_qa3_rep10_lr5e-5_ep3` was trained on 8 Dec and tested on 9 Dec on
+    Hopper (`models_instruct/d_qa3_rep10_lr5e-5_ep3/test/`); its results are not written here
+    yet and no choice between c and d is made. If d is chosen, the repository gets its
+    weights and a new card.
 
 ## Not decided yet
 
