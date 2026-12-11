@@ -509,6 +509,27 @@ no model, tokenizer or data with them.
     repository keeps run c. If the licence is as stated (Apache 2.0, any purpose), the
     repository gets run d's weights and a new card; if not, run c stays and run d is dropped.
   - TNPSC papers stay out; no permission is asked for (same decision).
+- **10 Dec 2026: run d put in the Hugging Face repository (decided by the user).** The
+  repository is private, so nothing is given to others and the chaii licence need not be
+  confirmed first. `pgopalan/tamil-instruct-251m` now holds `d_qa3_rep10_lr5e-5_ep3/best/`
+  (same sha256 as the laptop copy, same md5 as Hopper) and the rewritten
+  `model_card_instruct.md`; run c is in the repository's history.
+  - **Still to do before any public release:** read the chaii licence on the Kaggle rules
+    page (needs the user's login). The card says so. If the licence does not allow it, one
+    more run without the 333 chaii questions (about 21 minutes and the test) replaces run d.
+  - Generation settings: run d's `generation_config.json` is set as run c's (greedy,
+    repetition penalty 1.2, at most 160 new tokens); the file as trained is kept on Hopper as
+    `d_qa3_rep10_lr5e-5_ep3/generation_config.as_trained.json`. Penalty 1.2 was chosen on 6
+    Dec for questions without a passage. Measured on the laptop on 10 Dec with run d, it
+    lowers the answers that come from a passage: IndicQA test, 49 exact of 243 without
+    penalty and 40 with 1.2; copy, 35 and 22 of the first 40 test rows; first sentence, 39
+    and 34 of 40. (Without penalty the laptop gives the same answer as the Hopper test for
+    236 of the 243 questions.) So the card tells the reader to pass `repetition_penalty=1.0`
+    when the prompt has a passage; the stored default is left as decided on 6 Dec.
+  - The card's example, run on the laptop copy with the stored penalty 1.2: first sentence of
+    a two-sentence passage, right; "which is the capital of Tamil Nadu" from the same passage,
+    wrong ("வங்காள விரிகுடா"; without penalty "வங்காள விரிகுடாவின் கரையில்"; run c answered
+    "சென்னை"). One example; the test above is the measure.
 
 ## Not decided yet
 
