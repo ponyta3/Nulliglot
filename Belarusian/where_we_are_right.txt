@@ -1,0 +1,69 @@
+BELARUSIAN BASE MODEL: WHERE WE ARE
+Written on 10 December 2026. Details are in README.md and survey/sources.md.
+
+WHAT THIS PROJECT IS
+A Belarusian-only base model, to be trained from scratch under the 14 corpus
+conditions (one language, no machine-translated or synthetic text, licence from
+the authors, publisher or government, no web-crawl collections, and so on).
+The 14 conditions are written out in README.md.
+
+WHERE WE ARE RIGHT NOW
+- The corpus is finished and validated: 53,248,617 words (53.2M).
+- No tokenizer and no model has been built. Nothing is built until you say so.
+- No job for Belarusian is running on Hopper.
+
+WHAT IS IN THE CORPUS
+- Two Belarusian Wikipedias (official spelling and tarashkevitsa).
+- knihi.com, public-domain authors only (died in 1973 or earlier).
+- Belarusian Wikisource.
+The final text is in data/final/. scripts/build_corpus.sh rebuilds everything.
+
+HISTORY
+7 Dec 2026
+- You started the project: folder "Belarusian" on the laptop, Hopper and GitHub.
+- You gave four sources: N-korpus, Radio Svaboda corpus, Zviazda OCR, Nasha Niva.
+  N-korpus, Svaboda and the Zviazda OCR fail the conditions.
+- Wikisource and the two Wikipedias were downloaded and cleaned: 48.0M words.
+  Wikibooks and Wikiquote were cleaned, counted and left out (too small, mixed).
+- You decided: Nasha Niva and Novy Chas are dropped (permission to reprint is
+  not an open licence). knihi.com is used for public-domain authors only.
+- knihi.com added (4.78M words after duplicate removal). Corpus: 52.7M words.
+- Legal acts on pravo.by were sampled from Hopper. They are stored in Russian,
+  so they were not downloaded.
+- You asked for 60 to 70M words. A second search of the knihi.com author list
+  added 22 more public-domain authors, checked one by one. Corpus: 53.2M words.
+- The same build ran on Hopper as a Slurm job (job 4311832) and gave the same
+  checksum as the laptop.
+- Finding reported to you: 60M words cannot be reached under the conditions
+  with the sources known today. Only CC BY journal articles (1 to 2M words)
+  remain open, and they are not started.
+
+RULES ADDED FOR BELARUSIAN
+- Public-domain cut-off: the author died in 1973 or earlier.
+- Both spellings count as Belarusian.
+- Russian and Ukrainian text is separated by letters, without any model.
+
+KNOWN LEFTOVERS IN THE TEXT
+- Nobody has read a random sample of the final text in full.
+- 333 words still broken by a line-end hyphen (typed Wikisource texts).
+- 4,799 footnote digits glued to a word (mostly Wikipedia).
+
+WHAT IS NEXT
+1. Your decision: go ahead with the tokenizer and the model on 53.2M words,
+   or first add the CC BY journal articles (1 to 2M words).
+2. After your go-ahead: tokenizer, pre-training on Hopper, test.
+
+WHERE THE FILES ARE
+- Laptop: ~/Desktop/Research/CS 795/Belarusian/
+- Hopper: /scratch/pgopalan/Belarusian/
+- GitHub: Belarusian/ in ponyta3/Nulliglot (scripts, README and survey only;
+  data stays out of git)
+
+BACKUP OF 10 DEC 2026 (HOPPER TO LAPTOP)
+- Everything in /scratch/pgopalan/Belarusian/ was compared with this folder:
+  385,587 files, 3.25 GB. The laptop already held every file with the same
+  size. Only one job log was missing and was copied
+  (logs/build_corpus_4311832.out).
+- So this laptop folder is a full copy: scripts, survey, raw downloads,
+  cleaned text and the final corpus. If Hopper scratch is cleaned, nothing of
+  the Belarusian work is lost.
