@@ -1,0 +1,7 @@
+        45  dropped: no text (scan only)
+        47  dropped: same text as an earlier record
+         7  dropped: under 50 Bulgarian words
+     10091  kept
+     22376  paragraphs dropped by the 90% rule
+   2637288  paragraphs kept
+  85468536  words kept

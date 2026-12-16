@@ -1,0 +1,22 @@
+literature: MISSING /scratch/pgopalan/Praveen_new_Bulgarian_Model/data/clean/chitanka_pd/pages.jsonl (skipped)
+wikisource	1022	673155	1020	669275	2	0	0	63	1532
+legislation	27508	41483649	27424	38818495	50	0	34	64998	2658797
+plenary	4383	118287008	4382	116606799	1	0	0	48054	1644348
+committee	10091	85468536	10087	83202935	1	3	0	43367	2223337
+wikinews	389	107711	388	107644	0	0	1	1	58
+wikipedia	192208	58479695	192038	58212008	26	4	140	7139	260667
+=== validation
+committee {'paras': 2591940, 'words': 83202935, 'other': 35533, 'latin': 31107, 'docs': 10087, 'long': 28, 'longw': 39656, 'under50': 1}
+legislation {'paras': 1013245, 'words': 38818495, 'other': 150705, 'latin': 133981, 'docs': 27424, 'long': 295, 'longw': 427720, 'under50': 176, 'onepar': 62}
+plenary {'paras': 4043854, 'words': 116606799, 'other': 55032, 'latin': 45901, 'docs': 4382, 'long': 1, 'longw': 2661, 'translit': 1}
+wikinews {'paras': 3134, 'words': 107644, 'other': 791, 'latin': 643, 'docs': 388, 'inner': 25}
+wikipedia {'paras': 1849171, 'words': 58212008, 'other': 629951, 'latin': 586777, 'docs': 192038, 'inner': 4311, 'under50': 412, 'long': 10, 'longw': 16546, 'translit': 6, 'onepar': 19}
+wikisource {'paras': 14555, 'words': 669275, 'other': 1090, 'latin': 803, 'inner': 5173, 'docs': 1020, 'onepar': 70, 'long': 36, 'longw': 52151, 'under50': 1}
+source	documents_in	words_in	documents_out	words_out	same_document	mostly_in_earlier_source	too_short_after	repeated_paragraphs	words_in_repeated_paragraphs
+wikisource	1022	673155	1020	669275	2	0	0	63	1532
+legislation	27508	41483649	27424	38818495	50	0	34	64998	2658797
+plenary	4383	118287008	4382	116606799	1	0	0	48054	1644348
+committee	10091	85468536	10087	83202935	1	3	0	43367	2223337
+wikinews	389	107711	388	107644	0	0	1	1	58
+wikipedia	192208	58479695	192038	58212008	26	4	140	7139	260667
+3.5G	/scratch/pgopalan/Praveen_new_Bulgarian_Model/data/final

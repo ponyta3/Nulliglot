@@ -1,0 +1,17 @@
+curl: error while loading shared libraries: libicuuc.so.78: cannot open shared object file: No such file or directory
+curl: error while loading shared libraries: libicuuc.so.78: cannot open shared object file: No such file or directory
+sha256sum: IfGPT_MARCELL.tar.gz: No such file or directory
+total 0
+drwxr-sr-x 2 pgopalan scratch 4096 Dec  7 10:06 .
+drwxr-sr-x 2 pgopalan scratch 4096 Dec  7 10:06 ..
+tar (child): IfGPT_MARCELL.tar.gz: Cannot open: No such file or directory
+tar (child): Error is not recoverable: exiting now
+tar: Child returned status 2
+tar: Error is not recoverable: exiting now
+tar (child): IfGPT_MARCELL.tar.gz: Cannot open: No such file or directory
+tar (child): Error is not recoverable: exiting now
+tar: Child returned status 2
+tar: Error is not recoverable: exiting now
+0
+0	/scratch/pgopalan/Praveen_new_Bulgarian_Model/data/raw/marcell
+0	/scratch/pgopalan/Praveen_new_Bulgarian_Model/data/raw/parliament

@@ -1,0 +1,103 @@
+NEW BULGARIAN BASE MODEL: WHERE WE ARE
+Written on 10 December 2026. Details are in README.md and survey/sources.md.
+
+WHAT THIS PROJECT IS
+A new Bulgarian-only base model of about 120M parameters, to be trained from
+scratch under the 14 corpus conditions (written out in README.md).
+It is separate from the older Bulgarian work:
+- the instruction tuning of iamshnoo/bul_100m (top folder of the repository),
+- the continued pre-training of bul_100m (folder bulgarian_pretraining/).
+
+WHERE WE ARE RIGHT NOW
+- The corpus is finished and validated: 302,514,797 words (302.5M) from seven
+  sources, duplicates across sources removed.
+- The corpus is split into train, validation and test (10 Dec 2026).
+- An extra test set of court acts is built (10 Dec 2026). It is never trained on.
+- No tokenizer and no model has been built. Nothing is built until you say so.
+- No job for this project is running on Hopper.
+
+WHAT IS IN THE CORPUS
+  Plenary transcripts, parliament.bg            116,605,677 words
+  Committee transcripts, parliament.bg           83,202,267
+  Bulgarian Wikipedia                            58,209,820
+  State Gazette (MARCELL), treaties left out     38,766,639
+  Literature, public-domain authors (Chitanka)    5,278,149
+  Wikisource                                        344,601
+  Wikinews                                          107,644
+The final text is in data/final/, one file per source. It was built on Hopper.
+
+HISTORY
+7 Dec 2026
+- You started the project: folder "Praveen_new_Bulgarian_Model" on the laptop,
+  Hopper and GitHub (I fixed the typo and the space in the name).
+- Source survey written (survey/sources.md).
+- You approved the downloads on Hopper and a narrow use of Chitanka.
+- Download and cleaning scripts written for the parliament transcripts, the
+  State Gazette corpus and the public-domain literature. All finished that day.
+- Literature rule settled with you: a work is taken when its author is
+  Bulgarian and died by 1955 and the work is not a translation. The site's own
+  rights mark is not used.
+- Corpus assembled, repaired (leftover HTML codes, control characters,
+  letter-spaced headings, Gazette table debris), duplicates removed, validated
+  (survey/corpus_validation.md).
+
+KNOWN LEFTOVERS IN THE TEXT
+- 2 Wikipedia paragraphs under the 90% rule (the script is corrected; they go
+  at the next build).
+- About 0.6% of literature paragraphs keep old-spelling letters.
+
+DECIDED
+- 10 Dec 2026: no cap on the parliament share. The corpus stays as it is,
+  302,514,797 words (your decision).
+
+- 10 Dec 2026: split of 99% train, 0.5% validation, 0.5% test, and court acts
+  kept as an extra test set only (your decisions).
+
+THE SPLIT (data/split/, made on Hopper, job 4353436)
+Whole documents, chosen by a hash of source and id, inside each source.
+Wikisource and Wikinews are tiny, so they give 5% + 5% instead.
+                 train words    validation       test
+  committee       82,258,507       512,011    431,749
+  legislation     38,379,822       181,691    205,126
+  literature       5,114,394       131,980     31,775
+  plenary        115,613,400       439,036    553,241
+  wikinews            95,723         6,175      5,746
+  wikipedia       57,642,341       279,764    287,715
+  wikisource         320,128        10,397     14,076
+  TOTAL          299,424,315     1,561,054  1,529,428
+The three totals add up to 302,514,797. The literature test set is small
+(16 works) because works differ a lot in length.
+
+EXTRA TEST SET: COURT ACTS (data/test_extra/court_acts.jsonl)
+- 753 acts of the Constitutional Court, 1,623,153 words. Test only.
+- The big court acts portal (legalacts.justice.bg) has a CAPTCHA on its search
+  form, and the Supreme Administrative Court closes its case data to automated
+  clients, so neither was used. The Supreme Court of Cassation site did not
+  answer. The Constitutional Court site lists all its 952 acts openly.
+- Of the 952 acts: 107 dropped as run-on text with no paragraph breaks
+  (condition 12); 92 dropped because they already stand in the corpus (the
+  State Gazette prints these decisions); 143,479 words of shared paragraphs
+  removed from the rest.
+- Limit: this is constitutional review only, not ordinary civil or criminal
+  judgments.
+
+OPEN DECISIONS (YOURS)
+1. Whether to collect the other optional sources (CURLICAT, CC BY journals).
+2. The go-ahead for the tokenizer and the model.
+
+WHERE THE FILES ARE
+- Laptop: ~/Desktop/Research/CS 795/Praveen_new_Bulgarian_Model/
+- Hopper: /scratch/pgopalan/Praveen_new_Bulgarian_Model/
+- GitHub: same folder in ponyta3/Nulliglot (scripts, README and survey only;
+  data stays out of git)
+
+BACKUP OF 10 DEC 2026 (HOPPER TO LAPTOP)
+- Everything in /scratch/pgopalan/Praveen_new_Bulgarian_Model/ was copied to
+  this folder: 4,661 files, 10.2 GB.
+    data/raw/    3.2 GB  downloads
+    data/clean/  2.9 GB  cleaned text per source
+    data/final/  3.5 GB  the final corpus (302.5M words)
+    logs/, survey/corpus_validation/, scripts/
+- Before this day the laptop held no data for this project. Now it is a full
+  copy. If Hopper scratch is cleaned, nothing of this work is lost.
+- No laptop file was replaced.

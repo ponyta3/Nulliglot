@@ -1,0 +1,36 @@
+literature: MISSING /scratch/pgopalan/Praveen_new_Bulgarian_Model/data/clean/chitanka_pd/pages.jsonl (skipped)
+wikisource	1022	673151	1020	669271	2	0	0	63	1532
+legislation	27508	41431810	27424	38766777	50	0	34	64979	2658703
+plenary	4383	118285925	4382	116605626	1	0	0	48057	1644438
+committee	10091	85467927	10087	83202267	1	3	0	43369	2223396
+wikinews	389	107711	388	107644	0	0	1	1	58
+wikipedia	192208	58479355	192038	58211668	26	4	140	7139	260667
+committee	documents with HTML entities decoded	9
+committee	documents with control or private-use characters removed	38
+committee	paragraphs with letter-spaced words closed up	84
+legislation	documents with control or private-use characters removed	3558
+legislation	editorial 'see the PDF' notes removed	3811
+legislation	paragraphs dropped: table cells run together	199
+legislation	paragraphs with letter-spaced words closed up	1117
+plenary	documents with HTML entities decoded	55
+plenary	documents with control or private-use characters removed	18
+plenary	paragraphs with letter-spaced words closed up	6
+wikipedia	documents with HTML entities decoded	2
+wikipedia	documents with control or private-use characters removed	2
+wikipedia	paragraphs with letter-spaced words closed up	11
+wikisource	paragraphs with letter-spaced words closed up	1
+=== validation
+committee {'paras': 2591938, 'words': 83202267, 'other': 35535, 'latin': 31105, 'docs': 10087, 'long': 28, 'longw': 39656, 'under50': 1}
+legislation {'paras': 1011237, 'words': 38766777, 'other': 146984, 'latin': 130178, 'docs': 27424, 'long': 295, 'longw': 427612, 'under90': 577, 'under50': 179, 'onepar': 62}
+plenary {'paras': 4043851, 'words': 116605626, 'other': 55006, 'latin': 45883, 'docs': 4382, 'under90': 3, 'long': 1, 'longw': 2661, 'translit': 1}
+wikinews {'paras': 3134, 'words': 107644, 'other': 791, 'latin': 643, 'docs': 388, 'inner': 25}
+wikipedia {'paras': 1849171, 'words': 58211668, 'other': 629942, 'latin': 586771, 'docs': 192038, 'inner': 4311, 'under50': 412, 'long': 10, 'longw': 16546, 'translit': 6, 'onepar': 19, 'under90': 2}
+wikisource {'paras': 14555, 'words': 669271, 'other': 1090, 'latin': 803, 'inner': 5173, 'docs': 1020, 'onepar': 70, 'long': 36, 'longw': 52151, 'under50': 1}
+source	documents_in	words_in	documents_out	words_out	same_document	mostly_in_earlier_source	too_short_after	repeated_paragraphs	words_in_repeated_paragraphs
+wikisource	1022	673151	1020	669271	2	0	0	63	1532
+legislation	27508	41431810	27424	38766777	50	0	34	64979	2658703
+plenary	4383	118285925	4382	116605626	1	0	0	48057	1644438
+committee	10091	85467927	10087	83202267	1	3	0	43369	2223396
+wikinews	389	107711	388	107644	0	0	1	1	58
+wikipedia	192208	58479355	192038	58211668	26	4	140	7139	260667
+3.5G	/scratch/pgopalan/Praveen_new_Bulgarian_Model/data/final

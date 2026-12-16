@@ -1,0 +1,70 @@
+10:14:16 plenary id 200 requests 200
+10:21:44 plenary id 400 requests 400
+10:27:57 HTTP 429 565
+10:28:13 HTTP 429 565
+10:29:56 plenary id 600 requests 600
+10:37:06 plenary id 800 requests 800
+10:42:10 HTTP 429 924
+10:42:25 HTTP 429 924
+10:45:47 plenary id 1000 requests 1000
+10:52:59 plenary id 1200 requests 1200
+11:00:04 plenary id 1400 requests 1400
+11:07:23 plenary id 1600 requests 1600
+11:14:47 plenary id 1800 requests 1800
+11:22:23 plenary id 2000 requests 2000
+11:29:51 plenary id 2200 requests 2200
+11:36:39 plenary id 2400 requests 2400
+11:43:37 plenary id 2600 requests 2600
+11:51:13 plenary id 2800 requests 2800
+11:55:28 plenary id 3000 requests 3000
+11:59:18 plenary id 3200 requests 3200
+12:00:01 error URLError(ConnectionResetError(104, 'Connection reset by peer')) 3222
+12:03:23 plenary id 3400 requests 3400
+12:07:00 plenary id 3600 requests 3600
+12:10:37 plenary id 3800 requests 3800
+12:16:18 plenary id 4000 requests 4000
+12:19:49 plenary id 4200 requests 4200
+12:21:56 error URLError(ConnectionRefusedError(111, 'Connection refused')) 4321
+12:23:31 plenary id 4400 requests 4400
+12:27:40 plenary id 4600 requests 4600
+12:31:04 plenary id 4800 requests 4800
+12:34:41 plenary id 5000 requests 5000
+12:38:50 plenary id 5200 requests 5200
+12:44:11 plenary id 5400 requests 5400
+12:50:17 plenary id 5600 requests 5600
+12:56:24 plenary id 5800 requests 5800
+13:00:40 plenary id 6000 requests 6000
+13:05:49 plenary id 6200 requests 6200
+13:09:24 plenary id 6400 requests 6400
+13:13:48 plenary id 6600 requests 6600
+13:17:42 plenary id 6800 requests 6800
+13:18:19 error URLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol ( 6815
+13:22:20 plenary id 7000 requests 7000
+13:25:44 plenary id 7200 requests 7200
+13:29:20 plenary id 7400 requests 7400
+13:32:42 plenary id 7600 requests 7600
+13:35:04 error URLError(TimeoutError('_ssl.c:994: The handshake operation timed out')) 7640
+13:38:05 plenary id 7800 requests 7800
+13:41:25 plenary id 8000 requests 8000
+13:45:01 plenary id 8200 requests 8200
+13:48:26 plenary id 8400 requests 8400
+13:51:46 plenary id 8600 requests 8600
+13:55:12 plenary id 8800 requests 8800
+13:58:37 plenary id 9000 requests 9000
+14:02:01 plenary id 9200 requests 9200
+14:05:23 plenary id 9400 requests 9400
+14:10:00 plenary id 9600 requests 9600
+14:13:47 plenary id 9800 requests 9800
+14:17:12 plenary id 10000 requests 10000
+14:20:40 plenary id 10200 requests 10200
+14:24:06 plenary id 10400 requests 10400
+14:30:41 plenary id 10600 requests 10600
+14:38:56 plenary id 10800 requests 10800
+14:46:48 plenary id 11000 requests 11000
+14:54:41 plenary id 11200 requests 11200
+15:00:01 plenary id 11400 requests 11400
+15:03:25 plenary id 11600 requests 11600
+15:03:32 plenary finished at id 11607 requests 11607
+32M	/scratch/pgopalan/Praveen_new_Bulgarian_Model/data/raw/chitanka_pd
+737M	/scratch/pgopalan/Praveen_new_Bulgarian_Model/data/raw/marcell
+2.4G	/scratch/pgopalan/Praveen_new_Bulgarian_Model/data/raw/parliament

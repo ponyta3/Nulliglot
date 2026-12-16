@@ -1,0 +1,30 @@
+e12922cbfff15cb714f164523d70f2aa38a47d1676372e0cd27d8cde11ffcfea  IfGPT_MARCELL.tar.gz
+total 754050
+drwxr-sr-x 2 pgopalan scratch      4096 Dec  7 10:08 .
+drwxr-sr-x 2 pgopalan scratch      4096 Dec  7 10:06 ..
+-rw-r--r-- 1 pgopalan scratch 772143149 Dec  7 10:08 IfGPT_MARCELL.tar.gz
+-rw-r--r-- 1 pgopalan scratch      2609 Dec  7 10:08 README.md
+bg-annotated/
+bg-annotated/bg-71627.conllup
+bg-annotated/bg-3515.conllup
+bg-annotated/bg-108748.conllup
+bg-annotated/bg-112207.conllup
+bg-annotated/bg-106506.conllup
+bg-annotated/bg-134691.conllup
+bg-annotated/bg-21684.conllup
+bg-annotated/bg-82052.conllup
+bg-annotated/bg-125529.conllup
+bg-annotated/bg-139433.conllup
+bg-annotated/bg-25255.conllup
+bg-annotated/bg-4800.conllup
+bg-annotated/bg-114214.conllup
+bg-annotated/bg-21303.conllup
+bg-annotated/bg-119837.conllup
+bg-annotated/bg-112711.conllup
+bg-annotated/bg-112284.conllup
+bg-annotated/bg-33029.conllup
+bg-annotated/bg-76213.conllup
+29649
+790K	/scratch/pgopalan/Praveen_new_Bulgarian_Model/data/raw/chitanka_pd
+737M	/scratch/pgopalan/Praveen_new_Bulgarian_Model/data/raw/marcell
+25M	/scratch/pgopalan/Praveen_new_Bulgarian_Model/data/raw/parliament

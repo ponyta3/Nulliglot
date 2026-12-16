@@ -1,0 +1,67 @@
+10:11:58 committee id 200 requests 200
+10:17:08 committee id 400 requests 400
+10:22:18 committee id 600 requests 600
+10:27:28 committee id 800 requests 800
+10:27:57 HTTP 429 816
+10:28:12 HTTP 429 816
+10:33:28 committee id 1000 requests 1000
+10:40:34 committee id 1200 requests 1200
+10:42:10 HTTP 429 1265
+10:42:25 HTTP 429 1265
+10:46:09 committee id 1400 requests 1400
+10:51:30 committee id 1600 requests 1600
+10:56:51 committee id 1800 requests 1800
+11:02:15 committee id 2000 requests 2000
+11:07:45 committee id 2200 requests 2200
+11:13:20 committee id 2400 requests 2400
+11:18:40 committee id 2600 requests 2600
+11:24:02 committee id 2800 requests 2800
+11:29:26 committee id 3000 requests 3000
+11:34:58 committee id 3200 requests 3200
+11:40:15 committee id 3400 requests 3400
+11:45:52 committee id 3600 requests 3600
+11:52:28 committee id 3800 requests 3800
+11:57:59 committee id 4000 requests 4000
+12:00:01 error URLError(ConnectionRefusedError(111, 'Connection refused')) 4077
+12:03:44 committee id 4200 requests 4200
+12:09:04 committee id 4400 requests 4400
+12:14:07 committee id 4600 requests 4600
+12:19:26 committee id 4800 requests 4800
+12:21:56 error IncompleteRead(262788 bytes read, 91 more expected) 4894
+12:25:02 committee id 5000 requests 5000
+12:30:09 committee id 5200 requests 5200
+12:35:19 committee id 5400 requests 5400
+12:40:16 committee id 5600 requests 5600
+12:45:14 committee id 5800 requests 5800
+12:50:15 committee id 6000 requests 6000
+12:55:05 committee id 6200 requests 6200
+13:00:08 committee id 6400 requests 6400
+13:05:38 committee id 6600 requests 6600
+13:11:15 committee id 6800 requests 6800
+13:16:33 committee id 7000 requests 7000
+13:18:19 error RemoteDisconnected('Remote end closed connection without response') 7062
+13:21:54 committee id 7200 requests 7200
+13:26:31 committee id 7400 requests 7400
+13:31:15 committee id 7600 requests 7600
+13:37:49 committee id 7800 requests 7800
+13:43:34 error URLError(TimeoutError('timed out')) 7985
+13:44:11 committee id 8000 requests 8000
+13:46:20 error URLError(TimeoutError('_ssl.c:994: The handshake operation timed out')) 8027
+13:50:32 committee id 8200 requests 8200
+13:55:06 committee id 8400 requests 8400
+13:59:41 committee id 8600 requests 8600
+14:05:02 committee id 8800 requests 8800
+14:10:23 committee id 9000 requests 9000
+14:15:15 committee id 9200 requests 9200
+14:19:42 committee id 9400 requests 9400
+14:24:10 committee id 9600 requests 9600
+14:28:48 committee id 9800 requests 9800
+14:33:39 committee id 10000 requests 10000
+14:38:57 committee id 10200 requests 10200
+14:43:49 committee id 10400 requests 10400
+14:47:28 error URLError(TimeoutError('_ssl.c:994: The handshake operation timed out')) 10529
+14:48:55 committee id 10600 requests 10600
+14:51:26 committee finished at id 10750 requests 10750
+31M	/scratch/pgopalan/Praveen_new_Bulgarian_Model/data/raw/chitanka_pd
+737M	/scratch/pgopalan/Praveen_new_Bulgarian_Model/data/raw/marcell
+2.4G	/scratch/pgopalan/Praveen_new_Bulgarian_Model/data/raw/parliament

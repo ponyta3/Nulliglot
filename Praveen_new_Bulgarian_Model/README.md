@@ -78,8 +78,26 @@ Downloaded text and model weights stay out of git (`data/`, `models/`).
 - Known leftovers: 2 Wikipedia paragraphs under the 90% rule (the script is corrected; they
   go at the next build); about 0.6% of literature paragraphs keep old-spelling letters
   (ѣ, ѫ) from works in their original orthography.
-- Open decisions: whether to cap the parliament share (two thirds of the corpus), the
-  optional sources in `survey/sources.md`, and the train/validation/test split.
+- Decided by the user on 10 Dec 2026: no cap on the parliament share; the corpus stays as
+  it is (302,514,797 words).
+- Open decision: the other optional sources in `survey/sources.md`.
+
+## Split and extra test set (10 Dec 2026)
+
+- `data/split/` (Hopper job 4353436): whole documents, by a hash of source and id, inside each
+  source; 99% train, 0.5% validation, 0.5% test (Wikisource and Wikinews 90 / 5 / 5).
+  Train 299,424,315 words, validation 1,561,054, test 1,529,428. Per source: `data/split/SPLIT.tsv`.
+  Held-out documents are in `val/` and `test/` and listed in `val_ids.tsv`, `test_ids.tsv`;
+  training text is every document of `data/final/` not in those lists.
+- `data/test_extra/court_acts.jsonl`: 753 acts of the Constitutional Court (constcourt.bg),
+  1,623,153 words, an extra test set of a kind of text the model is not trained on. It is never
+  added to the training corpus. Of 952 acts, 107 were dropped as run-on text (condition 12) and
+  92 because they already stand in the corpus (the State Gazette prints these decisions);
+  figures in `court_acts_stats.tsv`. The court acts portal legalacts.justice.bg was not used
+  (CAPTCHA on the search form), nor the Supreme Administrative Court (its robots file closes
+  the case data).
+- Because `data/` stays out of git, the split table, the two id lists and the court-acts figures are
+  also kept in `survey/split/`, so the split can be rebuilt from `data/final/`.
 
 ## Scripts
 
@@ -93,6 +111,8 @@ Downloaded text and model weights stay out of git (`data/`, `models/`).
 | `corpus_build.py` | repairs leftover debris, removes text held twice across sources, writes `data/final/<source>.jsonl` |
 | `corpus_validate.py` | checks the final text against the conditions and writes the report and samples |
 | `build_corpus.slurm` | runs the two scripts above as one Slurm job |
+| `make_split.py`, `split.slurm` | train, validation and test split of `data/final/` by whole document |
+| `download_constcourt.py`, `clean_constcourt.py`, `court_test_build.py` | the extra court-acts test set: download, clean, and remove text already in the corpus |
 | `bgtext.py` | the shared paragraph filter (same file as in `bulgarian_pretraining/scripts/`) |
 
 Wikipedia, Wikisource and Wikinews were cleaned on 6 December in

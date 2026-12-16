@@ -1,0 +1,57 @@
+10:14:50 author pages found: 45 of 76 | not on the site: ['Александър Балабанов', 'Александър Вутимски', 'Бачо Киро', 'Боян Пенев', 'Васил Златарски', 'Васил Левски', 'Вела Благоева', 'Георги Кирков', 'Георги Стаматов', 'Димитър Благоев', 'Димитър Маринов', 'Димитър Полянов', 'Димитър Страшимиров', 'Димитър Шишманов', 'Евгения Марс', 'Захарий Стоянов', 'Иван Андрейчин', 'Иван Кирилов', 'Иван Хаджийски', 'Иван Шишманов', 'Илия Блъсков', 'Йордан Иванов', 'Петко Росен', 'Петко Славейков', 'Райко Алексиев', 'Рачо Стоянов', 'Сергей Румянцев', 'Стоян Заимов', 'Тодор Влайков', 'Трифон Кунев', 'Христо Силянов']
+10:14:54 Алеко Константинов works listed 42 kept now 0
+10:14:57 Антон Страшимиров works listed 6 kept now 0
+10:24:00 Асен Разцветников works listed 246 kept now 0
+10:24:19 Васил Друмев works listed 2 kept now 2
+10:39:29 error RemoteDisconnected('Remote end closed connection without response') /text/33866
+10:42:02 Гео Милев works listed 189 kept now 113
+10:47:43 Георги Райчев works listed 101 kept now 0
+10:50:08 Георги Раковски works listed 21 kept now 21
+10:50:19 Григор Пърличев works listed 1 kept now 1
+10:54:42 Димитър Бояджиев works listed 39 kept now 39
+11:01:14 Димитър Подвързачов works listed 61 kept now 54
+11:19:26 Димчо Дебелянов works listed 158 kept now 157
+11:19:37 Добри Войников works listed 1 kept now 1
+11:22:26 Добри Немиров works listed 47 kept now 0
+11:24:23 Добри Чинтулов works listed 17 kept now 17
+11:48:43 Елин Пелин works listed 432 kept now 0
+11:49:04 Емануил Попдимитров works listed 5 kept now 0
+11:49:38 Захари Стоянов works listed 4 kept now 4
+12:05:23 error TimeoutError('The read operation timed out') /text/8424
+12:07:05 HTTP 500 /text/8424
+12:08:14 HTTP 502 /text/8424
+12:09:39 HTTP 522 /text/8424
+12:11:18 error RemoteDisconnected('Remote end closed connection without response') /text/9717
+13:44:41 Иван Вазов works listed 922 kept now 919
+14:01:51 HTTP 522 /text/7942.txt
+14:03:10 Йордан Йовков works listed 147 kept now 146
+14:05:19 Кирил Христов works listed 37 kept now 0
+14:18:10 Константин Величков works listed 110 kept now 109
+14:18:19 Константин Петканов works listed 2 kept now 0
+14:24:17 Любен Каравелов works listed 53 kept now 52
+14:27:30 Мара Белчева works listed 29 kept now 28
+14:31:06 Михалаки Георгиев works listed 31 kept now 31
+14:31:16 Найден Геров works listed 1 kept now 1
+14:39:07 Никола Вапцаров works listed 69 kept now 69
+14:39:43 Никола Ракитин works listed 6 kept now 4
+14:51:57 Николай Райнов works listed 208 kept now 0
+15:11:56 Пейо Яворов works listed 177 kept now 175
+15:39:26 Пенчо Славейков works listed 249 kept now 238
+15:52:17 Петко Р. Славейков works listed 116 kept now 112
+16:01:11 Петко Тодоров works listed 78 kept now 78
+16:01:22 Петър Мутафчиев works listed 1 kept now 1
+16:02:00 Райко Жинзифов works listed 5 kept now 5
+16:02:19 Софроний Врачански works listed 2 kept now 2
+16:06:15 Стефан Стамболов works listed 34 kept now 34
+16:15:48 Стоян Михайловски works listed 84 kept now 84
+16:28:57 Теодор Траянов works listed 231 kept now 0
+16:29:07 Тодор Г. Влайков works listed 2 kept now 0
+16:38:43 Христо Ботев works listed 85 kept now 85
+17:39:43 Христо Смирненски works listed 607 kept now 501
+17:45:09 Христо Ясенов works listed 50 kept now 50
+17:45:16 Цани Гинчев works listed 1 kept now 0
+17:48:21 Цанко Церковски works listed 34 kept now 22
+17:48:21 finished
+42M	/scratch/pgopalan/Praveen_new_Bulgarian_Model/data/raw/chitanka_pd
+737M	/scratch/pgopalan/Praveen_new_Bulgarian_Model/data/raw/marcell
+2.4G	/scratch/pgopalan/Praveen_new_Bulgarian_Model/data/raw/parliament
