@@ -10,7 +10,7 @@ tokenizer or data with them.
 |---|---|
 | Laptop | `~/Desktop/Research/CS 795/telugu_base_model/` |
 | Hopper | `/scratch/pgopalan/telugu_base_model/` (created 29 Nov 2026) |
-| GitHub | not pushed yet |
+| GitHub | https://github.com/ponyta3/Nulliglot/tree/main/telugu_base_model (no data/ or models/) |
 
 ## Rules (same as the Tamil model)
 
@@ -708,3 +708,5 @@ All cleaned text, 63,234 files, has the same combined checksum on the laptop and
 (`hopper/backup_from_hopper.sh telugu_base_model`) then copied the scanned books of sets 4 to 8:
 568 files, 21.5 GB; no laptop file was replaced.
 
+On GitHub since 16 December 2026: `ponyta3/Nulliglot`, folder `telugu_base_model/` (commit d9cba3c,
+452 files, 44 MB). `data/` and `models/` stay out of git, as for the other languages.

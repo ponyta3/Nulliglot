@@ -22,8 +22,8 @@ WHERE WE ARE RIGHT NOW
   the corpus validation.
 - No tokenizer and no base model has been built. Nothing is built until you
   say so.
-- This folder is NOT on GitHub yet. The scripts exist only on the laptop and
-  on Hopper.
+- On GitHub since 16 Dec 2026 (ponyta3/Nulliglot, folder telugu_base_model):
+  scripts, survey, logs and status files. data/ and models/ stay out of git.
 
 HISTORY
 28 Nov 2026
@@ -148,6 +148,8 @@ HISTORY
 - Second backup from Hopper to the laptop (hopper/backup_from_hopper.sh):
   568 files, 21.5 GB, the scanned books of sets 4 to 8. No laptop file was
   replaced. The laptop now holds everything on Hopper except tools/.
+- Folder pushed to GitHub (ponyta3/Nulliglot, commit d9cba3c): 452 files,
+  44 MB, without data/ and models/.
 
 WHAT IS NEXT
 1. Remove duplicates across all sources, build the final corpus, validate it.
@@ -159,7 +161,8 @@ WHERE THE FILES ARE
 - Laptop: ~/Desktop/Research/CS 795/telugu_base_model/
 - Hopper: /scratch/pgopalan/telugu_base_model/ (about 110 GB: data 102 GB,
   OCR reader weights 1.1 GB, Python tools 6.3 GB)
-- GitHub: not pushed yet
+- GitHub: https://github.com/ponyta3/Nulliglot/tree/main/telugu_base_model
+  (no data/ or models/)
 
 BACKUP OF 10 DEC 2026 (HOPPER TO LAPTOP)
 - Everything in /scratch/pgopalan/telugu_base_model/ was copied to this
