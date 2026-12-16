@@ -1,0 +1,63 @@
+books: all; error regions 2009; classified differences 3639
+
+| Error class | Count | Share |
+|---|---|---|
+| consonant confused with another consonant | 787 | 21.6% |
+| spacing only | 709 | 19.5% |
+| arasunna (ఁ) dropped / added / read as ం or other | 436 | 12.0% |
+| vowel sign wrong / dropped / added | 378 | 10.4% |
+| consonant + vowel sign (whole akshara) wrong | 225 | 6.2% |
+| other | 217 | 6.0% |
+| extra word(s) in OCR (not in ground truth) | 199 | 5.5% |
+| conjunct / subscript consonant or virama (్) wrong | 148 | 4.1% |
+| extra letters inserted | 121 | 3.3% |
+| Latin letters / ASCII | 91 | 2.5% |
+| letters dropped | 87 | 2.4% |
+| numerals (Telugu vs Arabic digits, or digit misread) | 85 | 2.3% |
+| whole word(s) missing from OCR | 49 | 1.3% |
+| subscript ra (్ర) dropped / added | 41 | 1.1% |
+| anusvara (ం) dropped / added | 36 | 1.0% |
+| long garbled / misaligned stretch | 30 | 0.8% |
+
+| # | Ground truth | OCR | Count | Class | Example (ground truth → OCR) |
+|---|---|---|---|---|---|
+| 1 | ∅ | ఁ | 311 | arasunna (ఁ) dropped / added / read as ం or other | ఉక్తమనఁగా చెప్పబఁడినది → ఉక్తమనఁగాఁ జెప్పఁబడినది |
+| 2 | ∅ | ు | 70 | vowel sign wrong / dropped / added | నుగాగమంబగు రాముని చేతను రాముని తోడను రాముని కొఱకును → నుగాగమంబుగు రామునిచేతను రామునితోడను రామునికొఱకును రామునివలనను రామునికంటెను రామునకును |
+| 3 | స | న | 51 | consonant confused with another consonant | యస్మదీయమహీరాజ్య → యన్మదీయమహీరాజ్య |
+| 4 | ు | ∅ | 49 | vowel sign wrong / dropped / added | ప్రకాండమును ఉపఖాండములును గూడ కొనమొగ్గచే కప్పబడి ముగియును A → ప్రకాండ నరకమునకు |
+| 5 | న | స | 45 | consonant confused with another consonant | నంపి → సంపి |
+| 6 | ఁ | ∅ | 40 | arasunna (ఁ) dropped / added / read as ం or other | ఉక్తమనఁగా చెప్పబఁడినది → ఉక్తమనఁగాఁ జెప్పఁబడినది |
+| 7 | వ | న | 37 | consonant confused with another consonant | 5 వలన → 4 నలన |
+| 8 | ధ | థ | 34 | consonant confused with another consonant | పర్వతమనియర్ధము → పర్వతమనియర్థము |
+| 9 | వ | ప | 31 | consonant confused with another consonant | కనువులనుండియే → కనుపు లనుండియే |
+| 10 | ద | ధ | 30 | consonant confused with another consonant | వాగ్దోరణిని మెచ్చుకొనుచుండెనేమోయని → వాగ్ధోరణిని మెచ్చుకొనుచుండెనేమో యని |
+| 11 | ∅ | ం | 29 | anusvara (ం) dropped / added | బూర్ణం బగు → బూరంబగు ౧౫ E |
+| 12 | ఆ | అ | 29 | other | నెన్నుకొనబడుటయు ఆతనికి → నెన్నుకొనబ డుటయు అతనికి |
+| 13 | ప | వ | 27 | consonant confused with another consonant | చిత్తముచిత్త మని మాఱుపల్కెను → చిత్తముచిత్తమని మాఱువల్కెను |
+| 14 | థ | ధ | 26 | consonant confused with another consonant | నిర్థారణం బనంబడు → నిర్ధారణంబనంబడు |
+| 15 | ∅ | ి | 26 | vowel sign wrong / dropped / added | శివయోగిసన్నధిని → శివయోగిసన్నిధిని |
+| 16 | ి | ∅ | 25 | vowel sign wrong / dropped / added | నా జ్ఞాన జ్యోతిని చల్లార్చిపోకుండ → నాజ్ఞాన జ్యోతిని చల్లారి పోకుండ |
+| 17 | ీ | ి | 25 | vowel sign wrong / dropped / added | కృతకృత్యుండగు ధర్మగుప్తవిభుఁ డీరీతిన్ గృతోద్వాహుఁడై చతురంగంబులు గొల్వఁగాఁ జని → ౪౫౪ ౪ అవియఁడీ క్షీణి౯ ౪ వో ౧౧ మ కృతకృత్యుండగుధర్మగుప్తవిభుఁడీరితి౯గృతోద్వాహుఁడై చతురంగంబులుగొల్వఁగాఁజని |
+| 18 | అ | ఆ | 25 | other | అసి → ఆసి |
+| 19 | ␣ | ఁ | 24 | arasunna (ఁ) dropped / added / read as ం or other | చెప్పెడివానిలోనివి చక్క జేసి → చెప్పెడివానిలో నివి చక్కఁజేసి |
+| 20 | న | వ | 23 | consonant confused with another consonant | దేనిస్థానములో → దేవస్థానములో |
+| 21 | ∅ | ా | 22 | vowel sign wrong / dropped / added | ప్రథమ 2 → ప్రథమాంగ |
+| 22 | ల | ళ | 18 | consonant confused with another consonant | కాళ్లలోనికి → కాళ్ళలోనికి |
+| 23 | ∅ | న | 17 | extra letters inserted | త్రాళ్ళు గుమ్మళ్ళు మొగిళ్ళు మొసళ్ళు విళ్ళు సిళ్ళు 15 సమాసపదంబునందు → ౧౪ త్రాళ్లు గుమ్మళ్లు మొగిళ్లు మొసళ్లు విళ్లు సిళ్లు సమాన పదంబునందు |
+| 24 | ా | ∅ | 17 | vowel sign wrong / dropped / added | కానుక లిచ్చెదరు తదీయారాధనాలకు → కానుకలిచ్చెదరు తదీయారాధనలకు |
+| 25 | ∅ | ః | 16 | extra letters inserted | నెట్లోతెలిసికొని మనయనపోత వేమారెడ్డిగారు రత్నహారీతుపార్థివ యనున్యాయానుసారియై → నెట్లో తెలిసికొని మనయనపోతవే మారెడ్డిగారు రత్నహారీతుపార్థివః యనున్యాయా నుసారియై |
+| 26 | ి | ీ | 16 | vowel sign wrong / dropped / added | అయితివి → అయితీవి |
+| 27 | ళ | ల | 15 | consonant confused with another consonant | త్రాళ్ళు గుమ్మళ్ళు మొగిళ్ళు మొసళ్ళు విళ్ళు సిళ్ళు 15 సమాసపదంబునందు → ౧౪ త్రాళ్లు గుమ్మళ్లు మొగిళ్లు మొసళ్లు విళ్లు సిళ్లు సమాన పదంబునందు |
+| 28 | ∅ | ్ర | 12 | subscript ra (్ర) dropped / added | తనసౌభ్రాతమును వెల్లడించుచుండెడివాడు → తనసౌభ్రాత్రమును వెల్లడించుచుండెడివాఁడు |
+| 29 | ే | ె | 11 | vowel sign wrong / dropped / added | తిరుపతిమార్గమేగాక → తిరుపతిమార్గమెగాక |
+| 30 | ్ | ∅ | 11 | conjunct / subscript consonant or virama (్) wrong | అమీన్ → అమీ౯ |
+| 31 | స | ప | 10 | consonant confused with another consonant | రాముఁడు సోముఁడు → రా ముఁడు పోముఁడు |
+| 32 | ∅ | య | 10 | extra letters inserted | జెప్పినది గావునఁ దద్వాచకంబగు రావణ శబ్దమునకుం బ్రథమమయ్యెనని → జెప్పినదిగావునఁ దద్వాచకంబగు రావణశబ్దంబునకుం బ్రథమ యయ్యె నని |
+| 33 | ం | ఁ | 10 | arasunna (ఁ) dropped / added / read as ం or other | యనంగ → యనఁగాఁ |
+| 34 | ్ర | ∅ | 10 | subscript ra (్ర) dropped / added | సతతప్రదోషసువ్రతశీలు → సతత పదోషస్తున్నతశీలు |
+| 35 | బ | భ | 10 | consonant confused with another consonant | సమ్బన్ధః → సమ్భన్ధః |
+| 36 | ం | ్ | 9 | other | జాంపూరు → జాన్పూరు |
+| 37 | క | ∅ | 9 | letters dropped | 1 వ కథ → వ క థ |
+| 38 | ␣ | ః | 9 | other | దు ఖము కొంతకాలమువఱకు → దుఃఖము కొంతకాల మువఱకు |
+| 39 | న | క | 9 | consonant confused with another consonant | సమ్మతించి చనియె ద్విజనందనుం డాత్మసదనమునకు తదనంతరంబ → నమ్మతించి వ తదనంతరంబ 370 పల్లవరాయి తనవద్దకు వె వదురర ఇ |
+| 40 | ∅ | ల | 9 | extra letters inserted | వంశములో పూర్యులు శ్రీ వారికి → వంశములలో పూర్వులు శ్రీవారికి |

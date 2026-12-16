@@ -1,0 +1,116 @@
+
+Lmod is automatically replacing "gnu9/9.3.0" with "gnu12/12.3.0".
+
+
+Inactive Modules:
+  1) hwloc/2.1.0     2) libfabric     3) ucx
+
+The following have been reloaded with a version change:
+  1) openmpi4/4.0.4 => openmpi4/4.1.6-a2
+
+Sat Dec  5 17:54:38 EST 2026
+word counts: 1054305 words inside the books' lines, 35713617 words from 9 lexicon folders, 4247247 different words
+[all books] chapters with a translation credit 9
+[all books] line breaks inside paragraphs, word on both sides 148098
+[all books] line breaks joined into one word 1783
+[all books] line breaks not joined, one side not a known word 19123
+[all books] line-end hyphens: kept 43
+[all books] line-end hyphens: removed 9
+[all books] lines: contents or index page 1811
+[all books] lines: contents page 110
+[all books] lines: heading 5151
+[all books] lines: margin 28835
+[all books] lines: ornament 74858
+[all books] lines: repeated 8725
+[all books] lines: small print 1878
+[all books] lines: table 100
+[all books] lines: text 323579
+[all books] lines: unknown font 33916
+[all books] malformed words before 16745
+[all books] malformed words kept 2798
+[all books] paragraphs kept 50988
+[all books] verse words kept 70739
+[all books] words before 1624181
+[all books] words dropped: Sanskrit 3926
+[all books] words dropped: address, price or notice 7547
+[all books] words dropped: malformed 44214
+[all books] words dropped: not Telugu 27464
+[all books] words dropped: printed in several books 3859
+[all books] words dropped: short, not in running text 40616
+[all books] words dropped: translated chapter 9778
+[all books] words kept 1486777
+books dropped: malformed 5
+books dropped: no text layer 23
+books dropped: unreadable font 15
+books kept 50
+words in books dropped: malformed 86967
+words in books dropped: no text layer 0
+words in books dropped: unreadable font 402
+words in books kept 1399408
+line-end rule, tested on 20000 words from inside the books' lines cut in two, on 9584 pairs of
+neighbouring words from the lexicon text and on 20000 pairs from inside the books' lines:
+  cut words joined again: 86.8%
+  separate words wrongly joined (lexicon text): 0.55%
+  neighbouring words inside the books' lines that the rule would join: 0.34%
+line breaks inside paragraphs with a word on both sides (no hyphen): 148098; joined: 1783 (1.2%)
+line-end hyphens removed: 9; kept: 43
+estimated share of these line breaks that cut a word: 0.8%
+estimated words left broken in two: 147 = 0.01 per 100 words
+estimated wrong joins: 813 = 0.05 per 100 words
+
+file	words	sequences	in_corpus_%	top_corpus_files(share_%)
+auth_003b6e54	75931	75758	89.1	wikisource/ws_00652.txt (89.1); wikipedia/93452.txt (0.1); wikipedia/99124.txt (0.1)
+auth_00cac51c	29258	28826	71.0	wikisource/ws_00682.txt (70.1); wikipedia/309258.txt (0.6); wikipedia/210344.txt (0.5)
+auth_0fc3baaa	6670	6665	76.5	wikisource/ws_00265.txt (76.4); wikipedia/47032.txt (0.5); wikipedia/83038.txt (0.2)
+auth_10ad434d	11924	11911	70.1	wikisource/ws_00490.txt (70.0); wikisource/ws_00191.txt (0.1); wikisource/ws_00194.txt (0.1)
+auth_159010ac	4528	4524	0.2	wikisource/ws_00506.txt (0.1); wikisource/ws_00191.txt (0.1); wikisource/ws_00193.txt (0.0)
+auth_1993b49a	8591	8586	80.0	wikisource/ws_00458.txt (80.0)
+auth_273b9747	10891	10879	84.5	wikisource/ws_01025.txt (84.5); wikipedia/511315.txt (0.0); wikipedia/1181.txt (0.0)
+auth_2df66f0d	48063	47394	65.1	wikisource/ws_00005.txt (64.2); wikisource/ws_00955.txt (1.2); wikisource/ws_00957.txt (1.1)
+auth_39857221	35231	35193	65.7	wikisource/ws_00823.txt (64.8); wikisource/ws_00957.txt (2.9); wikisource/ws_00005.txt (0.4)
+auth_399db6a2	9061	9056	82.3	wikisource/ws_00421.txt (82.3); wikisource/ws_00401.txt (0.0); wikisource/ws_00458.txt (0.0)
+auth_41b631a4	99184	99152	53.0	wikisource/ws_00654.txt (52.9); wikisource/ws_00652.txt (0.0); wikisource/ws_00651.txt (0.0)
+auth_4522c494	75175	74365	17.5	wikisource/ws_00955.txt (5.6); wikipedia/115545.txt (5.2); wikisource/ws_00957.txt (2.8)
+auth_4970170e	40722	40684	36.2	wikisource/ws_00956.txt (35.5); wikisource/ws_00957.txt (0.6); wikisource/ws_00823.txt (0.1)
+auth_52085289	3311	3307	23.2	wikisource/ws_00506.txt (22.9); wikisource/ws_00189.txt (0.2); wikisource/ws_00202.txt (0.1)
+auth_6b437663	10803	10784	81.8	wikisource/ws_00475.txt (81.8); wikisource/ws_00189.txt (0.1); wikisource/ws_00194.txt (0.1)
+auth_769c9df3	13064	13018	73.6	wikisource/ws_00438.txt (73.6); wikipedia/119741.txt (0.0)
+auth_79e93097	13273	13247	55.1	wikisource/ws_01116.txt (54.8); wikisource/ws_00005.txt (0.7); wikisource/ws_00958.txt (0.2)
+auth_7a0cdf00	10340	10325	59.1	wikisource/ws_00958.txt (57.8); wikisource/ws_00957.txt (1.9); wikisource/ws_00005.txt (1.5)
+auth_7a0d789c	55277	55028	53.9	wikisource/ws_00651.txt (53.9); wikiquote/6257.txt (0.0); wikipedia/1301.txt (0.0)
+auth_7acf296b	20376	20333	88.8	wikisource/ws_00450.txt (88.8); wikipedia/66757.txt (0.1); wikipedia/1257.txt (0.0)
+auth_8608dee8	59969	58156	4.7	wikisource/ws_00005.txt (1.6); wikisource/ws_00957.txt (1.4); wikisource/ws_00823.txt (1.2)
+auth_8a725ee2	6808	6804	83.1	wikisource/ws_00108.txt (83.1)
+auth_8d88c11d	3739	3733	81.9	wikisource/ws_00507.txt (81.9); wikisource/ws_00189.txt (0.2); wikisource/ws_00192.txt (0.1)
+auth_93d90dd1	50372	50301	49.2	wikisource/ws_00190.txt (48.3); wikisource/ws_00941.txt (1.7); wikisource/ws_00191.txt (0.2)
+auth_a665da14	47205	46556	62.5	wikisource/ws_00957.txt (60.3); wikipedia/116413.txt (2.8); wikisource/ws_00823.txt (2.4)
+auth_a6781be4	59053	58980	58.2	wikisource/ws_00189.txt (58.0); wikisource/ws_00940.txt (0.3); wikisource/ws_00194.txt (0.1)
+auth_abf9b778	3861	3855	75.0	wikisource/ws_00509.txt (75.0); wikisource/ws_00490.txt (0.1); wikisource/ws_00197.txt (0.1)
+auth_c0537d7e	28709	28644	85.5	wikisource/ws_00080.txt (85.4); auchithyam/vol2_issue2_july2021_drvsimmanna.txt (1.5); wikipedia/174286.txt (0.2)
+auth_cf4226c7	3692	3688	79.8	wikisource/ws_00505.txt (79.7); wikisource/ws_00189.txt (0.2); wikisource/ws_00191.txt (0.1)
+auth_d730adcd	10005	9991	50.0	wikisource/ws_00988.txt (48.9); wikisource/ws_00005.txt (1.1); wikisource/ws_00958.txt (0.4)
+auth_e62243c6	9993	9973	81.7	wikisource/ws_00510.txt (76.2); wikisource/ws_00198.txt (40.3); wikisource/ws_00197.txt (0.0)
+tslc_03cd84ea	11015	10981	0.2	wikipedia/234803.txt (0.2); wikisource/ws_00853.txt (0.0); wikipedia/225583.txt (0.0)
+tslc_20da332d	19371	19343	88.4	wikisource/ws_00903.txt (88.4); wikipedia/80363.txt (0.7); wikipedia/140782.txt (0.2)
+tslc_22193938	16472	16449	1.8	wikipedia/160285.txt (0.4); wikipedia/292319.txt (0.4); wikipedia/348245.txt (0.2)
+tslc_33e0dba5	2667	2639	0.3	wikipedia/263183.txt (0.2); wikisource/ws_00903.txt (0.1); wikipedia/234555.txt (0.1)
+tslc_35a4f1e1	24099	24068	0.1	wikisource/ws_00903.txt (0.1); wikisource/ws_00853.txt (0.0); wikisource/ws_00580.txt (0.0)
+tslc_3ac9febb	19523	19496	0.3	wikipedia/260843.txt (0.1); auchithyam/dec_2023_december23_11.txt (0.1); wikipedia/225583.txt (0.0)
+tslc_3e6fbf57	75032	74844	0.0	wikisource/ws_00271.txt (0.0); wikisource/ws_00965.txt (0.0); wikipedia/162635.txt (0.0)
+tslc_45ded9e1	11379	11371	0.1	auchithyam/jan_2026_january26_04.txt (0.0); wikipedia/296489.txt (0.0); wikipedia/275157.txt (0.0)
+tslc_8573287a	27144	27103	1.5	auchithyam/feb_2025_february25_06.txt (0.6); wikipedia/119263.txt (0.6); wikisource/ws_00622.txt (0.1)
+tslc_8f192b05	1747	1725	3.2	wikipedia/292103.txt (1.7); wikisource/ws_00853.txt (0.9); wikisource/ws_00903.txt (0.7)
+tslc_9a491d43	39222	39006	5.0	wikisource/ws_00903.txt (2.2); auchithyam/feb_2025_february25_06.txt (1.2); wikipedia/106941.txt (0.5)
+tslc_b73b55ba	35895	35745	2.4	wikisource/ws_00853.txt (0.4); wikipedia/235116.txt (0.3); wikipedia/99298.txt (0.1)
+tslc_bb20e6e0	9584	9532	0.6	wikipedia/292153.txt (0.3); wikipedia/117043.txt (0.1); wikipedia/292770.txt (0.1)
+tslc_bf277f09	23660	23575	0.0	auchithyam/oct_2026_october26_07.txt (0.0)
+tslc_bf4ed0c9	10492	10436	0.5	wikipedia/98212.txt (0.2); wikipedia/341429.txt (0.1); wikipedia/99298.txt (0.0)
+tslc_c6298a4f	10689	10631	0.2	sahithivani/3351.txt (0.2); wikipedia/263682.txt (0.0); wikipedia/488982.txt (0.0)
+tslc_c741736e	13332	13025	0.1	auchithyam/mar_2024_march24_06.txt (0.1); wikipedia/152045.txt (0.0); wikipedia/183385.txt (0.0)
+tslc_c8ab280e	141827	141729	82.0	wikisource/ws_00853.txt (81.9); wikipedia/509356.txt (0.5); wikipedia/152608.txt (0.1)
+tslc_d25aae54	41179	35156	23.4	wikisource/ws_00854.txt (23.0); wikipedia/106094.txt (0.2); wikisource/ws_00149.txt (0.1)
+
+pair of new files	shared_%_of_smaller
+auth_4522c494 | auth_a665da14	6.9
+
+Sat Dec  5 18:01:53 EST 2026

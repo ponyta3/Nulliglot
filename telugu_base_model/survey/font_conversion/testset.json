@@ -1,0 +1,974 @@
+{
+ "amm2015": {
+  "source": "Ammanudi",
+  "year": 2015,
+  "host": "archive.org",
+  "item": "ammanudi-telugu-magazine",
+  "file": "2015_vol-1_issue-06.pdf",
+  "pdf": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/tel_fontconv/data/pdf/amm2015/doc.pdf",
+  "djvu": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/tel_fontconv/data/pdf/amm2015/ia_djvu.xml",
+  "npages": 52,
+  "pages": [
+   8,
+   20,
+   32,
+   44
+  ],
+  "legacy_pages": 48,
+  "fonts": {
+   "PriyaankaBold": "anu",
+   "BapuBrush": "anu",
+   "AnupamaMedium": "anu",
+   "Priyaanka": "anu",
+   "GowthamiMedium": "anu",
+   "Pragathi": "anu",
+   "Arial-BoldMT": "latin",
+   "AnupamaExtraBold": "anu",
+   "ArialMT": "latin"
+  }
+ },
+ "amm2017": {
+  "source": "Ammanudi",
+  "year": 2017,
+  "host": "archive.org",
+  "item": "ammanudi-telugu-magazine",
+  "file": "2017_vol-3_issue-09.pdf",
+  "pdf": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/tel_fontconv/data/pdf/amm2017/doc.pdf",
+  "djvu": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/tel_fontconv/data/pdf/amm2017/ia_djvu.xml",
+  "npages": 52,
+  "pages": [
+   8,
+   20,
+   32,
+   44
+  ],
+  "legacy_pages": 48,
+  "fonts": {
+   "BapuBrush": "anu",
+   "PriyaankaBold": "anu",
+   "Priyaanka": "anu",
+   "AnupamaMedium": "anu",
+   "GowthamiMedium": "anu",
+   "Pragathi": "anu",
+   "Helvetica-Bold": "latin"
+  }
+ },
+ "amm2019": {
+  "source": "Ammanudi",
+  "year": 2019,
+  "host": "archive.org",
+  "item": "ammanudi-telugu-magazine",
+  "file": "2019_vol-5_issue-08.pdf",
+  "pdf": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/tel_fontconv/data/pdf/amm2019/doc.pdf",
+  "djvu": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/tel_fontconv/data/pdf/amm2019/ia_djvu.xml",
+  "npages": 52,
+  "pages": [
+   8,
+   20,
+   32,
+   44
+  ],
+  "legacy_pages": 48,
+  "fonts": {
+   "Priyaanka": "anu",
+   "GowthamiMedium": "anu",
+   "Pragathi": "anu",
+   "AnupamaMedium": "anu",
+   "PriyaankaBold": "anu",
+   "Helvetica-Bold": "latin",
+   "Jyothi": "anu"
+  }
+ },
+ "amm2021": {
+  "source": "Ammanudi",
+  "year": 2021,
+  "host": "archive.org",
+  "item": "ammanudi-telugu-magazine",
+  "file": "2021_vol-7_issue-06.pdf",
+  "pdf": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/tel_fontconv/data/pdf/amm2021/doc.pdf",
+  "djvu": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/tel_fontconv/data/pdf/amm2021/ia_djvu.xml",
+  "npages": 52,
+  "pages": [
+   7,
+   19,
+   32,
+   44
+  ],
+  "legacy_pages": 50,
+  "fonts": {
+   "Priyaanka": "anu",
+   "GowthamiMedium": "anu",
+   "Pragathi": "anu",
+   "AnupamaMedium": "anu",
+   "Helvetica": "latin",
+   "PriyaankaBold": "anu",
+   "Helvetica-Bold": "latin",
+   "Jyothi": "anu"
+  }
+ },
+ "amm2023": {
+  "source": "Ammanudi",
+  "year": 2023,
+  "host": "archive.org",
+  "item": "ammanudi-telugu-magazine",
+  "file": "2023_vol-9_issue-6.pdf",
+  "pdf": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/tel_fontconv/data/pdf/amm2023/doc.pdf",
+  "djvu": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/tel_fontconv/data/pdf/amm2023/ia_djvu.xml",
+  "npages": 52,
+  "pages": [
+   8,
+   20,
+   32,
+   44
+  ],
+  "legacy_pages": 47,
+  "fonts": {
+   "PallaviBold": "anu",
+   "Pragathi": "anu",
+   "Priyaanka": "anu",
+   "GowthamiMedium": "anu",
+   "Helvetica-Bold": "latin",
+   "PriyaankaBold": "anu",
+   "Jyothi": "anu"
+  }
+ },
+ "ap2000": {
+  "source": "AP Assembly",
+  "year": 2000,
+  "host": "archive.org",
+  "item": "aplegislature.assembly.24.08.2000AssemblyDebate",
+  "file": "24.08.2000AssemblyDebate.pdf",
+  "pdf": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/tel_fontconv/data/pdf/ap2000/doc.pdf",
+  "djvu": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/tel_fontconv/data/pdf/ap2000/ia_djvu.xml",
+  "npages": 18,
+  "pages": [
+   4,
+   7,
+   11,
+   14
+  ],
+  "legacy_pages": 14,
+  "fonts": {
+   "SHREE-TEL-0900": "shree-tel-0900",
+   "Times New Roman": "latin",
+   "Arial": "latin"
+  }
+ },
+ "ap2001": {
+  "source": "AP Assembly",
+  "year": 2001,
+  "host": "archive.org",
+  "item": "aplegislature.assembly.011_04_20010220",
+  "file": "011_04_20010220.pdf",
+  "pdf": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/tel_fontconv/data/pdf/ap2001/doc.pdf",
+  "djvu": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/tel_fontconv/data/pdf/ap2001/ia_djvu.xml",
+  "npages": 36,
+  "pages": [
+   6,
+   13,
+   20,
+   28
+  ],
+  "legacy_pages": 34,
+  "fonts": {
+   "SHREE-TEL-0900+FPEF": "shree-tel-0900",
+   "SHREE-TEL-0900 Bold+FPEF": "shree-tel-0900",
+   "Arial+FPEF": "latin"
+  }
+ },
+ "ap2003": {
+  "source": "AP Assembly",
+  "year": 2003,
+  "host": "archive.org",
+  "item": "aplegislature.assembly.011_10_20030222",
+  "file": "011_10_20030222.pdf",
+  "pdf": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/tel_fontconv/data/pdf/ap2003/doc.pdf",
+  "djvu": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/tel_fontconv/data/pdf/ap2003/ia_djvu.xml",
+  "npages": 31,
+  "pages": [
+   6,
+   12,
+   18,
+   24
+  ],
+  "legacy_pages": 28,
+  "fonts": {
+   "SHREE-TEL-0900+FPEF": "shree-tel-0900",
+   "SHREE-TEL-0900 Bold+FPEF": "shree-tel-0900",
+   "Times New Roman+FPEF": "latin",
+   "Arial+FPEF": "latin"
+  }
+ },
+ "ap2005": {
+  "source": "AP Assembly",
+  "year": 2005,
+  "host": "archive.org",
+  "item": "aplegislature.assembly.012_03_20050317",
+  "file": "012_03_20050317.pdf",
+  "pdf": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/tel_fontconv/data/pdf/ap2005/doc.pdf",
+  "djvu": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/tel_fontconv/data/pdf/ap2005/ia_djvu.xml",
+  "npages": 75,
+  "pages": [
+   12,
+   29,
+   46,
+   63
+  ],
+  "legacy_pages": 70,
+  "fonts": {
+   "SHREE-TEL-0900+FPEF": "shree-tel-0900",
+   "Arial+FPEF": "latin",
+   "Times New Roman+FPEF": "latin",
+   "SHREE-TEL-0900 Bold+FPEF": "shree-tel-0900"
+  }
+ },
+ "ap2007": {
+  "source": "AP Assembly",
+  "year": 2007,
+  "host": "archive.org",
+  "item": "aplegislature.assembly.012_09_20070308",
+  "file": "012_09_20070308.pdf",
+  "pdf": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/tel_fontconv/data/pdf/ap2007/doc.pdf",
+  "djvu": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/tel_fontconv/data/pdf/ap2007/ia_djvu.xml",
+  "npages": 74,
+  "pages": [
+   13,
+   32,
+   48,
+   65
+  ],
+  "legacy_pages": 70,
+  "fonts": {
+   "Arial+FPEF": "latin",
+   "SHREE-TEL-0900+FPEF": "shree-tel-0900",
+   "SHREE-TEL-0900 Bold+FPEF": "shree-tel-0900",
+   "Times New Roman Bold+FPEF": "latin",
+   "Arial Bold+FPEF": "latin",
+   "Times New Roman+FPEF": "latin"
+  }
+ },
+ "ap2009": {
+  "source": "AP Assembly",
+  "year": 2009,
+  "host": "archive.org",
+  "item": "aplegislature.assembly.013_01_20090610",
+  "file": "013_01_20090610.pdf",
+  "pdf": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/tel_fontconv/data/pdf/ap2009/doc.pdf",
+  "djvu": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/tel_fontconv/data/pdf/ap2009/ia_djvu.xml",
+  "npages": 110,
+  "pages": [
+   13,
+   46,
+   71,
+   94
+  ],
+  "legacy_pages": 97,
+  "fonts": {
+   "SHREE-TEL-0900+FPEF": "shree-tel-0900",
+   "Times New Roman+FPEF": "latin",
+   "Arial+FPEF": "latin"
+  }
+ },
+ "ap2011": {
+  "source": "AP Assembly",
+  "year": 2011,
+  "host": "archive.org",
+  "item": "aplegislature.assembly.013_07_20110218",
+  "file": "013_07_20110218.pdf",
+  "pdf": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/tel_fontconv/data/pdf/ap2011/doc.pdf",
+  "djvu": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/tel_fontconv/data/pdf/ap2011/ia_djvu.xml",
+  "npages": 21,
+  "pages": [
+   3,
+   5,
+   19,
+   20
+  ],
+  "legacy_pages": 13,
+  "fonts": {
+   "Times New Roman+FPEF": "latin",
+   "SHREE-TEL-0900 Bold+FPEF": "shree-tel-0900",
+   "SHREE-TEL-0900+FPEF": "shree-tel-0900",
+   "Arial+FPEF": "latin"
+  }
+ },
+ "ap2012": {
+  "source": "AP Assembly",
+  "year": 2012,
+  "host": "archive.org",
+  "item": "aplegislature.assembly.013.02.03.27.02.2012",
+  "file": "013-02-03-27-02-2012.pdf",
+  "pdf": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/tel_fontconv/data/pdf/ap2012/doc.pdf",
+  "djvu": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/tel_fontconv/data/pdf/ap2012/ia_djvu.xml",
+  "npages": 16,
+  "pages": [
+   4,
+   8,
+   10,
+   13
+  ],
+  "legacy_pages": 13,
+  "fonts": {
+   "Arial,Bold": "latin",
+   "SHREE-TEL-0900": "shree-tel-0900",
+   "Times New Roman,Bold": "latin",
+   "Times New Roman": "latin",
+   "Arial": "latin"
+  }
+ },
+ "ap2014": {
+  "source": "AP Assembly",
+  "year": 2014,
+  "host": "archive.org",
+  "item": "aplegislature.assembly.03.01.2014",
+  "file": "03-01-2014.pdf",
+  "pdf": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/tel_fontconv/data/pdf/ap2014/doc.pdf",
+  "djvu": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/tel_fontconv/data/pdf/ap2014/ia_djvu.xml",
+  "npages": 9,
+  "pages": [],
+  "legacy_pages": 0,
+  "fonts": {}
+ },
+ "ap2015": {
+  "source": "AP Assembly",
+  "year": 2015,
+  "host": "archive.org",
+  "item": "aplegislature.assembly.14.05.03.02.09.2015",
+  "file": "14-05-03-02-09-2015.pdf",
+  "pdf": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/tel_fontconv/data/pdf/ap2015/doc.pdf",
+  "djvu": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/tel_fontconv/data/pdf/ap2015/ia_djvu.xml",
+  "npages": 162,
+  "pages": [
+   32,
+   69,
+   110,
+   144
+  ],
+  "legacy_pages": 143,
+  "fonts": {
+   "Times-Roman": "latin",
+   "TTE23D5C60t00": "shree-tel-0900",
+   "Helvetica": "latin",
+   "TTE2BC4920t00": "unknown",
+   "Helvetica-Bold": "latin"
+  }
+ },
+ "ap2017": {
+  "source": "AP Assembly",
+  "year": 2017,
+  "host": "archive.org",
+  "item": "aplegislature.assembly.31.3.2017",
+  "file": "31-3-2017.pdf",
+  "pdf": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/tel_fontconv/data/pdf/ap2017/doc.pdf",
+  "djvu": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/tel_fontconv/data/pdf/ap2017/ia_djvu.xml",
+  "npages": 107,
+  "pages": [
+   8,
+   34,
+   46,
+   57
+  ],
+  "legacy_pages": 50,
+  "fonts": {
+   "TimesNewRoman": "latin",
+   "Shree-Tel-001": "shree-tel-0900",
+   "Shree-Tel7-001": "shree-tel-0900",
+   "Arial,Bold": "latin",
+   "Arial": "latin"
+  }
+ },
+ "ap2018": {
+  "source": "AP Assembly",
+  "year": 2018,
+  "host": "archive.org",
+  "item": "aplegislature.assembly.1192018AssemblyDebate",
+  "file": "1192018AssemblyDebate.pdf",
+  "pdf": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/tel_fontconv/data/pdf/ap2018/doc.pdf",
+  "djvu": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/tel_fontconv/data/pdf/ap2018/ia_djvu.xml",
+  "npages": 230,
+  "pages": [
+   0,
+   1
+  ],
+  "legacy_pages": 2,
+  "fonts": {
+   "Shree-Tel7-002,Bold": "shree-tel-0900",
+   "Arial,Bold": "latin",
+   "Times-Bold": "latin",
+   "Shree-Tel-002,Bold": "shree-tel-0900",
+   "Shree-Tel-001,Bold": "shree-tel-0900",
+   "Times-Roman": "latin",
+   "Shree-Tel7-001,Bold": "shree-tel-0900",
+   "Shree-Tel7-001": "shree-tel-0900",
+   "Arial": "latin",
+   "Shree-Tel-001": "shree-tel-0900"
+  }
+ },
+ "ap2023": {
+  "source": "AP Assembly",
+  "year": 2023,
+  "host": "archive.org",
+  "item": "aplegislature.assembly.16.3.2023",
+  "file": "16-3-2023.pdf",
+  "pdf": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/tel_fontconv/data/pdf/ap2023/doc.pdf",
+  "djvu": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/tel_fontconv/data/pdf/ap2023/ia_djvu.xml",
+  "npages": 122,
+  "pages": [],
+  "legacy_pages": 0,
+  "fonts": {}
+ },
+ "dik_sci": {
+  "source": "DIKSHA AP textbook",
+  "year": null,
+  "host": "diksha.gov.in",
+  "item": "AP science textbook chapter (earlier sample ap_sci_tb_0)",
+  "file": null,
+  "pdf": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/r2_longtail/dk/ap_sci_tb_0.pdf",
+  "djvu": null,
+  "npages": 16,
+  "pages": [
+   2,
+   6,
+   10,
+   14
+  ],
+  "legacy_pages": 16,
+  "fonts": {
+   "PriyaankaBold": "anu7",
+   "Priyaanka": "anu7",
+   "Bookman": "latin",
+   "Symbol": "latin",
+   "TimesNewRoman,Bold": "latin",
+   "TimesNewRoman": "latin",
+   "KabelBd": "latin",
+   "Times": "latin",
+   "TimesNewRoman,BoldItalic": "latin",
+   "Wingdings3": "latin",
+   "Wingdings": "latin"
+  }
+ },
+ "dik_soc": {
+  "source": "DIKSHA AP textbook",
+  "year": null,
+  "host": "diksha.gov.in",
+  "item": "AP social studies textbook chapter (earlier sample ap_soc_tb_0)",
+  "file": null,
+  "pdf": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/r2_longtail/dk/ap_soc_tb_0.pdf",
+  "djvu": null,
+  "npages": 29,
+  "pages": [
+   3,
+   11,
+   18,
+   25
+  ],
+  "legacy_pages": 29,
+  "fonts": {
+   "Priyaanka": "anu7",
+   "PriyaankaBold": "anu",
+   "TimesNewRomanPS-BoldMT": "latin"
+  }
+ },
+ "dik_tel": {
+  "source": "DIKSHA AP textbook",
+  "year": null,
+  "host": "diksha.gov.in",
+  "item": "AP Telugu textbook chapter (earlier sample ap_tel_tb_0)",
+  "file": null,
+  "pdf": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/r2_longtail/dk/ap_tel_tb_0.pdf",
+  "djvu": null,
+  "npages": 13,
+  "pages": [
+   1,
+   5,
+   8,
+   11
+  ],
+  "legacy_pages": 12,
+  "fonts": {
+   "Arial-BoldMT": "latin",
+   "PriyaankaBold": "anu7",
+   "Priyaanka": "anu7"
+  }
+ },
+ "nas_1857": {
+  "source": "Syed Naseer Ahamed",
+  "year": null,
+  "host": "commons.wikimedia.org",
+  "item": "File:1857 ముస్లింలు.pdf",
+  "file": "1857 ముస్లింలు.pdf",
+  "pdf": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/tel_fontconv/data/pdf/nas_1857/doc.pdf",
+  "djvu": null,
+  "npages": 305,
+  "pages": [
+   43,
+   115,
+   188,
+   260
+  ],
+  "legacy_pages": 290,
+  "fonts": {
+   "PriyaankaBold": "anu",
+   "Priyaanka": "anu",
+   "Arial": "latin",
+   "Arial,Bold": "latin",
+   "PallaviMedium": "anu",
+   "Brahma": "anu"
+  }
+ },
+ "nas_chira": {
+  "source": "Syed Naseer Ahamed",
+  "year": null,
+  "host": "commons.wikimedia.org",
+  "item": "File:చిరస్మరణీయులు, మొదటి భాగం.pdf",
+  "file": "చిరస్మరణీయులు, మొదటి భాగం.pdf",
+  "pdf": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/tel_fontconv/data/pdf/nas_chira/doc.pdf",
+  "djvu": null,
+  "npages": 227,
+  "pages": [
+   32,
+   87,
+   142,
+   197
+  ],
+  "legacy_pages": 220,
+  "fonts": {
+   "Priyaanka": "anu",
+   "Wingdings-Regular": "latin",
+   "PriyaankaBold": "anu",
+   "Deepika": "anu"
+  }
+ },
+ "nas_ia": {
+  "source": "Syed Naseer Ahamed",
+  "year": null,
+  "host": "archive.org",
+  "item": "(uploader naseerahamedsyed, earlier sample 08)",
+  "file": null,
+  "pdf": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/r2_longtail/samp2/08_naseerahamedsyed.pdf",
+  "djvu": null,
+  "npages": 25,
+  "pages": [
+   5,
+   10,
+   15,
+   20
+  ],
+  "legacy_pages": 22,
+  "fonts": {
+   "PriyaankaBold": "anu",
+   "Priyaanka": "anu",
+   "TimesNewRoman": "latin",
+   "Wingdings-Regular": "latin"
+  }
+ },
+ "nas_tipu": {
+  "source": "Syed Naseer Ahamed",
+  "year": null,
+  "host": "commons.wikimedia.org",
+  "item": "File:మైసూరు పులి టిపూ సుల్తాన్.pdf",
+  "file": "మైసూరు పులి టిపూ సుల్తాన్.pdf",
+  "pdf": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/tel_fontconv/data/pdf/nas_tipu/doc.pdf",
+  "djvu": null,
+  "npages": 71,
+  "pages": [
+   13,
+   29,
+   45,
+   61
+  ],
+  "legacy_pages": 66,
+  "fonts": {
+   "BapuBold": "anu",
+   "Pragathi": "anu",
+   "PragathiSpecial": "anu",
+   "Priyaanka": "anu",
+   "Arial,Bold": "latin",
+   "Arial": "latin",
+   "PriyaankaBold": "anu",
+   "Deepika": "anu",
+   "PallaviBold": "anu"
+  }
+ },
+ "ts2014": {
+  "source": "TS Assembly",
+  "year": 2014,
+  "host": "archive.org",
+  "item": "telanganalegislature.assembly.1_10_06_2014_1",
+  "file": "1_10_06_2014_1.pdf",
+  "pdf": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/tel_fontconv/data/pdf/ts2014/doc.pdf",
+  "djvu": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/tel_fontconv/data/pdf/ts2014/ia_djvu.xml",
+  "npages": 50,
+  "pages": [],
+  "legacy_pages": 0,
+  "fonts": {}
+ },
+ "ts2015": {
+  "source": "TS Assembly",
+  "year": 2015,
+  "host": "archive.org",
+  "item": "telanganalegislature.assembly.1_14_03_2015_1",
+  "file": "1_14_03_2015_1.pdf",
+  "pdf": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/tel_fontconv/data/pdf/ts2015/doc.pdf",
+  "djvu": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/tel_fontconv/data/pdf/ts2015/ia_djvu.xml",
+  "npages": 36,
+  "pages": [
+   6,
+   15,
+   23,
+   31
+  ],
+  "legacy_pages": 33,
+  "fonts": {
+   "TTE2765D60O00": "shree-tel-0900",
+   "Times-Bold": "latin",
+   "TTE240E918O00": "shree-tel-0900",
+   "Helvetica": "latin"
+  }
+ },
+ "ts2016": {
+  "source": "TS Assembly",
+  "year": 2016,
+  "host": "archive.org",
+  "item": "telanganalegislature.assembly.1_28_03_2016_3",
+  "file": "1_28_03_2016_3.pdf",
+  "pdf": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/tel_fontconv/data/pdf/ts2016/doc.pdf",
+  "djvu": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/tel_fontconv/data/pdf/ts2016/ia_djvu.xml",
+  "npages": 98,
+  "pages": [
+   12,
+   40,
+   63,
+   85
+  ],
+  "legacy_pages": 93,
+  "fonts": {
+   "TTE5F8A5F0O00": "shree-tel-0900",
+   "TT79EO00": "latin",
+   "TTE5DF6730O00": "shree-tel-0900",
+   "Helvetica": "latin",
+   "Symbol": "latin",
+   "Helvetica-Narrow": "latin"
+  }
+ },
+ "ts2017": {
+  "source": "TS Assembly",
+  "year": 2017,
+  "host": "archive.org",
+  "item": "(telanganalegislature item of 11-03-2017, earlier sample)",
+  "file": null,
+  "pdf": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/r2_longtail/samp/tg2017.pdf",
+  "djvu": null,
+  "npages": 49,
+  "pages": [
+   6,
+   16,
+   30,
+   40
+  ],
+  "legacy_pages": 43,
+  "fonts": {
+   "TTE271CDF8O00": "shree-tel-0900",
+   "Helvetica": "latin",
+   "Helvetica-Bold": "latin",
+   "TTE2703DF8O00": "shree-tel-0900",
+   "Times-Bold": "latin",
+   "Times-Roman": "latin"
+  }
+ },
+ "ts2019": {
+  "source": "TS Assembly",
+  "year": 2019,
+  "host": "archive.org",
+  "item": "telanganalegislature.assembly.1_15_09_2019_1",
+  "file": "1_15_09_2019_1.pdf",
+  "pdf": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/tel_fontconv/data/pdf/ts2019/doc.pdf",
+  "djvu": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/tel_fontconv/data/pdf/ts2019/ia_djvu.xml",
+  "npages": 60,
+  "pages": [],
+  "legacy_pages": 0,
+  "fonts": {}
+ },
+ "ts2020": {
+  "source": "TS Assembly",
+  "year": 2020,
+  "host": "archive.org",
+  "item": "telanganalegislature.assembly.1_08_09_2020_1",
+  "file": "1_08_09_2020_1.pdf",
+  "pdf": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/tel_fontconv/data/pdf/ts2020/doc.pdf",
+  "djvu": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/tel_fontconv/data/pdf/ts2020/ia_djvu.xml",
+  "npages": 23,
+  "pages": [],
+  "legacy_pages": 0,
+  "fonts": {}
+ },
+ "ts2021": {
+  "source": "TS Assembly",
+  "year": 2021,
+  "host": "archive.org",
+  "item": "telanganalegislature.assembly.1_05_10_2021_1",
+  "file": "1_05_10_2021_1.pdf",
+  "pdf": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/tel_fontconv/data/pdf/ts2021/doc.pdf",
+  "djvu": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/tel_fontconv/data/pdf/ts2021/ia_djvu.xml",
+  "npages": 78,
+  "pages": [],
+  "legacy_pages": 0,
+  "fonts": {}
+ },
+ "ts2022": {
+  "source": "TS Assembly",
+  "year": 2022,
+  "host": "archive.org",
+  "item": "telanganalegislature.assembly.1_12_03_2022_1",
+  "file": "1_12_03_2022_1.pdf",
+  "pdf": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/tel_fontconv/data/pdf/ts2022/doc.pdf",
+  "djvu": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/tel_fontconv/data/pdf/ts2022/ia_djvu.xml",
+  "npages": 166,
+  "pages": [],
+  "legacy_pages": 0,
+  "fonts": {}
+ },
+ "tsc_akupacha": {
+  "source": "TS Lang&Culture Dept",
+  "year": null,
+  "host": "commons.wikimedia.org",
+  "item": "File:ఆకుపచ్చని పొద్దు పొడుపు.pdf",
+  "file": "ఆకుపచ్చని పొద్దు పొడుపు.pdf",
+  "pdf": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/tel_fontconv/data/pdf/tsc_akupacha/doc.pdf",
+  "djvu": null,
+  "npages": 398,
+  "pages": [
+   24,
+   108,
+   192,
+   335
+  ],
+  "legacy_pages": 384,
+  "fonts": {
+   "Priyaanka": "anu7",
+   "TimesNewRomanPS-BoldMT": "latin"
+  }
+ },
+ "tsc_alugu": {
+  "source": "TS Lang&Culture Dept",
+  "year": null,
+  "host": "commons.wikimedia.org",
+  "item": "File:అలుగు దుంకిన అక్షరం.pdf",
+  "file": "అలుగు దుంకిన అక్షరం.pdf",
+  "pdf": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/tel_fontconv/data/pdf/tsc_alugu/doc.pdf",
+  "djvu": null,
+  "npages": 178,
+  "pages": [
+   20,
+   64,
+   111,
+   151
+  ],
+  "legacy_pages": 163,
+  "fonts": {
+   "CenturyGothic": "latin",
+   "Priyaanka": "anu7",
+   "CalistoMT-Italic": "latin",
+   "PriyaankaBold": "anu7"
+  }
+ },
+ "tsc_batukamma": {
+  "source": "TS Lang&Culture Dept",
+  "year": null,
+  "host": "commons.wikimedia.org",
+  "item": "File:బతుకమ్మ పాటలు.pdf",
+  "file": "బతుకమ్మ పాటలు.pdf",
+  "pdf": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/tel_fontconv/data/pdf/tsc_batukamma/doc.pdf",
+  "djvu": null,
+  "npages": 218,
+  "pages": [
+   27,
+   98,
+   146,
+   197
+  ],
+  "legacy_pages": 170,
+  "fonts": {
+   "Priyaanka": "anu7",
+   "Helvetica": "latin",
+   "ArialMT": "latin",
+   "Garamond,Italic": "latin"
+  }
+ },
+ "tsc_jaya": {
+  "source": "TS Lang&Culture Dept",
+  "year": null,
+  "host": "commons.wikimedia.org",
+  "item": "File:జయజయోస్తు తెలంగాణ.pdf",
+  "file": null,
+  "pdf": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/r2_longtail/cm/jaya.pdf",
+  "djvu": null,
+  "npages": 58,
+  "pages": [
+   7,
+   10,
+   12,
+   21
+  ],
+  "legacy_pages": 32,
+  "fonts": {
+   "TT5043O00": "anu7",
+   "TimesNewRomanPS-BoldMT": "latin",
+   "TT504CO00": "unknown",
+   "TTE65CB890O00": "anu7",
+   "TTE6585D80O00": "anu7",
+   "TTE65D60A8O00": "unknown",
+   "TimesNewRomanPSMT": "latin"
+  }
+ },
+ "tsc_ruchulu": {
+  "source": "TS Lang&Culture Dept",
+  "year": null,
+  "host": "commons.wikimedia.org",
+  "item": "File:తెలంగాణ రుచులు.pdf",
+  "file": "తెలంగాణ రుచులు.pdf",
+  "pdf": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/tel_fontconv/data/pdf/tsc_ruchulu/doc.pdf",
+  "djvu": null,
+  "npages": 352,
+  "pages": [
+   45,
+   125,
+   204,
+   286
+  ],
+  "legacy_pages": 318,
+  "fonts": {
+   "TTE21420B8O00": "unknown",
+   "TT438O00": "unknown",
+   "TTE20CD448O00": "anu7",
+   "TT426O00": "latin",
+   "TTE215E818O00": "anu7",
+   "TT659O00": "latin",
+   "TTE20E8440O00": "anu7",
+   "PallaviBold": "anu",
+   "Priyaanka": "anu",
+   "PriyaankaBold": "anu",
+   "Prabhava": "anu",
+   "TrebuchetMS,Bold": "latin"
+  }
+ },
+ "vk2003": {
+  "source": "Veekshanam",
+  "year": 2003,
+  "host": "archive.org",
+  "item": "VeekshaNam017_October_01-15_2003",
+  "file": "VeekshaNam017_October_01-15_2003.pdf",
+  "pdf": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/tel_fontconv/data/pdf/vk2003/doc.pdf",
+  "djvu": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/tel_fontconv/data/pdf/vk2003/ia_djvu.xml",
+  "npages": 24,
+  "pages": [],
+  "legacy_pages": 0,
+  "fonts": {}
+ },
+ "vk2007": {
+  "source": "Veekshanam",
+  "year": 2007,
+  "host": "archive.org",
+  "item": "VeekshaNam067_February.2007",
+  "file": "VeekshaNam067_February.2007.pdf",
+  "pdf": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/tel_fontconv/data/pdf/vk2007/doc.pdf",
+  "djvu": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/tel_fontconv/data/pdf/vk2007/ia_djvu.xml",
+  "npages": 52,
+  "pages": [
+   9,
+   19,
+   33,
+   43
+  ],
+  "legacy_pages": 41,
+  "fonts": {
+   "Priyaanka": "anu",
+   "PallaviBold": "anu",
+   "ZapfDingbats": "latin",
+   "RamanaBrush": "anu",
+   "Helvetica": "latin",
+   "Brahma": "anu",
+   "PriyaankaBold": "anu"
+  }
+ },
+ "vk2011": {
+  "source": "Veekshanam",
+  "year": 2011,
+  "host": "archive.org",
+  "item": "VeekshaNam118_May.2011",
+  "file": "VeekshaNam118_May.2011.pdf",
+  "pdf": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/tel_fontconv/data/pdf/vk2011/doc.pdf",
+  "djvu": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/tel_fontconv/data/pdf/vk2011/ia_djvu.xml",
+  "npages": 68,
+  "pages": [
+   9,
+   25,
+   41,
+   57
+  ],
+  "legacy_pages": 66,
+  "fonts": {
+   "PallaviBold": "anu",
+   "Priyaanka": "anu",
+   "PriyaankaBold": "anu",
+   "RamanaBrush": "anu",
+   "DingbitsThree": "latin",
+   "Jyothi": "anu",
+   "PallaviMedium": "latin",
+   "Prabhava": "anu"
+  }
+ },
+ "vk2015": {
+  "source": "Veekshanam",
+  "year": 2015,
+  "host": "archive.org",
+  "item": "VeekshaNam169_August.2015.pdf",
+  "file": "VeekshaNam169_August.2015.pdf",
+  "pdf": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/tel_fontconv/data/pdf/vk2015/doc.pdf",
+  "djvu": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/tel_fontconv/data/pdf/vk2015/ia_djvu.xml",
+  "npages": 68,
+  "pages": [
+   9,
+   25,
+   41,
+   57
+  ],
+  "legacy_pages": 65,
+  "fonts": {
+   "PallaviBold": "anu",
+   "Priyaanka": "anu",
+   "PallaviMedium": "latin",
+   "RamanaBrush": "anu",
+   "DingbitsThree": "latin",
+   "PriyaankaBold": "anu",
+   "Jyothi": "anu"
+  }
+ },
+ "vk2019": {
+  "source": "Veekshanam",
+  "year": 2019,
+  "host": "archive.org",
+  "item": "VeekshaNam220_November.2019.pdf",
+  "file": "VeekshaNam220_November.2019.pdf",
+  "pdf": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/tel_fontconv/data/pdf/vk2019/doc.pdf",
+  "djvu": "/private/tmp/claude-501/-Users-praveen-Desktop-Research-CS-795/e722c52c-f056-4789-85ad-66be0d361d42/scratchpad/tel_fontconv/data/pdf/vk2019/ia_djvu.xml",
+  "npages": 68,
+  "pages": [
+   9,
+   25,
+   41,
+   57
+  ],
+  "legacy_pages": 65,
+  "fonts": {
+   "PallaviBold": "anu",
+   "Priyaanka": "anu",
+   "PriyaankaBold": "anu",
+   "RamanaBrush": "anu",
+   "DingbitsThree": "latin",
+   "Jyothi": "anu",
+   "Prabhava": "anu",
+   "PallaviMedium": "latin"
+  }
+ }
+}

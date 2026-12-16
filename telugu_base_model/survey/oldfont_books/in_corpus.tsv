@@ -1,0 +1,51 @@
+file	words	in_corpus	reason
+auth_159010ac	4528	in	new book
+auth_4522c494	75175	in	new book
+auth_8608dee8	59969	in	new book
+tslc_03cd84ea	11015	in	new book
+tslc_22193938	16472	in	new book
+tslc_33e0dba5	2667	in	new book
+tslc_35a4f1e1	24099	in	new book
+tslc_3ac9febb	19523	in	new book
+tslc_3e6fbf57	75032	in	new book
+tslc_45ded9e1	11379	in	new book
+tslc_8573287a	27144	in	new book
+tslc_8f192b05	1747	in	new book
+tslc_9a491d43	39222	in	new book
+tslc_b73b55ba	35895	in	new book
+tslc_bb20e6e0	9584	in	new book
+tslc_bf277f09	23660	in	new book
+tslc_bf4ed0c9	10492	in	new book
+tslc_c6298a4f	10689	in	new book
+tslc_c741736e	13332	in	new book
+auth_003b6e54	75931	out	same book as wikisource/ws_00652.txt (89.1% of five-word sequences); the proofread Wikisource copy is kept
+auth_00cac51c	29258	out	same book as wikisource/ws_00682.txt (70.1% of five-word sequences); the proofread Wikisource copy is kept
+auth_0fc3baaa	6670	out	same book as wikisource/ws_00265.txt (76.4% of five-word sequences); the proofread Wikisource copy is kept
+auth_10ad434d	11924	out	same book as wikisource/ws_00490.txt (70.0% of five-word sequences); the proofread Wikisource copy is kept
+auth_1993b49a	8591	out	same book as wikisource/ws_00458.txt (80.0% of five-word sequences); the proofread Wikisource copy is kept
+auth_273b9747	10891	out	same book as wikisource/ws_01025.txt (84.5% of five-word sequences); the proofread Wikisource copy is kept
+auth_2df66f0d	48063	out	same book as wikisource/ws_00005.txt (64.2% of five-word sequences); the proofread Wikisource copy is kept
+auth_39857221	35231	out	same book as wikisource/ws_00823.txt (64.8% of five-word sequences); the proofread Wikisource copy is kept
+auth_399db6a2	9061	out	same book as wikisource/ws_00421.txt (82.3% of five-word sequences); the proofread Wikisource copy is kept
+auth_41b631a4	99184	out	same book as wikisource/ws_00654.txt (52.9% of five-word sequences); the proofread Wikisource copy is kept
+auth_4970170e	40722	out	same book as wikisource/ws_00956.txt (35.5% of five-word sequences); the proofread Wikisource copy is kept
+auth_52085289	3311	out	same book as wikisource/ws_00506.txt (22.9% of five-word sequences); the proofread Wikisource copy is kept
+auth_6b437663	10803	out	same book as wikisource/ws_00475.txt (81.8% of five-word sequences); the proofread Wikisource copy is kept
+auth_769c9df3	13064	out	same book as wikisource/ws_00438.txt (73.6% of five-word sequences); the proofread Wikisource copy is kept
+auth_79e93097	13273	out	same book as wikisource/ws_01116.txt (54.8% of five-word sequences); the proofread Wikisource copy is kept
+auth_7a0cdf00	10340	out	same book as wikisource/ws_00958.txt (57.8% of five-word sequences); the proofread Wikisource copy is kept
+auth_7a0d789c	55277	out	same book as wikisource/ws_00651.txt (53.9% of five-word sequences); the proofread Wikisource copy is kept
+auth_7acf296b	20376	out	same book as wikisource/ws_00450.txt (88.8% of five-word sequences); the proofread Wikisource copy is kept
+auth_8a725ee2	6808	out	same book as wikisource/ws_00108.txt (83.1% of five-word sequences); the proofread Wikisource copy is kept
+auth_8d88c11d	3739	out	same book as wikisource/ws_00507.txt (81.9% of five-word sequences); the proofread Wikisource copy is kept
+auth_93d90dd1	50372	out	same book as wikisource/ws_00190.txt (48.3% of five-word sequences); the proofread Wikisource copy is kept
+auth_a665da14	47205	out	same book as wikisource/ws_00957.txt (60.3% of five-word sequences); the proofread Wikisource copy is kept
+auth_a6781be4	59053	out	same book as wikisource/ws_00189.txt (58.0% of five-word sequences); the proofread Wikisource copy is kept
+auth_abf9b778	3861	out	same book as wikisource/ws_00509.txt (75.0% of five-word sequences); the proofread Wikisource copy is kept
+auth_c0537d7e	28709	out	same book as wikisource/ws_00080.txt (85.4% of five-word sequences); the proofread Wikisource copy is kept
+auth_cf4226c7	3692	out	same book as wikisource/ws_00505.txt (79.7% of five-word sequences); the proofread Wikisource copy is kept
+auth_d730adcd	10005	out	same book as wikisource/ws_00988.txt (48.9% of five-word sequences); the proofread Wikisource copy is kept
+auth_e62243c6	9993	out	same book as wikisource/ws_00510.txt (76.2% of five-word sequences); the proofread Wikisource copy is kept
+tslc_20da332d	19371	out	same book as wikisource/ws_00903.txt (88.4% of five-word sequences); the proofread Wikisource copy is kept
+tslc_c8ab280e	141827	out	same book as wikisource/ws_00853.txt (81.9% of five-word sequences); the proofread Wikisource copy is kept
+tslc_d25aae54	41179	out	same book as wikisource/ws_00854.txt (23.0% of five-word sequences); the proofread Wikisource copy is kept

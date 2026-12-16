@@ -1,0 +1,8 @@
+benchmark books 47 found in dump 47 pages 10782 three-word sequences 1270932
+benchmark books not found: []
+test set columns: ['image', 'text', 'n_graphemes', 'line_image', 'slug', 'source_file']
+Traceback (most recent call last):
+  File "/scratch/pgopalan/telugu_base_model/scripts/ocr/audit_lines.py", line 51, in <module>
+    n += 1; tp.add((r["source_file"], r["page_no"])); lat += not telugu_only(r["text"])
+                                      ~^^^^^^^^^^^
+KeyError: 'page_no'

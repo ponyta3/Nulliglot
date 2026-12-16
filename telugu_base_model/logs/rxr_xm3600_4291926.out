@@ -1,0 +1,36 @@
+
+Lmod is automatically replacing "gnu9/9.3.0" with "gnu12/12.3.0".
+
+
+Inactive Modules:
+  1) hwloc/2.1.0     2) libfabric     3) ucx
+
+The following have been reloaded with a version change:
+  1) openmpi4/4.0.4 => openmpi4/4.1.6-a2
+
+Sun Dec  6 10:58:13 EST 2026
+fetched https://storage.googleapis.com/rxr-data/rxr_train_guide.jsonl.gz 75628389
+fetched https://storage.googleapis.com/rxr-data/rxr_val_seen_guide.jsonl.gz 8347604
+fetched https://storage.googleapis.com/rxr-data/rxr_val_unseen_guide.jsonl.gz 12531576
+fetched https://storage.googleapis.com/rxr-data/rxr_test_standard_public_guide.jsonl.gz 2021779
+fetched https://storage.googleapis.com/rxr-data/rxr_test_challenge_public_guide.jsonl.gz 2001884
+file	directions_kept	directions_read	dropped_not_Telugu	paths	words_kept	words_read
+rxr_train	8808	26429	4	8812	479235	1457517
+rxr_val_seen	992	2976	0	992	54794	165220
+rxr_val_unseen	1517	4550	0	1517	81220	245146
+rxr_test_standard	1361	4082	0	1361	76761	233909
+rxr_test_challenge	1321	3962	0	1321	76533	230601
+total	13999	41999	4	14003	768543	2332393
+
+fetched https://google.github.io/crossmodal-3600/web-data/captions.zip 16778794
+file	captions_kept	captions_read	dropped_malformed	dropped_same_text_already_written	pictures	words_kept	words_read
+captions	7059	7200	3	138	3600	50135	50948
+
+   76533 /scratch/pgopalan/telugu_base_model/data/clean/rxr/rxr_test_challenge.txt
+   76761 /scratch/pgopalan/telugu_base_model/data/clean/rxr/rxr_test_standard.txt
+  479235 /scratch/pgopalan/telugu_base_model/data/clean/rxr/rxr_train.txt
+   54794 /scratch/pgopalan/telugu_base_model/data/clean/rxr/rxr_val_seen.txt
+   81220 /scratch/pgopalan/telugu_base_model/data/clean/rxr/rxr_val_unseen.txt
+   50135 /scratch/pgopalan/telugu_base_model/data/clean/xm3600/captions.txt
+  818678 total
+Sun Dec  6 10:58:28 EST 2026

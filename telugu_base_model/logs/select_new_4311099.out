@@ -1,0 +1,19 @@
+
+Lmod is automatically replacing "gnu9/9.3.0" with "gnu12/12.3.0".
+
+
+Inactive Modules:
+  1) hwloc/2.1.0     2) libfabric     3) ucx
+
+The following have been reloaded with a version change:
+  1) openmpi4/4.0.4 => openmpi4/4.1.6-a2
+
+in	327 files	1229495 words
+out: 	72 files	17091 words
+out: already in the cleaned text	2 files	9452 words
+out: no text kept	37 files	0 words
+in	92 files	435317 words
+out: already in the cleaned text	21 files	239903 words
+out: shared	4 files	33508 words
+1229495
+435317

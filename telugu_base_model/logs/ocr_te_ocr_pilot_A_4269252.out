@@ -1,0 +1,73 @@
+NVIDIA A100-SXM4-40GB, 40960 MiB
+reader A: char units, 133 outputs, 13.4 million weights, cuda
+validation lines 2419 test lines 1042
+first batch: 81 lines, width 1344, ink share 0.155
+/scratch/pgopalan/telugu_base_model/scripts/ocr/train_ocr.py:268: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  scaler.step(opt); scaler.update(); sched.step()
+step 100 loss 7.5274 lr 3.37e-04 307 lines/s
+step 200 loss 5.5616 lr 6.70e-04 359 lines/s
+step 300 loss 4.8874 lr 1.00e-03 384 lines/s
+step 400 loss 4.4916 lr 9.97e-04 409 lines/s
+step 500 loss 4.1024 | validation: 63.77% characters, 105.81% words wrong, 0.0% lines exact | test: 61.81% / 103.70% / 0.0% | 403 lines/s
+   print: సాగిస్తున్నాడు. 
+   read:  కగన్నమగ
+   print: బడినవి. 
+   read:  వదనన
+   print: అర్థమగుటలేదు. 
+   read:  పర్నగవతమ.
+step 600 loss 1.4263 lr 9.70e-04 457 lines/s
+step 700 loss 1.1812 lr 9.48e-04 463 lines/s
+step 800 loss 0.9803 lr 9.19e-04 466 lines/s
+step 900 loss 0.8210 lr 8.85e-04 463 lines/s
+step 1000 loss 0.7055 | validation: 12.44% characters, 62.38% words wrong, 2.5% lines exact | test: 11.13% / 56.16% / 3.6% | 446 lines/s
+   print: సాగిస్తున్నాడు. 
+   read:  సాగిప్తున్నాడు.
+   print: బడినవి. 
+   read:  బడినవి,
+   print: అర్థమగుటలేదు. 
+   read:  అర్థమగుటతేదు.
+step 1100 loss 0.3693 lr 8.03e-04 476 lines/s
+step 1200 loss 0.2965 lr 7.55e-04 479 lines/s
+step 1300 loss 0.2556 lr 7.04e-04 490 lines/s
+step 1400 loss 0.2275 lr 6.51e-04 485 lines/s
+step 1500 loss 0.2059 | validation: 4.81% characters, 31.89% words wrong, 19.5% lines exact | test: 4.87% / 29.79% / 22.4% | 459 lines/s
+   print: సాగిస్తున్నాడు. 
+   read:  సాగిస్తున్నాడు.
+   print: బడినవి. 
+   read:  బడినవి.
+   print: అర్థమగుటలేదు. 
+   read:  అర్థమగుటలేదు.
+step 1600 loss 0.1181 lr 5.38e-04 476 lines/s
+step 1700 loss 0.1103 lr 4.82e-04 486 lines/s
+step 1800 loss 0.1124 lr 4.25e-04 471 lines/s
+step 1900 loss 0.1101 lr 3.69e-04 483 lines/s
+step 2000 loss 0.1162 | validation: 2.95% characters, 22.20% words wrong, 38.5% lines exact | test: 2.99% / 20.38% / 45.0% | 460 lines/s
+   print: సాగిస్తున్నాడు. 
+   read:  సాగిస్తున్నాడు.
+   print: బడినవి. 
+   read:  బడినవి.
+   print: అర్థమగుటలేదు. 
+   read:  అర్థమగుటలేదు.
+step 2100 loss 0.0939 lr 2.65e-04 492 lines/s
+step 2200 loss 0.0886 lr 2.17e-04 493 lines/s
+step 2300 loss 0.0842 lr 1.74e-04 499 lines/s
+step 2400 loss 0.0794 lr 1.35e-04 484 lines/s
+step 2500 loss 0.0767 | validation: 2.82% characters, 22.39% words wrong, 39.8% lines exact | test: 2.65% / 18.44% / 51.0% | 457 lines/s
+   print: సాగిస్తున్నాడు. 
+   read:  సాగిస్తున్నాడు.
+   print: బడినవి. 
+   read:  బడినవి.
+   print: అర్థమగుటలేదు. 
+   read:  అర్థమగుటలేదు.
+step 2600 loss 0.0603 lr 7.21e-05 527 lines/s
+step 2700 loss 0.0663 lr 4.96e-05 483 lines/s
+step 2800 loss 0.0641 lr 3.32e-05 483 lines/s
+step 2900 loss 0.0652 lr 2.33e-05 491 lines/s
+step 3000 loss 0.0654 | validation: 2.46% characters, 19.91% words wrong, 43.2% lines exact | test: 2.36% / 16.73% / 54.7% | 469 lines/s
+   print: సాగిస్తున్నాడు. 
+   read:  సాగిస్తున్నాడు.
+   print: బడినవి. 
+   read:  బడినవి.
+   print: అర్థమగుటలేదు. 
+   read:  అర్థమగుటలేదు.
+finished 3000 steps; best validation character error 2.456 at step 3000

@@ -1,0 +1,11 @@
+1038 books to look for
+Traceback (most recent call last):
+  File "/scratch/pgopalan/telugu_base_model/scripts/ocr/wsun_ia.py", line 114, in <module>
+    main()
+  File "/scratch/pgopalan/telugu_base_model/scripts/ocr/wsun_ia.py", line 80, in main
+    lines = source_lines(sorted(set(names.values())))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/scratch/pgopalan/telugu_base_model/scripts/ocr/wsun_ia.py", line 54, in source_lines
+    if name: out[name] = " ".join(str(v.get("value", "")) for v in meta.values())
+                                                                   ^^^^^^^^^^^
+AttributeError: 'list' object has no attribute 'values'

@@ -1,0 +1,49 @@
+no	book	year	held_out	page	ground_truth	ocr	judgement	note
+1	b40	1982	True	0039	లౌకిక	53 లొకిక	real OCR error	OCR read ౌ as ొ; also footnote mark 53 that Wikisource moves to a ref
+2	b15	1930	True	0023	త్య్రక్షం	త్ర్యక్షం	ground truth differs from scan	Wikisource typo త్య్ర for త్ర్య
+3	b41	1985	True	0152		౧౫	convention / cleaning / scoring artefact	printed verse number not in ground truth
+4	b30	1954	True	0052	నొప్పిన సౌబలసైంధవాదులున్ నిర్జరనాథసన్నిభుఁడు	నొప్పినసౌబలసైంధవాదులున్ నిర్జరనాధసన్నిభుఁడు	real OCR error	థ read as ధ (image not fully clear)
+5	b11	1937	False	0090	హిందూస్థాన	హిందుస్థాన	ground truth differs from scan	Wikisource హిందూ, scan హిందు
+6	b20	1942	False	0109	దురవస్థం దెచ్చి పెట్టితిని నాథాఁ	దురవస్థఁ దెచ్చిపెట్టితివి నాథా	ground truth differs from scan	Wikisource differs in three words; OCR matches scan
+7	b39	1987	False	0188	మాయెుక్క	మాయొక్క	ground truth differs from scan	Wikisource typed ొ as ె+ు
+8	b24	1955	False	0020	చెప్పదొడగెను	చెప్పఁ	ground truth differs from scan	arasunna dropped in Wikisource
+9	b34	1965	False	0055	నుపయోగించుటా	నుపయోగించుట	ground truth differs from scan	Wikisource adds a long vowel
+10	b25	1956	False	0120	ధైర్యమవలంబింపుము వెరవకుము	ధైర్యమనలంబింపుము వెరవ ఈము	real OCR error	వ→న, కు→ఈ
+11	b01	1911	False	0070	కారక పరిచ్ఛేదము 1	చ్ఛే ద ము	letter-spacing format	letter-spaced heading
+12	b35	1968	True	0074	భ్రమరించెఁ	Lealభ్రమరించెఁ	convention / cleaning / scoring artefact	printed marker [196] not in ground truth
+13	b14	1939	True	0020	ముష్పదాఱంగుళ	ముప్పదాఱంగుళ	ground truth differs from scan	Wikisource typo ష్ప for ప్ప
+14	b23	1949	True	0044	మెఱయున్	ఱయున్	real OCR error	verse line start lost (line segmentation)
+15	b33	1962	False	0017	కుపక్రమింపలేదు	తుపక్రమింపలేదు	real OCR error	కు→తు
+16	b05	1909	False	0183	ఉపఖాండములును గూడ	ఉపకాండములునుగూడ	ground truth differs from scan	Wikisource typo ఖా for కా
+17	b04	1913	False	0133	కూతు	కూఁతు	ground truth differs from scan	arasunna dropped in Wikisource
+18	b27	1952	False	0053	గాళ్ళు	గాళ్లు	ground truth differs from scan	Wikisource ళ్ళ, scan ళ్ల
+19	b28	1954	True	0025	ఎత్తైనగోడలు	ఎత్తెనగోడలు	real OCR error	ై read as ె
+20	b42	1971	True	0118	జంపకొనియైన	జంపుకొనియైన	ground truth differs from scan	Wikisource typo
+21	b13	1930	False	0012	సర్వేశుఁ బ్రార్థించెదన్	సర్వేశుఁబ్రార్థించెదన్ 4	real OCR error	stray digit inserted by OCR
+22	b29	1959	True	0248	అధ్యక్ష	అధ్యక్షు	ground truth differs from scan	Wikisource dropped ు
+23	b07	1929	False	0071	ఉపనిషత్తులచే	ఉప శిషత్తులచే	real OCR error	ని→శి
+24	b02	1926	False	0190	యలలచే	యలచే	ground truth differs from scan	Wikisource emends a printer's slip
+25	b09	1939	True	0088	2	౨	convention / cleaning / scoring artefact	Telugu numeral in scan, Arabic in Wikisource
+26	b32	1962	False	0028	హయత్బక్ష్బేగమ్ అనునావెు	హయత్ బక్ష్ బేగమ్ అనునామె	ground truth differs from scan	Wikisource typed మె as వె+ు and used zero-width joins
+27	b43	2003	False	0036	యిప్రాయేలు	యిస్రాయేలు	ground truth differs from scan	Wikisource typo ప్రా for స్రా
+28	b16	1937	True	0065	కైన గాంచ నశక్యంబు	క్తీ క క్యంబు	real OCR error	low-resolution verse line misread
+29	b47	2014	False	0153	కంటకనందానం 102	కంటకనందనం	ground truth differs from scan	Wikisource typo
+30	b44	2007	False	0140	73		real OCR error	OCR dropped footnote number
+31	b06	1901	True	0132		381 సీ	convention / cleaning / scoring artefact	verse number and metre label sit in template fields the cleaner drops
+32	b36	1967	True	0041	కన్నుండఁగఁ	కమ్నండఁగఁ	real OCR error	న్ను→మ్న
+33	b08	1923	True	0117	తిరుపతిమార్గమేగాక	తిరుపతిమార్గమెగాక	ground truth differs from scan	Wikisource emends ె to ే
+34	b19	1947	False	0035	జీర్ణపద్దతి	జీర్ఘపద్ధతి	both OCR error and ground-truth error	OCR ర్ణ→ర్ఘ and Wikisource ద్ద for ద్ధ in the same phrase
+35	b26	1952	False	0048	గుంటూరివారియెడల	గుంటూరువారియెడల	ground truth differs from scan	Wikisource typo
+36	b03	1917	False	0033	వలనుపడని	వలను పడీని	real OCR error	డ→డీ
+37	b21	1943	True	0207	భారతాభారతారూపక మర్యాదలను	భారతాభారతరూపక మర్యాద లను	ground truth differs from scan	Wikisource adds a vowel
+38	b45	2018	True	0077	లాభములు	లాభముల	ground truth differs from scan	Wikisource adds ు
+39	b38	1988	False	0087		మన	ground truth differs from scan	word missing in Wikisource
+40	b31	1962	False	0053	13	39	convention / cleaning / scoring artefact	running header aligned to a verse number
+41	b18	1948	False	0017	ఆ వసూలు	అవసూలు	real OCR error	ఆ→అ
+42	b46	2024	True	0019	వర్గాలు	వరాలు	real OCR error	crop did not show the word; counted as OCR error
+43	b37	1962	True	0067	డవ్యయుం డార్తవరదుఁ	డన్యయుం డార్త వరదుఁ	real OCR error	వ్య→న్య
+44	b12	1933	False	0596	వెతలఁ	చెతలఁ	real OCR error	వె→చె
+45	b17	1945	False	0047	చీపురుతో వూడ్చుము	చీవురుతో పూడ్చుము	real OCR error	ప/వ confused twice
+46	b10	1932	False	0057	సమానముగాయుండిన	సహోనముగాయుండిన	real OCR error	మా→హో on a degraded line
+47	b22	1943	True	0176	అరణ్య	ఆరణ్య	real OCR error	అ→ఆ
+48	b20	1942	False	0072	బానిసగా దెగ నమ్ముకొందునే	బానిసగాఁ దెగనమ్మికొందునే	ground truth differs from scan	Wikisource differs in two words; OCR matches scan

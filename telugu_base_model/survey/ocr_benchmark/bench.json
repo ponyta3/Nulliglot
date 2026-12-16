@@ -1,0 +1,2211 @@
+{
+ "b01": {
+  "index": "Balavyakaranamu018417mbp.pdf",
+  "title": "బాల వ్యాకరణము",
+  "author": "పరవస్తు చిన్నయ సూరి",
+  "year": 1911,
+  "year_raw": "1911",
+  "stratum": "pre-1930",
+  "genre_auto": "prose",
+  "poem_word_share": 0.0,
+  "q3": 6,
+  "q4": 65,
+  "repo": "commons",
+  "pages": {
+   "0035": {
+    "w": 3840,
+    "h": 5749,
+    "colour": "L",
+    "gt_words": 98
+   },
+   "0056": {
+    "w": 3840,
+    "h": 6115,
+    "colour": "L",
+    "gt_words": 86
+   },
+   "0070": {
+    "w": 3840,
+    "h": 5765,
+    "colour": "L",
+    "gt_words": 84
+   },
+   "0075": {
+    "w": 3840,
+    "h": 5799,
+    "colour": "L",
+    "gt_words": 93
+   },
+   "0080": {
+    "w": 3840,
+    "h": 5826,
+    "colour": "L",
+    "gt_words": 89
+   }
+  },
+  "held_out": false,
+  "hf_train_overlap": 0.241
+ },
+ "b02": {
+  "index": "Aandhra deishamu videisha yaatrikulu.pdf",
+  "title": "ఆంధ్రదేశము విదేశయాత్రికులు",
+  "author": "భావరాజు వేంకటకృష్ణరావు",
+  "year": 1926,
+  "year_raw": "1926",
+  "stratum": "pre-1930",
+  "genre_auto": "prose",
+  "poem_word_share": 0.0,
+  "q3": 0,
+  "q4": 210,
+  "repo": "commons",
+  "pages": {
+   "0038": {
+    "w": 3840,
+    "h": 5430,
+    "colour": "L",
+    "gt_words": 105
+   },
+   "0072": {
+    "w": 3840,
+    "h": 5430,
+    "colour": "L",
+    "gt_words": 100
+   },
+   "0109": {
+    "w": 3840,
+    "h": 5430,
+    "colour": "L",
+    "gt_words": 109
+   },
+   "0147": {
+    "w": 3840,
+    "h": 5430,
+    "colour": "L",
+    "gt_words": 92
+   },
+   "0190": {
+    "w": 3840,
+    "h": 5430,
+    "colour": "L",
+    "gt_words": 91
+   }
+  },
+  "held_out": false,
+  "hf_train_overlap": 0.481
+ },
+ "b03": {
+  "index": "Srivemanayogijiv00unknsher.pdf",
+  "title": "శ్రీ వేమనయోగి జీవితము",
+  "author": "పంచాగ్నుల ఆదినారాయణ శాస్త్రి",
+  "year": 1917,
+  "year_raw": "1917",
+  "stratum": "pre-1930",
+  "genre_auto": "prose",
+  "poem_word_share": 0.0,
+  "q3": 0,
+  "q4": 39,
+  "repo": "commons",
+  "pages": {
+   "0010": {
+    "w": 3840,
+    "h": 6239,
+    "colour": "L",
+    "gt_words": 85
+   },
+   "0016": {
+    "w": 3840,
+    "h": 6262,
+    "colour": "L",
+    "gt_words": 82
+   },
+   "0021": {
+    "w": 3840,
+    "h": 6156,
+    "colour": "L",
+    "gt_words": 93
+   },
+   "0027": {
+    "w": 3840,
+    "h": 6191,
+    "colour": "L",
+    "gt_words": 83
+   },
+   "0033": {
+    "w": 3840,
+    "h": 6275,
+    "colour": "L",
+    "gt_words": 88
+   }
+  },
+  "held_out": false,
+  "hf_train_overlap": 0.404
+ },
+ "b04": {
+  "index": "Ben'jaminu phraan'klinu jiivita charitramu.pdf",
+  "title": "బెంజమిను ఫ్రాంక్లిను జీవితచరిత్రము",
+  "author": "పసుమర్తి శ్రీనివాసరావు",
+  "year": 1913,
+  "year_raw": "1913",
+  "stratum": "pre-1930",
+  "genre_auto": "prose",
+  "poem_word_share": 0.0,
+  "q3": 8,
+  "q4": 140,
+  "repo": "commons",
+  "pages": {
+   "0033": {
+    "w": 3840,
+    "h": 5430,
+    "colour": "L",
+    "gt_words": 107
+   },
+   "0057": {
+    "w": 3840,
+    "h": 5430,
+    "colour": "L",
+    "gt_words": 90
+   },
+   "0080": {
+    "w": 3840,
+    "h": 5430,
+    "colour": "L",
+    "gt_words": 94
+   },
+   "0105": {
+    "w": 3840,
+    "h": 5430,
+    "colour": "L",
+    "gt_words": 100
+   },
+   "0133": {
+    "w": 3840,
+    "h": 5430,
+    "colour": "L",
+    "gt_words": 105
+   }
+  },
+  "held_out": false,
+  "hf_train_overlap": 0.526
+ },
+ "b05": {
+  "index": "Jeevasastra Samgrahamu.pdf",
+  "title": "జీవశాస్త్ర సంగ్రహము",
+  "author": "ఆచంట లక్ష్మీపతి",
+  "year": 1909,
+  "year_raw": "1909",
+  "stratum": "pre-1930",
+  "genre_auto": "prose",
+  "poem_word_share": 0.0,
+  "q3": 6,
+  "q4": 396,
+  "repo": "commons",
+  "pages": {
+   "0063": {
+    "w": 3840,
+    "h": 5430,
+    "colour": "L",
+    "gt_words": 105
+   },
+   "0124": {
+    "w": 3840,
+    "h": 5430,
+    "colour": "L",
+    "gt_words": 97
+   },
+   "0183": {
+    "w": 3840,
+    "h": 5430,
+    "colour": "L",
+    "gt_words": 110
+   },
+   "0242": {
+    "w": 3840,
+    "h": 5430,
+    "colour": "L",
+    "gt_words": 111
+   },
+   "0339": {
+    "w": 3840,
+    "h": 5430,
+    "colour": "L",
+    "gt_words": 111
+   }
+  },
+  "held_out": false,
+  "hf_train_overlap": 0.538
+ },
+ "b06": {
+  "index": "బ్రహ్మోత్తరఖండము (శ్రీధరమల్లె వేంకటరామార్యుఁడు).pdf",
+  "title": "బ్రహ్మోత్తరఖండము",
+  "author": "శ్రీధరమల్లె వేంకటరామార్యుడు",
+  "year": 1901,
+  "year_raw": "1901",
+  "stratum": "pre-1930",
+  "genre_auto": "verse",
+  "poem_word_share": 0.99,
+  "q3": 3,
+  "q4": 353,
+  "repo": "commons",
+  "pages": {
+   "0072": {
+    "w": 3840,
+    "h": 5588,
+    "colour": "L",
+    "gt_words": 88
+   },
+   "0132": {
+    "w": 3840,
+    "h": 5588,
+    "colour": "L",
+    "gt_words": 82
+   },
+   "0194": {
+    "w": 3840,
+    "h": 5588,
+    "colour": "L",
+    "gt_words": 83
+   },
+   "0257": {
+    "w": 3840,
+    "h": 5588,
+    "colour": "L",
+    "gt_words": 89
+   },
+   "0315": {
+    "w": 3840,
+    "h": 5588,
+    "colour": "L",
+    "gt_words": 92
+   }
+  },
+  "held_out": true,
+  "hf_train_overlap": 0.0
+ },
+ "b07": {
+  "index": "Saundarya-Lahari.pdf",
+  "title": "సౌందర్యలహరి (వావిళ్ల, 1929)",
+  "author": "రచయిత:ఆది శంకరాచార్యులు",
+  "year": 1929,
+  "year_raw": "1929",
+  "stratum": "pre-1930",
+  "genre_auto": "mixed",
+  "poem_word_share": 0.17,
+  "q3": 0,
+  "q4": 76,
+  "repo": "commons",
+  "pages": {
+   "0022": {
+    "w": 3840,
+    "h": 5673,
+    "colour": "L",
+    "gt_words": 114
+   },
+   "0034": {
+    "w": 3840,
+    "h": 5673,
+    "colour": "L",
+    "gt_words": 131
+   },
+   "0046": {
+    "w": 3840,
+    "h": 5673,
+    "colour": "L",
+    "gt_words": 116
+   },
+   "0059": {
+    "w": 3840,
+    "h": 5673,
+    "colour": "L",
+    "gt_words": 136
+   },
+   "0071": {
+    "w": 3840,
+    "h": 5673,
+    "colour": "L",
+    "gt_words": 127
+   }
+  },
+  "held_out": false,
+  "hf_train_overlap": 0.409
+ },
+ "b08": {
+  "index": "తిరుమల తిరుపతి యాత్ర.pdf",
+  "title": "తిరుమల తిరుపతి యాత్ర",
+  "author": "ఎన్ వి లక్ష్మీనరసింహారావు",
+  "year": 1923,
+  "year_raw": "1923",
+  "stratum": "pre-1930",
+  "held_out": true,
+  "hf_train_overlap": 0.0,
+  "genre_auto": "prose",
+  "poem_word_share": 0.05,
+  "q3": 0,
+  "q4": 166,
+  "repo": "commons",
+  "pages": {
+   "0035": {
+    "w": 3840,
+    "h": 5441,
+    "colour": "L",
+    "gt_words": 94
+   },
+   "0062": {
+    "w": 3840,
+    "h": 5441,
+    "colour": "L",
+    "gt_words": 115
+   },
+   "0088": {
+    "w": 3840,
+    "h": 5441,
+    "colour": "L",
+    "gt_words": 129
+   },
+   "0117": {
+    "w": 3840,
+    "h": 5441,
+    "colour": "L",
+    "gt_words": 105
+   },
+   "0152": {
+    "w": 3840,
+    "h": 5441,
+    "colour": "L",
+    "gt_words": 119
+   }
+  }
+ },
+ "b09": {
+  "index": "Venkata Ramareddy Jeevita Charitra Pratapa Reddy 1891.pdf",
+  "title": "రాజా బహద్దరు వేంకట రామారెడ్డి జీవితచరిత్ర",
+  "author": "రచయిత:సురవరం ప్రతాపరెడ్డి",
+  "year": 1891,
+  "year_raw": "1891",
+  "stratum": "pre-1930",
+  "held_out": true,
+  "hf_train_overlap": 0.0,
+  "genre_auto": "prose",
+  "poem_word_share": 0.04,
+  "q3": 0,
+  "q4": 262,
+  "repo": "commons",
+  "pages": {
+   "0047": {
+    "w": 3840,
+    "h": 5728,
+    "colour": "L",
+    "gt_words": 132
+   },
+   "0088": {
+    "w": 3840,
+    "h": 5728,
+    "colour": "L",
+    "gt_words": 99
+   },
+   "0128": {
+    "w": 3840,
+    "h": 5728,
+    "colour": "L",
+    "gt_words": 107
+   },
+   "0176": {
+    "w": 3840,
+    "h": 5728,
+    "colour": "L",
+    "gt_words": 115
+   },
+   "0231": {
+    "w": 3840,
+    "h": 5728,
+    "colour": "L",
+    "gt_words": 118
+   }
+  }
+ },
+ "b10": {
+  "index": "Adhunikarajyanga025633mbp.pdf",
+  "title": "ఆధునిక రాజ్యాంగ సంస్థలు",
+  "author": "కొండా వెంకటప్పయ్య",
+  "year": 1932,
+  "year_raw": "1932",
+  "stratum": "1930s",
+  "held_out": false,
+  "hf_train_overlap": 0.36,
+  "genre_auto": "prose",
+  "poem_word_share": 0.0,
+  "q3": 175,
+  "q4": 162,
+  "repo": "commons",
+  "pages": {
+   "0031": {
+    "w": 3840,
+    "h": 5406,
+    "colour": "L",
+    "gt_words": 86
+   },
+   "0057": {
+    "w": 3840,
+    "h": 5530,
+    "colour": "L",
+    "gt_words": 85
+   },
+   "0085": {
+    "w": 3840,
+    "h": 5556,
+    "colour": "L",
+    "gt_words": 83
+   },
+   "0144": {
+    "w": 3840,
+    "h": 5638,
+    "colour": "L",
+    "gt_words": 92
+   },
+   "0154": {
+    "w": 3840,
+    "h": 5735,
+    "colour": "L",
+    "gt_words": 81
+   }
+  }
+ },
+ "b11": {
+  "index": "Andhra bhasha charitramu part 1.pdf",
+  "title": "ఆంధ్ర భాషా చరిత్రము 1-వ భాగము",
+  "author": "చిలుకూరి నారాయణరావు",
+  "year": 1937,
+  "year_raw": "1937",
+  "stratum": "1930s",
+  "held_out": false,
+  "hf_train_overlap": 0.554,
+  "genre_auto": "prose",
+  "poem_word_share": 0.05,
+  "q3": 5,
+  "q4": 467,
+  "repo": "commons",
+  "pages": {
+   "0090": {
+    "w": 3840,
+    "h": 5430,
+    "colour": "L",
+    "gt_words": 200
+   },
+   "0178": {
+    "w": 3840,
+    "h": 5430,
+    "colour": "L",
+    "gt_words": 166
+   },
+   "0263": {
+    "w": 3840,
+    "h": 5430,
+    "colour": "L",
+    "gt_words": 174
+   },
+   "0737": {
+    "w": 3840,
+    "h": 5430,
+    "colour": "L",
+    "gt_words": 117
+   },
+   "0801": {
+    "w": 3840,
+    "h": 5430,
+    "colour": "L",
+    "gt_words": 188
+   }
+  }
+ },
+ "b12": {
+  "index": "2015.373190.Athma-Charitramu.pdf",
+  "title": "ఆత్మచరిత్రము",
+  "author": "రాయసం వెంకట శివుడు",
+  "year": 1933,
+  "year_raw": "1933",
+  "stratum": "1930s",
+  "held_out": false,
+  "hf_train_overlap": 0.562,
+  "genre_auto": "prose",
+  "poem_word_share": 0.0,
+  "q3": 4,
+  "q4": 669,
+  "repo": "commons",
+  "pages": {
+   "0108": {
+    "w": 3840,
+    "h": 5962,
+    "colour": "L",
+    "gt_words": 132
+   },
+   "0226": {
+    "w": 3840,
+    "h": 5962,
+    "colour": "L",
+    "gt_words": 120
+   },
+   "0349": {
+    "w": 3840,
+    "h": 5962,
+    "colour": "L",
+    "gt_words": 134
+   },
+   "0472": {
+    "w": 3840,
+    "h": 5962,
+    "colour": "L",
+    "gt_words": 132
+   },
+   "0596": {
+    "w": 3840,
+    "h": 5962,
+    "colour": "L",
+    "gt_words": 121
+   }
+  }
+ },
+ "b13": {
+  "index": "Kankanamu020631mbp.pdf",
+  "title": "కంకణము",
+  "author": "భోగరాజు నారాయణమూర్తి",
+  "year": 1930,
+  "year_raw": "1930",
+  "stratum": "1930s",
+  "held_out": false,
+  "hf_train_overlap": 0.473,
+  "genre_auto": "verse",
+  "poem_word_share": 0.98,
+  "q3": 0,
+  "q4": 37,
+  "repo": "commons",
+  "pages": {
+   "0012": {
+    "w": 3840,
+    "h": 5797,
+    "colour": "L",
+    "gt_words": 89
+   },
+   "0016": {
+    "w": 3840,
+    "h": 5654,
+    "colour": "L",
+    "gt_words": 82
+   },
+   "0021": {
+    "w": 3840,
+    "h": 5774,
+    "colour": "L",
+    "gt_words": 80
+   },
+   "0024": {
+    "w": 3840,
+    "h": 5656,
+    "colour": "L",
+    "gt_words": 87
+   },
+   "0032": {
+    "w": 3840,
+    "h": 5743,
+    "colour": "L",
+    "gt_words": 86
+   }
+  }
+ },
+ "b14": {
+  "index": "నీతి రత్నాకరము.pdf",
+  "title": "నీతి రత్నాకరము",
+  "author": "జనమంచి శేషాద్రి శర్మ",
+  "year": 1939,
+  "year_raw": "1939",
+  "stratum": "1930s",
+  "held_out": true,
+  "hf_train_overlap": 0.0,
+  "genre_auto": "prose",
+  "poem_word_share": 0.0,
+  "q3": 24,
+  "q4": 90,
+  "repo": "commons",
+  "pages": {
+   "0020": {
+    "w": 3840,
+    "h": 5719,
+    "colour": "L",
+    "gt_words": 139
+   },
+   "0036": {
+    "w": 3840,
+    "h": 5719,
+    "colour": "L",
+    "gt_words": 125
+   },
+   "0052": {
+    "w": 3840,
+    "h": 5719,
+    "colour": "L",
+    "gt_words": 120
+   },
+   "0069": {
+    "w": 3840,
+    "h": 5719,
+    "colour": "L",
+    "gt_words": 133
+   },
+   "0087": {
+    "w": 3840,
+    "h": 5719,
+    "colour": "L",
+    "gt_words": 116
+   }
+  }
+ },
+ "b15": {
+  "index": "శ్రీ శివ స్తోత్ర మాల.pdf",
+  "title": "శ్రీ శివ స్తోత్ర మాల.pdf",
+  "author": "ఆది శంకరులు",
+  "year": 1930,
+  "year_raw": "1930",
+  "stratum": "1930s",
+  "held_out": true,
+  "hf_train_overlap": 0.0,
+  "genre_auto": "verse",
+  "poem_word_share": 1.02,
+  "q3": 4,
+  "q4": 69,
+  "repo": "commons",
+  "pages": {
+   "0023": {
+    "w": 3840,
+    "h": 4969,
+    "colour": "RGB",
+    "gt_words": 133
+   },
+   "0041": {
+    "w": 3840,
+    "h": 4969,
+    "colour": "RGB",
+    "gt_words": 131
+   },
+   "0052": {
+    "w": 3840,
+    "h": 4969,
+    "colour": "L",
+    "gt_words": 109
+   },
+   "0059": {
+    "w": 3840,
+    "h": 4969,
+    "colour": "L",
+    "gt_words": 110
+   },
+   "0067": {
+    "w": 3840,
+    "h": 4969,
+    "colour": "L",
+    "gt_words": 117
+   }
+  }
+ },
+ "b16": {
+  "index": "శ్రీవేంకటాచలమాహాత్మ్యము (తఱిగొండ వేంకమాంబ).pdf",
+  "title": "శ్రీవేంకటాచలమాహాత్మ్యము",
+  "author": "తఱిగొండ వేంకమాంబ",
+  "year": 1937,
+  "year_raw": "1937",
+  "stratum": "1930s",
+  "held_out": true,
+  "hf_train_overlap": 0.0,
+  "genre_auto": "verse",
+  "poem_word_share": 1.0,
+  "q3": 331,
+  "q4": 166,
+  "repo": "commons",
+  "pages": {
+   "0035": {
+    "w": 3840,
+    "h": 5477,
+    "colour": "L",
+    "gt_words": 91
+   },
+   "0065": {
+    "w": 3840,
+    "h": 5582,
+    "colour": "L",
+    "gt_words": 107
+   },
+   "0095": {
+    "w": 3840,
+    "h": 5595,
+    "colour": "L",
+    "gt_words": 83
+   },
+   "0121": {
+    "w": 3840,
+    "h": 5661,
+    "colour": "L",
+    "gt_words": 95
+   },
+   "0153": {
+    "w": 3840,
+    "h": 5777,
+    "colour": "L",
+    "gt_words": 99
+   }
+  }
+ },
+ "b17": {
+  "index": "Pranayamamu.pdf",
+  "title": "ప్రాణాయామము",
+  "author": "శివానంద",
+  "year": 1945,
+  "year_raw": "1945",
+  "stratum": "1940s",
+  "held_out": false,
+  "hf_train_overlap": 0.564,
+  "genre_auto": "prose",
+  "poem_word_share": 0.0,
+  "q3": 0,
+  "q4": 134,
+  "repo": "commons",
+  "pages": {
+   "0024": {
+    "w": 3840,
+    "h": 5900,
+    "colour": "L",
+    "gt_words": 130
+   },
+   "0047": {
+    "w": 3840,
+    "h": 5832,
+    "colour": "L",
+    "gt_words": 110
+   },
+   "0070": {
+    "w": 3840,
+    "h": 5986,
+    "colour": "L",
+    "gt_words": 130
+   },
+   "0093": {
+    "w": 3840,
+    "h": 5916,
+    "colour": "L",
+    "gt_words": 138
+   },
+   "0115": {
+    "w": 3840,
+    "h": 5812,
+    "colour": "L",
+    "gt_words": 131
+   }
+  }
+ },
+ "b18": {
+  "index": "Kasi Yatra Chellapilla Venkatasastry.pdf",
+  "title": "కాశీయాత్ర",
+  "author": "చెళ్లపిళ్ల వేంకటశాస్త్రి",
+  "year": 1948,
+  "year_raw": "1948",
+  "stratum": "1940s",
+  "held_out": false,
+  "hf_train_overlap": 0.392,
+  "genre_auto": "prose",
+  "poem_word_share": 0.01,
+  "q3": 47,
+  "q4": 29,
+  "repo": "commons",
+  "pages": {
+   "0013": {
+    "w": 3840,
+    "h": 6009,
+    "colour": "L",
+    "gt_words": 138
+   },
+   "0017": {
+    "w": 3840,
+    "h": 6003,
+    "colour": "L",
+    "gt_words": 136
+   },
+   "0021": {
+    "w": 3840,
+    "h": 5945,
+    "colour": "L",
+    "gt_words": 130
+   },
+   "0025": {
+    "w": 3840,
+    "h": 5883,
+    "colour": "L",
+    "gt_words": 140
+   },
+   "0029": {
+    "w": 3840,
+    "h": 5883,
+    "colour": "L",
+    "gt_words": 127
+   }
+  }
+ },
+ "b19": {
+  "index": "Bharatiyanagarik018597mbp.pdf",
+  "title": "భారతీయ నాగరికతా విస్తరణము",
+  "author": "మారేమండ రామారావు",
+  "year": 1947,
+  "year_raw": "1947",
+  "stratum": "1940s",
+  "held_out": false,
+  "hf_train_overlap": 0.538,
+  "genre_auto": "prose",
+  "poem_word_share": 0.0,
+  "q3": 0,
+  "q4": 92,
+  "repo": "commons",
+  "pages": {
+   "0019": {
+    "w": 3840,
+    "h": 5393,
+    "colour": "L",
+    "gt_words": 144
+   },
+   "0035": {
+    "w": 3840,
+    "h": 5359,
+    "colour": "L",
+    "gt_words": 129
+   },
+   "0051": {
+    "w": 3840,
+    "h": 5561,
+    "colour": "L",
+    "gt_words": 149
+   },
+   "0065": {
+    "w": 3840,
+    "h": 5429,
+    "colour": "L",
+    "gt_words": 123
+   },
+   "0081": {
+    "w": 3840,
+    "h": 5445,
+    "colour": "L",
+    "gt_words": 140
+   }
+  }
+ },
+ "b20": {
+  "index": "Satya harishchandriiyamu.pdf",
+  "title": "సత్య హరిశ్చంద్రీయము",
+  "author": "బలిజేపల్లి లక్ష్మీకాంతం",
+  "year": 1942,
+  "year_raw": "1942",
+  "stratum": "1940s",
+  "held_out": false,
+  "hf_train_overlap": 0.426,
+  "genre_auto": "mixed",
+  "poem_word_share": 0.29,
+  "q3": 6,
+  "q4": 50,
+  "repo": "commons",
+  "pages": {
+   "0072": {
+    "w": 3840,
+    "h": 5430,
+    "colour": "L",
+    "gt_words": 155
+   },
+   "0080": {
+    "w": 3840,
+    "h": 5430,
+    "colour": "L",
+    "gt_words": 136
+   },
+   "0092": {
+    "w": 3840,
+    "h": 5430,
+    "colour": "L",
+    "gt_words": 184
+   },
+   "0101": {
+    "w": 3840,
+    "h": 5430,
+    "colour": "L",
+    "gt_words": 201
+   },
+   "0109": {
+    "w": 3840,
+    "h": 5430,
+    "colour": "L",
+    "gt_words": 204
+   }
+  }
+ },
+ "b21": {
+  "index": "Vedhamu Venkataraya Shastrula Vari Jeevitha Charitra Sangrahamu.pdf",
+  "title": "వేదము వేంకటరాయ శాస్త్రులవారి జీవితచరిత్ర సంగ్రహము",
+  "author": "వేదము వేంకటరాయ శాస్త్రి",
+  "year": 1943,
+  "year_raw": "1943",
+  "stratum": "1940s",
+  "held_out": true,
+  "hf_train_overlap": 0.0,
+  "genre_auto": "prose",
+  "poem_word_share": 0.01,
+  "q3": 0,
+  "q4": 230,
+  "repo": "commons",
+  "pages": {
+   "0044": {
+    "w": 3840,
+    "h": 5430,
+    "colour": "L",
+    "gt_words": 111
+   },
+   "0079": {
+    "w": 3840,
+    "h": 5430,
+    "colour": "L",
+    "gt_words": 105
+   },
+   "0117": {
+    "w": 3840,
+    "h": 5430,
+    "colour": "L",
+    "gt_words": 132
+   },
+   "0169": {
+    "w": 3840,
+    "h": 5430,
+    "colour": "L",
+    "gt_words": 86
+   },
+   "0207": {
+    "w": 3840,
+    "h": 5430,
+    "colour": "L",
+    "gt_words": 96
+   }
+  }
+ },
+ "b22": {
+  "index": "రామాయణ విశేషములు.pdf",
+  "title": "రామాయణ విశేషములు",
+  "author": "సురవరం ప్రతాపరెడ్డి",
+  "year": 1943,
+  "year_raw": "1943",
+  "stratum": "1940s",
+  "held_out": true,
+  "hf_train_overlap": 0.0,
+  "genre_auto": "prose",
+  "poem_word_share": 0.08,
+  "q3": 0,
+  "q4": 336,
+  "repo": "commons",
+  "pages": {
+   "0059": {
+    "w": 3840,
+    "h": 6262,
+    "colour": "L",
+    "gt_words": 169
+   },
+   "0120": {
+    "w": 3840,
+    "h": 6067,
+    "colour": "L",
+    "gt_words": 137
+   },
+   "0176": {
+    "w": 3840,
+    "h": 6169,
+    "colour": "L",
+    "gt_words": 166
+   },
+   "0237": {
+    "w": 3840,
+    "h": 6105,
+    "colour": "L",
+    "gt_words": 131
+   },
+   "0293": {
+    "w": 3840,
+    "h": 6047,
+    "colour": "L",
+    "gt_words": 114
+   }
+  }
+ },
+ "b23": {
+  "index": "Andhra-Bhashabhushanamu.pdf",
+  "title": "ఆంధ్రభాషాభూషణము",
+  "author": "కేతన",
+  "year": 1949,
+  "year_raw": "1949",
+  "stratum": "1940s",
+  "held_out": true,
+  "hf_train_overlap": 0.005,
+  "genre_auto": "verse",
+  "poem_word_share": 0.81,
+  "q3": 0,
+  "q4": 66,
+  "repo": "commons",
+  "pages": {
+   "0020": {
+    "w": 3840,
+    "h": 6061,
+    "colour": "L",
+    "gt_words": 87
+   },
+   "0033": {
+    "w": 3840,
+    "h": 6194,
+    "colour": "L",
+    "gt_words": 80
+   },
+   "0044": {
+    "w": 3840,
+    "h": 6088,
+    "colour": "L",
+    "gt_words": 98
+   },
+   "0049": {
+    "w": 3840,
+    "h": 6013,
+    "colour": "L",
+    "gt_words": 88
+   },
+   "0061": {
+    "w": 3840,
+    "h": 6101,
+    "colour": "L",
+    "gt_words": 90
+   }
+  }
+ },
+ "b24": {
+  "index": "SampurnaNeetiChandrikaPart1.pdf",
+  "title": "సంపూర్ణ నీతిచంద్రిక",
+  "author": "రచయిత:బులుసు సీతారామశాస్త్రి",
+  "year": 1955,
+  "year_raw": "1955",
+  "stratum": "1950s",
+  "held_out": false,
+  "hf_train_overlap": 0.562,
+  "genre_auto": "prose",
+  "poem_word_share": 0.0,
+  "q3": 0,
+  "q4": 104,
+  "repo": "commons",
+  "pages": {
+   "0020": {
+    "w": 3840,
+    "h": 5697,
+    "colour": "L",
+    "gt_words": 102
+   },
+   "0037": {
+    "w": 3840,
+    "h": 5801,
+    "colour": "L",
+    "gt_words": 110
+   },
+   "0054": {
+    "w": 3840,
+    "h": 5706,
+    "colour": "L",
+    "gt_words": 103
+   },
+   "0072": {
+    "w": 3840,
+    "h": 5805,
+    "colour": "L",
+    "gt_words": 100
+   },
+   "0089": {
+    "w": 3840,
+    "h": 5926,
+    "colour": "L",
+    "gt_words": 97
+   }
+  }
+ },
+ "b25": {
+  "index": "Kashi-Majili-Kathalu.pdf",
+  "title": "కాశీమజిలీకథలు",
+  "author": "మధిర సుబ్బన్న దీక్షితులు",
+  "year": 1956,
+  "year_raw": "1956",
+  "stratum": "1950s",
+  "held_out": false,
+  "hf_train_overlap": 0.551,
+  "genre_auto": "prose",
+  "poem_word_share": 0.02,
+  "q3": 0,
+  "q4": 172,
+  "repo": "commons",
+  "pages": {
+   "0031": {
+    "w": 3840,
+    "h": 5804,
+    "colour": "L",
+    "gt_words": 134
+   },
+   "0061": {
+    "w": 3840,
+    "h": 5804,
+    "colour": "L",
+    "gt_words": 113
+   },
+   "0091": {
+    "w": 3840,
+    "h": 5804,
+    "colour": "L",
+    "gt_words": 120
+   },
+   "0120": {
+    "w": 3840,
+    "h": 5804,
+    "colour": "L",
+    "gt_words": 123
+   },
+   "0150": {
+    "w": 3840,
+    "h": 5804,
+    "colour": "L",
+    "gt_words": 121
+   }
+  }
+ },
+ "b26": {
+  "index": "Konda venkatappayya pantulu prathama bhaagamu.pdf",
+  "title": "దేశభక్త కొండ వేంకటప్పయ్య పంతులు స్వీయచరిత్ర",
+  "author": "కొండా వెంకటప్పయ్య",
+  "year": 1952,
+  "year_raw": "1952",
+  "stratum": "1950s",
+  "held_out": false,
+  "hf_train_overlap": 0.515,
+  "genre_auto": "prose",
+  "poem_word_share": 0.0,
+  "q3": 0,
+  "q4": 245,
+  "repo": "commons",
+  "pages": {
+   "0048": {
+    "w": 3840,
+    "h": 5430,
+    "colour": "L",
+    "gt_words": 97
+   },
+   "0090": {
+    "w": 3840,
+    "h": 5430,
+    "colour": "L",
+    "gt_words": 98
+   },
+   "0134": {
+    "w": 3840,
+    "h": 5430,
+    "colour": "L",
+    "gt_words": 100
+   },
+   "0176": {
+    "w": 3840,
+    "h": 5430,
+    "colour": "L",
+    "gt_words": 109
+   },
+   "0222": {
+    "w": 3840,
+    "h": 5430,
+    "colour": "L",
+    "gt_words": 93
+   }
+  }
+ },
+ "b27": {
+  "index": "Sri Ramayanamu Sundara Kanda Katta Varadaraju 1952 251 P 2030020024835.pdf",
+  "title": "శ్రీ రామాయణము, మూడవసంపుటము",
+  "author": "కట్టా వరదరాజు",
+  "year": 1952,
+  "year_raw": "1952",
+  "stratum": "1950s",
+  "held_out": false,
+  "hf_train_overlap": 0.485,
+  "genre_auto": "verse",
+  "poem_word_share": 1.03,
+  "q3": 1,
+  "q4": 220,
+  "repo": "commons",
+  "pages": {
+   "0053": {
+    "w": 3840,
+    "h": 6223,
+    "colour": "L",
+    "gt_words": 93
+   },
+   "0093": {
+    "w": 3840,
+    "h": 6223,
+    "colour": "L",
+    "gt_words": 104
+   },
+   "0134": {
+    "w": 3840,
+    "h": 6223,
+    "colour": "L",
+    "gt_words": 84
+   },
+   "0175": {
+    "w": 3840,
+    "h": 6223,
+    "colour": "L",
+    "gt_words": 90
+   },
+   "0215": {
+    "w": 3840,
+    "h": 6223,
+    "colour": "L",
+    "gt_words": 103
+   }
+  }
+ },
+ "b28": {
+  "index": "ప్రపంచ చరిత్ర - మొదటి భాగము.pdf",
+  "title": "ప్రపంచ చరిత్ర",
+  "author": "రచయిత:జవహర్ లాల్ నెహ్రూ",
+  "year": 1954,
+  "year_raw": "1954",
+  "stratum": "1950s",
+  "held_out": true,
+  "hf_train_overlap": 0.0,
+  "genre_auto": "prose",
+  "poem_word_share": 0.0,
+  "q3": 0,
+  "q4": 108,
+  "repo": "commons",
+  "pages": {
+   "0025": {
+    "w": 3840,
+    "h": 5798,
+    "colour": "L",
+    "gt_words": 162
+   },
+   "0043": {
+    "w": 3840,
+    "h": 5798,
+    "colour": "L",
+    "gt_words": 151
+   },
+   "0062": {
+    "w": 3840,
+    "h": 5798,
+    "colour": "L",
+    "gt_words": 122
+   },
+   "0081": {
+    "w": 3840,
+    "h": 5798,
+    "colour": "L",
+    "gt_words": 155
+   },
+   "0100": {
+    "w": 3840,
+    "h": 5798,
+    "colour": "L",
+    "gt_words": 130
+   }
+  }
+ },
+ "b29": {
+  "index": "Na-Jevitha-Katha-Navyandramu.pdf",
+  "title": "నా జీవిత కథ - నవ్యాంధ్రము",
+  "author": "అయ్యదేవర కాళేశ్వరరావు",
+  "year": 1959,
+  "year_raw": "1959",
+  "stratum": "1950s",
+  "held_out": true,
+  "hf_train_overlap": 0.006,
+  "genre_auto": "prose",
+  "poem_word_share": 0.0,
+  "q3": 192,
+  "q4": 327,
+  "repo": "commons",
+  "pages": {
+   "0062": {
+    "w": 3840,
+    "h": 5846,
+    "colour": "L",
+    "gt_words": 159
+   },
+   "0123": {
+    "w": 3840,
+    "h": 5846,
+    "colour": "L",
+    "gt_words": 152
+   },
+   "0185": {
+    "w": 3840,
+    "h": 5846,
+    "colour": "L",
+    "gt_words": 192
+   },
+   "0248": {
+    "w": 3840,
+    "h": 5846,
+    "colour": "L",
+    "gt_words": 152
+   },
+   "0310": {
+    "w": 3840,
+    "h": 5846,
+    "colour": "L",
+    "gt_words": 166
+   }
+  }
+ },
+ "b30": {
+  "index": "శశిరేఖాపరిణయము.pdf",
+  "title": "శశిరేఖాపరిణయము",
+  "author": "రత్నాకరం అప్పప్ప కవి",
+  "year": 1954,
+  "year_raw": "1954",
+  "stratum": "1950s",
+  "held_out": true,
+  "hf_train_overlap": 0.0,
+  "genre_auto": "verse",
+  "poem_word_share": 1.0,
+  "q3": 0,
+  "q4": 100,
+  "repo": "commons",
+  "pages": {
+   "0018": {
+    "w": 3840,
+    "h": 4969,
+    "colour": "L",
+    "gt_words": 175
+   },
+   "0035": {
+    "w": 3840,
+    "h": 4969,
+    "colour": "L",
+    "gt_words": 208
+   },
+   "0052": {
+    "w": 3840,
+    "h": 4969,
+    "colour": "L",
+    "gt_words": 192
+   },
+   "0069": {
+    "w": 3840,
+    "h": 4969,
+    "colour": "L",
+    "gt_words": 185
+   },
+   "0085": {
+    "w": 3840,
+    "h": 4969,
+    "colour": "L",
+    "gt_words": 166
+   }
+  }
+ },
+ "b31": {
+  "index": "Indrani-Saptasathi-in-Telugu-By-Vasishtha-T-Ganapati-Muni.pdf",
+  "title": "ఇంద్రాణీ సప్తశతీ",
+  "author": "వాసిష్ఠ గణపతిముని (1878–1936)",
+  "year": 1962,
+  "year_raw": "1962",
+  "stratum": "1960s",
+  "held_out": false,
+  "hf_train_overlap": 0.558,
+  "genre_auto": "prose",
+  "poem_word_share": 0.04,
+  "q3": 216,
+  "q4": 56,
+  "repo": "commons",
+  "pages": {
+   "0021": {
+    "w": 3840,
+    "h": 5443,
+    "colour": "RGB",
+    "gt_words": 191
+   },
+   "0029": {
+    "w": 3840,
+    "h": 5916,
+    "colour": "RGB",
+    "gt_words": 113
+   },
+   "0039": {
+    "w": 3840,
+    "h": 5643,
+    "colour": "RGB",
+    "gt_words": 95
+   },
+   "0053": {
+    "w": 3840,
+    "h": 5529,
+    "colour": "RGB",
+    "gt_words": 116
+   },
+   "0061": {
+    "w": 3840,
+    "h": 5623,
+    "colour": "RGB",
+    "gt_words": 126
+   }
+  }
+ },
+ "b32": {
+  "index": "Akkanna Maadannala Charitra Vedamu Venkataraya Sastri.pdf",
+  "title": "అక్కన్న మాదన్నల చరిత్ర",
+  "author": "వేదము వేంకటరాయశాస్త్రి",
+  "year": 1962,
+  "year_raw": "1962",
+  "stratum": "1960s",
+  "held_out": false,
+  "hf_train_overlap": 0.52,
+  "genre_auto": "prose",
+  "poem_word_share": 0.0,
+  "q3": 0,
+  "q4": 138,
+  "repo": "commons",
+  "pages": {
+   "0028": {
+    "w": 3840,
+    "h": 5639,
+    "colour": "L",
+    "gt_words": 101
+   },
+   "0052": {
+    "w": 3840,
+    "h": 5639,
+    "colour": "L",
+    "gt_words": 100
+   },
+   "0076": {
+    "w": 3840,
+    "h": 5639,
+    "colour": "L",
+    "gt_words": 98
+   },
+   "0100": {
+    "w": 3840,
+    "h": 5639,
+    "colour": "L",
+    "gt_words": 108
+   },
+   "0124": {
+    "w": 3840,
+    "h": 5639,
+    "colour": "L",
+    "gt_words": 106
+   }
+  }
+ },
+ "b33": {
+  "index": "2015.497290.chinnayasuuri-jiivitamu.pdf",
+  "title": "చిన్నయసూరి జీవితము, హిందూ ధర్మశాస్త్ర సంగ్రహము",
+  "author": "పరవస్తు చిన్నయసూరి",
+  "year": 1962,
+  "year_raw": "1962",
+  "stratum": "1960s",
+  "held_out": false,
+  "hf_train_overlap": 0.479,
+  "genre_auto": "prose",
+  "poem_word_share": 0.03,
+  "q3": 40,
+  "q4": 74,
+  "repo": "commons",
+  "pages": {
+   "0017": {
+    "w": 3840,
+    "h": 5134,
+    "colour": "L",
+    "gt_words": 95
+   },
+   "0029": {
+    "w": 3840,
+    "h": 5134,
+    "colour": "L",
+    "gt_words": 106
+   },
+   "0041": {
+    "w": 3840,
+    "h": 5134,
+    "colour": "L",
+    "gt_words": 120
+   },
+   "0050": {
+    "w": 3840,
+    "h": 5134,
+    "colour": "L",
+    "gt_words": 113
+   },
+   "0065": {
+    "w": 3840,
+    "h": 5134,
+    "colour": "L",
+    "gt_words": 106
+   }
+  }
+ },
+ "b34": {
+  "index": "Madhavanidanamu.pdf",
+  "title": "మాధవనిదానము",
+  "author": "మాధవకరుడు",
+  "year": 1965,
+  "year_raw": "1965",
+  "stratum": "1960s",
+  "held_out": false,
+  "hf_train_overlap": 0.508,
+  "genre_auto": "prose",
+  "poem_word_share": 0.01,
+  "q3": 15,
+  "q4": 33,
+  "repo": "commons",
+  "pages": {
+   "0043": {
+    "w": 3840,
+    "h": 5767,
+    "colour": "L",
+    "gt_words": 158
+   },
+   "0047": {
+    "w": 3840,
+    "h": 5812,
+    "colour": "L",
+    "gt_words": 186
+   },
+   "0051": {
+    "w": 3840,
+    "h": 5871,
+    "colour": "L",
+    "gt_words": 200
+   },
+   "0055": {
+    "w": 3840,
+    "h": 5632,
+    "colour": "L",
+    "gt_words": 154
+   },
+   "0061": {
+    "w": 3840,
+    "h": 5901,
+    "colour": "L",
+    "gt_words": 193
+   }
+  }
+ },
+ "b35": {
+  "index": "శివరాత్రి మాహాత్మ్యము.pdf",
+  "title": "శివరాత్రిమాహాత్మ్యము",
+  "author": "శ్రీనాథుఁడు",
+  "year": 1968,
+  "year_raw": "1968",
+  "stratum": "1960s",
+  "held_out": true,
+  "hf_train_overlap": 0.0,
+  "genre_auto": "verse",
+  "poem_word_share": 1.42,
+  "q3": 0,
+  "q4": 106,
+  "repo": "commons",
+  "pages": {
+   "0020": {
+    "w": 3840,
+    "h": 5432,
+    "colour": "RGB",
+    "gt_words": 90
+   },
+   "0039": {
+    "w": 3840,
+    "h": 5432,
+    "colour": "RGB",
+    "gt_words": 129
+   },
+   "0058": {
+    "w": 3840,
+    "h": 5432,
+    "colour": "RGB",
+    "gt_words": 101
+   },
+   "0074": {
+    "w": 3840,
+    "h": 5432,
+    "colour": "RGB",
+    "gt_words": 130
+   },
+   "0098": {
+    "w": 3840,
+    "h": 5432,
+    "colour": "RGB",
+    "gt_words": 127
+   }
+  }
+ },
+ "b36": {
+  "index": "విక్రమార్కచరిత్రము.pdf",
+  "title": "విక్రమార్కచరిత్రము",
+  "author": "జక్కనకవి",
+  "year": 1967,
+  "year_raw": "1967",
+  "stratum": "1960s",
+  "held_out": true,
+  "hf_train_overlap": 0.0,
+  "genre_auto": "mixed",
+  "poem_word_share": 0.32,
+  "q3": 288,
+  "q4": 48,
+  "repo": "commons",
+  "pages": {
+   "0011": {
+    "w": 3840,
+    "h": 6182,
+    "colour": "L",
+    "gt_words": 113
+   },
+   "0017": {
+    "w": 3840,
+    "h": 6112,
+    "colour": "L",
+    "gt_words": 137
+   },
+   "0024": {
+    "w": 3840,
+    "h": 6454,
+    "colour": "L",
+    "gt_words": 221
+   },
+   "0034": {
+    "w": 3840,
+    "h": 5867,
+    "colour": "L",
+    "gt_words": 102
+   },
+   "0041": {
+    "w": 3840,
+    "h": 6076,
+    "colour": "L",
+    "gt_words": 144
+   }
+  }
+ },
+ "b37": {
+  "index": "చతుర్వేదసారము (పాల్కుఱికి సోమనాథుడు).pdf",
+  "title": "చతుర్వేదసారము",
+  "author": "పాల్కుఱికి సోమనాథుడు",
+  "year": 1962,
+  "year_raw": "1962",
+  "stratum": "1960s",
+  "held_out": true,
+  "hf_train_overlap": 0.0,
+  "genre_auto": "verse",
+  "poem_word_share": 1.0,
+  "q3": 2,
+  "q4": 161,
+  "repo": "commons",
+  "pages": {
+   "0027": {
+    "w": 3840,
+    "h": 6531,
+    "colour": "L",
+    "gt_words": 86
+   },
+   "0047": {
+    "w": 3840,
+    "h": 6911,
+    "colour": "L",
+    "gt_words": 88
+   },
+   "0067": {
+    "w": 3840,
+    "h": 6719,
+    "colour": "L",
+    "gt_words": 96
+   },
+   "0092": {
+    "w": 3840,
+    "h": 6916,
+    "colour": "L",
+    "gt_words": 84
+   },
+   "0129": {
+    "w": 3840,
+    "h": 6667,
+    "colour": "L",
+    "gt_words": 81
+   }
+  }
+ },
+ "b38": {
+  "index": "Sinhagiri-Vachanamulu.pdf",
+  "title": "సింహగిరి వచనములు",
+  "author": "కృష్ణమాచార్యుడు",
+  "year": 1988,
+  "year_raw": "1988",
+  "stratum": "1970-89",
+  "held_out": false,
+  "hf_train_overlap": 0.567,
+  "genre_auto": "prose",
+  "poem_word_share": 0.0,
+  "q3": 62,
+  "q4": 90,
+  "repo": "commons",
+  "pages": {
+   "0072": {
+    "w": 3840,
+    "h": 5537,
+    "colour": "L",
+    "gt_words": 147
+   },
+   "0087": {
+    "w": 3840,
+    "h": 5537,
+    "colour": "L",
+    "gt_words": 165
+   },
+   "0103": {
+    "w": 3840,
+    "h": 5537,
+    "colour": "L",
+    "gt_words": 142
+   },
+   "0118": {
+    "w": 3840,
+    "h": 5537,
+    "colour": "L",
+    "gt_words": 152
+   },
+   "0134": {
+    "w": 3840,
+    "h": 5537,
+    "colour": "L",
+    "gt_words": 146
+   }
+  }
+ },
+ "b39": {
+  "index": "Rajasekhara Charitramu - Kandukuri Veeresalingam.pdf",
+  "title": "రాజశేఖర చరిత్రము (ఎమెస్కో)",
+  "author": "కందుకూరి వీరేశలింగము",
+  "year": 1987,
+  "year_raw": "1987",
+  "stratum": "1970-89",
+  "held_out": false,
+  "hf_train_overlap": 0.642,
+  "genre_auto": "prose",
+  "poem_word_share": 0.0,
+  "q3": 0,
+  "q4": 216,
+  "repo": "commons",
+  "pages": {
+   "0036": {
+    "w": 3840,
+    "h": 6081,
+    "colour": "RGB",
+    "gt_words": 164
+   },
+   "0074": {
+    "w": 3840,
+    "h": 6075,
+    "colour": "RGB",
+    "gt_words": 136
+   },
+   "0113": {
+    "w": 3840,
+    "h": 6066,
+    "colour": "RGB",
+    "gt_words": 155
+   },
+   "0150": {
+    "w": 3840,
+    "h": 6007,
+    "colour": "RGB",
+    "gt_words": 166
+   },
+   "0188": {
+    "w": 3840,
+    "h": 6027,
+    "colour": "RGB",
+    "gt_words": 198
+   }
+  }
+ },
+ "b40": {
+  "index": "రాయవాచకము.pdf",
+  "title": "రాయవాచకము",
+  "author": "కాశీ విశ్వనాథనాయనయ్యవారి స్థానాపతి",
+  "year": 1982,
+  "year_raw": "1982",
+  "stratum": "1970-89",
+  "held_out": true,
+  "hf_train_overlap": 0.006,
+  "genre_auto": "prose",
+  "poem_word_share": 0.03,
+  "q3": 5,
+  "q4": 29,
+  "repo": "commons",
+  "pages": {
+   "0027": {
+    "w": 3840,
+    "h": 6208,
+    "colour": "L",
+    "gt_words": 164
+   },
+   "0030": {
+    "w": 3840,
+    "h": 6078,
+    "colour": "L",
+    "gt_words": 170
+   },
+   "0036": {
+    "w": 3840,
+    "h": 5882,
+    "colour": "L",
+    "gt_words": 161
+   },
+   "0039": {
+    "w": 3840,
+    "h": 6096,
+    "colour": "L",
+    "gt_words": 180
+   },
+   "0042": {
+    "w": 3840,
+    "h": 5970,
+    "colour": "L",
+    "gt_words": 161
+   }
+  }
+ },
+ "b41": {
+  "index": "ముకుందవిలాసము.pdf",
+  "title": "ముకుందవిలాసము",
+  "author": "కాణాదం పెద్దన సోమయాజి",
+  "year": 1985,
+  "year_raw": "1985",
+  "stratum": "1970-89",
+  "held_out": true,
+  "hf_train_overlap": 0.0,
+  "genre_auto": "verse",
+  "poem_word_share": 1.14,
+  "q3": 3,
+  "q4": 211,
+  "repo": "commons",
+  "pages": {
+   "0060": {
+    "w": 3840,
+    "h": 6063,
+    "colour": "L",
+    "gt_words": 107
+   },
+   "0104": {
+    "w": 3840,
+    "h": 5897,
+    "colour": "L",
+    "gt_words": 91
+   },
+   "0152": {
+    "w": 3840,
+    "h": 5816,
+    "colour": "L",
+    "gt_words": 97
+   },
+   "0183": {
+    "w": 3840,
+    "h": 5972,
+    "colour": "L",
+    "gt_words": 95
+   },
+   "0215": {
+    "w": 3840,
+    "h": 5875,
+    "colour": "L",
+    "gt_words": 91
+   }
+  }
+ },
+ "b42": {
+  "index": "Veemana, Rallapalli Ananthakrishna Sharma.pdf",
+  "title": "వేమన",
+  "author": "రాళ్లపల్లి అనంతకృష్ణ శర్మ (1893–1979)",
+  "year": 1971,
+  "year_raw": "1971",
+  "stratum": "1970-89",
+  "held_out": true,
+  "hf_train_overlap": 0.0,
+  "genre_auto": "mixed",
+  "poem_word_share": 0.14,
+  "q3": 1,
+  "q4": 133,
+  "repo": "commons",
+  "pages": {
+   "0029": {
+    "w": 3840,
+    "h": 5430,
+    "colour": "L",
+    "gt_words": 248
+   },
+   "0052": {
+    "w": 3840,
+    "h": 5430,
+    "colour": "L",
+    "gt_words": 273
+   },
+   "0074": {
+    "w": 3840,
+    "h": 5430,
+    "colour": "L",
+    "gt_words": 254
+   },
+   "0096": {
+    "w": 3840,
+    "h": 5430,
+    "colour": "L",
+    "gt_words": 275
+   },
+   "0118": {
+    "w": 3840,
+    "h": 5430,
+    "colour": "L",
+    "gt_words": 287
+   }
+  }
+ },
+ "b43": {
+  "index": "Bible Bhashya Samputavali Volume 01 Bible Parichayam P Jojayya 2003 308 P.pdf",
+  "title": "బైబులు భాష్య సంపుటావళి - బైబులు పరిచయం",
+  "author": "పూదోట జోజయ్య",
+  "year": 2003,
+  "year_raw": "2003",
+  "stratum": "1990+",
+  "held_out": false,
+  "hf_train_overlap": 0.752,
+  "genre_auto": "prose",
+  "poem_word_share": 0.04,
+  "q3": 175,
+  "q4": 133,
+  "repo": "commons",
+  "pages": {
+   "0036": {
+    "w": 3840,
+    "h": 5432,
+    "colour": "L",
+    "gt_words": 200
+   },
+   "0058": {
+    "w": 3840,
+    "h": 5432,
+    "colour": "L",
+    "gt_words": 220
+   },
+   "0080": {
+    "w": 3840,
+    "h": 5432,
+    "colour": "L",
+    "gt_words": 204
+   },
+   "0102": {
+    "w": 3840,
+    "h": 5432,
+    "colour": "L",
+    "gt_words": 230
+   },
+   "0128": {
+    "w": 3840,
+    "h": 5432,
+    "colour": "L",
+    "gt_words": 233
+   }
+  }
+ },
+ "b44": {
+  "index": "English Journalismlo Toli Telugu Velugu Dampuru Narasayya.pdf",
+  "title": "ఇంగ్లీషు జర్నలిజంలో తొలి తెలుగు వెలుగు - దంపూరు నరసయ్య",
+  "author": "కాళిదాసు పురుషోత్తం",
+  "year": 2007,
+  "year_raw": "2007",
+  "stratum": "1990+",
+  "held_out": false,
+  "hf_train_overlap": 0.745,
+  "genre_auto": "prose",
+  "poem_word_share": 0.0,
+  "q3": 4,
+  "q4": 248,
+  "repo": "commons",
+  "pages": {
+   "0033": {
+    "w": 3840,
+    "h": 6167,
+    "colour": "RGB",
+    "gt_words": 225
+   },
+   "0056": {
+    "w": 3840,
+    "h": 6179,
+    "colour": "L",
+    "gt_words": 233
+   },
+   "0085": {
+    "w": 3840,
+    "h": 6210,
+    "colour": "RGB",
+    "gt_words": 240
+   },
+   "0117": {
+    "w": 3840,
+    "h": 6162,
+    "colour": "RGB",
+    "gt_words": 236
+   },
+   "0140": {
+    "w": 3840,
+    "h": 6153,
+    "colour": "RGB",
+    "gt_words": 116
+   }
+  }
+ },
+ "b45": {
+  "index": "Vavilala Somayajulu Sahityam-4 Vyasalu.pdf",
+  "title": "వావిలాల సోమయాజులు సాహిత్యం-4",
+  "author": "వావిలాల సోమయాజులు",
+  "year": 2018,
+  "year_raw": "2018",
+  "stratum": "1990+",
+  "held_out": true,
+  "hf_train_overlap": 0.0,
+  "genre_auto": "prose",
+  "poem_word_share": 0.02,
+  "q3": 213,
+  "q4": 302,
+  "repo": "commons",
+  "pages": {
+   "0077": {
+    "w": 3840,
+    "h": 5973,
+    "colour": "RGB",
+    "gt_words": 175
+   },
+   "0181": {
+    "w": 3840,
+    "h": 5973,
+    "colour": "RGB",
+    "gt_words": 182
+   },
+   "0222": {
+    "w": 3840,
+    "h": 5973,
+    "colour": "RGB",
+    "gt_words": 194
+   },
+   "0270": {
+    "w": 3840,
+    "h": 5973,
+    "colour": "RGB",
+    "gt_words": 238
+   },
+   "0340": {
+    "w": 3840,
+    "h": 5973,
+    "colour": "RGB",
+    "gt_words": 209
+   }
+  }
+ },
+ "b46": {
+  "index": "Wikipedia Gurinchi Meeku Telusa?.pdf",
+  "title": "వికీపీడియా గురించి మీకు తెలుసా?",
+  "author": "తెలుగు వికీమీడియన్స్ యూజర్ గ్రూప్",
+  "year": 2024,
+  "year_raw": "2024",
+  "stratum": "1990+",
+  "held_out": true,
+  "hf_train_overlap": 0.004,
+  "genre_auto": "prose",
+  "poem_word_share": 0.0,
+  "q3": 0,
+  "q4": 46,
+  "repo": "commons",
+  "pages": {
+   "0009": {
+    "w": 3840,
+    "h": 5935,
+    "colour": "RGB",
+    "gt_words": 195
+   },
+   "0013": {
+    "w": 3840,
+    "h": 5935,
+    "colour": "RGB",
+    "gt_words": 147
+   },
+   "0019": {
+    "w": 3840,
+    "h": 5935,
+    "colour": "RGB",
+    "gt_words": 131
+   },
+   "0025": {
+    "w": 3840,
+    "h": 5935,
+    "colour": "RGB",
+    "gt_words": 117
+   },
+   "0036": {
+    "w": 3840,
+    "h": 5935,
+    "colour": "RGB",
+    "gt_words": 132
+   }
+  }
+ },
+ "b47": {
+  "index": "Manimalikalu.pdf",
+  "title": "మణి మాలికలు",
+  "author": "",
+  "year": 2014,
+  "year_raw": "2014",
+  "stratum": "1990+",
+  "held_out": false,
+  "hf_train_overlap": 0.54,
+  "genre_auto": "verse",
+  "poem_word_share": 0.67,
+  "q3": 0,
+  "q4": 188,
+  "repo": "commons",
+  "pages": {
+   "0112": {
+    "w": 3840,
+    "h": 5432,
+    "colour": "RGB",
+    "gt_words": 92
+   },
+   "0128": {
+    "w": 3840,
+    "h": 5432,
+    "colour": "RGB",
+    "gt_words": 95
+   },
+   "0147": {
+    "w": 3840,
+    "h": 5432,
+    "colour": "RGB",
+    "gt_words": 101
+   },
+   "0153": {
+    "w": 3840,
+    "h": 5432,
+    "colour": "RGB",
+    "gt_words": 94
+   },
+   "0167": {
+    "w": 3840,
+    "h": 5432,
+    "colour": "RGB",
+    "gt_words": 93
+   }
+  }
+ }
+}

@@ -1,0 +1,56 @@
+lexicon: 246,997 known Telugu word forms
+
+Per 1,000 reference words (adjA-normalised):
+
+| System | Pages | Split WER % (adjA) | char slips | …of which into a real word | word replaced | …by a real word not on page | inserted words | …real words not on page | missing words | words in skipped stretches (≥6) | words in moved stretches (≥6) | GT line recall % | GT lines with 0 words right % | Loop pages | Token-limit pages | Over-long pages |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| new_indicocr_q8 | 235 | 10.4 | 59.8 | 15.9 | 24.6 | 9.2 | 36.0 | 18.4 | 11.3 | 0.0 | 0.2 | 96.1 | 0.7 | 0 | 0 | 2 |
+| new_hf_suryalines_joint | 235 | 8.9 | 46.5 | 12.4 | 20.3 | 7.8 | 27.4 | 14.8 | 15.4 | 3.7 | 0.2 | 96.9 | 0.7 | 0 | 0 | 2 |
+| old_hf_tess6lines_w960 | 235 | 9.9 | 45.0 | 12.6 | 21.4 | 7.7 | 30.5 | 15.7 | 21.3 | 4.9 | 0.2 | 94.8 | 2.6 | 0 | 0 | 2 |
+| old_surya25_page | 235 | 24.7 | 162.7 | 22.6 | 53.9 | 15.4 | 47.2 | 25.2 | 21.5 | 0.0 | 0.2 | 86.9 | 1.7 | 1 | 0 | 2 |
+| new_paddleocr_vl16_pipeline | 94 | 43.5 | 222.8 | 37.3 | 138.7 | 38.2 | 91.6 | 52.1 | 40.8 | 16.3 | 0.9 | 66.2 | 6.5 | 1 | 0 | 1 |
+
+new_indicocr_q8: by era, per 1,000 reference words: real-word inventions (replaced+inserted) / silent real-word slips / skipped-stretch words / moved-stretch words; line recall %
+  pre-1930   45.4 /  13.2 /   0.0 /   0.0 ; 87.4
+  1930s      35.8 /  20.2 /   0.0 /   0.0 ; 94.6
+  1940s      43.8 /  21.7 /   0.0 /   0.0 ; 92.3
+  1950s      21.5 /   8.6 /   0.0 /   0.0 ; 99.1
+  1960s      38.0 /  16.7 /   0.0 /   1.6 ; 98.1
+  1970-89     8.0 /  18.9 /   0.0 /   0.0 ; 98.9
+  1990+       0.9 /  11.5 /   0.0 /   0.0 ; 99.7
+
+new_hf_suryalines_joint: by era, per 1,000 reference words: real-word inventions (replaced+inserted) / silent real-word slips / skipped-stretch words / moved-stretch words; line recall %
+  pre-1930   33.8 /  10.9 /   4.0 /   0.0 ; 89.5
+  1930s      24.3 /  12.8 /   4.6 /   0.0 ; 95.3
+  1940s      38.8 /  16.0 /   7.0 /   0.0 ; 95.3
+  1950s      18.6 /   7.2 /   3.5 /   0.0 ; 98.7
+  1960s      31.5 /  14.6 /   4.2 /   1.6 ; 98.7
+  1970-89     9.7 /  17.5 /   2.4 /   0.0 ; 100.0
+  1990+       1.2 /   8.1 /   0.0 /   0.0 ; 100.0
+
+old_hf_tess6lines_w960: by era, per 1,000 reference words: real-word inventions (replaced+inserted) / silent real-word slips / skipped-stretch words / moved-stretch words; line recall %
+  pre-1930   38.5 /  11.2 /   0.0 /   0.0 ; 89.1
+  1930s      22.1 /  12.6 /   8.0 /   0.0 ; 91.4
+  1940s      40.7 /  16.9 /  15.6 /   0.0 ; 87.3
+  1950s      20.2 /   7.0 /   3.5 /   0.0 ; 97.6
+  1960s      33.1 /  15.3 /   4.6 /   1.6 ; 97.9
+  1970-89     8.5 /  17.3 /   1.4 /   0.0 ; 100.0
+  1990+       0.7 /   8.3 /   0.0 /   0.0 ; 100.0
+
+old_surya25_page: by era, per 1,000 reference words: real-word inventions (replaced+inserted) / silent real-word slips / skipped-stretch words / moved-stretch words; line recall %
+  pre-1930   62.8 /  21.8 /   0.0 /   0.0 ; 74.1
+  1930s      59.0 /  24.9 /   0.0 /   0.0 ; 81.1
+  1940s      56.7 /  31.5 /   0.0 /   0.0 ; 83.6
+  1950s      29.6 /  19.1 /   0.0 /   0.0 ; 85.3
+  1960s      52.4 /  23.9 /   0.0 /   1.6 ; 89.7
+  1970-89    21.8 /  26.0 /   0.0 /   0.0 ; 97.8
+  1990+       1.4 /  10.6 /   0.0 /   0.0 ; 100.0
+
+new_paddleocr_vl16_pipeline: by era, per 1,000 reference words: real-word inventions (replaced+inserted) / silent real-word slips / skipped-stretch words / moved-stretch words; line recall %
+  pre-1930  160.5 /  46.5 /   0.0 /   0.0 ; 40.6
+  1930s     120.5 /  44.9 /   0.0 /   0.0 ; 62.3
+  1940s      90.5 /  48.4 /   0.0 /   0.0 ; 60.7
+  1950s     103.5 /  37.6 /   3.3 /   0.0 ; 55.9
+  1960s      81.6 /  32.9 /  23.2 /   6.2 ; 69.5
+  1970-89    69.6 /  33.6 /  89.7 /   0.0 ; 82.4
+  1990+       7.4 /  15.9 /   5.1 /   0.0 ; 97.0

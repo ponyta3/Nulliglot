@@ -1,0 +1,57 @@
+Fri Dec  4 11:18:05 EST 2026
+--- issues with the licence notice
+word counts: 1241972 words inside the magazine's lines, 35472563 words from 8 lexicon folders, 4251759 different words
+[all issues with text] articles with a translation credit 126
+[all issues with text] line breaks inside paragraphs, word on both sides 196458
+[all issues with text] line breaks joined into one word 9896
+[all issues with text] line breaks not joined, one side not a known word 23688
+[all issues with text] line-end hyphens: kept 300
+[all issues with text] line-end hyphens: removed 22
+[all issues with text] lines: contents page 10069
+[all issues with text] lines: continuation note 340
+[all issues with text] lines: heading 6447
+[all issues with text] lines: margin 15703
+[all issues with text] lines: masthead page 7531
+[all issues with text] lines: ornament 1952
+[all issues with text] lines: repeated 1746
+[all issues with text] lines: small print 1807
+[all issues with text] lines: table 108
+[all issues with text] lines: text 324717
+[all issues with text] lines: unknown font 1891
+[all issues with text] malformed words before 2435
+[all issues with text] malformed words kept 964
+[all issues with text] paragraphs kept 44515
+[all issues with text] words before 1881171
+[all issues with text] words dropped: Sanskrit 812
+[all issues with text] words dropped: address, price or notice 18561
+[all issues with text] words dropped: malformed 7766
+[all issues with text] words dropped: not Telugu 3586
+[all issues with text] words dropped: printed in many issues 5609
+[all issues with text] words dropped: short, not in running text 15990
+[all issues with text] words dropped: translated article 89189
+[all issues with text] words kept 1739658
+issues dropped: no licence notice printed 81
+issues dropped: no text layer 6
+issues kept 14
+issues with text, with notice 14
+issues with text, without notice 81
+words after cleaning, issues with notice 245435
+words after cleaning, issues without notice 1494223
+words in issues dropped: no licence notice printed 1494223
+words in issues dropped: no text layer 0
+words in issues kept 245435
+line-end rule, tested on 20000 words from inside the magazine's lines cut in two, on 9701 pairs of
+neighbouring words from the lexicon text and on 20000 pairs from inside the magazine's lines:
+  cut words joined again: 86.9%
+  separate words wrongly joined (lexicon text): 0.54%
+  neighbouring words inside the magazine's lines that the rule would join: 0.46% (the magazine also prints
+  words in two pieces inside a line, left from an earlier page layout; these are not changed)
+line breaks inside paragraphs with a word on both sides (no hyphen): 196458; joined: 9896 (5.0%)
+estimated share of these line breaks that cut a word: 5.2%
+estimated words left broken in two: 1339 = 0.07 per 100 words
+estimated wrong joins: 998 = 0.05 per 100 words
+check without the test: line breaks left open where one side is not a known word: 23688 (12.70% of the open breaks; two whole words would give about 10.09%, as 5.05% of the words inside lines occur once only)
+
+--- all issues with text
+files: 14 and 95
+Fri Dec  4 11:29:11 EST 2026

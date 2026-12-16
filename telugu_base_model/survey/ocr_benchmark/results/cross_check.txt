@@ -1,0 +1,7 @@
+A=hf_joint_lines_psm6_w960 B=surya25_page_w3840 books=all
+  regions: 2009
+  errors: 3504
+  B unaligned: 1027 (29.3% of A's counted word errors)
+  all three differ: 1161 (33.1% of A's counted word errors)
+  B agrees with Wikisource against A: 704 (20.1% of A's counted word errors)
+  B agrees with A against Wikisource: 612 (17.5% of A's counted word errors)

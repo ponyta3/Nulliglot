@@ -1,0 +1,13 @@
+old_hf_tess6lines_w960             pages 235 | raw: strict  21.5 split  11.4 CER  4.1 | adjA: strict  20.3 split   9.9 CER  3.9 | adjB: strict  19.7 split   9.1 CER  3.6
+old_hf_tess6lines_w3840            pages 235 | raw: strict  21.5 split  11.8 CER  4.4 | adjA: strict  20.5 split  10.3 CER  4.3 | adjB: strict  19.9 split   9.5 CER  4.0
+old_surya25_page                   pages 235 | raw: strict  34.4 split  26.8 CER  5.8 | adjA: strict  32.7 split  24.7 CER  5.5 | adjB: strict  32.0 split  24.2 CER  5.2
+old_tesseract_best_psm6            pages 235 | raw: strict  61.0 split  53.7 CER 13.2 | adjA: strict  60.0 split  52.1 CER 13.0 | adjB: strict  59.2 split  51.3 CER 12.6
+old_easyocr_page                   pages 235 | raw: strict  73.6 split  65.3 CER 15.2 | adjA: strict  72.8 split  63.8 CER 15.0 | adjB: strict  70.7 split  61.5 CER 14.3
+old_paddle_te_v5_lines             pages 235 | raw: strict  77.7 split  70.5 CER 20.7 | adjA: strict  77.1 split  69.4 CER 20.5 | adjB: strict  76.9 split  69.1 CER 20.2
+new_hf_suryalines_joint            pages 235 | raw: strict  20.3 split  10.1 CER  3.2 | adjA: strict  19.4 split   8.9 CER  3.0 | adjB: strict  18.8 split   8.1 CER  2.8
+new_indicocr_q8                    pages 235 | raw: strict  24.0 split  12.4 CER  3.3 | adjA: strict  22.7 split  10.4 CER  3.1 | adjB: strict  21.8 split   9.4 CER  2.7
+new_chandra2_q8                    pages  94 | raw: strict  33.9 split  27.2 CER  6.5 | adjA: strict  32.2 split  25.1 CER  6.2 | adjB: strict  31.6 split  24.4 CER  5.8
+new_paddleocr_vl16_pipeline        pages  94 | raw: strict  52.9 split  45.6 CER 12.1 | adjA: strict  51.7 split  43.5 CER 11.9 | adjB: strict  51.2 split  43.0 CER 11.6
+vote_hfsurya+indic+surya25         pages 235 | raw: strict  20.5 split  10.5 CER  3.2 | adjA: strict  19.3 split   8.8 CER  3.0 | adjB: strict  18.6 split   7.9 CER  2.6
+vote_indic+hfsurya+surya25         pages 235 | raw: strict  23.1 split  11.4 CER  3.2 | adjA: strict  21.8 split   9.5 CER  3.0 | adjB: strict  20.9 split   8.5 CER  2.6
+vote_hfsurya+indic+chandra2        pages  94 | raw: strict  19.8 split   9.3 CER  2.6 | adjA: strict  18.9 split   7.9 CER  2.5 | adjB: strict  18.1 split   7.1 CER  2.2

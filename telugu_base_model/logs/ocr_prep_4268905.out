@@ -1,0 +1,10 @@
+wikisource books: training 331 validation 23 ['05', 'Aliya_Rama_Rayalu', 'Bharatiya_Chitrakala_Telugu_By_T_Rama_Rao_1930', 'Bible_Bhashya_Samputavali_Volume_02_Bible_Bodhanalu_P_Jojayya_2003_279_P', 'China_japan', 'Hindu_Dharmashastra_Sangrahamu', 'Naitikamargam_Fr_Jojayya', 'Nilagiri_yathra', 'Punitha_Matha', 'Sri_Mahabagavathamu_Vol_1', 'Vavilala_Somayajulu_Sahityam_2_Natakalu', '2015_391574_BHAKTIRASA_SHATAKA', 'Aandruu_kaarnegii_Telugu_1955', 'Andhra_Granthalayam_1941_01_04_01_Volume_No_02_Issue_No_01_02', 'Ashoka_Chakravarti_Dharmashaashanamulu', 'DivyaDesaPrakasika', 'Ecchini_Kumari1919', 'Gona_gannareddy_Adavi_Bapiraju', 'Grandhalaya_Sarvasvamu_Vol_7_No_4_1928', 'GUNTURU_THALUKA_GRAMA_KAIFIYYATHULU_2005_VOL_1', 'Prapancha_Charitra_ThirdPart', 'Ranganatha_Ramayanamu', 'Srinadhakavi_Jeevithamu']
+rendered not used 831922
+rendered training 1668078
+wikisource not used 284857
+wikisource training 346833
+wikisource validation 28234
+char: 146 distinct, 132 kept, covering 100.000% of all units
+akshara: 17810 distinct, 8108 kept, covering 99.845% of all units
+characters kept:  ్ిుానరంలకతపవమసదయేోటచగడ.ీెజబఅశూష,హధభైణొఆఫళఇథఎఉఖఈఘఙఱఝఠఞఛఢృఏ1-ఁ0ఒ2"ఃౌ'ఓఐ?5!349)(867ఊ:ఴఔ;ఋ|॥/%=\।*౦`౧₹ౠ౯ఌ+#౨_[]&౫౬౩ౙ౭౮౪>ౡౄ♦<◆•$@౽ఽ~}{^ౖ
+characters dropped: [('ౢ', '0xc62', 38), ('×', '0xd7', 23), ('౹', '0xc79', 20), ('★', '0x2605', 6), ('౼', '0xc7c', 5), ('‖', '0x2016', 4), ('ౝ', '0xc5d', 3), ('ౘ', '0xc58', 3), ('∞', '0x221e', 2), ('ౕ', '0xc55', 2), ('∆', '0x2206', 1), ('†', '0x2020', 1), ('§', '0xa7', 1), ('°', '0xb0', 1)]

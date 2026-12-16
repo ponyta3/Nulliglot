@@ -1,0 +1,3 @@
+data/ocr_vote/hfsurya_indic_surya25 {'pages': 235, 'words': 32278, 'replaced': 702, 'inserted': 142, 'dropped': 0}
+data/ocr_vote/indic_hfsurya_surya25 {'pages': 235, 'words': 33016, 'replaced': 630, 'inserted': 41, 'dropped': 0}
+data/ocr_vote/hfsurya_indic_chandra {'pages': 94, 'words': 13132, 'replaced': 235, 'inserted': 34, 'dropped': 0}

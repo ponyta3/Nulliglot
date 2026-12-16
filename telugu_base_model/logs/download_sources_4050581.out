@@ -1,0 +1,37 @@
+07:55:08 ===  wikimedia
+07:55:37 tewikisource pages-articles.xml.bz2 134309443 bytes, sha1 matches
+07:55:39 tewikisource page.sql.gz 6422386 bytes, sha1 matches
+07:55:40 tewikisource page_props.sql.gz 834151 bytes, sha1 matches
+07:56:34 tewiki pages-articles.xml.bz2 268979362 bytes, sha1 matches
+07:57:55 tewiki stub-meta-history.xml.gz 393457395 bytes, sha1 matches
+07:58:00 tewiki change_tag.sql.gz 20290795 bytes, sha1 matches
+07:58:01 tewiki change_tag_def.sql.gz 2475 bytes, sha1 matches
+07:58:04 tewiki page.sql.gz 14299430 bytes, sha1 matches
+07:58:06 tewiki page_props.sql.gz 3674803 bytes, sha1 matches
+07:58:09 tewiki categorylinks.sql.gz 10447067 bytes, sha1 matches
+07:58:13 tewiki linktarget.sql.gz 13532700 bytes, sha1 matches
+07:58:16 tewikibooks pages-articles.xml.bz2 6565300 bytes, sha1 matches
+07:58:18 tewikiquote pages-articles.xml.bz2 1348474 bytes, sha1 matches
+07:58:18 finished
+3.0K	data/raw/manifest.tsv
+834M	data/raw/wikimedia
+total 853693
+drwxr-sr-x 2 pgopalan scratch      4096 Nov 29 07:58 .
+drwxr-sr-x 2 pgopalan scratch      4096 Nov 29 07:55 ..
+-rw-r--r-- 1 pgopalan scratch  10447067 Nov 29 07:58 tewiki-latest-categorylinks.sql.gz
+-rw-r--r-- 1 pgopalan scratch  20290795 Nov 29 07:57 tewiki-latest-change_tag.sql.gz
+-rw-r--r-- 1 pgopalan scratch      2475 Nov 29 07:58 tewiki-latest-change_tag_def.sql.gz
+-rw-r--r-- 1 pgopalan scratch  13532700 Nov 29 07:58 tewiki-latest-linktarget.sql.gz
+-rw-r--r-- 1 pgopalan scratch  14299430 Nov 29 07:58 tewiki-latest-page.sql.gz
+-rw-r--r-- 1 pgopalan scratch   3674803 Nov 29 07:58 tewiki-latest-page_props.sql.gz
+-rw-r--r-- 1 pgopalan scratch 268979362 Nov 29 07:56 tewiki-latest-pages-articles.xml.bz2
+-rw-r--r-- 1 pgopalan scratch      3315 Nov 29 07:55 tewiki-latest-sha1sums.txt
+-rw-r--r-- 1 pgopalan scratch 393457395 Nov 29 07:57 tewiki-latest-stub-meta-history.xml.gz
+-rw-r--r-- 1 pgopalan scratch   6565300 Nov 29 07:58 tewikibooks-latest-pages-articles.xml.bz2
+-rw-r--r-- 1 pgopalan scratch      3366 Nov 29 07:58 tewikibooks-latest-sha1sums.txt
+-rw-r--r-- 1 pgopalan scratch   1348474 Nov 29 07:58 tewikiquote-latest-pages-articles.xml.bz2
+-rw-r--r-- 1 pgopalan scratch      3366 Nov 29 07:58 tewikiquote-latest-sha1sums.txt
+-rw-r--r-- 1 pgopalan scratch   6422386 Nov 29 07:55 tewikisource-latest-page.sql.gz
+-rw-r--r-- 1 pgopalan scratch    834151 Nov 29 07:55 tewikisource-latest-page_props.sql.gz
+-rw-r--r-- 1 pgopalan scratch 134309443 Nov 29 07:55 tewikisource-latest-pages-articles.xml.bz2
+-rw-r--r-- 1 pgopalan scratch      3406 Nov 29 07:55 tewikisource-latest-sha1sums.txt

@@ -1,0 +1,59 @@
+key            family           words disagree  rate% unmapped% agree-line word cover%
+amm2015        anu                821        2   0.24      0.00         99.0
+amm2017        anu               1070        8   0.75      0.00         95.8
+amm2019        anu                648        2   0.31      0.31         98.0
+amm2021        anu               1017       33   3.24      0.00         67.0
+amm2023        anu                620        4   0.65      0.00         96.5
+ap2000         shree-tel-0900     450        2   0.44      0.00         99.3
+ap2001         shree-tel-0900     571        2   0.35      0.00         96.7
+ap2003         shree-tel-0900     562        4   0.71      0.00         90.2
+ap2005         shree-tel-0900     665        1   0.15      0.00         98.8
+ap2007         shree-tel-0900     554        1   0.18      0.00         98.4
+ap2009         shree-tel-0900     658        1   0.15      0.00         98.9
+ap2011         shree-tel-0900     339       63  18.58      0.29         51.0
+ap2012         shree-tel-0900     442        2   0.45      0.00         94.3
+ap2015         shree-tel-0900     481        7   1.46      0.00         85.0
+ap2017         shree-tel-0900     366        1   0.27      0.00         97.0
+dik_sci        anu7               417        0   0.00      0.00        100.0
+dik_soc        anu                  8        6  75.00     37.50          0.0
+dik_soc        anu7               426        6   1.41      0.94         88.5
+dik_tel        anu7               208        8   3.85      1.92         88.5
+nas_1857       anu                267        2   0.75      0.00         94.4
+nas_chira      anu                239        2   0.84      0.00         95.4
+nas_chira      unknown              6        6 100.00    100.00          0.0
+nas_ia         anu                560        1   0.18      0.00         98.2
+nas_tipu       anu                316        4   1.27      0.00         91.1
+nas_tipu       unknown              2        2 100.00    100.00          0.0
+ts2015         shree-tel-0900     860        5   0.58      0.00         97.1
+ts2016         shree-tel-0900     596        2   0.34      0.00         97.7
+ts2017         shree-tel-0900    1013        6   0.59      0.00         96.2
+tsc_akupacha   anu                  3        3 100.00      0.00          0.0
+tsc_akupacha   anu7               188        1   0.53      0.00         97.9
+tsc_alugu      anu                  3        3 100.00      0.00          0.0
+tsc_alugu      anu7               133        0   0.00      0.00        100.0
+tsc_batukamma  anu                  4        4 100.00      0.00          0.0
+tsc_batukamma  anu7               147        0   0.00      0.00        100.0
+tsc_jaya       anu7               309        6   1.94      0.97         90.3
+tsc_jaya       unknown              2        2 100.00    100.00          0.0
+tsc_ruchulu    anu                241        0   0.00      0.00        100.0
+tsc_ruchulu    anu7               171        5   2.92      2.92         71.3
+tsc_ruchulu    unknown              5        5 100.00    100.00          0.0
+vk2007         anu               1014        1   0.10      0.00         99.4
+vk2011         anu               1058        6   0.57      0.00         98.9
+vk2015         anu               1170        5   0.43      0.00         96.8
+vk2019         anu               1161       15   1.29      0.00         91.6
+TOTAL          anu                                    words  10220 dis   101 rate   0.99%  unmapped  0.05%  agree-line cover  93.6%  lines w/o OCR 0
+TOTAL          anu7                                   words   1999 dis    26 rate   1.30%  unmapped  0.80%  agree-line cover  92.2%  lines w/o OCR 5
+TOTAL          shree-tel-0900                         words   7557 dis    97 rate   1.28%  unmapped  0.01%  agree-line cover  94.0%  lines w/o OCR 0
+TOTAL          src:AP Assembly|shree-tel-0900         words   5088 dis    84 rate   1.65%  unmapped  0.02%  agree-line cover  92.6%  lines w/o OCR 0
+TOTAL          src:Ammanudi|anu                       words   4176 dis    49 rate   1.17%  unmapped  0.05%  agree-line cover  89.8%  lines w/o OCR 0
+TOTAL          src:DIKSHA AP textbook|anu             words      8 dis     6 rate  75.00%  unmapped 37.50%  agree-line cover   0.0%  lines w/o OCR 0
+TOTAL          src:DIKSHA AP textbook|anu7            words   1051 dis    14 rate   1.33%  unmapped  0.76%  agree-line cover  93.1%  lines w/o OCR 5
+TOTAL          src:Syed Naseer Ahamed|anu             words   1382 dis     9 rate   0.65%  unmapped  0.00%  agree-line cover  95.4%  lines w/o OCR 0
+TOTAL          src:Syed Naseer Ahamed|unknown         words      8 dis     8 rate 100.00%  unmapped 100.00%  agree-line cover   0.0%  lines w/o OCR 0
+TOTAL          src:TS Assembly|shree-tel-0900         words   2469 dis    13 rate   0.53%  unmapped  0.00%  agree-line cover  96.9%  lines w/o OCR 0
+TOTAL          src:TS Lang&Culture Dept|anu           words    251 dis    10 rate   3.98%  unmapped  0.00%  agree-line cover  96.0%  lines w/o OCR 0
+TOTAL          src:TS Lang&Culture Dept|anu7          words    948 dis    12 rate   1.27%  unmapped  0.84%  agree-line cover  91.2%  lines w/o OCR 0
+TOTAL          src:TS Lang&Culture Dept|unknown       words      7 dis     7 rate 100.00%  unmapped 100.00%  agree-line cover   0.0%  lines w/o OCR 0
+TOTAL          src:Veekshanam|anu                     words   4403 dis    27 rate   0.61%  unmapped  0.00%  agree-line cover  96.5%  lines w/o OCR 0
+TOTAL          unknown                                words     15 dis    15 rate 100.00%  unmapped 100.00%  agree-line cover   0.0%  lines w/o OCR 0

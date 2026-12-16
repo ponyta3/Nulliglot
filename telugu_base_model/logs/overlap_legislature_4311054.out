@@ -1,0 +1,417 @@
+
+Lmod is automatically replacing "gnu9/9.3.0" with "gnu12/12.3.0".
+
+
+Inactive Modules:
+  1) hwloc/2.1.0     2) libfabric     3) ucx
+
+The following have been reloaded with a version change:
+  1) openmpi4/4.0.4 => openmpi4/4.1.6-a2
+
+file	words	sequences	in_corpus_%	top_corpus_files(share_%)
+aplegislature.assembly.26.06.1964	3939	3934	0.1	assembly_debates/in.ernet.dli.2015.442924.txt (0.1); assembly_debates/in.ernet.dli.2015.442657.txt (0.0); assembly_debates/in.ernet.dli.2015.443068.txt (0.0)
+aplegislature.assembly.27.06.1964	5801	5793	0.1	assembly_debates/in.ernet.dli.2015.442629.txt (0.0); assembly_debates/in.ernet.dli.2015.442791.txt (0.0); assembly_debates/in.ernet.dli.2015.442809.txt (0.0)
+aplegislature.assembly.A.000009_01.04.1954	182	178	0.0	
+aplegislature.assembly.A.000009_04.03.1954	86	82	0.0	
+aplegislature.assembly.A.000009_05.04.1954	97	93	0.0	
+aplegislature.assembly.A.000009_08.03.1954	161	157	0.0	
+aplegislature.assembly.A.000009_12.03.1954	106	102	0.0	
+aplegislature.assembly.A.000009_16.03.1954	105	101	0.0	
+aplegislature.assembly.A.000010_04.09.1954	52	48	0.0	
+aplegislature.assembly.A.000010_06.09.1954	27	23	0.0	
+aplegislature.assembly.A.000010_20.09.1954	184	180	0.0	
+aplegislature.assembly.A.000010_25.08.1954	116	112	0.0	
+aplegislature.assembly.A.000010_27.09.1954	187	183	0.0	
+aplegislature.assembly.A.000010_31.08.1954	95	91	0.0	
+aplegislature.assembly.A.000018_28.05.1954	284	280	0.0	
+aplegislature.assembly.A.000021_13.07.1955	4534	4530	0.0	
+aplegislature.assembly.A.000031_03.02.1956	5678	5674	0.0	assembly_debates/in.ernet.dli.2015.442710.txt (0.0)
+aplegislature.assembly.A.000036_28.03.1956	1381	1377	0.1	assembly_debates/in.ernet.dli.2015.442552.txt (0.1); assembly_debates/in.ernet.dli.2015.442882.txt (0.1); assembly_debates/in.ernet.dli.2015.443061.txt (0.1)
+aplegislature.assembly.A.000041.23.04.1956	4469	4465	76.8	assembly_debates/in.ernet.dli.2015.443069.txt (76.8); assembly_debates/in.ernet.dli.2015.442859.txt (0.0); assembly_debates/in.ernet.dli.2015.442874.txt (0.0)
+aplegislature.assembly.A.000042.02.09.1956	4774	4770	71.9	assembly_debates/in.ernet.dli.2015.443069.txt (71.9); assembly_debates/in.ernet.dli.2015.442859.txt (0.0); assembly_debates/in.ernet.dli.2015.442874.txt (0.0)
+aplegislature.assembly.A.000043.15.10.1956	122	118	0.0	
+aplegislature.assembly.A.000044.05.12.1956	458	454	0.0	
+aplegislature.assembly.A.000046_06.05.1957	2671	2667	0.2	assembly_debates/in.ernet.dli.2015.442983.txt (0.1); assembly_debates/in.ernet.dli.2015.442875.txt (0.1); assembly_debates/in.ernet.dli.2015.442572.txt (0.0)
+aplegislature.assembly.A.000046_07.05.1957	1875	1870	0.2	assembly_debates/in.ernet.dli.2015.442780.txt (0.2); assembly_debates/in.ernet.dli.2015.442606.txt (0.1); assembly_debates/in.ernet.dli.2015.442954.txt (0.1)
+aplegislature.assembly.A.000046_08.05.1957	3608	3604	0.2	assembly_debates/in.ernet.dli.2015.442809.txt (0.1); assembly_debates/in.ernet.dli.2015.442602.txt (0.1); assembly_debates/in.ernet.dli.2015.442686.txt (0.1)
+aplegislature.assembly.A.000047.11.04.1957	65	61	0.0	
+aplegislature.assembly.A.000047.12.04.1957	221	217	0.0	
+aplegislature.assembly.A.000047_16.04.1957	328	324	0.0	
+aplegislature.assembly.A.000051_26.10.1957	97	93	0.0	
+aplegislature.assembly.A.000051_28.10.1957	232	228	0.0	
+aplegislature.assembly.A.000051_29.10.1957	232	228	0.0	
+aplegislature.assembly.A.000051_30.10.1957	208	204	0.0	
+aplegislature.assembly.A.000051_31.10.1957	204	200	0.0	
+aplegislature.assembly.A.000053_04.03.1958	5194	5190	0.1	assembly_debates/in.ernet.dli.2015.443011.txt (0.1); assembly_debates/in.ernet.dli.2015.443057.txt (0.1); assembly_debates/in.ernet.dli.2015.442986.txt (0.0)
+aplegislature.assembly.A.000053_12.03.1958	4987	4983	0.3	assembly_debates/in.ernet.dli.2015.442924.txt (0.1); assembly_debates/in.ernet.dli.2015.442993.txt (0.1); assembly_debates/in.ernet.dli.2015.443070.txt (0.1)
+aplegislature.assembly.A.000054_26.02.1958	2145	2051	0.3	assembly_debates/in.ernet.dli.2015.443072.txt (0.3)
+aplegislature.assembly.A.000055_19.02.1958	25	21	0.0	
+aplegislature.assembly.A.000055_20.02.1958	50	46	0.0	
+aplegislature.assembly.A.000055_21.02.1958	15	11	0.0	
+aplegislature.assembly.A.000055_22.02.1958	87	83	0.0	
+aplegislature.assembly.A.000055_24.02.1958	154	150	0.0	
+aplegislature.assembly.A.000060.02.03.1959	1704	1700	0.0	
+aplegislature.assembly.A.000060.03.03.1959	2189	2166	0.0	assembly_debates/in.ernet.dli.2015.442809.txt (0.0)
+aplegislature.assembly.A.000060.05.03.1959	2255	2224	0.2	assembly_debates/in.ernet.dli.2015.442552.txt (0.2); assembly_debates/in.ernet.dli.2015.443061.txt (0.2); assembly_debates/in.ernet.dli.2015.442602.txt (0.1)
+aplegislature.assembly.A.000060.06.03.1959	509	505	0.0	
+aplegislature.assembly.A.000060_04.03.1959	2194	2190	0.0	assembly_debates/in.ernet.dli.2015.442629.txt (0.0)
+aplegislature.assembly.A.000061_02.03.1959	110	106	0.0	
+aplegislature.assembly.A.000061_03.03.1959	396	391	0.3	wikipedia/267498.txt (0.3); wikiquote/2759.txt (0.3)
+aplegislature.assembly.A.000061_04.03.1959	9	5	0.0	
+aplegislature.assembly.A.000061_06.03.1959	222	217	0.9	assembly_debates/in.ernet.dli.2015.442572.txt (0.5); assembly_debates/in.ernet.dli.2015.442638.txt (0.5); assembly_debates/in.ernet.dli.2015.442837.txt (0.5)
+aplegislature.assembly.A.000062.25.02.1959	1217	1213	0.1	assembly_debates/in.ernet.dli.2015.442993.txt (0.1)
+aplegislature.assembly.A.000062.27.02.1959	1632	1628	0.2	assembly_debates/in.ernet.dli.2015.442555.txt (0.1); assembly_debates/in.ernet.dli.2015.443019.txt (0.1); assembly_debates/in.ernet.dli.2015.442674.txt (0.1)
+aplegislature.assembly.A.000062.28.02.1959	830	816	0.4	assembly_debates/in.ernet.dli.2015.442610.txt (0.2); assembly_debates/in.ernet.dli.2015.442668.txt (0.2); assembly_debates/in.ernet.dli.2015.442710.txt (0.2)
+aplegislature.assembly.A.000063_16.02.1959	33	29	0.0	
+aplegislature.assembly.A.000063_18.02.1959	820	816	0.1	assembly_debates/in.ernet.dli.2015.442560.txt (0.1); assembly_debates/in.ernet.dli.2015.442855.txt (0.1); assembly_debates/in.ernet.dli.2015.442976.txt (0.1)
+aplegislature.assembly.A.000063_19.02.1959	625	620	0.3	assembly_debates/in.ernet.dli.2015.442809.txt (0.3)
+aplegislature.assembly.A.000063_20.02.1959	879	839	0.0	
+aplegislature.assembly.A.000066_01.12.1958	1765	1761	0.2	assembly_debates/in.ernet.dli.2015.442602.txt (0.1); assembly_debates/in.ernet.dli.2015.442617.txt (0.1); assembly_debates/in.ernet.dli.2015.442729.txt (0.1)
+aplegislature.assembly.A.000066_02.12.1958	573	569	0.2	assembly_debates/in.ernet.dli.2015.442572.txt (0.2)
+aplegislature.assembly.A.000066_03.12.1958	1394	1389	0.5	assembly_debates/in.ernet.dli.2015.442602.txt (0.1); assembly_debates/in.ernet.dli.2015.442874.txt (0.1); assembly_debates/in.ernet.dli.2015.442898.txt (0.1)
+aplegislature.assembly.A.000067_24.11.1959	164	160	0.0	
+aplegislature.assembly.A.000067_26.11.1959	4100	4095	0.1	assembly_debates/in.ernet.dli.2015.442638.txt (0.0); assembly_debates/in.ernet.dli.2015.442729.txt (0.0); assembly_debates/in.ernet.dli.2015.442846.txt (0.0)
+aplegislature.assembly.A.000068_21.08.1958	1788	1784	0.2	assembly_debates/in.ernet.dli.2015.442693.txt (0.1); assembly_debates/in.ernet.dli.2015.442555.txt (0.1); assembly_debates/in.ernet.dli.2015.442572.txt (0.1)
+aplegislature.assembly.A.000069_16.03.1959	2760	2754	0.0	
+aplegislature.assembly.A.000070_10.03.1959	4050	4045	0.1	assembly_debates/in.ernet.dli.2015.442809.txt (0.0); assembly_debates/in.ernet.dli.2015.442748.txt (0.0); assembly_debates/in.ernet.dli.2015.442849.txt (0.0)
+aplegislature.assembly.A.000070_13.03.1959	961	957	0.0	
+aplegislature.assembly.A.000070_14.03.1959	208	204	0.0	
+aplegislature.assembly.A.000071.16.03.1959	85	81	0.0	
+aplegislature.assembly.A.000071.18.03.1959	1327	1323	0.0	
+aplegislature.assembly.A.000072.11.08.1959	1991	1987	0.3	assembly_debates/in.ernet.dli.2015.442686.txt (0.1); assembly_debates/in.ernet.dli.2015.442729.txt (0.1); assembly_debates/in.ernet.dli.2015.442766.txt (0.1)
+aplegislature.assembly.A.000072.12.04.1959	251	247	0.4	assembly_debates/in.ernet.dli.2015.442778.txt (0.4); assembly_debates/in.ernet.dli.2015.442837.txt (0.4); assembly_debates/in.ernet.dli.2015.442846.txt (0.4)
+aplegislature.assembly.A.000074_03.08.1959	438	434	0.0	
+aplegislature.assembly.A.000074_04.08.1959	217	213	0.0	
+aplegislature.assembly.A.000074_05.08.1959	845	840	0.4	assembly_debates/in.ernet.dli.2015.442973.txt (0.4); assembly_debates/in.ernet.dli.2015.442837.txt (0.2); assembly_debates/in.ernet.dli.2015.442875.txt (0.2)
+aplegislature.assembly.A.000074_06.08.1959	640	636	0.5	assembly_debates/in.ernet.dli.2015.442882.txt (0.3); assembly_debates/in.ernet.dli.2015.442555.txt (0.2); assembly_debates/in.ernet.dli.2015.442606.txt (0.2)
+aplegislature.assembly.A.000074_07.08.1959	527	523	0.4	assembly_debates/in.ernet.dli.2015.443073.txt (0.4); assembly_debates/in.ernet.dli.2015.442572.txt (0.2); assembly_debates/in.ernet.dli.2015.442638.txt (0.2)
+aplegislature.assembly.A.000074_08.08.1959	571	567	0.2	assembly_debates/in.ernet.dli.2015.442986.txt (0.2); assembly_debates/in.ernet.dli.2015.443011.txt (0.2); assembly_debates/in.ernet.dli.2015.443057.txt (0.2)
+aplegislature.assembly.A.000075_01.08.1959	1942	1938	0.2	assembly_debates/in.ernet.dli.2015.442710.txt (0.1); assembly_debates/in.ernet.dli.2015.442693.txt (0.1)
+aplegislature.assembly.A.000075_29.07.1959	1949	1945	0.1	assembly_debates/in.ernet.dli.2015.442812.txt (0.1); assembly_debates/in.ernet.dli.2015.442869.txt (0.1)
+aplegislature.assembly.A.000075_30.07.1959	1557	1553	0.1	assembly_debates/in.ernet.dli.2015.442629.txt (0.1)
+aplegislature.assembly.A.000075_31.07.1959	2793	2786	0.1	assembly_debates/in.ernet.dli.2015.442967.txt (0.1); assembly_debates/in.ernet.dli.2015.442560.txt (0.0); assembly_debates/in.ernet.dli.2015.442778.txt (0.0)
+aplegislature.assembly.A.000077_14.12.1959	1233	1229	0.0	
+aplegislature.assembly.A.000077_15.12.1959	3075	3070	0.0	
+aplegislature.assembly.A.000077_18.12.1959	4593	4588	0.0	assembly_debates/in.ernet.dli.2015.442983.txt (0.0); assembly_debates/in.ernet.dli.2015.442995.txt (0.0)
+aplegislature.assembly.A.000077_19.12.1959	282	278	0.0	
+aplegislature.assembly.A.000078_14.12.1959	284	277	0.7	assembly_debates/in.ernet.dli.2015.442572.txt (0.4); assembly_debates/in.ernet.dli.2015.442638.txt (0.4); assembly_debates/in.ernet.dli.2015.442837.txt (0.4)
+aplegislature.assembly.A.000078_15.12.1959	510	505	0.6	assembly_debates/in.ernet.dli.2015.442924.txt (0.6); assembly_debates/in.ernet.dli.2015.443070.txt (0.6); assembly_debates/in.ernet.dli.2015.442602.txt (0.4)
+aplegislature.assembly.A.000078_16.12.1959	46	42	0.0	
+aplegislature.assembly.A.000078_17.12.1959	240	236	0.0	
+aplegislature.assembly.A.000079_07.12.1959	522	518	0.0	
+aplegislature.assembly.A.000079_08.12.1959	1436	1432	0.1	assembly_debates/in.ernet.dli.2015.442555.txt (0.1); assembly_debates/in.ernet.dli.2015.442606.txt (0.1); assembly_debates/in.ernet.dli.2015.442610.txt (0.1)
+aplegislature.assembly.A.000079_09.12.1959	2170	2165	0.1	assembly_debates/in.ernet.dli.2015.442606.txt (0.1); assembly_debates/in.ernet.dli.2015.443015.txt (0.1); assembly_debates/in.ernet.dli.2015.442602.txt (0.0)
+aplegislature.assembly.A.000079_10.12.1959	1627	1623	0.1	assembly_debates/in.ernet.dli.2015.442778.txt (0.1); assembly_debates/in.ernet.dli.2015.442762.txt (0.1)
+aplegislature.assembly.A.000079_11.12.1959	528	524	0.0	
+aplegislature.assembly.A.000079_12.12.1959	1764	1760	0.1	assembly_debates/in.ernet.dli.2015.442865.txt (0.1); assembly_debates/in.ernet.dli.2015.442986.txt (0.1); assembly_debates/in.ernet.dli.2015.442991.txt (0.1)
+aplegislature.assembly.A.000080_07.12.1959	613	608	0.7	assembly_debates/in.ernet.dli.2015.442837.txt (0.3); assembly_debates/in.ernet.dli.2015.442875.txt (0.3); assembly_debates/in.ernet.dli.2015.442973.txt (0.3)
+aplegislature.assembly.A.000080_08.12.1959	120	116	1.7	assembly_debates/in.ernet.dli.2015.442778.txt (1.7); assembly_debates/in.ernet.dli.2015.442762.txt (0.9)
+aplegislature.assembly.A.000080_09.12.1959	1070	1060	0.5	assembly_debates/in.ernet.dli.2015.442778.txt (0.3); assembly_debates/in.ernet.dli.2015.442837.txt (0.2); assembly_debates/in.ernet.dli.2015.442875.txt (0.2)
+aplegislature.assembly.A.000080_10.12.1959	1017	1004	0.4	assembly_debates/in.ernet.dli.2015.442778.txt (0.3); assembly_debates/in.ernet.dli.2015.442846.txt (0.2); assembly_debates/in.ernet.dli.2015.442680.txt (0.1)
+aplegislature.assembly.A.000080_11.12.1959	175	171	0.6	assembly_debates/in.ernet.dli.2015.442572.txt (0.6); assembly_debates/in.ernet.dli.2015.442617.txt (0.6); assembly_debates/in.ernet.dli.2015.442638.txt (0.6)
+aplegislature.assembly.A.000080_12.12.1959	366	362	0.6	assembly_debates/in.ernet.dli.2015.442572.txt (0.3); assembly_debates/in.ernet.dli.2015.442638.txt (0.3); assembly_debates/in.ernet.dli.2015.442809.txt (0.3)
+aplegislature.assembly.A.000081_21.03.1960	3018	3013	0.1	assembly_debates/in.ernet.dli.2015.442611.txt (0.0); assembly_debates/in.ernet.dli.2015.442766.txt (0.0); assembly_debates/in.ernet.dli.2015.442806.txt (0.0)
+aplegislature.assembly.A.000081_22.03.1960	4277	4272	0.1	assembly_debates/in.ernet.dli.2015.442924.txt (0.0); assembly_debates/in.ernet.dli.2015.442572.txt (0.0); assembly_debates/in.ernet.dli.2015.442579.txt (0.0)
+aplegislature.assembly.A.000081_23.03.1960	6288	6284	0.1	assembly_debates/in.ernet.dli.2015.442558.txt (0.0); assembly_debates/in.ernet.dli.2015.442572.txt (0.0); assembly_debates/in.ernet.dli.2015.442610.txt (0.0)
+aplegislature.assembly.A.000081_24.03.1960	3497	3492	0.0	assembly_debates/in.ernet.dli.2015.442558.txt (0.0); assembly_debates/in.ernet.dli.2015.442710.txt (0.0); assembly_debates/in.ernet.dli.2015.442731.txt (0.0)
+aplegislature.assembly.A.000081_25.03.1960	1478	1474	0.0	
+aplegislature.assembly.A.000081_26.03.1960	4835	4829	0.1	assembly_debates/in.ernet.dli.2015.442582.txt (0.0); assembly_debates/in.ernet.dli.2015.442865.txt (0.0); assembly_debates/in.ernet.dli.2015.442973.txt (0.0)
+aplegislature.assembly.A.000082_14.03.1960	5739	5717	0.0	
+aplegislature.assembly.A.000082_15.03.1960	5102	5097	0.1	assembly_debates/in.ernet.dli.2015.442617.txt (0.0); assembly_debates/in.ernet.dli.2015.442809.txt (0.0); assembly_debates/in.ernet.dli.2015.442859.txt (0.0)
+aplegislature.assembly.A.000082_16.03.1960	3639	3635	0.1	assembly_debates/in.ernet.dli.2015.442830.txt (0.0); assembly_debates/in.ernet.dli.2015.442914.txt (0.0); assembly_debates/in.ernet.dli.2015.442967.txt (0.0)
+aplegislature.assembly.A.000082_17.03.1960	8403	8390	0.1	assembly_debates/in.ernet.dli.2015.442558.txt (0.0); assembly_debates/in.ernet.dli.2015.442641.txt (0.0); assembly_debates/in.ernet.dli.2015.442669.txt (0.0)
+aplegislature.assembly.A.000082_18.03.1960	5319	5311	0.1	assembly_debates/in.ernet.dli.2015.443073.txt (0.1); assembly_debates/in.ernet.dli.2015.442837.txt (0.1); assembly_debates/in.ernet.dli.2015.442973.txt (0.1)
+aplegislature.assembly.A.000082_19.03.1960	6442	6438	0.1	assembly_debates/in.ernet.dli.2015.442617.txt (0.0); assembly_debates/in.ernet.dli.2015.442780.txt (0.0); assembly_debates/in.ernet.dli.2015.442572.txt (0.0)
+aplegislature.assembly.A.000083_08.03.1960	5043	5039	0.1	assembly_debates/in.ernet.dli.2015.442610.txt (0.1); assembly_debates/in.ernet.dli.2015.442668.txt (0.1); assembly_debates/in.ernet.dli.2015.442601.txt (0.0)
+aplegislature.assembly.A.000083_09.03.1960	4231	4227	0.0	assembly_debates/in.ernet.dli.2015.442812.txt (0.0); assembly_debates/in.ernet.dli.2015.442869.txt (0.0); assembly_debates/in.ernet.dli.2015.442986.txt (0.0)
+aplegislature.assembly.A.000083_10.03.1960	4188	4183	0.0	assembly_debates/in.ernet.dli.2015.442601.txt (0.0); assembly_debates/in.ernet.dli.2015.442945.txt (0.0)
+aplegislature.assembly.A.000083_11.03.1960	2195	2191	0.1	assembly_debates/in.ernet.dli.2015.443019.txt (0.1); assembly_debates/in.ernet.dli.2015.442610.txt (0.0); assembly_debates/in.ernet.dli.2015.442809.txt (0.0)
+aplegislature.assembly.A.000083_12.03.1960	2748	2735	0.2	assembly_debates/in.ernet.dli.2015.442629.txt (0.1); assembly_debates/in.ernet.dli.2015.443000.txt (0.1); assembly_debates/in.ernet.dli.2015.442693.txt (0.0)
+aplegislature.assembly.A.000084_02.03.1960	4002	3997	0.1	assembly_debates/in.ernet.dli.2015.442558.txt (0.0); assembly_debates/in.ernet.dli.2015.442601.txt (0.0); assembly_debates/in.ernet.dli.2015.442602.txt (0.0)
+aplegislature.assembly.A.000084_03.03.1960	2986	2982	0.1	assembly_debates/in.ernet.dli.2015.442794.txt (0.1); assembly_debates/in.ernet.dli.2015.442924.txt (0.0); assembly_debates/in.ernet.dli.2015.442972.txt (0.0)
+aplegislature.assembly.A.000084_04.03.1960	5227	5216	0.0	assembly_debates/in.ernet.dli.2015.442859.txt (0.0); assembly_debates/in.ernet.dli.2015.442974.txt (0.0); assembly_debates/in.ernet.dli.2015.442991.txt (0.0)
+aplegislature.assembly.A.000085_01.03.1960	1465	1461	0.1	assembly_debates/in.ernet.dli.2015.442552.txt (0.1); assembly_debates/in.ernet.dli.2015.442846.txt (0.1); assembly_debates/in.ernet.dli.2015.443061.txt (0.1)
+aplegislature.assembly.A.000085_20.02.1960	2792	2533	0.0	
+aplegislature.assembly.A.000085_25.02.1960	4046	4029	0.1	assembly_debates/in.ernet.dli.2015.443101.txt (0.0); assembly_debates/in.ernet.dli.2015.442995.txt (0.0)
+aplegislature.assembly.A.000085_26.02.1960	1577	1573	0.1	assembly_debates/in.ernet.dli.2015.442639.txt (0.1)
+aplegislature.assembly.A.000085_27.02.1960	869	865	0.0	
+aplegislature.assembly.A.000085_29.02.1960	2828	2823	0.0	
+aplegislature.assembly.A.000086_16.02.1960	477	473	0.0	
+aplegislature.assembly.A.000086_17.02.1960	174	170	0.0	
+aplegislature.assembly.A.000086_18.02.1960	226	222	0.5	assembly_debates/in.ernet.dli.2015.442983.txt (0.5)
+aplegislature.assembly.A.000086_19.02.1960	1139	1135	0.4	assembly_debates/in.ernet.dli.2015.443101.txt (0.2); assembly_debates/in.ernet.dli.2015.442560.txt (0.1); assembly_debates/in.ernet.dli.2015.442572.txt (0.1)
+aplegislature.assembly.A.000087.14.03.1960	158	79	0.0	
+aplegislature.assembly.A.000087.15.03.1960	113	109	0.0	
+aplegislature.assembly.A.000087.16.03.1960	84	80	0.0	
+aplegislature.assembly.A.000087.17.03.1960	76	72	0.0	
+aplegislature.assembly.A.000087.18.03.1960	33	29	0.0	
+aplegislature.assembly.A.000087.19.03.1960	58	54	0.0	
+aplegislature.assembly.A.000088.06.12.1960	4701	4697	0.0	assembly_debates/in.ernet.dli.2015.442572.txt (0.0); assembly_debates/in.ernet.dli.2015.442579.txt (0.0); assembly_debates/in.ernet.dli.2015.442602.txt (0.0)
+aplegislature.assembly.A.000088.07.12.1960	4099	4095	0.0	assembly_debates/in.ernet.dli.2015.442788.txt (0.0); assembly_debates/in.ernet.dli.2015.442812.txt (0.0); assembly_debates/in.ernet.dli.2015.442869.txt (0.0)
+aplegislature.assembly.A.000088.08.12.1960	8170	8085	0.1	assembly_debates/in.ernet.dli.2015.442812.txt (0.0); assembly_debates/in.ernet.dli.2015.442869.txt (0.0); assembly_debates/in.ernet.dli.2015.442657.txt (0.0)
+aplegislature.assembly.A.000088.09.12.1960	2304	2300	0.2	assembly_debates/in.ernet.dli.2015.442641.txt (0.1); assembly_debates/in.ernet.dli.2015.442821.txt (0.1)
+aplegislature.assembly.A.000089_01.12.1960	7511	7491	0.0	assembly_debates/in.ernet.dli.2015.442555.txt (0.0); assembly_debates/in.ernet.dli.2015.442606.txt (0.0); assembly_debates/in.ernet.dli.2015.442731.txt (0.0)
+aplegislature.assembly.A.000089_02.12.1960	8657	8649	0.0	assembly_debates/in.ernet.dli.2015.442610.txt (0.0); assembly_debates/in.ernet.dli.2015.442611.txt (0.0); assembly_debates/in.ernet.dli.2015.442766.txt (0.0)
+aplegislature.assembly.A.000089_03.12.1960	7628	7623	0.1	assembly_debates/in.ernet.dli.2015.443011.txt (0.0); assembly_debates/in.ernet.dli.2015.443057.txt (0.0); assembly_debates/in.ernet.dli.2015.442560.txt (0.0)
+aplegislature.assembly.A.000089_28.11.1960	1693	1689	0.5	assembly_debates/in.ernet.dli.2015.442729.txt (0.2); assembly_debates/in.ernet.dli.2015.442920.txt (0.2); assembly_debates/in.ernet.dli.2015.442582.txt (0.1)
+aplegislature.assembly.A.000089_29.11.1960	4906	4791	0.0	assembly_debates/in.ernet.dli.2015.442572.txt (0.0); assembly_debates/in.ernet.dli.2015.442606.txt (0.0); assembly_debates/in.ernet.dli.2015.442638.txt (0.0)
+aplegislature.assembly.A.000089_30.11.1960	3698	3692	0.1	assembly_debates/in.ernet.dli.2015.442610.txt (0.0); assembly_debates/in.ernet.dli.2015.442865.txt (0.0); assembly_debates/in.ernet.dli.2015.442984.txt (0.0)
+aplegislature.assembly.A.000090_11.07.1960	3502	3492	0.2	assembly_debates/in.ernet.dli.2015.442602.txt (0.1); assembly_debates/in.ernet.dli.2015.442641.txt (0.1); assembly_debates/in.ernet.dli.2015.442895.txt (0.1)
+aplegislature.assembly.A.000090_12.07.1960	1524	1520	0.0	
+aplegislature.assembly.A.000090_13.07.1960	4082	4077	0.0	assembly_debates/in.ernet.dli.2015.442641.txt (0.0)
+aplegislature.assembly.A.000090_14.07.1960	4496	4443	0.0	assembly_debates/in.ernet.dli.2015.442983.txt (0.0)
+aplegislature.assembly.A.000090_16.07.1960	1701	1635	0.2	assembly_debates/in.ernet.dli.2015.442602.txt (0.1); assembly_debates/in.ernet.dli.2015.442686.txt (0.1); assembly_debates/in.ernet.dli.2015.442766.txt (0.1)
+aplegislature.assembly.A.000091_01.07.1960	541	537	0.2	assembly_debates/in.ernet.dli.2015.442983.txt (0.2)
+aplegislature.assembly.A.000091_04.07.1960	369	365	0.0	
+aplegislature.assembly.A.000091_06.07.1960	357	353	0.0	
+aplegislature.assembly.A.000091_07.07.1960	125	121	0.0	
+aplegislature.assembly.A.000091_09.07.1960	258	254	0.0	
+aplegislature.assembly.A.000092.23.06.1960	383	379	0.0	
+aplegislature.assembly.A.000092.24.06.1960	1256	1250	0.4	assembly_debates/in.ernet.dli.2015.442680.txt (0.2); assembly_debates/in.ernet.dli.2015.442668.txt (0.1); assembly_debates/in.ernet.dli.2015.443044.txt (0.1)
+aplegislature.assembly.A.000092.27.06.1960	20	16	0.0	
+aplegislature.assembly.A.000092.29.06.1960	532	524	0.4	assembly_debates/in.ernet.dli.2015.442680.txt (0.4)
+aplegislature.assembly.A.000093_01.12.1961	383	379	0.3	assembly_debates/in.ernet.dli.2015.442572.txt (0.3); assembly_debates/in.ernet.dli.2015.442638.txt (0.3); assembly_debates/in.ernet.dli.2015.442837.txt (0.3)
+aplegislature.assembly.A.000093_02.12.1961	181	177	0.0	
+aplegislature.assembly.A.000093_04.12.1961	665	660	0.0	
+aplegislature.assembly.A.000094_04.08.1961	151	147	0.0	
+aplegislature.assembly.A.000094_05.08.1961	345	341	0.0	
+aplegislature.assembly.A.000094_31.07.1961	518	514	0.4	assembly_debates/in.ernet.dli.2015.442973.txt (0.4); assembly_debates/in.ernet.dli.2015.442572.txt (0.2); assembly_debates/in.ernet.dli.2015.442638.txt (0.2)
+aplegislature.assembly.A.000095_27.03.1961	253	249	0.4	assembly_debates/in.ernet.dli.2015.442555.txt (0.4)
+aplegislature.assembly.A.000095_28.03.1961	689	685	0.0	
+aplegislature.assembly.A.000095_29.03.1961	445	441	0.0	
+aplegislature.assembly.A.000095_30.03.1961	786	778	0.4	assembly_debates/in.ernet.dli.2015.442837.txt (0.4); assembly_debates/in.ernet.dli.2015.443073.txt (0.4); assembly_debates/in.ernet.dli.2015.442875.txt (0.3)
+aplegislature.assembly.A.000096_21.03.1961	658	652	0.9	assembly_debates/in.ernet.dli.2015.442558.txt (0.3); assembly_debates/in.ernet.dli.2015.442837.txt (0.3); assembly_debates/in.ernet.dli.2015.442945.txt (0.3)
+aplegislature.assembly.A.000096_23.03.1961	294	289	0.3	assembly_debates/in.ernet.dli.2015.442572.txt (0.3); assembly_debates/in.ernet.dli.2015.442638.txt (0.3); assembly_debates/in.ernet.dli.2015.442837.txt (0.3)
+aplegislature.assembly.A.000096_25.03.1961	435	431	0.2	assembly_debates/in.ernet.dli.2015.442778.txt (0.2); assembly_debates/in.ernet.dli.2015.442837.txt (0.2); assembly_debates/in.ernet.dli.2015.442846.txt (0.2)
+aplegislature.assembly.A.000097_15.03.1961	1253	1249	0.3	assembly_debates/in.ernet.dli.2015.442809.txt (0.2); assembly_debates/in.ernet.dli.2015.442582.txt (0.1); assembly_debates/in.ernet.dli.2015.442849.txt (0.1)
+aplegislature.assembly.A.000097_16.03.1961	976	972	0.1	assembly_debates/in.ernet.dli.2015.442865.txt (0.1); assembly_debates/in.ernet.dli.2015.443085.txt (0.1)
+aplegislature.assembly.A.000099.29.03.1965	685	681	0.0	
+aplegislature.assembly.A.000099.30.03.1965	1170	1166	0.1	assembly_debates/in.ernet.dli.2015.442821.txt (0.1)
+aplegislature.assembly.A.000099.31.03.1965	645	641	0.0	
+aplegislature.assembly.A.000100_28.07.1965	1480	1476	0.0	
+aplegislature.assembly.A.000100_29.07.1965	2950	2942	0.0	
+aplegislature.assembly.A.000100_30.07.1965	3365	3361	0.0	
+aplegislature.assembly.A.000100_31.07.1965	2520	2515	0.0	
+aplegislature.assembly.A.000101.02.08.1965	5587	5581	0.1	assembly_debates/in.ernet.dli.2015.442657.txt (0.0); assembly_debates/in.ernet.dli.2015.442741.txt (0.0); assembly_debates/in.ernet.dli.2015.442754.txt (0.0)
+aplegislature.assembly.A.000101.03.08.1965	3883	3853	0.0	
+aplegislature.assembly.A.000101.04.08.1965	4663	4658	0.0	assembly_debates/in.ernet.dli.2015.442610.txt (0.0); assembly_debates/in.ernet.dli.2015.442809.txt (0.0); assembly_debates/in.ernet.dli.2015.442986.txt (0.0)
+aplegislature.assembly.A.000101.05.08.1965	5510	5502	0.1	assembly_debates/in.ernet.dli.2015.442729.txt (0.0); assembly_debates/in.ernet.dli.2015.442809.txt (0.0); assembly_debates/in.ernet.dli.2015.442821.txt (0.0)
+aplegislature.assembly.A.000101.06.08.1965	4048	4043	0.0	
+aplegislature.assembly.A.000102.07.08.1965	2803	2799	0.0	assembly_debates/in.ernet.dli.2015.443050.txt (0.0)
+aplegislature.assembly.A.000102.10.08.1965	2238	2233	0.0	
+aplegislature.assembly.A.000102.11.08.1965	1634	1630	0.0	
+aplegislature.assembly.A.000102.12.08.1965	1731	1727	0.0	
+aplegislature.assembly.A.000103.13.08.1965	3629	3625	0.0	
+aplegislature.assembly.A.000103.14.08.1965	2207	2203	0.0	assembly_debates/in.ernet.dli.2015.442859.txt (0.0); assembly_debates/in.ernet.dli.2015.442974.txt (0.0)
+aplegislature.assembly.A.000103.16.08.1965	3123	3119	0.1	assembly_debates/in.ernet.dli.2015.442579.txt (0.0); assembly_debates/in.ernet.dli.2015.442582.txt (0.0); assembly_debates/in.ernet.dli.2015.442602.txt (0.0)
+aplegislature.assembly.A.000103.17.08.1965	993	989	0.1	assembly_debates/in.ernet.dli.2015.442679.txt (0.1)
+aplegislature.assembly.A.000104_01.08.1961	45	41	0.0	
+aplegislature.assembly.A.000104_02.08.1961	396	392	0.0	
+aplegislature.assembly.A.000104_03.08.1961	375	371	0.0	
+aplegislature.assembly.A.000104_04.08.1961	64	60	0.0	
+aplegislature.assembly.A.000104_05.08.1961	287	283	0.0	
+aplegislature.assembly.A.000104_31.07.1961	387	383	0.3	assembly_debates/in.ernet.dli.2015.442604.txt (0.3); assembly_debates/in.ernet.dli.2015.442671.txt (0.3)
+aplegislature.assembly.A.000105.25.07.1961	3653	3649	0.0	assembly_debates/in.ernet.dli.2015.442606.txt (0.0); assembly_debates/in.ernet.dli.2015.442686.txt (0.0); assembly_debates/in.ernet.dli.2015.443015.txt (0.0)
+aplegislature.assembly.A.000105.26.07.1961	3667	3662	0.1	assembly_debates/in.ernet.dli.2015.442993.txt (0.1); assembly_debates/in.ernet.dli.2015.442572.txt (0.1); assembly_debates/in.ernet.dli.2015.442837.txt (0.1)
+aplegislature.assembly.A.000105.27.07.1961	3443	3439	0.1	assembly_debates/in.ernet.dli.2015.442809.txt (0.1)
+aplegislature.assembly.A.000105.28.07.1961	3953	3916	0.1	assembly_debates/in.ernet.dli.2015.442680.txt (0.1); assembly_debates/in.ernet.dli.2015.442967.txt (0.0)
+aplegislature.assembly.A.000105.29.07.1961	4026	4002	0.1	assembly_debates/in.ernet.dli.2015.442572.txt (0.0); assembly_debates/in.ernet.dli.2015.442693.txt (0.0); assembly_debates/in.ernet.dli.2015.442638.txt (0.0)
+aplegislature.assembly.A.000106.27.03.1961	4492	4487	0.0	assembly_debates/in.ernet.dli.2015.442972.txt (0.0); assembly_debates/in.ernet.dli.2015.443086.txt (0.0)
+aplegislature.assembly.A.000106.28.03.1961	10185	10177	0.1	assembly_debates/in.ernet.dli.2015.442731.txt (0.0); assembly_debates/in.ernet.dli.2015.442978.txt (0.0); assembly_debates/in.ernet.dli.2015.442552.txt (0.0)
+aplegislature.assembly.A.000106.29.03.1961	6854	6849	0.1	assembly_debates/in.ernet.dli.2015.442610.txt (0.0); assembly_debates/in.ernet.dli.2015.442668.txt (0.0); assembly_debates/in.ernet.dli.2015.442991.txt (0.0)
+aplegislature.assembly.A.000106.30.03.1961	3144	3140	0.4	assembly_debates/in.ernet.dli.2015.442555.txt (0.1); assembly_debates/in.ernet.dli.2015.442602.txt (0.1); assembly_debates/in.ernet.dli.2015.442641.txt (0.1)
+aplegislature.assembly.A.000107.20.03.1961	3199	3195	0.1	assembly_debates/in.ernet.dli.2015.442680.txt (0.1)
+aplegislature.assembly.A.000107.21.03.1961	9287	9280	0.1	assembly_debates/in.ernet.dli.2015.442812.txt (0.0); assembly_debates/in.ernet.dli.2015.442869.txt (0.0); assembly_debates/in.ernet.dli.2015.442657.txt (0.0)
+aplegislature.assembly.A.000107.22.03.1961	4669	4664	0.0	wikipedia/127129.txt (0.0)
+aplegislature.assembly.A.000107.23.03.1961	10919	10908	0.1	assembly_debates/in.ernet.dli.2015.442710.txt (0.0); assembly_debates/in.ernet.dli.2015.442731.txt (0.0); assembly_debates/in.ernet.dli.2015.442558.txt (0.0)
+aplegislature.assembly.A.000107.24.03.1961	6745	6498	0.2	assembly_debates/in.ernet.dli.2015.442967.txt (0.0); assembly_debates/in.ernet.dli.2015.442601.txt (0.0); assembly_debates/in.ernet.dli.2015.442572.txt (0.0)
+aplegislature.assembly.A.000107.25.03.1961	5799	5791	0.1	assembly_debates/in.ernet.dli.2015.442837.txt (0.0); assembly_debates/in.ernet.dli.2015.442846.txt (0.0); assembly_debates/in.ernet.dli.2015.443073.txt (0.0)
+aplegislature.assembly.A.000108.13.03.1961	10189	10183	0.1	assembly_debates/in.ernet.dli.2015.442552.txt (0.0); assembly_debates/in.ernet.dli.2015.442606.txt (0.0); assembly_debates/in.ernet.dli.2015.443015.txt (0.0)
+aplegislature.assembly.A.000108.14.03.1961	12725	12720	0.1	assembly_debates/in.ernet.dli.2015.442986.txt (0.0); assembly_debates/in.ernet.dli.2015.442560.txt (0.0); assembly_debates/in.ernet.dli.2015.442766.txt (0.0)
+aplegislature.assembly.A.000108.15.03.1961	5486	5479	0.2	assembly_debates/in.ernet.dli.2015.442582.txt (0.0); assembly_debates/in.ernet.dli.2015.442610.txt (0.0); assembly_debates/in.ernet.dli.2015.443052.txt (0.0)
+aplegislature.assembly.A.000108.16.03.1961	4095	4087	0.1	assembly_debates/in.ernet.dli.2015.442560.txt (0.0); assembly_debates/in.ernet.dli.2015.442572.txt (0.0); assembly_debates/in.ernet.dli.2015.442629.txt (0.0)
+aplegislature.assembly.A.000109.06.03.1961	7088	7079	0.0	assembly_debates/in.ernet.dli.2015.442639.txt (0.0); assembly_debates/in.ernet.dli.2015.442710.txt (0.0); ocr_books/in.ernet.dli.2015.391993.txt (0.0)
+aplegislature.assembly.A.000109.07.03.1961	735	731	0.0	
+aplegislature.assembly.A.000109.08.03.1961	7681	7672	0.0	assembly_debates/in.ernet.dli.2015.442602.txt (0.0); assembly_debates/in.ernet.dli.2015.442723.txt (0.0); assembly_debates/in.ernet.dli.2015.442898.txt (0.0)
+aplegislature.assembly.A.000109.09.03.1961	7547	7538	0.1	assembly_debates/in.ernet.dli.2015.442973.txt (0.0); assembly_debates/in.ernet.dli.2015.442778.txt (0.0); assembly_debates/in.ernet.dli.2015.442837.txt (0.0)
+aplegislature.assembly.A.000109.11.03.1961	5564	5558	0.1	assembly_debates/in.ernet.dli.2015.442874.txt (0.0); assembly_debates/in.ernet.dli.2015.443044.txt (0.0); assembly_debates/in.ernet.dli.2015.442572.txt (0.0)
+aplegislature.assembly.A.000110.20.03.1962	4723	4719	0.1	assembly_debates/in.ernet.dli.2015.442809.txt (0.1); assembly_debates/in.ernet.dli.2015.442561.txt (0.0); assembly_debates/in.ernet.dli.2015.442610.txt (0.0)
+aplegislature.assembly.A.000110.22.03.1962	12661	12651	0.1	assembly_debates/in.ernet.dli.2015.442986.txt (0.0); assembly_debates/in.ernet.dli.2015.442572.txt (0.0); assembly_debates/in.ernet.dli.2015.442579.txt (0.0)
+aplegislature.assembly.A.000110.23.03.1962	9497	9489	0.0	assembly_debates/in.ernet.dli.2015.442741.txt (0.0); assembly_debates/in.ernet.dli.2015.442754.txt (0.0); ocr_books/in.ernet.dli.2015.372042.txt (0.0)
+aplegislature.assembly.A.000110.24.03.1962	8795	8702	0.1	assembly_debates/in.ernet.dli.2015.442680.txt (0.0); assembly_debates/in.ernet.dli.2015.442723.txt (0.0); assembly_debates/in.ernet.dli.2015.442791.txt (0.0)
+aplegislature.assembly.A.000111.01.04.1962	6633	6628	0.1	assembly_debates/in.ernet.dli.2015.442610.txt (0.0); assembly_debates/in.ernet.dli.2015.442668.txt (0.0); assembly_debates/in.ernet.dli.2015.442809.txt (0.0)
+aplegislature.assembly.A.000111.26.03.1962	8290	8263	0.0	assembly_debates/in.ernet.dli.2015.442604.txt (0.0); assembly_debates/in.ernet.dli.2015.442671.txt (0.0); assembly_debates/in.ernet.dli.2015.442809.txt (0.0)
+aplegislature.assembly.A.000111.27.03.1962	6554	6550	0.0	wikipedia/119981.txt (0.0)
+aplegislature.assembly.A.000111.28.03.1962	7680	7558	0.1	assembly_debates/in.ernet.dli.2015.442967.txt (0.1); assembly_debates/in.ernet.dli.2015.442606.txt (0.0); assembly_debates/in.ernet.dli.2015.442686.txt (0.0)
+aplegislature.assembly.A.000111.29.03.1962	7115	7101	0.1	assembly_debates/in.ernet.dli.2015.442601.txt (0.0); assembly_debates/in.ernet.dli.2015.442915.txt (0.0); assembly_debates/in.ernet.dli.2015.442945.txt (0.0)
+aplegislature.assembly.A.000112.18.06.1962	2086	2072	0.0	
+aplegislature.assembly.A.000112.19.06.1962	2804	2785	0.2	assembly_debates/in.ernet.dli.2015.442641.txt (0.1); assembly_debates/in.ernet.dli.2015.442865.txt (0.0); assembly_debates/in.ernet.dli.2015.443085.txt (0.0)
+aplegislature.assembly.A.000112.20.06.1962	4537	4530	0.0	
+aplegislature.assembly.A.000112.21.06.1962	820	816	0.0	
+aplegislature.assembly.A.000112.22.06.1962	4343	4333	0.1	assembly_debates/in.ernet.dli.2015.443099.txt (0.0); assembly_debates/in.ernet.dli.2015.442641.txt (0.0); assembly_debates/in.ernet.dli.2015.442915.txt (0.0)
+aplegislature.assembly.A.000112.26.06.1962	9253	9243	0.1	assembly_debates/in.ernet.dli.2015.442731.txt (0.0); assembly_debates/in.ernet.dli.2015.442748.txt (0.0); assembly_debates/in.ernet.dli.2015.442778.txt (0.0)
+aplegislature.assembly.A.000113.28.06.1962	6695	6539	0.1	assembly_debates/in.ernet.dli.2015.442809.txt (0.0); assembly_debates/in.ernet.dli.2015.442617.txt (0.0); assembly_debates/in.ernet.dli.2015.442641.txt (0.0)
+aplegislature.assembly.A.000113.30.06.1962	857	851	0.0	
+aplegislature.assembly.A.000115.23.07.1962	6795	6790	0.0	
+aplegislature.assembly.A.000115.24.07.1962	5321	5317	0.1	wikipedia/267830.txt (0.0); wikipedia/316946.txt (0.0); wikipedia/347937.txt (0.0)
+aplegislature.assembly.A.000115.25.07.1962	3155	3151	0.0	assembly_debates/in.ernet.dli.2015.442743.txt (0.0)
+aplegislature.assembly.A.000115.26.07.1962	5021	5015	0.0	assembly_debates/in.ernet.dli.2015.442875.txt (0.0); assembly_debates/in.ernet.dli.2015.442572.txt (0.0); assembly_debates/in.ernet.dli.2015.442579.txt (0.0)
+aplegislature.assembly.A.000115.27.07.1962	3332	3328	0.0	wikipedia/501274.txt (0.0)
+aplegislature.assembly.A.000116.01.08.1962	3582	3577	0.1	assembly_debates/in.ernet.dli.2015.442791.txt (0.0); assembly_debates/in.ernet.dli.2015.442874.txt (0.0)
+aplegislature.assembly.A.000116.02.08.1962	2519	2515	0.1	assembly_debates/in.ernet.dli.2015.442657.txt (0.0); assembly_debates/in.ernet.dli.2015.442874.txt (0.0)
+aplegislature.assembly.A.000116.03.08.1962	3785	3779	0.0	assembly_debates/in.ernet.dli.2015.442668.txt (0.0)
+aplegislature.assembly.A.000116.04.08.1962	2893	2885	0.0	wikisource/ws_00978.txt (0.0)
+aplegislature.assembly.A.000116.30.07.1962	6958	6952	0.0	assembly_debates/in.ernet.dli.2015.442629.txt (0.0)
+aplegislature.assembly.A.000116.31.07.1962	8790	8779	0.0	assembly_debates/in.ernet.dli.2015.442572.txt (0.0); assembly_debates/in.ernet.dli.2015.442579.txt (0.0); assembly_debates/in.ernet.dli.2015.442602.txt (0.0)
+aplegislature.assembly.A.000117.03.12.1962	503	499	0.2	assembly_debates/in.ernet.dli.2015.442809.txt (0.2); assembly_debates/in.ernet.dli.2015.442901.txt (0.2); assembly_debates/in.ernet.dli.2015.442967.txt (0.2)
+aplegislature.assembly.A.000117.04.12.1962	4026	4022	0.0	assembly_debates/in.ernet.dli.2015.442874.txt (0.0); assembly_debates/in.ernet.dli.2015.443072.txt (0.0)
+aplegislature.assembly.A.000117.05.12.1962	1771	1706	0.2	assembly_debates/in.ernet.dli.2015.442604.txt (0.1); assembly_debates/in.ernet.dli.2015.442671.txt (0.1); assembly_debates/in.ernet.dli.2015.442778.txt (0.1)
+aplegislature.assembly.A.000117.07.12.1962	1143	1138	0.0	
+aplegislature.assembly.A.000117.08.12.1962	722	718	0.0	
+aplegislature.assembly.A.000118.10.12.1962	3543	3538	0.0	
+aplegislature.assembly.A.000118.11.12.1962	1555	1551	0.1	assembly_debates/in.ernet.dli.2015.442729.txt (0.1); assembly_debates/in.ernet.dli.2015.442812.txt (0.1); assembly_debates/in.ernet.dli.2015.442869.txt (0.1)
+aplegislature.assembly.A.000118.12.12.1962	2220	2216	0.2	assembly_debates/in.ernet.dli.2015.442865.txt (0.1); assembly_debates/in.ernet.dli.2015.442606.txt (0.0); assembly_debates/in.ernet.dli.2015.442778.txt (0.0)
+aplegislature.assembly.A.000118.13.12.1962	1616	1611	0.1	assembly_debates/in.ernet.dli.2015.443002.txt (0.1)
+aplegislature.assembly.A.000118.14.12.1962	4351	4347	0.2	assembly_debates/in.ernet.dli.2015.442809.txt (0.0); assembly_debates/in.ernet.dli.2015.442641.txt (0.0); assembly_debates/in.ernet.dli.2015.442668.txt (0.0)
+aplegislature.assembly.A.000118.15.12.1962	1614	1610	0.4	assembly_debates/in.ernet.dli.2015.442986.txt (0.2); assembly_debates/in.ernet.dli.2015.442610.txt (0.1); assembly_debates/in.ernet.dli.2015.442809.txt (0.1)
+aplegislature.assembly.A.000118.17.12.1962	2447	2443	0.1	assembly_debates/in.ernet.dli.2015.442668.txt (0.1); assembly_debates/in.ernet.dli.2015.442954.txt (0.1); assembly_debates/in.ernet.dli.2015.442610.txt (0.0)
+aplegislature.assembly.A.000119.18.03.1963	5254	5249	0.0	assembly_debates/in.ernet.dli.2015.442915.txt (0.0); assembly_debates/in.ernet.dli.2015.443032.txt (0.0); wikisource/ws_00397.txt (0.0)
+aplegislature.assembly.A.000119.20.03.1963	5672	5659	0.0	assembly_debates/in.ernet.dli.2015.442641.txt (0.0)
+aplegislature.assembly.A.000119.21.03.1963	6292	6282	0.0	assembly_debates/in.ernet.dli.2015.442657.txt (0.0)
+aplegislature.assembly.A.000119.22.03.1963	4786	4782	0.0	
+aplegislature.assembly.A.000120_11.03.1963	5951	5938	0.1	assembly_debates/in.ernet.dli.2015.443078.txt (0.0); assembly_debates/in.ernet.dli.2015.442610.txt (0.0); assembly_debates/in.ernet.dli.2015.442668.txt (0.0)
+aplegislature.assembly.A.000120_12.03.1963	5780	5772	0.1	assembly_debates/in.ernet.dli.2015.442882.txt (0.1); assembly_debates/in.ernet.dli.2015.442657.txt (0.0); assembly_debates/in.ernet.dli.2015.442865.txt (0.0)
+aplegislature.assembly.A.000120_13.03.1963	5446	5441	0.1	assembly_debates/in.ernet.dli.2015.442609.txt (0.0); assembly_debates/in.ernet.dli.2015.442967.txt (0.0); assembly_debates/in.ernet.dli.2015.443086.txt (0.0)
+aplegislature.assembly.A.000120_14.03.1963	6247	6238	0.0	assembly_debates/in.ernet.dli.2015.442865.txt (0.0); assembly_debates/in.ernet.dli.2015.443085.txt (0.0); auchithyam/apr_2024_april24_10.txt (0.0)
+aplegislature.assembly.A.000120_15.03.1963	5461	5457	0.0	assembly_debates/in.ernet.dli.2015.442602.txt (0.0); assembly_debates/in.ernet.dli.2015.442898.txt (0.0)
+aplegislature.assembly.A.000120_16.03.1963	6091	6086	0.1	assembly_debates/in.ernet.dli.2015.442995.txt (0.0); assembly_debates/in.ernet.dli.2015.442791.txt (0.0); assembly_debates/in.ernet.dli.2015.442859.txt (0.0)
+aplegislature.assembly.A.000121_06.03.1963	13571	13068	0.0	assembly_debates/in.ernet.dli.2015.442602.txt (0.0); assembly_debates/in.ernet.dli.2015.442639.txt (0.0); assembly_debates/in.ernet.dli.2015.442693.txt (0.0)
+aplegislature.assembly.A.000121_08.03.1963	3876	3869	0.0	assembly_debates/in.ernet.dli.2015.442641.txt (0.0)
+aplegislature.assembly.A.000121_09.03.1963	5564	5557	0.0	assembly_debates/in.ernet.dli.2015.442809.txt (0.0)
+aplegislature.assembly.A.000122.20.02.1963	4746	4734	0.1	wikipedia/3488.txt (0.1); wikipedia/4342.txt (0.1); wikipedia/77295.txt (0.1)
+aplegislature.assembly.A.000122_02.03.1963	4139	4133	0.1	assembly_debates/in.ernet.dli.2015.442809.txt (0.0); assembly_debates/in.ernet.dli.2015.442602.txt (0.0); assembly_debates/in.ernet.dli.2015.442686.txt (0.0)
+aplegislature.assembly.A.000122_19.03.1963	4460	4454	0.1	assembly_debates/in.ernet.dli.2015.442686.txt (0.0); assembly_debates/in.ernet.dli.2015.442874.txt (0.0); wikipedia/137920.txt (0.0)
+aplegislature.assembly.A.000122_25.02.1963	7050	7042	0.0	assembly_debates/in.ernet.dli.2015.443073.txt (0.0)
+aplegislature.assembly.A.000122_27.02.1963	7210	7204	0.0	assembly_debates/in.ernet.dli.2015.442846.txt (0.0); assembly_debates/in.ernet.dli.2015.442641.txt (0.0); assembly_debates/in.ernet.dli.2015.442953.txt (0.0)
+aplegislature.assembly.A.000122_28.02.1963	4407	4398	0.1	assembly_debates/in.ernet.dli.2015.442641.txt (0.0); assembly_debates/in.ernet.dli.2015.442682.txt (0.0); assembly_debates/in.ernet.dli.2015.442809.txt (0.0)
+aplegislature.assembly.A.000123.25.03.1963	5219	5208	0.1	assembly_debates/in.ernet.dli.2015.443019.txt (0.0); assembly_debates/in.ernet.dli.2015.442579.txt (0.0); assembly_debates/in.ernet.dli.2015.442582.txt (0.0)
+aplegislature.assembly.A.000123.27.03.1963	4626	4621	0.0	
+aplegislature.assembly.A.000124_09.07.1963	4157	4130	0.1	assembly_debates/in.ernet.dli.2015.442641.txt (0.0); assembly_debates/in.ernet.dli.2015.442602.txt (0.0); assembly_debates/in.ernet.dli.2015.442686.txt (0.0)
+aplegislature.assembly.A.000124_22.07.1963	864	859	0.0	
+aplegislature.assembly.A.000124_23.07.1963	1530	1526	0.1	wikipedia/48005.txt (0.1)
+aplegislature.assembly.A.000124_27.07.1963	5973	5958	0.1	assembly_debates/in.ernet.dli.2015.442561.txt (0.0); assembly_debates/in.ernet.dli.2015.442602.txt (0.0); assembly_debates/in.ernet.dli.2015.442672.txt (0.0)
+aplegislature.assembly.A.000124_28.07.1963	3645	3600	0.1	assembly_debates/in.ernet.dli.2015.442582.txt (0.0); assembly_debates/in.ernet.dli.2015.443082.txt (0.0); wikisource/ws_00450.txt (0.0)
+aplegislature.assembly.A.000124_29.07.1963	3828	3822	0.1	assembly_debates/in.ernet.dli.2015.442641.txt (0.1); assembly_debates/in.ernet.dli.2015.442940.txt (0.0); wikisource/ws_01118.txt (0.0)
+aplegislature.assembly.A.000124_30.07.1963	3372	3363	0.0	
+aplegislature.assembly.A.000125.11.11.1963	6494	6485	0.1	assembly_debates/in.ernet.dli.2015.442837.txt (0.0); assembly_debates/in.ernet.dli.2015.442572.txt (0.0); assembly_debates/in.ernet.dli.2015.442875.txt (0.0)
+aplegislature.assembly.A.000125.12.11.1963	4238	4234	0.0	auchithyam/mar_2025_march25_06.txt (0.0)
+aplegislature.assembly.A.000125.13.11.1963	4707	4700	0.0	
+aplegislature.assembly.A.000125.14.11.1963	4523	4391	0.3	assembly_debates/in.ernet.dli.2015.442680.txt (0.2); assembly_debates/in.ernet.dli.2015.442565.txt (0.0); assembly_debates/in.ernet.dli.2015.442689.txt (0.0)
+aplegislature.assembly.A.000126_18.11.1963	1880	1871	0.0	
+aplegislature.assembly.A.000126_19.11.1963	3127	3122	0.0	
+aplegislature.assembly.A.000126_20.11.1963	3471	3467	0.1	assembly_debates/in.ernet.dli.2015.442582.txt (0.0); assembly_debates/in.ernet.dli.2015.442882.txt (0.0); assembly_debates/in.ernet.dli.2015.442909.txt (0.0)
+aplegislature.assembly.A.000126_21.11.1963	4130	4125	0.1	assembly_debates/in.ernet.dli.2015.442629.txt (0.0); assembly_debates/in.ernet.dli.2015.442729.txt (0.0); assembly_debates/in.ernet.dli.2015.442920.txt (0.0)
+aplegislature.assembly.A.000126_22.11.1963	4741	4737	0.0	assembly_debates/in.ernet.dli.2015.442582.txt (0.0); assembly_debates/in.ernet.dli.2015.442602.txt (0.0); assembly_debates/in.ernet.dli.2015.442611.txt (0.0)
+aplegislature.assembly.A.000127_23.11.1963	1157	1153	0.3	assembly_debates/in.ernet.dli.2015.442619.txt (0.1); assembly_debates/in.ernet.dli.2015.442865.txt (0.1); assembly_debates/in.ernet.dli.2015.442969.txt (0.1)
+aplegislature.assembly.A.000127_25.11.1963	80	76	0.0	
+aplegislature.assembly.A.000127_26.11.1963	379	375	0.0	
+aplegislature.assembly.A.000127_27.11.1963	2548	2544	0.1	assembly_debates/in.ernet.dli.2015.442729.txt (0.0); assembly_debates/in.ernet.dli.2015.442874.txt (0.0); assembly_debates/in.ernet.dli.2015.442920.txt (0.0)
+aplegislature.assembly.A.000127_28.11.1963	929	925	0.0	
+aplegislature.assembly.A.000127_29.11.1963	2242	2238	0.2	assembly_debates/in.ernet.dli.2015.442629.txt (0.1); assembly_debates/in.ernet.dli.2015.442754.txt (0.0); assembly_debates/in.ernet.dli.2015.442882.txt (0.0)
+aplegislature.assembly.A.000128_02.12.1963	1463	1457	0.2	assembly_debates/in.ernet.dli.2015.442729.txt (0.1); assembly_debates/in.ernet.dli.2015.442920.txt (0.1); assembly_debates/in.ernet.dli.2015.442668.txt (0.1)
+aplegislature.assembly.A.000128_03.12.1963	2520	2511	0.2	assembly_debates/in.ernet.dli.2015.442572.txt (0.0); assembly_debates/in.ernet.dli.2015.442579.txt (0.0); assembly_debates/in.ernet.dli.2015.442602.txt (0.0)
+aplegislature.assembly.A.000128_04.12.1963	3640	3636	0.1	assembly_debates/in.ernet.dli.2015.442560.txt (0.0); assembly_debates/in.ernet.dli.2015.442572.txt (0.0); assembly_debates/in.ernet.dli.2015.442602.txt (0.0)
+aplegislature.assembly.A.000128_30.11.1963	4426	4422	0.1	assembly_debates/in.ernet.dli.2015.442731.txt (0.0); assembly_debates/in.ernet.dli.2015.442668.txt (0.0); assembly_debates/in.ernet.dli.2015.442954.txt (0.0)
+aplegislature.assembly.A.000129_07.12.1963	1888	1882	0.1	assembly_debates/in.ernet.dli.2015.442561.txt (0.1); assembly_debates/in.ernet.dli.2015.442672.txt (0.1); assembly_debates/in.ernet.dli.2015.442865.txt (0.1)
+aplegislature.assembly.A.000129_09.12.1963	3002	2993	0.0	assembly_debates/in.ernet.dli.2015.442809.txt (0.0); assembly_debates/in.ernet.dli.2015.442901.txt (0.0); assembly_debates/in.ernet.dli.2015.442967.txt (0.0)
+aplegislature.assembly.A.000130_10.12.1963	2736	2732	0.1	wikipedia/450842.txt (0.1); assembly_debates/in.ernet.dli.2015.442560.txt (0.0); assembly_debates/in.ernet.dli.2015.442572.txt (0.0)
+aplegislature.assembly.A.000130_11.12.1963	3000	2996	0.0	
+aplegislature.assembly.A.000130_12.12.1963	3615	3611	0.0	assembly_debates/in.ernet.dli.2015.442641.txt (0.0); assembly_debates/in.ernet.dli.2015.442846.txt (0.0)
+aplegislature.assembly.A.000131_02.03.1964	4805	4799	0.1	assembly_debates/in.ernet.dli.2015.442668.txt (0.0); assembly_debates/in.ernet.dli.2015.442723.txt (0.0); assembly_debates/in.ernet.dli.2015.442809.txt (0.0)
+aplegislature.assembly.A.000131_21.02.1964	1685	1641	0.1	assembly_debates/in.ernet.dli.2015.442858.txt (0.1)
+aplegislature.assembly.A.000131_26.02.1964	3519	3514	0.0	auchithyam/may_2025_may25_06.txt (0.0)
+aplegislature.assembly.A.000131_27.02.1964	3719	3715	0.1	assembly_debates/in.ernet.dli.2015.442729.txt (0.1); assembly_debates/in.ernet.dli.2015.442920.txt (0.1); assembly_debates/in.ernet.dli.2015.442812.txt (0.0)
+aplegislature.assembly.A.000131_28.02.1964	4751	4747	0.0	assembly_debates/in.ernet.dli.2015.442552.txt (0.0); assembly_debates/in.ernet.dli.2015.443061.txt (0.0)
+aplegislature.assembly.A.000131_29.02.1964	1704	1700	0.1	wikisource/ws_00604.txt (0.1)
+aplegislature.assembly.A.000132_03.03.1964	3651	3635	0.0	
+aplegislature.assembly.A.000132_04.03.1964	1841	1835	0.1	assembly_debates/in.ernet.dli.2015.442731.txt (0.1)
+aplegislature.assembly.A.000132_05.03.1964	5664	5660	0.0	
+aplegislature.assembly.A.000132_06.03.1964	4761	4743	0.0	assembly_debates/in.ernet.dli.2015.442641.txt (0.0); assembly_debates/in.ernet.dli.2015.442984.txt (0.0); assembly_debates/in.ernet.dli.2015.443019.txt (0.0)
+aplegislature.assembly.A.000132_07.03.1964	318	313	0.0	
+aplegislature.assembly.A.000133.09.03.1964	3281	3276	0.0	
+aplegislature.assembly.A.000133.10.03.1964	3862	3858	0.2	assembly_debates/in.ernet.dli.2015.442882.txt (0.1); assembly_debates/in.ernet.dli.2015.442601.txt (0.0); assembly_debates/in.ernet.dli.2015.442668.txt (0.0)
+aplegislature.assembly.A.000133.11.03.1964	4331	4324	0.1	wikipedia/82552.txt (0.1); assembly_debates/in.ernet.dli.2015.442859.txt (0.0); assembly_debates/in.ernet.dli.2015.442974.txt (0.0)
+aplegislature.assembly.A.000133.12.03.1964	250	246	0.0	
+aplegislature.assembly.A.000133.13.03.1964	96	92	0.0	
+aplegislature.assembly.A.000134_16.03.1964	8419	8408	0.0	assembly_debates/in.ernet.dli.2015.442693.txt (0.0)
+aplegislature.assembly.A.000134_17.03.1964	7380	7374	0.0	assembly_debates/in.ernet.dli.2015.442985.txt (0.0); wikipedia/336145.txt (0.0)
+aplegislature.assembly.A.000134_18.03.1964	4610	4580	0.2	assembly_debates/in.ernet.dli.2015.442693.txt (0.1); assembly_debates/in.ernet.dli.2015.442641.txt (0.0); assembly_debates/in.ernet.dli.2015.442729.txt (0.0)
+aplegislature.assembly.A.000135_11.07.1964	1988	1984	0.2	assembly_debates/in.ernet.dli.2015.442629.txt (0.1); assembly_debates/in.ernet.dli.2015.442729.txt (0.1); assembly_debates/in.ernet.dli.2015.442812.txt (0.1)
+aplegislature.assembly.A.000135_13.07.1964	2464	2460	0.2	assembly_debates/in.ernet.dli.2015.442641.txt (0.1); assembly_debates/in.ernet.dli.2015.442668.txt (0.0); assembly_debates/in.ernet.dli.2015.442729.txt (0.0)
+aplegislature.assembly.A.000135_14.07.1964	3254	3249	0.0	
+aplegislature.assembly.A.000135_15.07.1964	6438	6432	0.0	assembly_debates/in.ernet.dli.2015.442560.txt (0.0); assembly_debates/in.ernet.dli.2015.442572.txt (0.0); assembly_debates/in.ernet.dli.2015.442629.txt (0.0)
+aplegislature.assembly.A.000135_16.07.1964	2439	2435	0.1	assembly_debates/in.ernet.dli.2015.442729.txt (0.0); assembly_debates/in.ernet.dli.2015.442920.txt (0.0); assembly_debates/in.ernet.dli.2015.443084.txt (0.0)
+aplegislature.assembly.A.000136_25.11.1964	1034	1030	0.0	
+aplegislature.assembly.A.000136_27.11.1964	2569	2479	0.0	
+aplegislature.assembly.A.000136_30.11.1964	4832	4825	0.0	
+aplegislature.assembly.A.000137_01.12.1964	5780	5776	0.0	assembly_debates/in.ernet.dli.2015.442874.txt (0.0); assembly_debates/in.ernet.dli.2015.443069.txt (0.0); wikipedia/63993.txt (0.0)
+aplegislature.assembly.A.000137_02.12.1964	4003	3999	0.0	assembly_debates/in.ernet.dli.2015.442657.txt (0.0); assembly_debates/in.ernet.dli.2015.442972.txt (0.0)
+aplegislature.assembly.A.000137_03.12.1964	10761	10755	0.0	assembly_debates/in.ernet.dli.2015.442954.txt (0.0); assembly_debates/in.ernet.dli.2015.442668.txt (0.0); assembly_debates/in.ernet.dli.2015.442682.txt (0.0)
+aplegislature.assembly.A.000137_04.12.1964	6594	6589	0.0	assembly_debates/in.ernet.dli.2015.442915.txt (0.0); assembly_debates/in.ernet.dli.2015.443032.txt (0.0); assembly_debates/in.ernet.dli.2015.443099.txt (0.0)
+aplegislature.assembly.A.000137_05.12.1964	2832	2827	0.0	assembly_debates/in.ernet.dli.2015.442827.txt (0.0)
+aplegislature.assembly.A.000138_09.12.1963	1433	1429	0.0	
+aplegislature.assembly.A.000139_06.07.1964	3355	3350	0.1	assembly_debates/in.ernet.dli.2015.442641.txt (0.0); auchithyam/nov_2023_spl_november23_spl_28.txt (0.0); wikibooks/3275.txt (0.0)
+aplegislature.assembly.A.000139_07.07.1964	5085	5081	0.0	assembly_debates/in.ernet.dli.2015.442641.txt (0.0); assembly_debates/in.ernet.dli.2015.443041.txt (0.0)
+aplegislature.assembly.A.000139_08.07.1964	1902	1898	0.1	assembly_debates/in.ernet.dli.2015.443078.txt (0.1)
+aplegislature.assembly.A.000139_10.07.1964	3685	3680	0.0	assembly_debates/in.ernet.dli.2015.443069.txt (0.0)
+aplegislature.assembly.A.000140.01.07.1964	2596	2591	0.0	
+aplegislature.assembly.A.000140.03.07.1964	4758	4744	0.1	assembly_debates/in.ernet.dli.2015.442680.txt (0.0); assembly_debates/in.ernet.dli.2015.442689.txt (0.0); assembly_debates/in.ernet.dli.2015.442988.txt (0.0)
+aplegislature.assembly.A.000141.29.06.1964	3158	3154	0.0	
+aplegislature.assembly.A.000141.30.06.1964	1790	1786	0.0	
+aplegislature.assembly.A.000142.25.03.1964	3028	3024	0.0	wikipedia/153367.txt (0.0)
+aplegislature.assembly.A.000142.26.03.1964	2481	2477	0.1	assembly_debates/in.ernet.dli.2015.442983.txt (0.0); assembly_debates/in.ernet.dli.2015.443003.txt (0.0)
+aplegislature.assembly.A.000142.27.03.1964	2633	2629	0.0	
+aplegislature.assembly.A.000142.28.03.1964	1921	1917	0.1	assembly_debates/in.ernet.dli.2015.442641.txt (0.1); assembly_debates/in.ernet.dli.2015.443086.txt (0.1)
+aplegislature.assembly.A.000143.20.03.1964	5355	5347	0.1	assembly_debates/in.ernet.dli.2015.442611.txt (0.0); assembly_debates/in.ernet.dli.2015.442766.txt (0.0); assembly_debates/in.ernet.dli.2015.442806.txt (0.0)
+aplegislature.assembly.A.000143.21.03.1964	3480	3474	0.1	assembly_debates/in.ernet.dli.2015.442572.txt (0.0); assembly_debates/in.ernet.dli.2015.442579.txt (0.0); assembly_debates/in.ernet.dli.2015.442602.txt (0.0)
+aplegislature.assembly.A.000143.23.03.1964	2637	2629	0.1	assembly_debates/in.ernet.dli.2015.442915.txt (0.0); assembly_debates/in.ernet.dli.2015.443032.txt (0.0); assembly_debates/in.ernet.dli.2015.443099.txt (0.0)
+aplegislature.assembly.A.000143.24.03.1964	1929	1922	0.0	
+aplegislature.assembly.A.000144.18.08.1965	3776	3772	0.1	assembly_debates/in.ernet.dli.2015.442874.txt (0.0); assembly_debates/in.ernet.dli.2015.442967.txt (0.0)
+aplegislature.assembly.A.000144.19.08.1965	2398	2392	0.0	
+aplegislature.assembly.A.000144.20.08.1965	3542	3536	0.1	assembly_debates/in.ernet.dli.2015.442641.txt (0.0); assembly_debates/in.ernet.dli.2015.442682.txt (0.0); assembly_debates/in.ernet.dli.2015.442827.txt (0.0)
+aplegislature.assembly.A.000144.21.08.1965	1882	1876	0.0	
+aplegislature.assembly.A.000145_18.11.1965	800	794	0.0	
+aplegislature.assembly.A.000145_19.11.1965	3600	3593	0.0	
+aplegislature.assembly.A.000145_20.11.1965	1267	1263	0.2	assembly_debates/in.ernet.dli.2015.443099.txt (0.2); assembly_debates/in.ernet.dli.2015.442874.txt (0.1); assembly_debates/in.ernet.dli.2015.442915.txt (0.1)
+aplegislature.assembly.A.000145_22.11.1965	2030	2025	0.0	assembly_debates/in.ernet.dli.2015.442641.txt (0.0)
+aplegislature.assembly.A.000146_23.11.1965	3738	3733	0.1	assembly_debates/in.ernet.dli.2015.442657.txt (0.0); wikisource/ws_00503.txt (0.0)
+aplegislature.assembly.A.000146_24.11.1965	2892	2887	0.0	
+aplegislature.assembly.A.000146_25.11.1965	3348	3344	0.2	assembly_debates/in.ernet.dli.2015.443019.txt (0.1); assembly_debates/in.ernet.dli.2015.442639.txt (0.1); assembly_debates/in.ernet.dli.2015.442602.txt (0.1)
+aplegislature.assembly.A.000146_26.11.1965	1961	1957	0.1	assembly_debates/in.ernet.dli.2015.442827.txt (0.1)
+aplegislature.assembly.A.000147_01.12.1965	3229	3225	0.0	
+aplegislature.assembly.A.000147_27.11.1965	2893	2889	0.0	
+aplegislature.assembly.A.000147_29.11.1965	2498	2488	0.0	assembly_debates/in.ernet.dli.2015.442910.txt (0.0); assembly_debates/in.ernet.dli.2015.443000.txt (0.0); wikisource/ws_00542.txt (0.0)
+aplegislature.assembly.A.000147_30.11.1965	2765	2761	0.1	assembly_debates/in.ernet.dli.2015.442674.txt (0.0); assembly_debates/in.ernet.dli.2015.442729.txt (0.0); assembly_debates/in.ernet.dli.2015.442920.txt (0.0)
+aplegislature.assembly.A.000148_02.12.1965	4564	4560	0.0	
+aplegislature.assembly.A.000148_03.12.1965	7088	7084	0.0	assembly_debates/in.ernet.dli.2015.442729.txt (0.0); assembly_debates/in.ernet.dli.2015.442846.txt (0.0); assembly_debates/in.ernet.dli.2015.442920.txt (0.0)
+aplegislature.assembly.A.000148_04.12.1965	2491	2487	0.0	
+aplegislature.assembly.A.000148_05.12.1965	4209	4204	0.0	wikisource/ws_00450.txt (0.0)
+aplegislature.assembly.A.000149_02.03.1965	5259	5252	0.1	wikipedia/129313.txt (0.0); wikipedia/174206.txt (0.0); wikipedia/346964.txt (0.0)
+aplegislature.assembly.A.000150_04.03.1965	7003	6999	0.1	assembly_debates/in.ernet.dli.2015.442606.txt (0.0); assembly_debates/in.ernet.dli.2015.442668.txt (0.0); assembly_debates/in.ernet.dli.2015.442830.txt (0.0)
+aplegislature.assembly.A.000151_09.03.1965	8730	8718	0.0	auchithyam/apr_2024_april24_10.txt (0.0); wikipedia/141412.txt (0.0); wikipedia/186771.txt (0.0)
+aplegislature.assembly.A.000151_10.03.1965	5347	5342	0.0	
+aplegislature.assembly.A.000151_11.03.1965	3827	3820	0.2	wikipedia/303278.txt (0.1); wikipedia/507152.txt (0.1); wikipedia/114171.txt (0.0)
+aplegislature.assembly.A.000151_12.03.1965	6844	6835	0.1	wikipedia/82552.txt (0.1); assembly_debates/in.ernet.dli.2015.442748.txt (0.0); assembly_debates/in.ernet.dli.2015.442778.txt (0.0)
+aplegislature.assembly.A.000151_13.03.1965	6352	6337	0.0	assembly_debates/in.ernet.dli.2015.442552.txt (0.0); assembly_debates/in.ernet.dli.2015.442925.txt (0.0); assembly_debates/in.ernet.dli.2015.443061.txt (0.0)
+aplegislature.assembly.A.000152_15.03.1965	4970	4925	0.1	assembly_debates/in.ernet.dli.2015.442729.txt (0.0); assembly_debates/in.ernet.dli.2015.442874.txt (0.0); assembly_debates/in.ernet.dli.2015.442920.txt (0.0)
+aplegislature.assembly.A.000152_16.03.1965	5595	5590	0.1	assembly_debates/in.ernet.dli.2015.442619.txt (0.0); assembly_debates/in.ernet.dli.2015.442627.txt (0.0); assembly_debates/in.ernet.dli.2015.442969.txt (0.0)
+aplegislature.assembly.A.000152_17.03.1965	4482	4475	0.1	assembly_debates/in.ernet.dli.2015.442882.txt (0.0); assembly_debates/in.ernet.dli.2015.442939.txt (0.0); assembly_debates/in.ernet.dli.2015.442967.txt (0.0)
+aplegislature.assembly.A.000152_18.03.1965	5539	5531	0.1	assembly_debates/in.ernet.dli.2015.442882.txt (0.0); wikipedia/3488.txt (0.0); wikipedia/4342.txt (0.0)
+aplegislature.assembly.A.000152_19.03.1965	5056	5050	0.1	assembly_debates/in.ernet.dli.2015.442967.txt (0.0); assembly_debates/in.ernet.dli.2015.442985.txt (0.0); assembly_debates/in.ernet.dli.2015.443041.txt (0.0)
+aplegislature.assembly.A.000153_20.03.1965	8577	8568	0.0	wikipedia/393786.txt (0.0)
+aplegislature.assembly.A.000153_22.03.1965	4164	4159	0.0	wikisource/ws_00450.txt (0.0)
+
+pair of new files	shared_%_of_smaller
+aplegislature.assembly.A.000041.23.04.1956 | aplegislature.assembly.A.000042.02.09.1956	100.0
+aplegislature.assembly.A.000051_28.10.1957 | aplegislature.assembly.A.000051_29.10.1957	100.0
+

@@ -1,0 +1,36 @@
+reader A: char units, 133 outputs, 13.4 million weights, cpu
+validation lines 163 test lines 1042
+first batch: 28 lines, width 864, ink share 0.128
+step 15 loss 6.8230 | validation: 100.00% characters, 100.00% words wrong, 0.0% lines exact | test: 100.00% / 100.00% / 0.0% | 1 lines/s
+   print: ఇద్దరు బాకీదారులు 
+   read:  
+   print: కుద్దేశించి చిత్రించును. 
+   read:  
+   print: 3. దేవమాత 
+   read:  
+step 30 loss 3.6643 | validation: 100.00% characters, 100.00% words wrong, 0.0% lines exact | test: 100.00% / 100.00% / 0.0% | 2 lines/s
+   print: ఇద్దరు బాకీదారులు 
+   read:  
+   print: కుద్దేశించి చిత్రించును. 
+   read:  
+   print: 3. దేవమాత 
+   read:  
+finished 30 steps; best validation character error 100.0 at step 15
+reader B: akshara units, 8109 outputs, 21.3 million weights, cpu
+validation lines 163 test lines 1042
+first batch: 31 lines, width 752, ink share 0.159
+step 15 loss 12.8508 | validation: 100.00% characters, 100.00% words wrong, 0.0% lines exact | test: 100.00% / 100.00% / 0.0% | 3 lines/s
+   print: ఇద్దరు బాకీదారులు 
+   read:  
+   print: కుద్దేశించి చిత్రించును. 
+   read:  
+   print: 3. దేవమాత 
+   read:  
+step 30 loss 6.1189 | validation: 100.00% characters, 100.00% words wrong, 0.0% lines exact | test: 100.00% / 100.00% / 0.0% | 2 lines/s
+   print: ఇద్దరు బాకీదారులు 
+   read:  
+   print: కుద్దేశించి చిత్రించును. 
+   read:  
+   print: 3. దేవమాత 
+   read:  
+finished 30 steps; best validation character error 100.0 at step 15

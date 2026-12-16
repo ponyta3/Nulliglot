@@ -1,0 +1,38 @@
+Sun Dec  6 16:10:41 EST 2026
+word counts: 3172981 words inside agreed lines, 35605091 words from 9 lexicon folders, 4877295 different words
+books 423
+books with text 392
+half words removed at run ends 34118
+line breaks joined 39129
+line breaks open, one side unknown 82712
+line breaks with a word on both sides 245518
+line-end hyphens kept 492
+line-end hyphens removed 46
+lines 2141830
+lines: body 1967246
+lines: contents 63138
+lines: foot 4253
+lines: noise 44393
+lines: title 62800
+malformed words kept 15
+pages 79386
+paragraphs kept 441479
+words cut at open run ends 34122
+words dropped: Sanskrit 39660
+words dropped: not Telugu 3638
+words in agreed lines 5601269
+words in runs 4157276
+words kept 4040189
+words read (body lines, reader A) 10162648
+line-end rule, tested on 20000 words from inside agreed lines cut in two, on 9491 pairs of
+neighbouring words from the lexicon text and on 20000 pairs from inside agreed lines:
+  cut words joined again: 58.4%
+  separate words wrongly joined (lexicon text): 0.54%
+  neighbouring words inside agreed lines that the rule would join: 1.04%
+line breaks inside paragraphs with a word on both sides (no hyphen): 245518; joined: 39129 (15.9%)
+line-end hyphens: 46 removed, 492 kept
+estimated share of these line breaks that cut a word: 26.6%
+estimated words left broken in two: 27222 = 0.65 per 100 words
+estimated wrong joins: 968 = 0.02 per 100 words
+
+Sun Dec  6 16:14:52 EST 2026

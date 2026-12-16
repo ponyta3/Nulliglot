@@ -1,0 +1,37 @@
+file	words	in_corpus	reason
+auth_012371ae	10005	out	same book as wikisource/ws_00270.txt (95.2% of five-word sequences)
+auth_033519b0	630	in	new book
+auth_0dd59c13	20894	in	new book
+auth_0fde138a	39833	out	same book as wikisource/ws_00194.txt (84.4% of five-word sequences)
+auth_1b47b1f5	1466	in	new book
+auth_206141cf	40410	out	same book as wikisource/ws_00192.txt (82.5% of five-word sequences)
+auth_2464f897	51798	out	same book as wikisource/ws_00189.txt (80.9% of five-word sequences)
+auth_39b34340	10632	out	same book as wikisource/ws_00479.txt (27.3% of five-word sequences)
+auth_4109ff57	4503	in	new book
+auth_6e43ae0c	1645	in	new book
+auth_7b5044fd	9416	out	same book as wikisource/ws_00557.txt (88.9% of five-word sequences)
+auth_7f14d2ca	2024	in	new book
+auth_8c002229	2130	out	same book as wikisource_unproofread/wsun_0046568_TellakagitaM.txt (100.0% of five-word sequences)
+auth_aef64480	23336	out	same book as wikisource/ws_00255.txt (80.5% of five-word sequences)
+auth_b3899898	3638	in	new book
+auth_b76328cd	260	in	new book
+auth_be7e75ec	52847	out	same book as wikisource/ws_00196.txt (79.8% of five-word sequences)
+auth_c07b89fd	829	in	new book
+auth_ca27e0a2	50938	out	same book as wikisource/ws_00190.txt (79.9% of five-word sequences)
+auth_d0458cba	55286	out	same book as wikisource/ws_00197.txt (80.7% of five-word sequences)
+auth_def8af36	9940	out	same book as wikisource/ws_00978.txt (79.1% of five-word sequences)
+auth_e70a5090	555	out	same book as wikisource/ws_00061.txt (63.9% of five-word sequences)
+ia_20240407_20240407_0556	10108	in	new book
+ia_PsychologyOfSelfConcept	16906	in	new book
+ia_sila_silpam_nuvve_peddi_sambasivarao	21086	in	new book
+tslc_0f49e401	67375	in	new book
+tslc_1daa1f5c	7488	in	new book
+tslc_41606636	68649	in	new book
+tslc_60c37b57	5706	out	same book as wikisource/ws_01068.txt (91.3% of five-word sequences)
+tslc_ab5a512b	37815	out	same book as wikisource/ws_00981.txt (87.7% of five-word sequences)
+tslc_b3ab71c4	9037	in	new book
+tslc_cd7a4505	3649	out	same book as wikisource/ws_01068.txt (17.9% of five-word sequences)
+tslc_da7dd40d	44534	in	new book
+tslc_dd2ca877	71043	in	new book
+tslc_f6a21eda	2437	in	new book
+tslc_f770e1a9	38199	out	same book as wikisource/ws_00852.txt (92.2% of five-word sequences)

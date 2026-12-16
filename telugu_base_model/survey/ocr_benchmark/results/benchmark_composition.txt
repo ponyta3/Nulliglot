@@ -1,0 +1,49 @@
+| Book | Era | Year | Genre | In HF training? | Validated / proofread pages | Pages used | GT words | Title | Scan file (Commons) |
+|---|---|---|---|---|---|---|---|---|---|
+| b01 | pre-1930 | 1911 | prose | seen (0.24) | 65 / 6 | 35, 56, 70, 75, 80 | 450 | బాల వ్యాకరణము | Balavyakaranamu018417mbp.pdf |
+| b02 | pre-1930 | 1926 | prose | seen (0.48) | 210 / 0 | 38, 72, 109, 147, 190 | 497 | ఆంధ్రదేశము విదేశయాత్రికులు | Aandhra deishamu videisha yaatrikulu.pdf |
+| b03 | pre-1930 | 1917 | prose | seen (0.40) | 39 / 0 | 10, 16, 21, 27, 33 | 431 | శ్రీ వేమనయోగి జీవితము | Srivemanayogijiv00unknsher.pdf |
+| b04 | pre-1930 | 1913 | prose | seen (0.53) | 140 / 8 | 33, 57, 80, 105, 133 | 496 | బెంజమిను ఫ్రాంక్లిను జీవితచరిత్రము | Ben'jaminu phraan'klinu jiivita charitramu.pdf |
+| b05 | pre-1930 | 1909 | prose | seen (0.54) | 396 / 6 | 63, 124, 183, 242, 339 | 534 | జీవశాస్త్ర సంగ్రహము | Jeevasastra Samgrahamu.pdf |
+| b06 | pre-1930 | 1901 | verse | held out (0.00) | 353 / 3 | 72, 132, 194, 257, 315 | 434 | బ్రహ్మోత్తరఖండము | బ్రహ్మోత్తరఖండము (శ్రీధరమల్లె వేంకటరామార్యుఁడు).pdf |
+| b07 | pre-1930 | 1929 | mixed | seen (0.41) | 76 / 0 | 22, 34, 46, 59, 71 | 624 | సౌందర్యలహరి (వావిళ్ల, 1929) | Saundarya-Lahari.pdf |
+| b08 | pre-1930 | 1923 | prose | held out (0.00) | 166 / 0 | 35, 62, 88, 117, 152 | 562 | తిరుమల తిరుపతి యాత్ర | తిరుమల తిరుపతి యాత్ర.pdf |
+| b09 | 1930s | 1939 | prose | held out (0.00) | 262 / 0 | 47, 88, 128, 176, 231 | 571 | రాజా బహద్దరు వేంకట రామారెడ్డి జీవితచరిత్ర | Venkata Ramareddy Jeevita Charitra Pratapa Reddy 1891.pdf |
+| b10 | 1930s | 1932 | prose | seen (0.36) | 162 / 175 | 31, 57, 85, 144, 154 | 427 | ఆధునిక రాజ్యాంగ సంస్థలు | Adhunikarajyanga025633mbp.pdf |
+| b11 | 1930s | 1937 | prose | seen (0.55) | 467 / 5 | 90, 178, 263, 737, 801 | 845 | ఆంధ్ర భాషా చరిత్రము 1-వ భాగము | Andhra bhasha charitramu part 1.pdf |
+| b12 | 1930s | 1933 | prose | seen (0.56) | 669 / 4 | 108, 226, 349, 472, 596 | 639 | ఆత్మచరిత్రము | 2015.373190.Athma-Charitramu.pdf |
+| b13 | 1930s | 1930 | verse | seen (0.47) | 37 / 0 | 12, 16, 21, 24, 32 | 424 | కంకణము | Kankanamu020631mbp.pdf |
+| b14 | 1930s | 1939 | prose | held out (0.00) | 90 / 24 | 20, 36, 52, 69, 87 | 633 | నీతి రత్నాకరము | నీతి రత్నాకరము.pdf |
+| b15 | 1930s | 1930 | verse | held out (0.00) | 69 / 4 | 23, 41, 52, 59, 67 | 600 | శ్రీ శివ స్తోత్ర మాల.pdf | శ్రీ శివ స్తోత్ర మాల.pdf |
+| b16 | 1930s | 1937 | verse | held out (0.00) | 166 / 331 | 35, 65, 95, 121, 153 | 475 | శ్రీవేంకటాచలమాహాత్మ్యము | శ్రీవేంకటాచలమాహాత్మ్యము (తఱిగొండ వేంకమాంబ).pdf |
+| b17 | 1940s | 1945 | prose | seen (0.56) | 134 / 0 | 24, 47, 70, 93, 115 | 639 | ప్రాణాయామము | Pranayamamu.pdf |
+| b18 | 1940s | 1948 | prose | seen (0.39) | 29 / 47 | 13, 17, 21, 25, 29 | 671 | కాశీయాత్ర | Kasi Yatra Chellapilla Venkatasastry.pdf |
+| b19 | 1940s | 1947 | prose | seen (0.54) | 92 / 0 | 19, 35, 51, 65, 81 | 685 | భారతీయ నాగరికతా విస్తరణము | Bharatiyanagarik018597mbp.pdf |
+| b20 | 1940s | 1942 | drama | seen (0.43) | 50 / 6 | 72, 80, 92, 101, 109 | 880 | సత్య హరిశ్చంద్రీయము | Satya harishchandriiyamu.pdf |
+| b21 | 1940s | 1943 | prose | held out (0.00) | 230 / 0 | 44, 79, 117, 169, 207 | 530 | వేదము వేంకటరాయ శాస్త్రులవారి జీవితచరిత్ర సంగ్రహము | Vedhamu Venkataraya Shastrula Vari Jeevitha Charitra Sangrahamu.pdf |
+| b22 | 1940s | 1943 | prose | held out (0.00) | 336 / 0 | 59, 120, 176, 237, 293 | 717 | రామాయణ విశేషములు | రామాయణ విశేషములు.pdf |
+| b23 | 1940s | 1949 | verse | held out (0.01) | 66 / 0 | 20, 33, 44, 49, 61 | 443 | ఆంధ్రభాషాభూషణము | Andhra-Bhashabhushanamu.pdf |
+| b24 | 1950s | 1955 | prose | seen (0.56) | 104 / 0 | 20, 37, 54, 72, 89 | 512 | సంపూర్ణ నీతిచంద్రిక | SampurnaNeetiChandrikaPart1.pdf |
+| b25 | 1950s | 1956 | prose | seen (0.55) | 172 / 0 | 31, 61, 91, 120, 150 | 611 | కాశీమజిలీకథలు | Kashi-Majili-Kathalu.pdf |
+| b26 | 1950s | 1952 | prose | seen (0.52) | 245 / 0 | 48, 90, 134, 176, 222 | 497 | దేశభక్త కొండ వేంకటప్పయ్య పంతులు స్వీయచరిత్ర | Konda venkatappayya pantulu prathama bhaagamu.pdf |
+| b27 | 1950s | 1952 | verse | seen (0.48) | 220 / 1 | 53, 93, 134, 175, 215 | 474 | శ్రీ రామాయణము, మూడవసంపుటము | Sri Ramayanamu Sundara Kanda Katta Varadaraju 1952 251 P 2030020024835.pdf |
+| b28 | 1950s | 1954 | prose | held out (0.00) | 108 / 0 | 25, 43, 62, 81, 100 | 720 | ప్రపంచ చరిత్ర | ప్రపంచ చరిత్ర - మొదటి భాగము.pdf |
+| b29 | 1950s | 1959 | prose | held out (0.01) | 327 / 192 | 62, 123, 185, 248, 310 | 821 | నా జీవిత కథ - నవ్యాంధ్రము | Na-Jevitha-Katha-Navyandramu.pdf |
+| b30 | 1950s | 1954 | verse | held out (0.00) | 100 / 0 | 18, 35, 52, 69, 85 | 926 | శశిరేఖాపరిణయము | శశిరేఖాపరిణయము.pdf |
+| b31 | 1960s | 1962 | prose | seen (0.56) | 56 / 216 | 21, 29, 39, 53, 61 | 641 | ఇంద్రాణీ సప్తశతీ | Indrani-Saptasathi-in-Telugu-By-Vasishtha-T-Ganapati-Muni.pdf |
+| b32 | 1960s | 1962 | prose | seen (0.52) | 138 / 0 | 28, 52, 76, 100, 124 | 513 | అక్కన్న మాదన్నల చరిత్ర | Akkanna Maadannala Charitra Vedamu Venkataraya Sastri.pdf |
+| b33 | 1960s | 1962 | prose | seen (0.48) | 74 / 40 | 17, 29, 41, 50, 65 | 540 | చిన్నయసూరి జీవితము, హిందూ ధర్మశాస్త్ర సంగ్రహము | 2015.497290.chinnayasuuri-jiivitamu.pdf |
+| b34 | 1960s | 1965 | prose | seen (0.51) | 33 / 15 | 43, 47, 51, 55, 61 | 891 | మాధవనిదానము | Madhavanidanamu.pdf |
+| b35 | 1960s | 1968 | verse | held out (0.00) | 106 / 0 | 20, 39, 58, 74, 98 | 577 | శివరాత్రిమాహాత్మ్యము | శివరాత్రి మాహాత్మ్యము.pdf |
+| b36 | 1960s | 1967 | mixed | held out (0.00) | 48 / 288 | 11, 17, 24, 34, 41 | 717 | విక్రమార్కచరిత్రము | విక్రమార్కచరిత్రము.pdf |
+| b37 | 1960s | 1962 | verse | held out (0.00) | 161 / 2 | 27, 47, 67, 92, 129 | 435 | చతుర్వేదసారము | చతుర్వేదసారము (పాల్కుఱికి సోమనాథుడు).pdf |
+| b38 | 1970-89 | 1988 | prose | seen (0.57) | 90 / 62 | 72, 87, 103, 118, 134 | 752 | సింహగిరి వచనములు | Sinhagiri-Vachanamulu.pdf |
+| b39 | 1970-89 | 1987 | prose | seen (0.64) | 216 / 0 | 36, 74, 113, 150, 188 | 819 | రాజశేఖర చరిత్రము (ఎమెస్కో) | Rajasekhara Charitramu - Kandukuri Veeresalingam.pdf |
+| b40 | 1970-89 | 1982 | prose | held out (0.01) | 29 / 5 | 27, 30, 36, 39, 42 | 836 | రాయవాచకము | రాయవాచకము.pdf |
+| b41 | 1970-89 | 1985 | verse | held out (0.00) | 211 / 3 | 60, 104, 152, 183, 215 | 481 | ముకుందవిలాసము | ముకుందవిలాసము.pdf |
+| b42 | 1970-89 | 1971 | mixed | held out (0.00) | 133 / 1 | 29, 52, 74, 96, 118 | 1337 | వేమన | Veemana, Rallapalli Ananthakrishna Sharma.pdf |
+| b43 | 1990+ | 2003 | prose | seen (0.75) | 133 / 175 | 36, 58, 80, 102, 128 | 1087 | బైబులు భాష్య సంపుటావళి - బైబులు పరిచయం | Bible Bhashya Samputavali Volume 01 Bible Parichayam P Jojayya 2003 308 P.pdf |
+| b44 | 1990+ | 2007 | prose | seen (0.74) | 248 / 4 | 33, 56, 85, 117, 140 | 1050 | ఇంగ్లీషు జర్నలిజంలో తొలి తెలుగు వెలుగు - దంపూరు నరసయ్య | English Journalismlo Toli Telugu Velugu Dampuru Narasayya.pdf |
+| b45 | 1990+ | 2018 | prose | held out (0.00) | 302 / 213 | 77, 181, 222, 270, 340 | 998 | వావిలాల సోమయాజులు సాహిత్యం-4 | Vavilala Somayajulu Sahityam-4 Vyasalu.pdf |
+| b46 | 1990+ | 2024 | prose | held out (0.00) | 46 / 0 | 9, 13, 19, 25, 36 | 722 | వికీపీడియా గురించి మీకు తెలుసా? | Wikipedia Gurinchi Meeku Telusa?.pdf |
+| b47 | 1990+ | 2014 | verse | seen (0.54) | 188 / 0 | 112, 128, 147, 153, 167 | 475 | మణి మాలికలు | Manimalikalu.pdf |

@@ -1,0 +1,13 @@
+retry https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Sathi_Anasuya_1935-Song_Booklet.djvu/page2-1920px-Sathi_Anasuy HTTP Error 429: Too many requests (f061ab2)
+retry https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Sathi_Anasuya_1935-Song_Booklet.djvu/page3-1920px-Sathi_Anasuy HTTP Error 429: Too many requests (f061ab2)
+retry https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Sathi_Anasuya_1935-Song_Booklet.djvu/page3-1920px-Sathi_Anasuy HTTP Error 429: Too many requests (f061ab2)
+retry https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Sathi_Anasuya_1935-Song_Booklet.djvu/page5-1920px-Sathi_Anasuy HTTP Error 429: Too many requests (f061ab2)
+retry https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Sathi_Anasuya_1935-Song_Booklet.djvu/page5-1920px-Sathi_Anasuy HTTP Error 429: Your request does not comply with our robot policy, https://w.wiki/4wJS. Please contact noc@wikimedia.org for further information (0fa5166)
+retry https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Sathi_Anasuya_1935-Song_Booklet.djvu/page7-1920px-Sathi_Anasuy HTTP Error 429: Too many requests (f061ab2)
+retry https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Sathi_Anasuya_1935-Song_Booklet.djvu/page9-1920px-Sathi_Anasuy HTTP Error 429: Too many requests (f061ab2)
+retry https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Sathi_Anasuya_1935-Song_Booklet.djvu/page11-1920px-Sathi_Anasu HTTP Error 429: Too many requests (f061ab2)
+retry https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Sathi_Anasuya_1935-Song_Booklet.djvu/page13-1920px-Sathi_Anasu HTTP Error 429: Too many requests (f061ab2)
+retry https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Sathi_Anasuya_1935-Song_Booklet.djvu/page15-1920px-Sathi_Anasu HTTP Error 429: Too many requests (f061ab2)
+retry https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Sathi_Anasuya_1935-Song_Booklet.djvu/page17-1920px-Sathi_Anasu HTTP Error 429: Too many requests (f061ab2)
+retry https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Sathi_Anasuya_1935-Song_Booklet.djvu/page19-1920px-Sathi_Anasu HTTP Error 429: Too many requests (f061ab2)
+wsun_0000000_Sathi_Anasuya_1935_Song_Booklet ok 11936547 19 19

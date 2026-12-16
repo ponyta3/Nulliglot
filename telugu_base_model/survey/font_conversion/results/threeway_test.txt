@@ -1,0 +1,12 @@
+group                                     words conv!=HF% | words w/ IA conv!=IA% all agree% only IA differs% only HF differs% conv vs both% | HF-sites: ia=conv ia=hf ia=other
+fam|anu                                   10220      0.96 |        8579      9.95      89.79             9.35             0.26          0.61 |      18    17       35
+fam|anu7                                   1999      1.30 |           0      0.00       0.00             0.00             0.00          0.00 |       0     0        0
+fam|shree-tel-0900                         7557      0.98 |        6544      6.95      92.85             6.14             0.20          0.81 |      13     5       36
+fam|unknown                                  15    100.00 |           0      0.00       0.00             0.00             0.00          0.00 |       0     0        0
+src|AP Assembly                            5088      1.18 |        5088      7.02      92.79             6.03             0.20          0.98 |      10     4       34
+src|Ammanudi                               4176      1.17 |        4176      9.84      89.80             9.03             0.36          0.81 |      14     9       24
+src|DIKSHA AP textbook                     1059      1.89 |           0      0.00       0.00             0.00             0.00          0.00 |       0     0        0
+src|Syed Naseer Ahamed                     1390      1.15 |           0      0.00       0.00             0.00             0.00          0.00 |       0     0        0
+src|TS Assembly                            2469      0.57 |        1456      6.73      93.06             6.52             0.21          0.21 |       3     1        2
+src|TS Lang&Culture Dept                   1206      2.40 |           0      0.00       0.00             0.00             0.00          0.00 |       0     0        0
+src|Veekshanam                             4403      0.57 |        4403     10.06      89.78             9.65             0.16          0.41 |       4     8       11

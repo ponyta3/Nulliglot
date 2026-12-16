@@ -1,0 +1,16 @@
+
+Lmod is automatically replacing "gnu9/9.3.0" with "gnu12/12.3.0".
+
+
+Inactive Modules:
+  1) hwloc/2.1.0     2) libfabric     3) ucx
+
+The following have been reloaded with a version change:
+  1) openmpi4/4.0.4 => openmpi4/4.1.6-a2
+
+vyasavalivol201venksher ok 15782925
+kusalavanatakamu00srinsher ok 11126228
+andhranatakamila00ramasher ok 2063239
+sriramavanavasan00shessher ok 9619641
+harischandramaha00virasher ok 12057561
+lankadahananatak00srinsher ok 4759284

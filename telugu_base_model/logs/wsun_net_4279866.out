@@ -1,0 +1,15 @@
+hop050.orc.gmu.edu
+200 b'{"batchcomplete":true,"query":{"normalized":[{"fromencoded":false,"from":"File:Manimalikalu.pdf","to":"\xe0\xb0\xa6\xe0\xb0\xb8\xe0\xb1\x8d\xe0\xb0\xa4\xe0\xb1\x8d\xe0\xb0\xb0\xe0\xb0\x82:Manimalikalu.pdf"},{"fromencoded":false,"from":"File:Thobithu.pdf","to":"\xe0\xb0\xa6\xe0\xb0\xb8\xe0\xb1\x8d\xe0\xb0\xa4\xe0\xb1\x8d\xe0\xb0\xb0\xe0\xb0\x82:Thobithu.pdf"}],"pages":[{"ns":6,"title":"\xe0\xb0\xa6\xe0\xb0\xb8\xe0\xb1\x8d\xe0\xb0\xa4\xe0\xb1\x8d\xe0\xb0\xb0\xe0\xb0\x82:Thobithu.pdf","missing":true,"known":true,"imagerepository":"shared","imageinfo":[{"size":198716,"width":595,"height":941,"pagecount":34,"url":"https://upload.wikimedia.org/wikipedia/commons/b/bc/Thobithu.pdf?utm_source=te.wikisource.org&utm_campaign=imageinfo&utm_content=original","descriptionurl":"https://commons'
+HTTP/2 206 
+content-type: application/pdf
+x-object-meta-sha1base36: l1jd0gztb1ve3imy82a0nof2v0q6nlt
+etag: 2211a6a74cffd596abe02f87ba446f24
+last-modified: Wed, 17 Jan 2018 21:27:46 GMT
+date: Fri, 04 Dec 2026 15:56:45 GMT
+x-ratelimit-limit: 600000, 600000;w=60
+x-ratelimit-remaining: 580932
+x-ratelimit-reset: 15
+server: envoy
+age: 28079
+accept-ranges: bytes
+129.174.21.176

@@ -1,0 +1,52 @@
+file	words	sequences	in_corpus_%	top_corpus_files(share_%)
+auth_012371ae	9856	9850	95.2	wikisource/ws_00270.txt (95.2); wikisource/ws_00496.txt (0.9); wikisource/ws_00442.txt (0.9)
+auth_033519b0	607	603	0.0	
+auth_0dd59c13	20557	20511	0.3	auchithyam/nov_2024_november24_08.txt (0.2); wikisource/ws_00080.txt (0.0); auchithyam/feb_2024_february24_05.txt (0.0)
+auth_0fde138a	37462	37400	84.9	wikisource/ws_00194.txt (84.4); wikisource/ws_00192.txt (1.2); wikisource/ws_00198.txt (1.1)
+auth_1b47b1f5	1435	1431	0.6	wikisource/ws_00061.txt (0.6); wikisource/ws_00441.txt (0.1); wikisource/ws_00471.txt (0.1)
+auth_206141cf	38733	38655	82.8	wikisource/ws_00192.txt (82.5); wikisource/ws_00198.txt (1.1); wikisource/ws_00190.txt (1.1)
+auth_2464f897	49082	49041	81.2	wikisource/ws_00189.txt (80.9); wikisource/ws_00198.txt (0.9); wikisource/ws_00192.txt (0.9)
+auth_39b34340	10473	10441	27.4	wikisource/ws_00479.txt (27.3); wikipedia/40007.txt (0.1); wikipedia/211802.txt (0.1)
+auth_4109ff57	4477	4473	0.0	
+auth_6e43ae0c	1612	1608	0.7	wikisource/ws_00061.txt (0.7); wikisource/ws_00441.txt (0.2)
+auth_7b5044fd	9373	9354	88.9	wikisource/ws_00557.txt (88.9); wikipedia/337845.txt (0.0); wikipedia/493039.txt (0.0)
+auth_7f14d2ca	2011	2007	0.1	wikisource/ws_00061.txt (0.1); wikisource/ws_00471.txt (0.0)
+auth_8c002229	2115	2107	100.0	wikisource_unproofread/wsun_0046568_TellakagitaM.txt (100.0)
+auth_aef64480	23013	22920	80.5	wikisource/ws_00255.txt (80.5); wikipedia/352435.txt (0.1); wikipedia/428756.txt (0.0)
+auth_b3899898	3616	3576	0.0	
+auth_b76328cd	246	234	1.3	wikisource/ws_00441.txt (1.3)
+auth_be7e75ec	50013	49954	80.7	wikisource/ws_00196.txt (79.8); wikisource/ws_00191.txt (0.9); wikisource/ws_00198.txt (0.9)
+auth_c07b89fd	790	786	2.8	wikisource/ws_00061.txt (2.5); wikisource/ws_00441.txt (0.6); wikibooks/3276.txt (0.3)
+auth_ca27e0a2	48287	48246	80.3	wikisource/ws_00190.txt (79.9); wikisource/ws_00941.txt (1.2); wikisource/ws_00191.txt (1.1)
+auth_d0458cba	52746	52694	80.9	wikisource/ws_00197.txt (80.7); wikisource/ws_00191.txt (0.8); wikisource/ws_00198.txt (0.8)
+auth_def8af36	9850	9826	79.2	wikisource/ws_00978.txt (79.1); wikipedia/74628.txt (0.3); wikipedia/77751.txt (0.0)
+auth_e70a5090	533	526	63.9	wikisource/ws_00061.txt (63.9); wikisource/ws_00441.txt (1.0)
+ia_20240407_20240407_0556	9112	9050	0.0	
+ia_PsychologyOfSelfConcept	16696	16687	0.0	wikipedia/480084.txt (0.0); wikipedia/6969.txt (0.0); wikipedia/73506.txt (0.0)
+ia_sila_silpam_nuvve_peddi_sambasivarao	21011	21003	0.1	wikiquote/1806.txt (0.0); wikipedia/38764.txt (0.0); wikipedia/112139.txt (0.0)
+tslc_0f49e401	66224	65553	0.8	oldfont_books/tslc_8573287a.txt (0.5); wikipedia/365288.txt (0.0); wikipedia/367105.txt (0.0)
+tslc_1daa1f5c	7528	7453	0.3	oldfont_books/tslc_bf4ed0c9.txt (0.1); wikipedia/276689.txt (0.0); wikipedia/299393.txt (0.0)
+tslc_41606636	70478	66352	0.1	wikisource/ws_00109.txt (0.0); wikisource/ws_00777.txt (0.0); wikisource/ws_00419.txt (0.0)
+tslc_60c37b57	5730	5696	91.3	wikisource/ws_01068.txt (91.3); oldfont_books/tslc_bf4ed0c9.txt (0.1); wikisource/ws_00224.txt (0.0)
+tslc_ab5a512b	37148	36751	87.9	wikisource/ws_00981.txt (87.7); wikipedia/68533.txt (5.0); wikipedia/53066.txt (2.0)
+tslc_b3ab71c4	9032	9022	0.3	wikisource/ws_00903.txt (0.1); auchithyam/dec_2023_december23_11.txt (0.1); wikisource/ws_00853.txt (0.0)
+tslc_cd7a4505	3624	3620	18.4	wikisource/ws_01068.txt (17.9); wikisource/ws_00503.txt (0.1); wikipedia/152193.txt (0.1)
+tslc_da7dd40d	44311	44257	0.0	wikipedia/504864.txt (0.0); oldfont_books/tslc_bf4ed0c9.txt (0.0); wikipedia/1429.txt (0.0)
+tslc_dd2ca877	69944	69549	1.2	wikipedia/24849.txt (0.6); wikisource/ws_00854.txt (0.3); auchithyam/mar_2024_march24_06.txt (0.1)
+tslc_f6a21eda	2308	2304	0.2	wikipedia/353804.txt (0.1); wikipedia/374112.txt (0.1); wikipedia/7554.txt (0.1)
+tslc_f770e1a9	38126	37714	92.3	wikisource/ws_00852.txt (92.2); auchithyam/aug_2025_august25_06.txt (0.1); wikisource/ws_00857.txt (0.0)
+
+pair of new files	shared_%_of_smaller
+auth_1b47b1f5 | auth_b76328cd	31.2
+auth_1b47b1f5 | auth_c07b89fd	10.1
+auth_1b47b1f5 | auth_e70a5090	13.5
+auth_6e43ae0c | auth_b76328cd	17.9
+auth_6e43ae0c | auth_c07b89fd	6.9
+auth_6e43ae0c | auth_e70a5090	16.5
+auth_7f14d2ca | auth_b76328cd	16.7
+auth_7f14d2ca | auth_e70a5090	5.3
+auth_b76328cd | auth_c07b89fd	29.5
+auth_b76328cd | auth_e70a5090	18.4
+auth_c07b89fd | auth_e70a5090	12.7
+tslc_60c37b57 | tslc_cd7a4505	19.2
+

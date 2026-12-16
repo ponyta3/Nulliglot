@@ -1,0 +1,16 @@
+retry https://archive.org/advancedsearch.php?q=%28legislative+assembly+debates%29+AND+%28andhra+ <urlopen error [Errno 104] Connection reset by peer>
+debates search: []
+retry https://archive.org/metadata/in.ernet.dli.2015.333054/files <urlopen error timed out>
+in.ernet.dli.2015.333054 file 2015.333054.Mahaa-Purushhula.pdf Image Container PDF 17165673
+retry https://archive.org/download/in.ernet.dli.2015.333054/2015.333054.Mahaa-Purushhula.pdf HTTP Error 500: Internal Server Error
+retry https://archive.org/download/in.ernet.dli.2015.333054/2015.333054.Mahaa-Purushhula.pdf <urlopen error [Errno 110] Connection timed out>
+retry https://archive.org/download/in.ernet.dli.2015.333054/2015.333054.Mahaa-Purushhula.pdf <urlopen error [Errno 110] Connection timed out>
+retry https://archive.org/download/in.ernet.dli.2015.333054/2015.333054.Mahaa-Purushhula.pdf HTTP Error 500: Internal Server Error
+retry https://archive.org/metadata/in.ernet.dli.2015.372394/files <urlopen error _ssl.c:989: The handshake operation timed out>
+in.ernet.dli.2015.372394 file 2015.372394.Sviiya-Charitramu.pdf Image Container PDF 32076507
+retry https://archive.org/download/in.ernet.dli.2015.372394/2015.372394.Sviiya-Charitramu.pdf <urlopen error _ssl.c:989: The handshake operation timed out>
+in.ernet.dli.2015.372394 391 pages; last written 2832 x 4476
+in.ernet.dli.2015.329075 file 2015.329075.Rangavalli-Kathalu.pdf Image Container PDF 9049636
+in.ernet.dli.2015.329075 161 pages; last written 2750 x 4173
+in.ernet.dli.2015.329075 {"pages": 10, "errors": 0, "lines_per_page": [19, 24.5, 25], "skew": [0.32, 1.14], "letter_height": 55.5, "two_column_pages": 0, "lines": 237, "agreed_lines": 58.6, "agreed_chars": 55.8}
+in.ernet.dli.2015.372394 {"pages": 10, "errors": 0, "lines_per_page": [32, 32.0, 32], "skew": [0.0, 0.32], "letter_height": 47.5, "two_column_pages": 0, "lines": 320, "agreed_lines": 85.3, "agreed_chars": 84.8}

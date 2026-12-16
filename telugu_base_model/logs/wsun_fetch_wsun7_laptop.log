@@ -1,0 +1,72 @@
+retry https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/BashaChaaritrakaVyasavali.djvu/page10-1920px-BashaChaaritrakaV HTTP Error 429: Too many requests (f061ab2)
+retry https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/BashaChaaritrakaVyasavali.djvu/page11-1920px-BashaChaaritrakaV HTTP Error 429: Your request does not comply with our robot policy, https://w.wiki/4wJS. Please contact noc@wikimedia.org for further information (0fa5166)
+wsun_0016718_BashaChaaritrakaVyasavali ok 202128950 364 360
+wsun_0023831 ok 51074010 909 108
+wsun_0030062_Aandhra_kavula_charitramu_muudava_bhaaga ok 155581850 264 256
+wsun_0033912_Andhra_Bhasha_Charitramu_Part_3 ok 320103307 483 482
+wsun_0035200_Andhra_Granthalayam_1939_09_01_Volume_No ok 5819822 14 8
+wsun_0057244_Stree_Neetideepika ok 297357 19 1
+wsun_0058767_OkkaMaataKavitatvaalu ok 58130592 179 175
+wsun_0059604_2015_390519_Shashamka_Vijayamu ok 2402069 150 4
+wsun_0067861_Raadhika_Santhvanamu ok 1658537 66 4
+wsun_0087771 ok 171808177 434 227
+wsun_0093288_Nayakuralu1944 ok 96290957 218 214
+wsun_0094769 ok 51379846 203 68
+wsun_0095726 ok 6255167 762 14
+wsun_0097591 ok 4127573 180 8
+wsun_0098340_BHARATHI_1924_09_01_Volume_no_1_issue_no ok 134671939 161 161
+wsun_0114838 ok 74402586 106 105
+wsun_0116264 ok 74692152 219 131
+wsun_0118991_Analpa_jalpitaa_kalpa_kalpa_Vallee ok 39493560 50 48
+wsun_0120212_04 ok 28008647 329 48
+wsun_0120241_2022 ok 50654119 52 52
+wsun_0120251_2021 ok 2773428 52 3
+wsun_0124552 ok 1475557 87 4
+wsun_0131091_11 ok 173276141 323 311
+wsun_0135477 ok 33152954 242 51
+wsun_0135947 ok 148002572 578 276
+wsun_0138693_GUNTURU_ZILLA_KAIFIYYATHULU_MAR_1990_VOL ok 75918081 234 146
+wsun_0143465 ok 367785 229 1
+wsun_0149932_2 ok 324930651 616 612
+wsun_0149935_3 ok 505122705 558 553
+wsun_0151710_Grandhalaya_Sarvasvamu_Vol_4_No_2_1920 ok 17636060 49 20
+wsun_0152471_Grandhalaya_Sarvasvamu_Vol_7_No_3_1928 ok 7833962 21 9
+wsun_0152532_Grandhalaya_Sarvasvamu_Vol_9_No_3_1934 ok 5840413 45 11
+wsun_0152563_Grandhalaya_Sarvasvamu_Vol_10_No_5_1936 ok 11750534 49 17
+wsun_0152567_Grandhalaya_Sarvasvamu_Vol_10_No_9_1936 ok 15026606 49 20
+wsun_0152573_Grandhalaya_Sarvasvamu_Vol_11_No_2_1937 ok 20332338 47 26
+wsun_0155353 ok 66028466 460 115
+wsun_0160540_Andhra_Grandhalayam_Vol_1_Issue_1_1939 ok 13669632 72 25
+wsun_0163509_Madhura_Vani_Adavi_Bapiraju_Nava_Jyothi ok 369453479 458 455
+wsun_0163512_Raaga_Maalika_Adivi_Bapiraju ok 71184878 129 123
+wsun_0167523 ok 30119850 957 57
+wsun_0169872_Prathamika_Svatvamulu ok 35840335 70 69
+wsun_0170164_Andhra_Granthalayam_1941_01_04_01_Volume ok 30576919 124 42
+wsun_0177888 ok 97484130 195 192
+wsun_0178546 ok 59860535 78 77
+wsun_0178563 ok 476265252 712 688
+retry https://upload.wikimedia.org/wikisource/te/thumb/6/6e/%E0%B0%A8%E0%B0%BF%E0%B0%B0%E0%B0%82%E0%B0%95%E0%B1%81%E0%B0%B6%E0 HTTP Error 404: Not Found
+retry https://upload.wikimedia.org/wikisource/te/thumb/6/6e/%E0%B0%A8%E0%B0%BF%E0%B0%B0%E0%B0%82%E0%B0%95%E0%B1%81%E0%B0%B6%E0 HTTP Error 404: Not Found
+retry https://upload.wikimedia.org/wikisource/te/thumb/6/6e/%E0%B0%A8%E0%B0%BF%E0%B0%B0%E0%B0%82%E0%B0%95%E0%B1%81%E0%B0%B6%E0 HTTP Error 404: Not Found
+retry https://upload.wikimedia.org/wikisource/te/thumb/6/6e/%E0%B0%A8%E0%B0%BF%E0%B0%B0%E0%B0%82%E0%B0%95%E0%B1%81%E0%B0%B6%E0 HTTP Error 404: Not Found
+retry https://upload.wikimedia.org/wikisource/te/thumb/6/6e/%E0%B0%A8%E0%B0%BF%E0%B0%B0%E0%B0%82%E0%B0%95%E0%B1%81%E0%B0%B6%E0 HTTP Error 404: Not Found
+retry https://upload.wikimedia.org/wikisource/te/thumb/6/6e/%E0%B0%A8%E0%B0%BF%E0%B0%B0%E0%B0%82%E0%B0%95%E0%B1%81%E0%B0%B6%E0 HTTP Error 404: Not Found
+wsun_0185365 page picture 2 failed 0 55 0
+wsun_0188377 ok 9773947 25 24
+wsun_0197862 ok 80240729 165 154
+wsun_0202923_Harishchandra_1935_Song_Book ok 6989271 19 19
+wsun_0203041_Vidya_Vikasam_VBS_JVV ok 82386809 104 102
+wsun_0205507_Ammayi_Evaru_Abbai_Evaru_VBS_JVV ok 14861289 32 32
+wsun_0205513_Chaduvula_Prapancham_VBS_JVV ok 41886580 54 53
+wsun_0207342 ok 2785929 251 7
+wsun_0209620 ok 97617075 122 121
+wsun_0214261_19280101_JyothishyaVidyaPrakashika_Telug ok 202729206 304 304
+wsun_0217148_Matrumurthi_padya_sathakam ok 7984239 39 12
+wsun_0217413_Ammanudi_June_2016_Samala_Rameshbabu ok 49425386 52 52
+wsun_0219013_Chyavanudu_In_Telugu ok 58568257 118 117
+wsun_0226570_Vyaghracharya_Bruhallangulamu_and_other_ ok 100730232 177 169
+wsun_0231828_4 ok 232302521 384 372
+wsun_0231838_9 ok 264327797 398 387
+wsun_0235385 ok 72463358 126 126
+wsun_0238098 ok 49652656 106 106
+wsun_0240275_2 ok 159129432 144 135

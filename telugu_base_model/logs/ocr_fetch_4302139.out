@@ -1,0 +1,65 @@
+
+Lmod is automatically replacing "gnu9/9.3.0" with "gnu12/12.3.0".
+
+
+Inactive Modules:
+  1) hwloc/2.1.0     2) libfabric     3) ucx
+
+The following have been reloaded with a version change:
+  1) openmpi4/4.0.4 => openmpi4/4.1.6-a2
+
+dli.ministry.28667 ok 10527331
+dli.ministry.30642 ok 10876868
+dli.ministry.30769 ok 15804067
+in.ernet.dli.2015.328669 ok 22127864
+in.ernet.dli.2015.328931 ok 13212336
+in.ernet.dli.2015.329401 ok 6729640
+in.ernet.dli.2015.329601 ok 11068714
+in.ernet.dli.2015.329822 ok 8328045
+in.ernet.dli.2015.329855 ok 3063363
+in.ernet.dli.2015.330057 ok 6541324
+in.ernet.dli.2015.330242 ok 4771540
+in.ernet.dli.2015.330373 ok 8700207
+in.ernet.dli.2015.330825 ok 9150491
+in.ernet.dli.2015.331002 ok 3809092
+in.ernet.dli.2015.331309 ok 17277975
+in.ernet.dli.2015.331352 ok 5778978
+in.ernet.dli.2015.331480 ok 5043479
+in.ernet.dli.2015.332227 ok 24567523
+in.ernet.dli.2015.333078 ok 6432824
+in.ernet.dli.2015.333112 ok 7092579
+in.ernet.dli.2015.333185 ok 9143438
+in.ernet.dli.2015.333197 ok 4978487
+in.ernet.dli.2015.333210 ok 4489329
+in.ernet.dli.2015.333316 ok 8582213
+in.ernet.dli.2015.333923 ok 4296882
+in.ernet.dli.2015.371082 ok 48631445
+in.ernet.dli.2015.371274 ok 9193185
+in.ernet.dli.2015.371603 ok 5939309
+in.ernet.dli.2015.371642 ok 8444364
+in.ernet.dli.2015.371783 ok 5543018
+in.ernet.dli.2015.371886 ok 5932141
+in.ernet.dli.2015.371904 ok 8205912
+in.ernet.dli.2015.371922 ok 6525881
+in.ernet.dli.2015.371952 ok 6067815
+in.ernet.dli.2015.372108 ok 7414520
+in.ernet.dli.2015.372829 ok 5746950
+in.ernet.dli.2015.372945 ok 4120017
+in.ernet.dli.2015.372967 ok 2925799
+in.ernet.dli.2015.373000 ok 16908132
+in.ernet.dli.2015.373418 ok 2025760
+in.ernet.dli.2015.373439 ok 9921135
+in.ernet.dli.2015.373585 ok 7544804
+in.ernet.dli.2015.385634 ok 14534183
+in.ernet.dli.2015.385726 ok 3421449
+in.ernet.dli.2015.386419 ok 8160172
+in.ernet.dli.2015.386610 ok 5131160
+in.ernet.dli.2015.387427 ok 5224044
+in.ernet.dli.2015.388100 ok 6418831
+in.ernet.dli.2015.388936 ok 11423823
+in.ernet.dli.2015.390036 ok 12205571
+in.ernet.dli.2015.392129 ok 11353041
+in.ernet.dli.2015.392483 ok 18313201
+in.ernet.dli.2015.395254 ok 7597266
+in.ernet.dli.2015.395307 ok 5228720
+in.ernet.dli.2015.492101 ok 7036140

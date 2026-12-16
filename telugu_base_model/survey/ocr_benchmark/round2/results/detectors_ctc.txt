@@ -1,0 +1,11 @@
+hfctc_tess6lines                   pages 235 | raw: strict  23.0 split  12.9 CER  4.3 | adjA: strict  22.0 split  11.4 CER  4.1 | adjB: strict  21.4 split  10.6 CER  3.8
+hfctc_surya_pad05                  pages 235 | raw: strict  22.8 split  12.8 CER  3.6 | adjA: strict  22.0 split  11.5 CER  3.5 | adjB: strict  21.5 split  10.8 CER  3.2
+hfctc_surya_pad12                  pages 235 | raw: strict  22.1 split  11.9 CER  3.5 | adjA: strict  21.2 split  10.6 CER  3.3 | adjB: strict  20.6 split   9.9 CER  3.1
+hfctc_surya_pad20                  pages 235 | raw: strict  22.3 split  12.1 CER  3.5 | adjA: strict  21.3 split  10.6 CER  3.4 | adjB: strict  20.8 split   9.9 CER  3.1
+hfctc_surya_pad30                  pages 235 | raw: strict  23.6 split  13.4 CER  3.8 | adjA: strict  22.5 split  11.9 CER  3.6 | adjB: strict  21.9 split  11.2 CER  3.4
+hfctc_surya_pad12_padx50           pages 235 | raw: strict  21.9 split  11.7 CER  3.5 | adjA: strict  21.1 split  10.6 CER  3.3 | adjB: strict  20.5 split   9.8 CER  3.0
+hfctc_surya_pad12_sauvola          pages 235 | raw: strict  22.5 split  12.3 CER  3.6 | adjA: strict  21.6 split  11.0 CER  3.4 | adjB: strict  21.0 split  10.3 CER  3.1
+hfctc_surya_pad12_otsu             pages 235 | raw: strict  22.3 split  12.1 CER  3.5 | adjA: strict  21.4 split  10.9 CER  3.4 | adjB: strict  20.8 split  10.1 CER  3.1
+hfctc_surya_pad12_rowsany          pages 235 | raw: strict  22.0 split  11.8 CER  3.4 | adjA: strict  21.1 split  10.5 CER  3.3 | adjB: strict  20.5 split   9.8 CER  3.0
+hfctc_doctr_db50_rowsany           pages 235 | raw: strict  27.9 split  18.4 CER  8.5 | adjA: strict  26.8 split  16.8 CER  8.3 | adjB: strict  26.3 split  16.2 CER  8.1
+hfctc_paddle_v5server_rowsany_142pages pages 142 | raw: strict  29.4 split  15.9 CER  4.3 | adjA: strict  27.7 split  13.6 CER  4.0 | adjB: strict  27.3 split  12.9 CER  3.8

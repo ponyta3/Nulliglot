@@ -1,0 +1,13 @@
+/scratch/pgopalan/cache/hf_cache:
+hub
+stored_tokens
+token
+xet
+
+/scratch/pgopalan/cache/hf_cache/hub:
+models--iamshnoo--bul_100m
+
+/scratch/pgopalan/telugu_base_model/tools/hf-cache/hub:
+datasets--harsha-desaraju--telugu-line-ocr-bench
+datasets--harsha-desaraju--telugu-synthetic-line-images
+datasets--harsha-desaraju--telugu-wikisource-text-images

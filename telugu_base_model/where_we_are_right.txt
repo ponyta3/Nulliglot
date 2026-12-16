@@ -1,0 +1,190 @@
+TELUGU BASE MODEL: WHERE WE ARE
+Written on 16 December 2026. Details are in README.md and in survey/.
+
+WHAT THIS PROJECT IS
+A Telugu-only base model, to be trained from scratch. Third model after
+Bulgarian and Tamil, same strict rules as Tamil. You wanted at least 120M
+words. Only text with a licence from its authors, publisher or government
+counts, so the corpus is being grown with OCR of public-domain scanned books.
+
+WHERE WE ARE RIGHT NOW
+- Cleaned text so far: 54,043,170 words (54.04M), counted before duplicate
+  removal across sources. A word is a run of Telugu letters. Recounted from
+  the files on 16 Dec (scripts/count_words.py, table by source in
+  survey/word_count_2026-12-16.tsv). The older figure of 54.20M added up
+  step totals, and the OCR steps had counted words by spaces.
+- All eight page-picture sets are done and in the corpus (16 Dec 2026).
+  Nothing is running on Hopper or on the laptop.
+- Sets 1 and 2 gave 506,856 new words, set 3 gave 572,080; 76,914 of these
+  were taken out again on 12 Dec (translations, see HISTORY). Set 4 gave
+  335,945, set 5 gave 383,198, set 6 gave 472,206, set 7 gave 323,612, set 8 gave 414,322.
+- Not done yet: duplicate removal across all sources, the final corpus file,
+  the corpus validation.
+- No tokenizer and no base model has been built. Nothing is built until you
+  say so.
+- This folder is NOT on GitHub yet. The scripts exist only on the laptop and
+  on Hopper.
+
+HISTORY
+28 Nov 2026
+- Project started. First survey: only about 35 to 45M words meet every rule
+  (proofread Wikisource, cleaned Wikipedia, the Auchithyam journal, small
+  Wikimedia projects).
+- OCR benchmark on 47 Wikisource books: no existing OCR system reaches the
+  Tamil bar of 1 wrong word in 30.
+29 Nov 2026
+- You decided "stick with our condition": no web-crawl collections, even
+  though 120M words are then out of reach. No permission letters to
+  publishers. Nobody on the project reads Telugu. Bigger jobs go to Hopper.
+- Old-font test: Telugu PDFs in old non-Unicode fonts can be converted to
+  Unicode by fixed tables with few errors (scripts/font_conversion/).
+- Public-domain scanned books sized: 890 candidate books.
+- Wikimedia dumps downloaded on Hopper.
+3 Dec 2026
+- You accepted the open sources: Assembly debates 1952 to 1965 join the OCR
+  run; Internet Archive books uploaded by the author's own account are in;
+  Factly Telugu is in, minus posts with an English twin. Andhra Bharati,
+  Prajasakti, Nava Telangana, Veekshanam and old newspapers stay out.
+- You decided: no multilingual model anywhere, not even as a voter that only
+  discards OCR lines. So IndicOCR is out, and so is the best existing Telugu
+  reader (it was trained on Telugu, English and Sanskrit lines).
+- So we train our own two OCR readers from scratch on Telugu lines only:
+  reader A (writes characters) and reader B (writes aksharas). A line of text
+  is kept only when the two readers agree.
+- Wikimedia dumps and the four web sources cleaned on Hopper.
+4 Dec 2026
+- Full training of both readers. On human-checked test lines: reader A 1.28%
+  of characters wrong, reader B 1.45%.
+- Ammanudi magazine: you decided "ok proceed with 14 issues". Only the 14
+  issues with the publisher's own CC BY-SA notice are used (245,435 words).
+- Line cutter written (scripts/ocr/cut_lines.py); sample run on 40 books.
+5 Dec 2026
+- Full OCR run: the other 850 books of the pool and the Assembly debates.
+- Old-font books released by authors, publisher or government converted.
+- Book pool text added to the corpus.
+6 Dec 2026
+- Three decisions applied: a translated book removed from Wikisource; of the
+  old-font books only the new ones are kept; Assembly volumes are chosen by
+  their share of Telugu.
+- Wikisource pages not yet proofread: 423 books (81,216 pages) read with our
+  readers. Only public-domain books and CC books with a verified release pass.
+- Wikisource scans as page pictures started (eight sets).
+7 Dec 2026
+- Official Assembly proceedings 1953 to 1965 added (1,229,495 words), drama
+  and Universal Library books added (435,317 words). Total: 53.19M words.
+8 Dec 2026
+- Page-picture sets 1 and 2 added: 94 new books, 506,856 words.
+  Total: 53.70M words.
+11 Dec 2026
+- Page-picture set 3 added: 50 new books, 572,080 words (jobs 4358339,
+  4358340). Total: 54.27M words. Copied to the laptop, same checksum.
+12 Dec 2026
+- Set 4 fetched (2 days). You decided: "if any translation found drop that"
+  and "stick with our 14 conditions strictly". All 533 allowed page-picture
+  books checked by hand: 29 are translations or Sanskrit works and are out
+  (survey/wikisource_unproofread/left_out_translations.tsv). Six were already
+  in the corpus (76,914 words) and were moved out. Total: 54.19M words.
+- The same check by hand on all other book sources (2,205 books): 219 more
+  are translations, mainly Sanskrit, or official translations of English
+  originals (acts, reports, budget speeches): 1,912,915 words moved out
+  (survey/left_out_translations_other_sources.tsv). Total: 52.28M words.
+  Laptop and Hopper cleaned text now identical.
+13 Dec 2026
+- Page-picture set 4 read (job 4297723, 9 h 50 min), assembled and selected
+  (jobs 4386738, 4386739): 54 books chosen. On reading the titles, two more
+  hold translations and were moved out (13,234 words): Bible Sametalu 2
+  (Telugu and Bible proverbs side by side) and a Telugu edition of the
+  National Education Policy 2020 (its paragraphs translated, with comment).
+  Bible Sametalu 4 (set 5) is out of the allowed list too (now 501 books).
+  Set 4 adds 52 books, 335,945 words. Total: 52.62M words. Copied to the
+  laptop.
+- You decided: "run sets 7 and 8 on laptop". Hopper jobs 4297728 to 4297731
+  (download and reading of sets 7 and 8) cancelled; the two downloads run on
+  the laptop with the same script, list and 10 s pause, under caffeinate.
+  Running both at once drew a robot-policy refusal (HTTP 429) from
+  Wikimedia within minutes, so set 8 was stopped; the laptop fetches one set
+  at a time (7, then 8).
+14 Dec 2026
+- Set 5 fetched (31.8 h) and read (5 h 53 min), assembled and selected
+  (jobs 4434688, 4434689): 49 books, 383,198 words. Titles and text checked
+  for translations: none (the Ammanudi issues write about translation, they
+  are not translations). Total: 53.00M words. Copied to the laptop, same
+  checksum.
+- Set 7, laptop: one book (wsun_0185365, Nirankushopakhyanamu, 55 pages)
+  failed with HTTP 404 on page 2, again on a second try on 14 Dec: recorded
+  as unavailable. Set 7 fetched (63 books, 8,669 pages), uploaded to Hopper
+  (same checksums), read by job 4437775, then jobs 4437776 and 4437777.
+  Set 8 fetch started on the laptop.
+- Set 7 read (5 h 3 min), assembled and selected: 46 books. One holds
+  translations (Vidya Vikasam, pieces marked as translated, one from Hindi)
+  and was moved out (21,180 words); allowed list now 500 books. Set 7 adds
+  45 books, 323,612 words. Total: 53.32M words. Copied to the laptop, same
+  checksum.
+15 Dec 2026
+- Set 6 fetched on Hopper (73 books, 11,013 pages), read (7 h 20 min),
+  assembled and selected (jobs 4457320, 4457321): 54 books, 472,206 words.
+  Titles and text checked for translations: none (Budha Charitramu is an
+  original Telugu prabandha). Total: 53.79M words. Copied to the laptop,
+  same checksum.
+- Set 8 fetched on the laptop (68 books, 10,391 pages), uploaded to Hopper
+  (same checksums), read (job 4463317, 11 h 7 min), assembled and selected
+  (4463318, 4463319).
+16 Dec 2026
+- Set 8: 53 books chosen. Two left out: Dyvanukaranamu (a Telugu
+  adaptation of Sheldon's In His Steps, found from the plot) and Pratha
+  Nibandhana Kathalu (Old Testament stories); allowed list now 498 books.
+  Set 8 adds 51 books, 414,322 words. Total: 54.20M words. All cleaned
+  text on the laptop and on Hopper has the same checksum.
+- Word count fixed. The running total (54.20M) was built by adding the
+  figure reported at each step. The OCR assemble step (ocr_assemble.py)
+  counts words by spaces, so digits, punctuation and Latin pieces counted
+  too; the other sources use the Telugu-letter rule (textutil.nwords).
+  Recount of all files with the one rule: 54,043,170 words. By spaces the
+  same files hold 55,382,136. Nothing was removed; only the count changed.
+  Biggest sources: Wikipedia 21.03M, proofread Wikisource 12.06M, book pool
+  7.47M, Wikisource pages 3.39M, page-picture sets 2.86M.
+- Cleaned text checked on both sides: 63,234 files, same combined checksum
+  (372803c1662f67b4d0a8c1382875c298) on the laptop and on Hopper.
+- Second backup from Hopper to the laptop (hopper/backup_from_hopper.sh):
+  568 files, 21.5 GB, the scanned books of sets 4 to 8. No laptop file was
+  replaced. The laptop now holds everything on Hopper except tools/.
+
+WHAT IS NEXT
+1. Remove duplicates across all sources, build the final corpus, validate it.
+   Count words with scripts/count_words.py (Telugu-letter rule).
+2. Report the final word count to you.
+3. Your decision on the tokenizer and the model.
+
+WHERE THE FILES ARE
+- Laptop: ~/Desktop/Research/CS 795/telugu_base_model/
+- Hopper: /scratch/pgopalan/telugu_base_model/ (about 110 GB: data 102 GB,
+  OCR reader weights 1.1 GB, Python tools 6.3 GB)
+- GitHub: not pushed yet
+
+BACKUP OF 10 DEC 2026 (HOPPER TO LAPTOP)
+- Everything in /scratch/pgopalan/telugu_base_model/ was copied to this
+  folder: 61,296 files, 109 GB transferred (the laptop already held the rest).
+    data/ocr/      96 GB   scanned books and page pictures, line images, OCR
+                           output of both readers, test pages
+    data/raw/      5.1 GB  downloads
+    data/interim/  1.5 GB  assembled OCR text before selection
+    data/clean/    1.3 GB  the cleaned text (the words that count)
+    models/ocr/    1.1 GB  our two Telugu-only OCR readers a1 and b1 (best and
+                           last weights, logs), pilots, agreement results
+    logs/, scripts/, survey/
+    tools/*.txt            package lists of the two tool environments
+- Not copied: the tool environments themselves and the Hugging Face cache of
+  three public Telugu line-image datasets (tools/, 6.3 GB). They can be
+  rebuilt or downloaded again.
+- Jobs for page-picture sets 4 to 8 were still running when that copy was
+  made. The second copy, on 16 Dec 2026 after all jobs ended, brought them
+  over (568 files, 21.5 GB). Rerun the same command after any new job:
+      bash hopper/backup_from_hopper.sh telugu_base_model
+- Two laptop files were replaced by the Hopper versions (data/raw/manifest.tsv,
+  data/clean/wikisource/clean_stats.tsv). The old copies are in
+  _laptop_files_replaced_2026-12-10/.
+- scripts/ocr/cut_lines.py differs between laptop and Hopper. The laptop
+  version (4 Dec, 12:02) has the "one band height" rule; the Hopper version
+  (4 Dec, 12:01) does not. The laptop file was kept, and the Hopper version is
+  saved beside it as cut_lines.hopper_2026-12-10.py. Which one the OCR runs
+  used is not checked yet.

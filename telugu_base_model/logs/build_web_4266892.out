@@ -1,0 +1,32 @@
+Thu Dec  3 14:22:32 EST 2026
+--- Factly posts with an English twin
+no twin	3144 posts	928438 Telugu words
+untested	379 posts	81256 Telugu words
+twin	1023 posts	301620 Telugu words
+--- factly
+dropped: English twin 1023
+dropped: under 50 Telugu words 6
+kept 3517
+repeated words dropped from kept posts 5649
+words dropped: English twin 294434
+words dropped: under 50 Telugu words 35
+words kept 992663
+most repeated lines: [('ఏది ఫేక్, ఏది నిజం సిరీస్ లో మా వీడియోస్ మీరు చూసా', 452), ('‘మీకు తెలుసా’ సిరీస్ లో మా వీడియోస్ మీరు చూసారా?', 235), ('సోర్సెస్:', 95), ('క్లెయిమ్: ఫేస్బుక్ పోస్ట్ (ఆర్కైవ్డ్)', 51), ('ఫాక్ట్ –', 42), ('ఆ పోస్ట్ యొక్క ఆర్కైవ్డ్ వెర్షన్ ఇక్కడ చూడవచ్చు.', 40), ('క్లెయిమ్ – ఫేస్బుక్ పోస్ట్ (ఆర్కైవ్డ్)', 40), ('ఫాక్ట్:', 37)]
+--- sahithivani
+dropped: under 200 Telugu words 9
+kept 53
+repeated words dropped from kept posts 213
+words dropped: under 200 Telugu words 31
+words kept 77953
+most repeated lines: [('వ్యాస సంగ్రహం :', 20), ('ముగింపు:', 18), ('ముగింపు :', 17), ('విషయ వివరణ :', 16), ('కీలక పదాలు :', 15), ('వ్యాస సంగ్రహం:', 12), ('పరిచయం:', 12), ('ప్రవేశిక :', 9)]
+--- blogs
+dropped: under 50 Telugu words 55
+kept 268
+repeated words dropped from kept posts 6
+words dropped: under 50 Telugu words 1493
+words kept 41730
+most repeated lines: [('ఉబుంటు', 7), ('క్షుబుంటు', 3), ('కుబుంటు', 3), ('లుబుంటు', 3), ('ఎడ్యుబుంటు', 3), ('విండోస్', 3), ('తెలుగులో మేనూలు', 3), ('తెలుగులో డాష్', 3)]
+factly files: 3517
+sahithivani files: 53
+blogs files: 268
+Thu Dec  3 14:23:07 EST 2026

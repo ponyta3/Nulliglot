@@ -1,0 +1,57 @@
+no	book	year	era	held_out	page	A_and_B_agree	ground_truth	A	B	judgement	note
+1	b17	1945	1940s	False	0047	False	వుండరాదు	దు	వుండరాదు	real OCR error	line start lost: వుండరా missing
+2	b12	1933	1930s	False	0108	True	ఫ్రిబ్రవరి	ఫిబ్రవరి	(same as A)	ground truth differs from scan; OCR is right	scan ఫిబ్రవరి; Wikisource typo
+3	b44	2007	1990+	False	0033	True	పునరుద్దరణ	పునరుద్ధరణ	(same as A)	ground truth differs from scan; OCR is right	scan ద్ధ; Wikisource ద్ద
+4	b19	1947	1940s	False	0035	False	పూర్ణాయుర్దాయము	పూర్ణాయుర్ధాయము	పూర్ణాయుర్దాయము	real OCR error	ర్దా read as ర్ధా
+5	b29	1959	1950s	True	0123	False	తిలకుగారిసవరణకు	తిలకుగారినవరణకు	తిలకుగారిసవరణకు	real OCR error	స read as న
+6	b45	2018	1990+	True	0340	False	కాళీపూజ	కాశీపూజ	కాళీపూజ	real OCR error	ళీ read as శీ
+7	b06	1901	pre-1930	True	0315	False	మహావ్రతప్రభా	మహావ్రత్రప్రభా	మహావ్రతప్రభా	real OCR error	extra subscript ra
+8	b07	1929	pre-1930	False	0034	False	ఆనందభైరవుడగు	ఆనందభైరపుడగు	ఆనంద భైరవుడగు	real OCR error	వు read as పు
+9	b32	1962	1960s	False	0076	True	జూౝనెల	జూన్ నెల	(same as A)	convention / scoring artefact	scan జూ౯ (nakara-pollu); OCR జూన్ is right, Wikisource has a stray character
+10	b35	1968	1960s	True	0039	False	బడసె	20lబడసె	90 బడసె	convention / scoring artefact	printed marker [90] not in ground truth (OCR also garbled it)
+11	b30	1954	1950s	True	0052	True	బటంచు	బటుచు	(same as A)	real OCR error	anusvara dropped by both systems
+12	b46	2024	1990+	True	0036	True	అర్దాల	అర్ధాల	(same as A)	ground truth differs from scan; OCR is right	scan ర్ధా; Wikisource ర్దా
+13	b30	1954	1950s	True	0052	False	బొదలుచుండి రాసమయంబున	బొదలుఛుండి రానమయంబున 65	బొదలుచుండి రాసమయంబున 65	real OCR error	చు→ఛు and స→న
+14	b06	1901	pre-1930	True	0194	True	సురమాహాత్మ్యము లెంచి చూడ భువిలో	సురమాహాత్మ్యములెంచిచూడభువిలో	(same as A)	convention / scoring artefact	four words printed without spaces; scorer regroups at most three
+15	b28	1954	1950s	True	0100	False	యితరసామ్రాజ్యములవలె	యితరసామ్రాజ్యములపలె	యితర సామ్రాజ్యములవలె విశాలమైన సామ్రాజ్యముండుట పల్ల	real OCR error	వ read as ప (faint print)
+16	b20	1942	1940s	False	0092	False	యప్డే	యప్థే	యప్పే	real OCR error	ప్డే read as ప్థే
+17	b14	1939	1930s	True	0036	True	ప్రాయముకాగా	ప్రాయమురాగా	(same as A)	ground truth differs from scan; OCR is right	scan ప్రాయమురాఁగాఁ; Wikisource typo కా
+18	b20	1942	1940s	False	0092	True	ల్చెలంగన్	ల్చెలగన్	(same as A)	ground truth differs from scan; OCR is right	scan ల్చెలఁగ౯; Wikisource ల్చెలంగన్
+19	b38	1988	1970-89	False	0103	True	ఆనంతా	అనంతా	(same as A)	ground truth differs from scan; OCR is right	scan అనంతా; Wikisource ఆ
+20	b15	1930	1930s	True	0059	False	సముద్ధరేత్	సముద్దరేత్	సంసారార్ణాన్ సముద్ధరేత్	real OCR error	ద్ధ read as ద్ద
+21	b43	2003	1990+	False	0058	False	ఈరెండవ	ఈరేండవ	ఈరెండవ	real OCR error	రె read as రే
+22	b39	1987	1970-89	False	0074	True	వెండ్రుకలను	వెండ్రుకలును	(same as A)	ground truth differs from scan; OCR is right	scan వెండ్రుకలును; Wikisource dropped ు
+23	b33	1962	1960s	False	0065	False	వ్యావహారికము	వ్యాపహారికము	వ్యావహారికము	real OCR error	వ read as ప
+24	b21	1943	1940s	True	0044	True	సంవిథానమల్లినారు	సంవిధానమల్లినారు	(same as A)	ground truth differs from scan; OCR is right	scan సంవిధాన; Wikisource థ
+25	b47	2014	1990+	False	0128	True	పేదావాడికి	పేదవాడికి	(same as A)	ground truth differs from scan; OCR is right	scan పేదవాడికి; Wikisource typo
+26	b01	1911	pre-1930	False	0080	False	37 ఏక వాక్యంబునం	ఏకవాక్యంబునం	ఏకవాక్యంబును దొకానొక్కందు	convention / scoring artefact	section number 37 in ground truth is not in the line
+27	b08	1923	pre-1930	True	0117	True	కొందిఱు	కొందఱు	(same as A)	ground truth differs from scan; OCR is right	scan కొందఱు; Wikisource typo
+28	b16	1937	1930s	True	0065	False	ద్రౌపది	ద్రౌగది	ద్రౌపది	real OCR error	ప read as గ (degraded)
+29	b41	1985	1970-89	True	0215	False	నేర్పినదట	నేర్చినదట	నేర్పినదట	real OCR error	ర్పి read as ర్చి
+30	b25	1956	1950s	False	0091	True	వెళ్లివచ్చిన	వెళ్లినచ్చిన	(same as A)	real OCR error (image unclear, counted as real)	both systems read వ as న; image not fully clear, counted as real
+31	b43	2003	1990+	False	0036	True	సూలంగా	స్థూలంగా	(same as A)	ground truth differs from scan; OCR is right	scan స్థూలంగా; Wikisource typo
+32	b28	1954	1950s	True	0025	True	మనము	మునము	(same as A)	real OCR error (image unclear, counted as real)	both systems మునము; print unclear, counted as real
+33	b42	1971	1970-89	True	0118	True	నంతోషించి	సంతోషించి	(same as A)	real OCR error	scan నంతోషించి; both systems normalised to the common word సంతోషించి
+34	b34	1965	1960s	False	0043	True	నియోత్	నియోగాత్	(same as A)	ground truth differs from scan; OCR is right	scan నియోగాత్; Wikisource dropped గా
+35	b40	1982	1970-89	True	0042	True	రాయవాచకం లోని కెక్కింది	రాయవాచకంలోని కెక్కింది 65	(same as A)	convention / scoring artefact	footnote mark 65 not in ground truth
+36	b40	1982	1970-89	True	0036	False	అసత్యపుగాథను	ఆసత్యపుగాథను	అసత్యపుగాథను	real OCR error	అ read as ఆ
+37	b09	1939	1930s	True	0047	True	కనబడులకై	కనబడుటకై	(same as A)	ground truth differs from scan; OCR is right	scan కనబడుటకై; Wikisource typo
+38	b34	1965	1960s	False	0047	False	నన్నికృష్టము విప్రకృష్ణము	సన్నికృష్టము విప్రకృష్టము	సన్నికృష్ణము విప్రకృష్ణము	ground truth differs from scan; OCR is right	scan సన్నికృష్టము విప్రకృష్టము; Wikisource has two typos
+39	b44	2007	1990+	False	0033	False	గాంట్జు	గాంటు	గాంట్జు	real OCR error	ట్జు read as టు
+40	b29	1959	1950s	True	0123	True	కొండా	కొందా	(same as A)	real OCR error (image unclear, counted as real)	both systems డా as దా; counted as real
+41	b25	1956	1950s	False	0120	False	దైవహతకుని	దైనహతకుని	దైవహతకుని	real OCR error (image unclear, counted as real)	వ read as న; print worn, counted as real
+42	b18	1948	1940s	False	0021	False	అప్పుడు	అప్పడు	అప్పుడు	real OCR error	ప్పు read as ప్ప
+43	b37	1962	1960s	True	0067	True	సురుల	సురల	(same as A)	ground truth differs from scan; OCR is right	scan సురలఁ; Wikisource సురుల
+44	b38	1988	1970-89	False	0103	False	ఆర్తజనబాంధవా	ఆర్మజనబాంధవా	రక్షింపగలుగుటః ఆర్తజనబాంధవా	real OCR error	ర్త read as ర్మ
+45	b03	1917	pre-1930	False	0021	True	తనసౌభ్రాతమును	తనసౌభ్రాత్రమును	(same as A)	ground truth differs from scan; OCR is right	scan సౌభ్రాత్రమును; Wikisource dropped subscript ra
+46	b42	1971	1970-89	True	0052	False	అనాదర	ఆనాదర	అనాదర	real OCR error	అ read as ఆ
+47	b12	1933	1930s	False	0472	False	నాతిథ్య	నాతిధ్య	నాతిథ్య	real OCR error	థ్య read as ధ్య
+48	b17	1945	1940s	False	0115	True	చేసినప్పుడు	చేసినపుడు	(same as A)	ground truth differs from scan; OCR is right	scan చేసినపుడు; Wikisource ప్పు
+49	b36	1967	1960s	True	0024	True	ప్రశంసించెను	బ్రశంసించెను	(same as A)	ground truth differs from scan; OCR is right	scan బ్రశంసించెను (sandhi form); Wikisource modernised to ప్ర
+50	b13	1930	1930s	False	0032	True	నీతిమింగలము	నీతిమింగిలము	(same as A)	ground truth differs from scan; OCR is right	scan మింగిలము; Wikisource typo
+51	b46	2024	1990+	True	0019	False	నిర్థారించుకోవడాణికి	నిర్ధారించుకోవడాణికి	నిర్ధారించుకోవడానికి	ground truth differs from scan; OCR is right	scan నిర్ధా…; Wikisource నిర్థా
+52	b01	1911	pre-1930	False	0070	True	చెప్పబడినది	జెప్పబడినది	(same as A)	ground truth differs from scan; OCR is right	scan జెప్పఁబడినది; Wikisource చె
+53	b36	1967	1960s	True	0034	False	దొట్రుపడు	దొట్రుపదు	దొట్రువదు	real OCR error	డు read as దు (Wikisource also has ప for వ)
+54	b18	1948	1940s	False	0013	True	ప్రథమభార్యా	ప్రధమభార్యా	(same as A)	ground truth differs from scan; OCR is right	scan ప్రధమ; Wikisource ప్రథమ (dot in ధ visible)
+55	b04	1913	pre-1930	False	0033	False	పాఠశాలలో	పారశాలలో	పాఠశాలలో	real OCR error	ఠ read as ర
+56	b09	1939	1930s	True	0128	False	ముసలి	ము పలి	ము స లి	real OCR error	letter-spaced heading; స read as ప

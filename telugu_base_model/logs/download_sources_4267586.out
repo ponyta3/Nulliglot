@@ -1,0 +1,50 @@
+14:50:48 ===  auchithyam
+14:50:49 HTTP 404 https://www.auchithyam.com/2023/jul_2023/full_papers/july23_13.php
+14:50:50 HTTP 404 https://www.auchithyam.com/2023/may_2023/full_papers/may23_14.php
+14:50:51 HTTP 404 https://www.auchithyam.com/2025/oct_2025/full_papers/october25_03.php
+14:50:51 HTTP 404 https://www.auchithyam.com/2025/oct_2025/full_papers/october25_04.php
+14:50:52 HTTP 404 https://www.auchithyam.com/2025/oct_2025/full_papers/october25_05.php
+14:50:53 HTTP 404 https://www.auchithyam.com/2025/oct_2025/full_papers/october25_06.php
+14:50:53 HTTP 404 https://www.auchithyam.com/2025/oct_2025/full_papers/october25_07.php
+14:50:54 HTTP 404 https://www.auchithyam.com/2025/oct_2025/full_papers/october25_08.php
+14:50:55 HTTP 404 https://www.auchithyam.com/2025/oct_2025/full_papers/october25_09.php
+14:50:56 HTTP 404 https://www.auchithyam.com/2025/oct_2025/full_papers/october25_10.php
+14:50:56 HTTP 404 https://www.auchithyam.com/2026/may_2026/full_papers/may26_spl_01.php
+14:50:57 HTTP 404 https://www.auchithyam.com/2026/may_2026/full_papers/may26_spl_05.php
+14:51:15 HTTP 404 https://www.auchithyam.com/advanced/latest/parisodhakamitra.php
+14:51:28 HTTP 404 https://www.auchithyam.com/advanced/october22_Special_Issue_05.html
+14:51:29 HTTP 404 https://www.auchithyam.com/advanced/latest/parisodhakamitra.php
+14:51:46 HTTP 404 https://www.auchithyam.com/advanced/latest/parisodhakamitra.php
+14:52:06 HTTP 404 https://www.auchithyam.com/advanced/latest/parisodhakamitra.php
+14:52:21 HTTP 404 https://www.auchithyam.com/advanced/latest/parisodhakamitra.php
+14:52:42 HTTP 404 https://www.auchithyam.com/advanced/latest/parisodhakamitra.php
+14:53:10 HTTP 404 https://www.auchithyam.com/advanced/latest/parisodhakamitra.php
+14:53:46 HTTP 404 https://www.auchithyam.com/advanced/latest/parisodhakamitra.php
+14:56:29 auchithyam 51 issues from April 2023, 21 older issues, 589 articles
+14:56:29 finished
+64M	data/raw/auchithyam
+2.8M	data/raw/blogs
+79M	data/raw/factly
+126K	data/raw/manifest.tsv
+4.1M	data/raw/sahithivani
+834M	data/raw/wikimedia
+total 853693
+drwxr-sr-x 2 pgopalan scratch      4096 Nov 29 07:58 .
+drwxr-sr-x 2 pgopalan scratch      4096 Dec  3 14:47 ..
+-rw-r--r-- 1 pgopalan scratch  10447067 Nov 29 07:58 tewiki-latest-categorylinks.sql.gz
+-rw-r--r-- 1 pgopalan scratch  20290795 Nov 29 07:57 tewiki-latest-change_tag.sql.gz
+-rw-r--r-- 1 pgopalan scratch      2475 Nov 29 07:58 tewiki-latest-change_tag_def.sql.gz
+-rw-r--r-- 1 pgopalan scratch  13532700 Nov 29 07:58 tewiki-latest-linktarget.sql.gz
+-rw-r--r-- 1 pgopalan scratch  14299430 Nov 29 07:58 tewiki-latest-page.sql.gz
+-rw-r--r-- 1 pgopalan scratch   3674803 Nov 29 07:58 tewiki-latest-page_props.sql.gz
+-rw-r--r-- 1 pgopalan scratch 268979362 Nov 29 07:56 tewiki-latest-pages-articles.xml.bz2
+-rw-r--r-- 1 pgopalan scratch      3315 Nov 29 07:55 tewiki-latest-sha1sums.txt
+-rw-r--r-- 1 pgopalan scratch 393457395 Nov 29 07:57 tewiki-latest-stub-meta-history.xml.gz
+-rw-r--r-- 1 pgopalan scratch   6565300 Nov 29 07:58 tewikibooks-latest-pages-articles.xml.bz2
+-rw-r--r-- 1 pgopalan scratch      3366 Nov 29 07:58 tewikibooks-latest-sha1sums.txt
+-rw-r--r-- 1 pgopalan scratch   1348474 Nov 29 07:58 tewikiquote-latest-pages-articles.xml.bz2
+-rw-r--r-- 1 pgopalan scratch      3366 Nov 29 07:58 tewikiquote-latest-sha1sums.txt
+-rw-r--r-- 1 pgopalan scratch   6422386 Nov 29 07:55 tewikisource-latest-page.sql.gz
+-rw-r--r-- 1 pgopalan scratch    834151 Nov 29 07:55 tewikisource-latest-page_props.sql.gz
+-rw-r--r-- 1 pgopalan scratch 134309443 Nov 29 07:55 tewikisource-latest-pages-articles.xml.bz2
+-rw-r--r-- 1 pgopalan scratch      3406 Nov 29 07:55 tewikisource-latest-sha1sums.txt

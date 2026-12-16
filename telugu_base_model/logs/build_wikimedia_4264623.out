@@ -1,0 +1,49 @@
+Thu Dec  3 11:49:40 EST 2026
+--- wikisource
+page quality levels: {'1': 65967, '3': 79532, '0': 4139, '4': 54483, '2': 668}
+Sanskrit words dropped from kept books 66341
+dropped: translation 73
+dropped: under 100 Telugu words 220
+kept 884
+pages dropped: translation 6642
+pages dropped: under 100 Telugu words 2678
+pages kept 122730
+words dropped: translation 826345
+words dropped: under 100 Telugu words 6095
+words kept 12764078
+Telugu words inside dropped templates: 25093 [('dotted toc page listing', 20730), ('rh', 3164), ('toc row 1-1-1-1', 887), ('outside r', 87), ('runningheader', 78), ('outside l', 58), ('quote rsign', 26), ('navy', 25), ('right sidenote', 12), ('font color', 7), ('left sidenote', 6), ('చ్టి', 4), ('serif', 3), ('{right', 3), ('right float', 3)]
+--- wikipedia_origin
+kept 64013
+translation tool 29835
+bot-created 26364
+village 5382
+disambiguation 4508
+translation flagged 146
+--- wikipedia
+dropped: bot-created 26364
+dropped: disambiguation 4508
+dropped: translation flagged 146
+dropped: translation tool 29835
+dropped: under 50 Telugu words 9836
+dropped: village 5382
+kept 54177
+words dropped: under 50 Telugu words 252915
+words kept 20902761
+Telugu words inside dropped templates: 128002 [('infobox settlement', 30462), ('ubl', 15135), ('efn', 14254), ('hlist', 5153), ('columns-list', 5056), ('infobox person', 4890), ('short description', 4125), ('refn', 3230), ('rws', 3176), ('plain list', 2467), ('collapsible list', 2159), ('main', 2137), ('sfn', 1890), ('airport destination list', 1556), ('gallery', 1391), ('ప్రధాన వ్యాసం', 1222), ('cast listing', 1220), ('infobox officeholder', 1183), ('సమాచారపెట్టె పుస్తకం', 1175), ('infobox country', 1062), ('marriage', 838), ('rwd', 781), ('ublist', 772), ('sfnm', 755), ('film date', 697), ('abbrlink', 682), ('about', 675), ('medalcompetition', 668), ('medalgold', 630), ('medalbronze', 603)]
+--- wikibooks
+dropped: under 30 Telugu words 1225
+kept 413
+words dropped: under 30 Telugu words 993
+words kept 266899
+Telugu words inside dropped templates: 313 [('తలకట్టు', 310), ('అయోమయం', 3)]
+--- wikiquote
+dropped: under 30 Telugu words 389
+kept 1234
+words dropped: under 30 Telugu words 5507
+words kept 182303
+Telugu words inside dropped templates: 749 [('వ్యక్తి ఉల్లేఖితాలు', 534), ('దేవత ఇన్ఫోబాక్స్', 73), ('దేవత ఉల్లేఖితాలు', 34), ('దేవుడు సమాచారం', 25), ('పాత్ర ఉల్లేఖితాలు', 22), ('ప్రకృతి విపత్తు', 22), ('కథా పాత్ర సమాచారం', 21), ('వ్యక్తి', 11), ('వికీబుక్స్', 4), ('wikipedia', 3)]
+wikisource files: 884
+wikipedia files: 54177
+wikibooks files: 413
+wikiquote files: 1234
+Thu Dec  3 12:04:12 EST 2026

@@ -1,0 +1,203 @@
+TELUGU PUBLIC-DOMAIN SCAN POOL (Digital Library of India on archive.org + Telugu Wikisource) - SIZING, 2026-11-29
+====================================================================================================================
+Rule applied: public domain in India in 2026 = every named author/editor/translator/commentator died in or before 1965,
+or an anonymous/organisational/government work published in or before 1965.
+
+BOTTOM LINE (million words; low / central / high)
+-------------------------------------------------
+Original Telugu prose that survives the two-OCR agreement filter:
+  a) DLI scans whose named people are all matched and died <=1965 (this candidate list)   5.4 / 12.8 / 17.9
+     - same, leaving out post-1965 reprints of PD authors (possible new editorial matter)   4.8 / 11.4 / 16.0
+     - same as (a) but prose + mixed (prose carrying verse or Sanskrit quotations)         6.7 / 15.9 / 22.3
+  b) Wikisource scan pages not yet proofread (9.0 M raw words measured)                     1.6 / 2.3 / 3.0
+  c) DLI items with no creator, dated <=1965 (819 items, 24.6 M raw words; 40 hand-checked:
+     62% usable without an author check, but only 8-18% is original Telugu prose)           0.8 / 1.5 / 2.5   (rough)
+  REALISTIC ADDITION FROM THIS ROUTE NOW (a + b + c):                                       about 7.8 / 16.5 / 23.3
+  d) UPSIDE, NOT YET USABLE: DLI items whose authors are not in Wikidata/Wikisource
+     (31.4 M raw prose words expected to be PD, inferred from print era)             13.2 / 22.0 / 28.6
+     Needs a death year for each of roughly 7,000 distinct names (5,200 of them with a single book).
+If verse were included: PD verse left after the same cuts is 6.1 / 11.9 / 14.9 M raw words; with the prose
+retention rates that would be at most 4.3 / 8.3 / 10.4 M, and realistically well under that because verse OCR agrees
+less often (not measured here; perhaps 3-6 M). Drama: 6.8 M raw (central) before retention.
+Excluded throughout: translations into Telugu, Sanskrit in Telugu script, dictionaries/grammars (14.5 M raw, central),
+and periodical issues (editor's death does not clear the contributors).
+
+Main uncertainty at each step
+  1 raw pool        words = pages x measured words/page (271 items measured, rest extrapolated); DLI page counts include blanks/plates. +-15%.
+  2 PD precision    27-29 checked items per class, so +-10 points; Wikidata death years are occasionally wrong; unnamed editors of
+                    reprints and posthumous first publication are not detectable from metadata.
+  3 duplicates      same normalised title + first author; different-size copies may be other volumes (kept in 'high').
+  4 Wikisource      title/author matching (720 items); a few unrelated works with the same title may be removed wrongly.
+  5 genre           the weakest step: title keywords give the right genre for only 60-65% of items; totals use the calibrated shares
+                    from 182 hand-labelled OCR samples, so the prose total carries roughly +-15%, more for small cells.
+  6 retention       0.67 / 0.77 taken from the earlier measurement; applied unchanged to reprints and undated items.
+
+Candidate list: pd_prose_candidates.tsv = 890 PD items assigned to prose (keyword or no keyword), deduplicated, not on Wikisource,
+27.8 M raw words before the genre calibration. All 18,221 items with every field: dli_items_status.tsv.
+
+Method in brief
+  - Author table: 44,072 people from Wikidata (Telugu labels + all Telugu aliases; te.wikipedia / te.wikisource sitelinks, Telugu
+    as native/spoken/writing language, Indian writers with Telugu labels) plus 1,197 te.wikisource author pages; 13,069 have a
+    death year, 3,948 died <=1965. A small manual table (classical authors, joint poets, a few corrections) overrides it.
+  - Creator strings split into people with roles; names normalised (honorifics, nasal/anusvara, vowel length, aspiration,
+    gemination, endings, surname order); matching exact -> spelling variant -> one-edit fuzzy. Initials-only matches are not used.
+  - Status: PD-confident = all people matched exactly with death <=1965; PD-probable = variant/fuzzy/manual match, born <=1865,
+    or published <=1900; in-copyright = any person died after 1965 (or born 1906+ with no death year); else unknown-author.
+  - Year 1905 is a DLI placeholder (201 items against ~25 in neighbouring years) and dli.ministry.* dates are unreliable; both ignored.
+  - Sizes: totalpages from the DLI description field (one bulk scrape call per 5,000 items); OCR text size from one metadata
+    call for each of 280 sampled items only.
+
+TABLES
+======
+== A. Size calibration (MEASURED on 271 sampled items with one metadata call each; all other items EXTRAPOLATED from page counts) ==
+pooled raw OCR words per page: 161 ; by keyword class: charitra 166, drama 134, periodical 265, prose 152, prose2 150, reference 161, transl-role 152, transl-title 167, unclassified 143, verse 164
+bytes of OCR text per Telugu word (middle 48 KB of each sampled file, n=273): median 20.2, IQR 19.1-21.2
+whole-file recheck on 10 items: pooled 19.5 bytes/word (median 20.0, range 15.1-23.3); counting only words of 2+ characters: 21.2
+pages: DLI 'totalpages' field known for 17682 of 18221 items (median 130); missing ones given the median
+
+== B. Genre: keyword class vs. judgement from the item's own OCR text (HAND-LABELLED sample, n=182 usable of 184 drawn; items = rows) ==
+keyword class    n       prose       mixed       verse       drama translation   reference   -> assigned genre
+charitra        20          11           2           2           3           2           0   -> prose
+drama           14           1           0           1          11           1           0   -> drama
+latin-title      3           1           0           0           2           0           0   -> drama
+prose           17          15           0           1           0           1           0   -> prose
+prose2          21           9           5           3           2           2           0   -> prose
+reference        8           1           0           0           0           0           7   -> reference
+transl-role     14           0           1           0           0          13           0   -> translation
+transl-title    16           6           1           1           0           8           0   -> translation
+unclassified    40          18           1          10           8           3           0   -> prose
+verse           29           2           3          16           2           6           0   -> verse
+accuracy of assigned genre, all sampled items: 110/182 = 60% (counting mixed as prose: 65%)
+accuracy where a keyword fired (excluding 'unclassified' and Latin titles): 90/139 = 65%
+precision of 'prose' assignment: 53/98 = 54% ; recall of true prose: 53/64
+calibrated share of words that is truly original Telugu prose, by keyword class: charitra 66%, drama 9%, latin-title 22%, prose 87%, prose2 40%, reference 27%, transl-role 1%, transl-title 34%, unclassified 47%, verse 10%
+
+== C. Hand check of PD status (60 items drawn at random BEFORE the last rule fixes; judged from archive.org metadata + first pages of OCR text) ==
+PD-confident (30): correct 26, periodical/collective issue (editor PD but many contributors) 3, uncertain 1, wrong 0
+   precision excluding periodicals (which are a separate genre class and excluded from all yields): 26/27 = 96% (uncertain counted as not correct)
+PD-probable (30): correct 25, periodical/collective 1, uncertain 2, wrong 2
+   precision excluding periodicals: 25/29 = 86%
+   by basis: published<=1900 age inference 11/13 correct; name matched by variant/fuzzy/manual table 14/16 correct
+   the two wrong items and one uncertain item exposed rule faults that were then fixed for the final list (an alias, dli.ministry dates, one disputed death year);
+   precision used in the yield chain: confident 0.90 / 0.96 / 0.99, probable 0.75 / 0.86 / 0.93 (low / central / high). With n=27-29 per class the 95% interval is roughly +-10 points.
+   Not checked by this method: unnamed later editors or preface writers in reprints, and whether a work was first published after the author's death (60 years then run from publication).
+
+== D. All 18,221 DLI Telugu items by status and print era (items) ==
+status           pre-1900   1900-29   1930-49   1950-65 post-1965   unknown     total
+PD-confident           26       477       611       326       100        26      1566
+PD-probable           294       276       206       147        58        76      1057
+in-copyright            1       113       542      1173      1936        92      3857
+unknown-author          0      2111      2428      2360      3221       524     10644
+no-creator             17       443       183       174       165       115      1097
+basis of status:
+   PD-confident     1566  all named people matched exactly, died <=1965
+   PD-probable       906  all named people matched (spelling variant / fuzzy / manual table / age-inferred), died <=1965
+   PD-probable       151  published <=1900, author unmatched (age inference)
+   in-copyright     3857  matched person died after 1965 or born 1890+ with no death date
+   unknown-author   8652  unmatched
+   unknown-author   1506  matched, no death date
+   unknown-author    486  partly matched PD
+   no-creator       1024  -
+   no-creator         37  organisation as creator
+   no-creator         18  creator string has no personal name
+   no-creator         18  no creator, published <=1900
+distinct matched authors/editors behind PD items: 339 ; author table: 44072 people (13069 with death year, 3948 died <=1965)
+
+== E. PD items: status x assigned genre x era  (items / pages / million raw OCR words; words EXTRAPOLATED = pages x words-per-page) ==
+PD-confident
+  genre                 pre-1900           1900-29           1930-49           1950-65         post-1965           unknown              total
+  prose           6/   331/ 0.05  112/ 29921/ 4.61  144/ 41907/ 6.49   71/ 18550/ 2.89   26/  8572/ 1.40    7/  1075/ 0.16  366/100356/15.60
+  prose?          4/   350/ 0.06  143/ 20165/ 2.86  204/ 34300/ 4.92  116/ 20479/ 2.91   32/  6667/ 0.98    8/  1239/ 0.18  507/ 83200/11.90
+  verse          12/  5837/ 1.00  116/ 31963/ 5.31  103/ 26237/ 4.28   78/ 25772/ 4.18   19/  6404/ 1.05    5/  1672/ 0.27  333/ 97885/16.11
+  drama           1/    93/ 0.01   44/  6295/ 0.85   30/  3432/ 0.46   16/  2456/ 0.33    6/  1015/ 0.13    1/   171/ 0.02   98/ 13462/ 1.82
+  drama?          0/     0/ 0.00    0/     0/ 0.00    0/     0/ 0.00    0/     0/ 0.00    0/     0/ 0.00    0/     0/ 0.00    0/     0/ 0.00
+  translation     1/    48/ 0.01   37/  7269/ 1.20   47/ 10116/ 1.65   29/  4810/ 0.76    7/  2007/ 0.32    3/   322/ 0.05  124/ 24572/ 3.99
+  reference       2/  1450/ 0.23    5/  1072/ 0.17   10/  3581/ 0.78   10/  5232/ 0.85    2/   828/ 0.13    0/     0/ 0.00   29/ 12163/ 2.17
+  periodical      0/     0/ 0.00   20/  6387/ 1.72   73/ 14351/ 3.80    6/  1073/ 0.28    8/  2742/ 0.73    2/  2552/ 0.68  109/ 27105/ 7.20
+  all            26/  8109/ 1.36  477/103072/16.72  611/133924/22.38  326/ 78372/12.22  100/ 28235/ 4.73   26/  7031/ 1.37 1566/358743/58.78
+PD-probable
+  genre                 pre-1900           1900-29           1930-49           1950-65         post-1965           unknown              total
+  prose          38/  5754/ 0.94   24/  4160/ 0.64   43/ 11843/ 1.83   33/ 11611/ 1.77   22/  9111/ 1.39    3/   582/ 0.08  163/ 43061/ 6.66
+  prose?         70/ 11164/ 1.62   87/ 12174/ 1.74   58/ 11012/ 1.58   32/  5711/ 0.82    9/  2222/ 0.31    5/   656/ 0.09  261/ 42939/ 6.16
+  verse          67/ 10576/ 1.77   76/ 14465/ 2.38   45/ 13470/ 2.20   30/  8217/ 1.31    9/  2672/ 0.44    5/   970/ 0.16  232/ 50370/ 8.26
+  drama           8/  1015/ 0.14   23/  3061/ 0.41    8/  1986/ 0.27   13/  2943/ 0.38    4/   824/ 0.11    6/   780/ 0.09   62/ 10609/ 1.39
+  drama?          1/   130/ 0.02    0/     0/ 0.00    0/     0/ 0.00    0/     0/ 0.00    0/     0/ 0.00   44/  5720/ 0.89   45/  5850/ 0.91
+  translation    97/ 24126/ 4.05   52/ 14111/ 2.17   37/ 14339/ 2.22   35/ 10846/ 1.70   13/  4480/ 0.70   11/  1952/ 0.29  245/ 69854/11.12
+  reference       9/  1384/ 0.28   13/  4571/ 0.67    3/   496/ 0.08    3/  1302/ 0.21    1/   108/ 0.02    0/     0/ 0.00   29/  7861/ 1.26
+  periodical      4/  1526/ 0.40    1/   726/ 0.19   12/  1332/ 0.36    1/    80/ 0.02    0/     0/ 0.00    2/  1255/ 0.33   20/  4919/ 1.31
+  all           294/ 55675/ 9.22  276/ 53268/ 8.20  206/ 54478/ 8.54  147/ 40710/ 6.22   58/ 19417/ 2.96   76/ 11915/ 1.94 1057/235463/37.08
+  ('prose?' = no title keyword: calibrated 47% prose, 22% verse, 24% drama, 5% translation/Sanskrit, 2% mixed)
+
+PD items (both classes), CALIBRATED true-genre split of raw words by era (million words; periodicals excluded):
+  true genre    pre-1900   1900-29   1930-49   1950-65 post-1965   unknown     total
+  prose             2.84      6.65      9.43      5.98      2.66      0.59     28.15
+  mixed             0.74      1.98      2.32      1.39      0.66      0.14      7.22
+  verse             2.09      5.68      5.73      4.19      1.36      0.36     19.42
+  drama             0.82      2.88      3.11      2.06      0.77      0.71     10.35
+  translation       3.28      5.09      5.40      3.70      1.37      0.45     19.28
+  reference         0.41      0.72      0.76      0.82      0.15      0.06      2.93
+  periodical        0.40      1.91      4.16      0.31      0.73      1.01      8.51
+
+== F. Duplicates and Wikisource overlap ==
+all items: 4702 in duplicate groups (same normalised title + first author); 2721 are surplus copies (2224 with page count within 15% of another copy, 497 differing = other edition or partial volume)
+PD items excl. periodicals: 2494 items, 87.35 M words; surplus duplicate copies among them: 574 items / 18.50 M words (same-size 440 / 15.10 M; different-size 134 / 3.40 M)
+DLI items that match a Wikisource Index (all statuses): 720  [by DLI id in file name 33, title+author 592, long title only 95]
+   PD (deduplicated) & Wikisource 'proofread': 116 items, 5.20 M raw words
+   PD (deduplicated) & Wikisource 'partly-proofread': 23 items, 0.80 M raw words
+   PD (deduplicated) & Wikisource 'index-not-proofread': 55 items, 1.71 M raw words
+
+== G. INFERENCE: how much of the unmatched material is likely PD ==
+share of matched people (death year known, died after 1700) who died <=1965, by print era of the item: pre-1900 100% (n=34), 1900-29 88% (n=726), 1930-49 65% (n=1124), 1950-65 34% (n=1328), post-1965 15% (n=1346), unknown 44% (n=105)
+unknown-author items excl. periodicals: 9756 items, 282.74 M raw words; expected PD (per-person share ^ number of unresolved people): 4493 items, 117.98 M words
+  era          items   M words exp.PD items exp.PD M words   exp.PD prose M
+  pre-1900         0      0.00            0           0.00             0.00
+  1900-29       2054     46.87         1800          40.97            12.70
+  1930-49       2262     61.29         1438          38.74            12.24
+  1950-65       2201     68.10          694          21.23             7.16
+  post-1965     2746     94.25          354          11.90             4.12
+  unknown        493     12.24          207           5.14             1.44
+
+== H. Items with no personal creator, dated <=1965: 817 items, 149311 pages, 24.60 M raw words (of all 1097 no-creator items) ==
+hand check of 40 random items (archive.org metadata + first pages of OCR text):
+   genuinely anonymous/traditional 13, organisation 2, government 4  -> 19/40 = 48% genuine (page-weighted 43%)
+   handwritten manuscripts (no author, useless for OCR) 3
+   personal author exists but is missing from the metadata 13 (+1 unclear) = 35%; of these 6 are classical/pre-1900 authors (PD anyway), the rest need an author check
+   collective multi-author volumes (souvenirs, anthologies, proceedings) 4 = 10% (not safely PD)
+   usable as PD without an author check (genuine + classical author, printed): 25/40 = 62%; but only 7/40 = 18% are original Telugu prose (page-weighted 8%) - most are Sanskrit ritual texts, verse or gloss editions
+   creator field names an organisation or government body in only 37 items of the whole list; the rest of this class simply has an empty creator field.
+
+== I. Wikisource scan pages not yet proofread (quality 1), MEASURED from the dump: 860 Index files, 65762 pages, 9.03 M raw OCR words ==
+  author status           pre-1900         1900-29         1930-49         1950-65       post-1965         unknown           total   (index files / pages / M words)
+  PD-confident      11/   437/0.04  39/  2493/0.34  50/  5266/0.63  47/  5224/0.76  39/  6755/1.04  18/  1010/0.11 204/ 21185/2.91
+  PD-probable       25/  1655/0.22  12/   573/0.08   6/  1067/0.14   2/    14/0.00   4/   307/0.05   2/   306/0.03  51/  3922/0.52
+  in-copyright       0/     0/0.00   3/    98/0.01   4/   132/0.02   3/    21/0.00  39/  6639/0.98   7/   606/0.00  56/  7496/1.01
+  unknown-author     0/     0/0.00 124/  7329/1.03  96/  5198/0.63  43/  3824/0.50  77/ 10036/1.48  46/  3304/0.40 386/ 29691/4.04
+  no-author          0/     0/0.00   0/     0/0.00   0/     0/0.00   0/     0/0.00  24/  1369/0.31  32/   279/0.07  56/  1648/0.38
+  no-author(<=1965   3/    21/0.00  48/   535/0.03  46/  1002/0.11  10/   262/0.02   0/     0/0.00   0/     0/0.00 107/  1820/0.17
+  by keyword class (index files / pages / M words): verse 208/19407/2.81; unclassified 261/17800/2.49; prose2 91/8657/1.37; charitra 55/6005/0.69; transl-title 59/5307/0.57; prose 50/4244/0.54; drama 16/2207/0.30; periodical 82/1386/0.21; reference 31/680/0.04; latin-title 7/69/0.00
+  calibrated split of the 9.03 M words: prose 3.14, mixed 0.79, verse+drama 3.46, translation/Sanskrit/reference 1.43
+  of these Index files, 22 carry a DLI identifier in the file name; DLI-list items matched to a not-yet-proofread Index: 295
+
+== J. BOTTOM LINE: yield after each successive cut (million words) ==
+DLI scans identified as PD on this list:
+  step                                                                low  central     high
+  1 raw pool, items marked PD (excl. periodicals)                   43.85    87.35   100.45
+  2 x precision of the PD marking (hand check)                      39.46    80.28    96.98
+  3 minus duplicate scans/editions                                  29.76    63.10    80.11
+  4 minus works with a Wikisource Index (proofread or not)          25.38    55.90    70.13
+  5a original Telugu prose only                                      7.66    18.22    25.50
+  5b prose + mixed (prose with verse/Sanskrit quotations)            9.50    22.73    31.82
+  6a prose x OCR-agreement retention                                 5.37    12.76    17.86
+  6b prose+mixed x retention                                         6.65    15.90    22.27
+     (6a without post-1965 reprints)                                 4.82    11.43    15.98
+  -- for reference: verse after step 4                               6.12    11.92    14.94
+  -- verse x retention (optimistic: verse OCRs badly)                4.28     8.30    10.42
+  -- drama after step 4                                              3.16     6.77     8.48
+  -- translation/Sanskrit/reference after step 4 (excluded)          4.92    14.48    18.30
+  low = PD-confident only, precision 0.90, all same-title copies dropped, words/page -15%, prose share -15%;
+  central = confident (0.96) + probable (0.86); high = precisions 0.99/0.93, only same-size copies dropped, words/page +15%, prose share +12%.
+  retention used: 0.67 for print before 1950 and undated, 0.77 for 1950-65 and for post-1965 reprints (assumed, not measured for reprints).
+Additional pools (not in the table above):
+  Wikisource unproofread pages (measured 9.03 M raw): calibrated prose 3.14 M -> x retention 2.28 M (low 1.60 / high 2.96; genre split is the uncertainty)
+  Unknown-author DLI items, INFERRED PD share, deduplicated, not on Wikisource: prose 31.42 M raw -> x retention 21.97 M (of which pre-1966 print 19.34 M); verse x retention 14.43 M.
+     These cannot be used until each author's death year is established; treat as upside, range roughly x0.6 to x1.3.

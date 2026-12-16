@@ -1,0 +1,61 @@
+sample_class	n	identifier	title	creator	year	status_now	basis_now	keyword_class	verdict	note
+confident	0	in.ernet.dli.2015.328728	నీతిచంద్రిక పూర్వార్ధము	చిన్నయ సూరి	1955	PD-confident	all named people matched exactly, died <=1965	transl-title	ok	
+confident	1	in.ernet.dli.2015.372855	ప్రపదన పారిజాతము	కొటికెలపూడి కోదండరామయ్య	1906	PD-confident	all named people matched exactly, died <=1965	unclassified	ok	
+confident	2	in.ernet.dli.2015.391766	జగజ్జ్యోతి-ద్వితీయ సంపుటి	ఆదిభట్ల నారాయణదాసు	1983	PD-confident	all named people matched exactly, died <=1965	unclassified	ok	1983 reprint; work first printed after the author's death, still out of term
+confident	3	in.ernet.dli.2015.371365	చిలకమర్తి లక్ష్మీనృశింహకవి సంపూర్ణ గ్రంథావళి-రెండవ సంపుటం(నవలలు)	చిలకమర్తి లక్ష్మీనరసింహం	1927	PD-confident	all named people matched exactly, died <=1965	prose	ok	
+confident	4	in.ernet.dli.2015.332503	దక్షిణ దేశ భాషా సారస్వతములు	కోరాడ రామకృష్ణయ్య	1954	PD-confident	all named people matched exactly, died <=1965	prose2	ok	
+confident	5	in.ernet.dli.2015.329272	శ్రీకృష్ణ లీలాతరంఙ్గిణి	నారాయణ తీర్థులు	1948	PD-confident	all named people matched exactly, died <=1965	unclassified	ok	Sanskrit text
+confident	6	in.ernet.dli.2015.372301	చాటుపద్యమణిమంజరి-ద్వితీయ భాగము	వేటూరి ప్రభాకరశాస్త్రి(సం.)	1952	PD-confident	all named people matched exactly, died <=1965	verse	ok	posthumous 3rd edition 1952
+confident	7	in.ernet.dli.2015.371487	బలి బంధనము	చందాల కేశవదాసు	1935	PD-confident	all named people matched exactly, died <=1965	unclassified	ok	
+confident	8	in.ernet.dli.2015.395307	ప్రియదర్శిక నాటిక	చెన్నాప్రగడ భానుమూర్తి	1912	PD-probable	all named people matched (spelling variant / fuzzy / manual table / age-inferred), died <=1965	drama	ok	no death year on record; born 1863, PD by age
+confident	9	in.ernet.dli.2015.497481	నలజారమ్మ(పుస్తకం0	దువ్వూరి రామిరెడ్డి	1949	PD-confident	all named people matched exactly, died <=1965	unclassified	ok	
+confident	10	in.ernet.dli.2015.332571	రాజశేఖర విలాసము	కూచిమంచి తిమ్మకవి	1896	PD-confident	all named people matched exactly, died <=1965	verse	ok	
+confident	11	in.ernet.dli.2015.333202	భామినీ విలాసము	జగన్నాథ పండితరాయలు, వడ్డాది సుబ్బారాయుడు(అను.)	1903	PD-confident	all named people matched exactly, died <=1965	transl-role	ok	translation from Sanskrit
+confident	12	in.ernet.dli.2015.389360	గరికపాటి ఏకపాత్రలు	గరికపాటి రాజారావు	1979	PD-confident	all named people matched exactly, died <=1965	drama	uncertain	1979 print; not sure the matched Garikapati Rajarao (d.1963) is this author
+confident	13	in.ernet.dli.2015.328773	నూర్జాహాన్	కొప్పరపు సుబ్బారావు	1948	PD-confident	all named people matched exactly, died <=1965	unclassified	ok	
+confident	14	in.ernet.dli.2015.330100	టాల్స్టాయ్ కథలు మెదటి భాగము	భమిడిపాటి కామేశ్వరరావు	1957	PD-confident	all named people matched exactly, died <=1965	prose	ok	translation of Tolstoy
+confident	15	in.ernet.dli.2015.373707	ఆంధ్రపత్రిక-సంవత్సరాది సంచిక(మార్చి 15 1926)	కాశీనాధుని నాగేశ్వరరావు(సం.)	1926	PD-confident	all named people matched exactly, died <=1965	periodical	collective	periodical annual number: many contributors, editor's death year does not clear it
+confident	16	in.ernet.dli.2015.331934	దేశం ఏమయ్యేట్టు?	త్రిపురనేని గోపీచంద్	1942	PD-confident	all named people matched exactly, died <=1965	prose2	ok	
+confident	17	in.ernet.dli.2015.329377	శ్రీరామావతార తత్వము అరణ్య కాండము షష్ఠమ ప్రకరణము	జనమంచి శేషాద్రి శర్మ	1936	PD-confident	all named people matched exactly, died <=1965	verse	ok	
+confident	18	in.ernet.dli.2015.370500	ప్రబుద్ధాంధ్ర(1935 ఏప్రిల్ సంచిక)	శ్రీపాద సుబ్రహ్మణ్యశాస్త్రి(సం.)	1935	PD-confident	all named people matched exactly, died <=1965	periodical	collective	periodical issue
+confident	19	in.ernet.dli.2015.372113	ధరణికోట (నాటకం)	సోమరాజు రామానుజరావు	1945	PD-confident	all named people matched exactly, died <=1965	drama	ok	second name in DLI romanised author field
+confident	20	in.ernet.dli.2015.386447	రాతిస్తంభము	పానుగంటి లక్ష్మీనరసింహారావు	1930	PD-confident	all named people matched exactly, died <=1965	unclassified	ok	
+confident	21	in.ernet.dli.2015.385615	పరతత్వకీర్తనములు	ఉమర్ ఆలీషా	1991	PD-confident	all named people matched exactly, died <=1965	verse	ok	1991 reprint with later biographical preface
+confident	22	in.ernet.dli.2015.330289	వ్యాసమంజరి	కట్టమంచి రామలింగారెడ్డి	1947	PD-confident	all named people matched exactly, died <=1965	prose	ok	
+confident	23	in.ernet.dli.2015.390181	కలరా అది వ్యాపించు విధము; దాని నడ్డగించు మార్గము; చికిత్స	ఆచంట లక్ష్మీపతి	1914	PD-confident	all named people matched exactly, died <=1965	unclassified	ok	
+confident	24	in.ernet.dli.2015.388717	దురాశాభంగము	కోలాచలం శ్రీనివాసరావు	1895	PD-confident	all named people matched exactly, died <=1965	unclassified	ok	
+confident	25	in.ernet.dli.2015.328385	లో వెలుగులు	గోపీచంద్	1958	PD-confident	all named people matched exactly, died <=1965	unclassified	ok	series editors named, not authors
+confident	26	in.ernet.dli.2015.388756	హరిజన నాటకము	ఉన్నవ లక్ష్మీనారాయణ	1933	PD-confident	all named people matched exactly, died <=1965	drama	ok	
+confident	27	in.ernet.dli.2015.387186	సర్వమంగళ పరిణయము	జనమంచి శేషాద్రిశర్మ	1935	PD-confident	all named people matched exactly, died <=1965	verse	ok	
+confident	28	in.ernet.dli.2015.388917	మోహినీరుక్మాంగదనాటకము	ధర్మవరం రామకృష్ణమాచార్యులు	1914	PD-confident	all named people matched exactly, died <=1965	drama	ok	
+confident	29	in.ernet.dli.2015.370575	ప్రబుద్ధాంధ్ర(1938 మే సంచిక)	శ్రీపాద సుబ్రహ్మణ్యశాస్త్రి(సం.)	1938	PD-confident	all named people matched exactly, died <=1965	periodical	collective	periodical issue
+probable	0	in.ernet.dli.2015.372962	కాలచక్రంబనుఫలగ్రంధము	ఆలూరు ఏకామ్రజ్యోతిష్యులు	1895	PD-probable	all named people matched (spelling variant / fuzzy / manual table / age-inferred), died <=1965	unclassified	ok	1895 print, author/editor contemporaries
+probable	1	in.ernet.dli.2015.371096	చమత్కార రత్నావళి	కందుకూరి వీరేశలింగము	1950	PD-probable	all named people matched (spelling variant / fuzzy / manual table / age-inferred), died <=1965	verse	ok	
+probable	2	dli.ministry.27299	Tha tales of Vikramarka	Gooroomoorte, Ravepate	1850	unknown-author	unmatched	latin-title	ok	1850 print
+probable	3	in.ernet.dli.2015.332542	ఆంధ్రటీకాసహిత బ్రహ్మసూత్రములు	నరహరి రంగయ్యశెట్టి	1884	PD-probable	all named people matched (spelling variant / fuzzy / manual table / age-inferred), died <=1965	transl-title	ok	1884 print
+probable	4	in.ernet.dli.2015.371687	సౌభాగ్య కామేశ్వరీ స్తవము	తిరుపతి వేంకట కవులు	1941	PD-probable	all named people matched (spelling variant / fuzzy / manual table / age-inferred), died <=1965	verse	ok	
+probable	5	in.ernet.dli.2015.386638	శతావధానసారము	తిరుపతి వేంకటేశ్వరులు	1908	PD-probable	all named people matched (spelling variant / fuzzy / manual table / age-inferred), died <=1965	prose2	ok	
+probable	6	in.ernet.dli.2015.370607	తెలుగు స్వతంత్ర, సంపుటి 1, సంచిక 13, అక్టోబర్ 29, 1948	ఖాసా సుబ్బారావు(సం.)	1948	PD-probable	all named people matched (spelling variant / fuzzy / manual table / age-inferred), died <=1965	periodical	collective	periodical issue
+probable	7	in.ernet.dli.2015.329014	అధికార పిపాస పోలిష్ నవల	రామానుజాచారి(అను.)	1958	PD-probable	all named people matched (spelling variant / fuzzy / manual table / age-inferred), died <=1965	transl-role	wrong	translator 'Ramanujachari' of a 1955 Polish novel matched to the medieval Ramanuja (alias since removed)
+probable	8	dli.ministry.30212	Rukmāngada caritramu	Śrīnivāsarāo, Kōlācalam	1920	PD-probable	all named people matched (spelling variant / fuzzy / manual table / age-inferred), died <=1965	latin-title	ok	
+probable	9	in.ernet.dli.2015.372818	శ్రీకన్యకాపరమేశ్వరీదండకము	దంపూరు వెంకటసుబ్బాశాస్త్రులు	1864	PD-probable	all named people matched (spelling variant / fuzzy / manual table / age-inferred), died <=1965	verse	ok	1864 print
+probable	10	in.ernet.dli.2015.371086	తర్కసంగ్రహము	కందుకూరి వేరేశలింగము	1951	PD-probable	all named people matched (spelling variant / fuzzy / manual table / age-inferred), died <=1965	prose2	ok	
+probable	11	in.ernet.dli.2015.392694	విక్రమాంకదేవచరిత్రము	తిరుపతి వేంకటేశ్వర కవులు	1955	PD-probable	all named people matched (spelling variant / fuzzy / manual table / age-inferred), died <=1965	charitra	ok	
+probable	12	in.ernet.dli.2015.371792	అభిజ్ఞాన శాకుంతలము	కాళిదాసు(మూలం), వీరేశలింగం(అను.)	1931	PD-probable	all named people matched (spelling variant / fuzzy / manual table / age-inferred), died <=1965	transl-role	ok	translation from Sanskrit
+probable	13	dli.CiXIV43	A Grammar of the Telugu language	Brown, Charles Philip	1840	PD-probable	all named people matched (spelling variant / fuzzy / manual table / age-inferred), died <=1965	reference	ok	1840
+probable	14	in.ernet.dli.2015.373353	శ్రీ కపాలీశ్వర విభూతి	వాస సూర్యనారాయణశాస్త్రి	1954	PD-probable	all named people matched (spelling variant / fuzzy / manual table / age-inferred), died <=1965	unclassified	ok	
+probable	15	in.ernet.dli.2015.372779	సవ్యాఖ్యానే యాదవాభ్యుదయే	వేదాంతాచార్య	1892	PD-probable	all named people matched (spelling variant / fuzzy / manual table / age-inferred), died <=1965	transl-title	ok	Sanskrit, 1892
+probable	16	in.ernet.dli.2015.332993	పురుషసూక్తార్ధము	శేషాచలావధాని(వ్యాఖ్యానం), కూచిపూడి అక్షయలింగ శాస్తులు(సం.)	1894	PD-probable	published <=1900, author unmatched (age inference)	transl-role	ok	1894
+probable	17	in.ernet.dli.2015.372830	సాహిత్య రత్నాకరే సవ్యాఖ్యానే	మల్లాది లక్ష్మణశాస్త్రి	1871	PD-probable	all named people matched (spelling variant / fuzzy / manual table / age-inferred), died <=1965	transl-title	uncertain	date 1871 may be Saka era (=1949 CE); commentator's death year unknown
+probable	18	dli.ministry.28943	Ispēṭu rāṇi	['Puṣhkin, Alegjāndar', 'Gōpālakriṣhṇa, Renṭāla']	1879	in-copyright	matched person died after 1965 or born 1890+ with no death date	latin-title	wrong	metadata year 1879 is false; translator Rentala Gopalakrishna died 1995 (dli.ministry dates since distrusted)
+probable	19	in.ernet.dli.2015.372937	ఆహ్నికకాణ్డం	నారాయణార్య	1891	PD-probable	all named people matched (spelling variant / fuzzy / manual table / age-inferred), died <=1965	unclassified	ok	Sanskrit, 1891
+probable	20	in.ernet.dli.2015.332312	ముక్తిప్రదాయిని యను గురుశిష్య సంవాదము	తిరుచునాపల్లి రంగస్వామిసెట్టి	1894	PD-probable	all named people matched (spelling variant / fuzzy / manual table / age-inferred), died <=1965	verse	ok	1894
+probable	21	in.ernet.dli.2015.389427	గీతాంజలి	రవీంద్రనాథ ఠాగూర్, ఆదిపూడి సోమనాథరావు(అను.)	1913	PD-probable	all named people matched (spelling variant / fuzzy / manual table / age-inferred), died <=1965	transl-role	ok	translation of Tagore
+probable	22	in.ernet.dli.2015.390559	భద్రాపరిణయము	అల్లమరాజు సుబ్రహ్మణ్యకవి, పురాణపండ మల్లయశాస్త్రి(వ్యాఖ్య)	1912	PD-probable	all named people matched (spelling variant / fuzzy / manual table / age-inferred), died <=1965	transl-role	ok	
+probable	23	in.ernet.dli.2015.372881	శీతారామాంజనేయ సంవాదము	పరశురామపంతులు లింగమూర్తి (సం.)	1873	PD-probable	published <=1900, author unmatched (age inference)	verse	ok	1873
+probable	24	in.ernet.dli.2015.328528	మరకత మంజూష	బాలాంత్రపు వేంకట్రావు	1956	in-copyright	matched person died after 1965 or born 1890+ with no death date	unclassified	uncertain	Wikidata gives 1955 for Balantrapu Venkatarao, other references 1971 (since overridden to in-copyright)
+probable	25	in.ernet.dli.2015.387293	స్త్రీ నీతికథామంజరి ప్రథమ భాగము	మంగిపూడి వేంకటశర్మ,తిరుపతి వేంకటేశ్వరకవి(సం.)	1906	PD-probable	all named people matched (spelling variant / fuzzy / manual table / age-inferred), died <=1965	verse	ok	
+probable	26	in.ernet.dli.2015.333295	భిషగ్వరాంజనము	బి.గురులింగదేవర	1894	PD-probable	all named people matched (spelling variant / fuzzy / manual table / age-inferred), died <=1965	unclassified	ok	1894
+probable	27	in.ernet.dli.2015.371426	శ్రీమద్భాగవతం-ఆంధ్రవచనం, మూడవభాగం	కేతవరపు వెంకటశాస్త్రి	1925	PD-probable	all named people matched (spelling variant / fuzzy / manual table / age-inferred), died <=1965	prose	ok	
+probable	28	in.ernet.dli.2015.492101	మణిమాల (నాటకము)	ఉమర్ అలీషా	1978	PD-probable	all named people matched (spelling variant / fuzzy / manual table / age-inferred), died <=1965	drama	ok	1978 reprint
+probable	29	in.ernet.dli.2015.371083	శ్రీ కందుకూరి వీరేశలింగకృతగ్రంధములు-సంపుటము 5, స్త్రీలకుపయోగించు కథలు	కందుకూరి వీరేశలింగము	1913	PD-probable	all named people matched (spelling variant / fuzzy / manual table / age-inferred), died <=1965	prose	ok	

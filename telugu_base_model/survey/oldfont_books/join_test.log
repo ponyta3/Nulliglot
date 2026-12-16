@@ -1,0 +1,10 @@
+line-end rule, tested on 20000 words from inside the books' lines cut in two, on 9584 pairs of
+neighbouring words from the lexicon text and on 20000 pairs from inside the books' lines:
+  cut words joined again: 86.8%
+  separate words wrongly joined (lexicon text): 0.55%
+  neighbouring words inside the books' lines that the rule would join: 0.34%
+line breaks inside paragraphs with a word on both sides (no hyphen): 148098; joined: 1783 (1.2%)
+line-end hyphens removed: 9; kept: 43
+estimated share of these line breaks that cut a word: 0.8%
+estimated words left broken in two: 147 = 0.01 per 100 words
+estimated wrong joins: 813 = 0.05 per 100 words

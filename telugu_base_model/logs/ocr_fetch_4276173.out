@@ -1,0 +1,50 @@
+
+Lmod is automatically replacing "gnu9/9.3.0" with "gnu12/12.3.0".
+
+
+Inactive Modules:
+  1) hwloc/2.1.0     2) libfabric     3) ucx
+
+The following have been reloaded with a version change:
+  1) openmpi4/4.0.4 => openmpi4/4.1.6-a2
+
+in.ernet.dli.2015.333288 ok 10925837
+in.ernet.dli.2015.388459 ok 16697591
+in.ernet.dli.2015.497413 ok 8390251
+in.ernet.dli.2015.387535 ok 6807591
+in.ernet.dli.2015.333108 ok 10480361
+in.ernet.dli.2015.392032 ok 12413129
+in.ernet.dli.2015.386877 ok 11776595
+in.ernet.dli.2015.371653 ok 3486756
+in.ernet.dli.2015.371396 ok 17672841
+in.ernet.dli.2015.371369 ok 5541012
+in.ernet.dli.2015.333054 ok 17165673
+in.ernet.dli.2015.333169 ok 3796603
+in.ernet.dli.2015.331934 ok 3147423
+in.ernet.dli.2015.371136 ok 16273894
+in.ernet.dli.2015.331107 ok 13117452
+in.ernet.dli.2015.328795 ok 11731983
+in.ernet.dli.2015.371032 ok 5950097
+in.ernet.dli.2015.371499 ok 5797984
+in.ernet.dli.2015.371927 ok 11656360
+in.ernet.dli.2015.372045 ok 11975221
+in.ernet.dli.2015.328730 ok 10495234
+in.ernet.dli.2015.333336 ok 5621881
+in.ernet.dli.2015.390176 ok 5021285
+in.ernet.dli.2015.330720 ok 14165153
+in.ernet.dli.2015.331592 ok 11870594
+in.ernet.dli.2015.387583 ok 11565627
+in.ernet.dli.2015.371427 ok 5537081
+in.ernet.dli.2015.333797 ok 5886815
+in.ernet.dli.2015.389894 ok 7569879
+in.ernet.dli.2015.328385 ok 7017346
+in.ernet.dli.2015.328376 ok 14572242
+in.ernet.dli.2015.373378 ok 6687133
+in.ernet.dli.2015.328869 ok 8260114
+in.ernet.dli.2015.371841 ok 7688090
+in.ernet.dli.2015.373292 ok 2492584
+in.ernet.dli.2015.371906 ok 5943872
+in.ernet.dli.2015.497374 ok 26504102
+in.ernet.dli.2015.387215 ok 4771447
+in.ernet.dli.2015.497445 ok 32486663
+in.ernet.dli.2015.392725 ok 3938431

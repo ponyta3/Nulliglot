@@ -1,0 +1,27 @@
+benchmark books 47 found in dump 47 pages 10782 three-word sequences 1270932
+benchmark books not found: []
+test set columns: ['image', 'text', 'n_graphemes', 'line_image', 'slug', 'source_file']
+test lines 1044 pages 683 not Telugu-only 2
+wikisource columns: ['image', 'text', 'line_cer', 'page_cer', 'page_yield', 'accepted', 'reject_reason', 'n_graphemes', 'digits_converted', 'starts_mid_word', 'ends_mid_word', 'slug', 'page_no', 'source_file', 'line_no'] files 22
+image mode/height/width of 200 crops: Counter({'L': 200}) [(64, 200)] width min/median/max 144 832 1384
+  wikisource rows: 659924
+  wikisource Telugu-only: 629752
+  wikisource accepted: 448592
+  wikisource on a test page: 0
+  wikisource in a benchmark book: 82455
+  wikisource Telugu-only, not held out: 548934
+  wikisource usable: accepted, Telugu-only, not held out: 375167
+  reject reasons: [(None, 448592), ('cer', 171672), ('edge_cer', 23559), ('too_short', 8912), ('page_cer', 6800), ('span_too_long', 293), ('page_yield', 96)]
+  books (source files) with usable lines: 354 largest [('Chellapilla_Venkata_Sastry_2016_08_13', 20684), ('Anubhavalu_Jnapakalunu_by_Sripada_Subrahmanya_Sastri', 17771), ('Naajeevitayatrat021599mbp', 11234), ('Abaddhala_veta_revised', 10776), ('Oka_Yogi_Atmakatha', 10273)] smallest [('Niganttu_Cheritramu', 1), ('Sangraha_Andhra_Vijnana_Kosham_Volume_Two', 1), ('Soota_puraanamu_Thripuraneni_ramaswamy_chowdary', 1)]
+  line length in character clusters (bucket: lines): [(0, 13886), (10, 67611), (20, 99936), (30, 155038), (40, 37729), (50, 911), (60, 54), (70, 2)]
+  distinct character clusters: 6095 covering 99.9% of text: 2527 seen 5 times or more: 3275
+synthetic columns: ['language', 'text', 'text_len', 'is_fragment', 'cut_type', 'text_source', 'image', 'font', 'font_size', 'image_width', 'glyph_ok'] files 91
+  synthetic rows: 2495000
+  synthetic marked Telugu: 1802630
+  synthetic marked Telugu, Telugu-only, glyphs ok: 1668665
+  synthetic of these, in a benchmark book: 597
+  synthetic validation rows: 5000
+  languages: [('telugu', 1802630), ('english', 374259), ('sanskrit', 318111)]
+  text source: [('natural', 1388756), ('random', 279909)]
+  fonts: 25 [('Chathura-Regular', 68685), ('mallanna', 68684), ('sree-krushnadevaraya', 68523), ('Gidugu-Regular', 68495), ('Dhurjati-Regular', 68354), ('Suravaram-Regular', 68338), ('NotoSansTelugu_Condensed-Regular', 68321), ('Gurajada-Regular', 68283)]
+  character clusters not seen in Wikisource lines: 11813 occurrences 1247259

@@ -1,0 +1,245 @@
+Sat Dec  5 13:17:30 EST 2026
+auth_e70a5090 ok 2907997
+auth_c0537d7e ok 1463307
+auth_1b47b1f5 ok 3788428
+auth_b76328cd ok 4160216
+auth_8a725ee2 ok 7028009
+auth_10311b81 ok 2805200
+retry https://upload.wikimedia.org/wikipedia/commons/e/e6/Ayisarabujji_Pullaiah_VBS_JVV.pdf HTTP Error 429: Your request does not comply with our robot policy, https://w.wiki/4wJS. Please contact noc@wikimedia.org for further information (0fa5166)
+auth_7f14d2ca ok 4789454
+auth_b3899898 ok 10724632
+retry https://upload.wikimedia.org/wikipedia/commons/3/38/Bible_Bhashya_Samputavali_Volume_01_Bible_Parich HTTP Error 429: Your request does not comply with our robot policy, https://w.wiki/4wJS. Please contact noc@wikimedia.org for further information (0fa5166)
+auth_2464f897 ok 38248143
+retry https://upload.wikimedia.org/wikipedia/commons/9/9e/Bible_Bhashya_Samputavali_Volume_02_Bible_Bodhan HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+retry https://upload.wikimedia.org/wikipedia/commons/9/9e/Bible_Bhashya_Samputavali_Volume_02_Bible_Bodhan HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+retry https://upload.wikimedia.org/wikipedia/commons/9/9e/Bible_Bhashya_Samputavali_Volume_02_Bible_Bodhan HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+retry https://upload.wikimedia.org/wikipedia/commons/9/9e/Bible_Bhashya_Samputavali_Volume_02_Bible_Bodhan HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+auth_ca27e0a2 ok 56124649
+retry https://upload.wikimedia.org/wikipedia/commons/0/0f/Bible_Bhashya_Samputavali_Volume_02_Bible_Bodhan HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+retry https://upload.wikimedia.org/wikipedia/commons/0/0f/Bible_Bhashya_Samputavali_Volume_02_Bible_Bodhan HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+retry https://upload.wikimedia.org/wikipedia/commons/0/0f/Bible_Bhashya_Samputavali_Volume_02_Bible_Bodhan HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+retry https://upload.wikimedia.org/wikipedia/commons/0/0f/Bible_Bhashya_Samputavali_Volume_02_Bible_Bodhan HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+retry https://upload.wikimedia.org/wikipedia/commons/0/0f/Bible_Bhashya_Samputavali_Volume_02_Bible_Bodhan HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+retry https://upload.wikimedia.org/wikipedia/commons/0/0f/Bible_Bhashya_Samputavali_Volume_02_Bible_Bodhan HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+auth_2c644ec1 failed 0
+auth_206141cf ok 18676927
+retry https://upload.wikimedia.org/wikipedia/commons/b/b1/Bible_Bhashya_Samputavali_Volume_02_Bible_Bodhan HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+retry https://upload.wikimedia.org/wikipedia/commons/b/b1/Bible_Bhashya_Samputavali_Volume_02_Bible_Bodhan HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+retry https://upload.wikimedia.org/wikipedia/commons/b/b1/Bible_Bhashya_Samputavali_Volume_02_Bible_Bodhan HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+retry https://upload.wikimedia.org/wikipedia/commons/b/b1/Bible_Bhashya_Samputavali_Volume_02_Bible_Bodhan HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+retry https://upload.wikimedia.org/wikipedia/commons/b/b1/Bible_Bhashya_Samputavali_Volume_02_Bible_Bodhan HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+retry https://upload.wikimedia.org/wikipedia/commons/b/b1/Bible_Bhashya_Samputavali_Volume_02_Bible_Bodhan HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+auth_873d5e16 failed 0
+retry https://upload.wikimedia.org/wikipedia/commons/9/9d/Bible_Bhashya_Samputavali_Volume_02_Bible_Bodhan HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+retry https://upload.wikimedia.org/wikipedia/commons/9/9d/Bible_Bhashya_Samputavali_Volume_02_Bible_Bodhan HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+retry https://upload.wikimedia.org/wikipedia/commons/9/9d/Bible_Bhashya_Samputavali_Volume_02_Bible_Bodhan HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+retry https://upload.wikimedia.org/wikipedia/commons/9/9d/Bible_Bhashya_Samputavali_Volume_02_Bible_Bodhan HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+auth_0fde138a ok 103578849
+retry https://upload.wikimedia.org/wikipedia/commons/e/e7/Bible_Bhashya_Samputavali_Volume_02_Bible_Bodhan HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+retry https://upload.wikimedia.org/wikipedia/commons/e/e7/Bible_Bhashya_Samputavali_Volume_02_Bible_Bodhan HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+retry https://upload.wikimedia.org/wikipedia/commons/e/e7/Bible_Bhashya_Samputavali_Volume_02_Bible_Bodhan HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+retry https://upload.wikimedia.org/wikipedia/commons/e/e7/Bible_Bhashya_Samputavali_Volume_02_Bible_Bodhan HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+retry https://upload.wikimedia.org/wikipedia/commons/e/e7/Bible_Bhashya_Samputavali_Volume_02_Bible_Bodhan HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+retry https://upload.wikimedia.org/wikipedia/commons/e/e7/Bible_Bhashya_Samputavali_Volume_02_Bible_Bodhan HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+auth_0df68ddc failed 0
+auth_be7e75ec ok 100554043
+retry https://upload.wikimedia.org/wikipedia/commons/2/2b/Bible_Bhashya_Samputavali_Volume_09_Jnana_Vivaha HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+retry https://upload.wikimedia.org/wikipedia/commons/2/2b/Bible_Bhashya_Samputavali_Volume_09_Jnana_Vivaha HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+retry https://upload.wikimedia.org/wikipedia/commons/2/2b/Bible_Bhashya_Samputavali_Volume_09_Jnana_Vivaha HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+retry https://upload.wikimedia.org/wikipedia/commons/2/2b/Bible_Bhashya_Samputavali_Volume_09_Jnana_Vivaha HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+auth_d0458cba ok 185706589
+retry https://upload.wikimedia.org/wikipedia/commons/7/7f/Bible_Bhashya_Samputavali_Volume_10_Devamata%2CA HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+retry https://upload.wikimedia.org/wikipedia/commons/7/7f/Bible_Bhashya_Samputavali_Volume_10_Devamata%2CA HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+retry https://upload.wikimedia.org/wikipedia/commons/7/7f/Bible_Bhashya_Samputavali_Volume_10_Devamata%2CA HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+retry https://upload.wikimedia.org/wikipedia/commons/7/7f/Bible_Bhashya_Samputavali_Volume_10_Devamata%2CA HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+retry https://upload.wikimedia.org/wikipedia/commons/7/7f/Bible_Bhashya_Samputavali_Volume_10_Devamata%2CA HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+retry https://upload.wikimedia.org/wikipedia/commons/7/7f/Bible_Bhashya_Samputavali_Volume_10_Devamata%2CA HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+auth_660ebc89 failed 0
+auth_012371ae ok 9534585
+retry https://upload.wikimedia.org/wikipedia/commons/7/73/Gorinka_Gudu_VBS_JVV.pdf HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+retry https://upload.wikimedia.org/wikipedia/commons/7/73/Gorinka_Gudu_VBS_JVV.pdf HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+retry https://upload.wikimedia.org/wikipedia/commons/7/73/Gorinka_Gudu_VBS_JVV.pdf HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+retry https://upload.wikimedia.org/wikipedia/commons/7/73/Gorinka_Gudu_VBS_JVV.pdf HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+auth_6e43ae0c ok 4847594
+retry https://upload.wikimedia.org/wikipedia/commons/e/ef/Gutta.pdf HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+retry https://upload.wikimedia.org/wikipedia/commons/e/ef/Gutta.pdf HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+retry https://upload.wikimedia.org/wikipedia/commons/e/ef/Gutta.pdf HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+retry https://upload.wikimedia.org/wikipedia/commons/e/ef/Gutta.pdf HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+retry https://upload.wikimedia.org/wikipedia/commons/e/ef/Gutta.pdf HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+retry https://upload.wikimedia.org/wikipedia/commons/e/ef/Gutta.pdf HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+auth_238fa4ac failed 0
+auth_12e9462c ok 25087842
+retry https://upload.wikimedia.org/wikipedia/commons/6/6e/Jabulu_Chadhive_Gadidha_VBS_JVV.pdf HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+retry https://upload.wikimedia.org/wikipedia/commons/6/6e/Jabulu_Chadhive_Gadidha_VBS_JVV.pdf HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+retry https://upload.wikimedia.org/wikipedia/commons/6/6e/Jabulu_Chadhive_Gadidha_VBS_JVV.pdf HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+retry https://upload.wikimedia.org/wikipedia/commons/6/6e/Jabulu_Chadhive_Gadidha_VBS_JVV.pdf HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+auth_c07b89fd ok 4331308
+retry https://upload.wikimedia.org/wikipedia/commons/2/20/Jeedi_Mamidi_Guthulu_VBS_JVV.pdf HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+retry https://upload.wikimedia.org/wikipedia/commons/2/20/Jeedi_Mamidi_Guthulu_VBS_JVV.pdf HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+retry https://upload.wikimedia.org/wikipedia/commons/2/20/Jeedi_Mamidi_Guthulu_VBS_JVV.pdf HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+retry https://upload.wikimedia.org/wikipedia/commons/2/20/Jeedi_Mamidi_Guthulu_VBS_JVV.pdf HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+retry https://upload.wikimedia.org/wikipedia/commons/2/20/Jeedi_Mamidi_Guthulu_VBS_JVV.pdf HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+retry https://upload.wikimedia.org/wikipedia/commons/2/20/Jeedi_Mamidi_Guthulu_VBS_JVV.pdf HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+auth_49a7fdc9 failed 0
+auth_399db6a2 ok 362240
+retry https://upload.wikimedia.org/wikipedia/commons/2/23/Manushullo_Manikyam_VBS_JVV.pdf HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+retry https://upload.wikimedia.org/wikipedia/commons/2/23/Manushullo_Manikyam_VBS_JVV.pdf HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+retry https://upload.wikimedia.org/wikipedia/commons/2/23/Manushullo_Manikyam_VBS_JVV.pdf HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+retry https://upload.wikimedia.org/wikipedia/commons/2/23/Manushullo_Manikyam_VBS_JVV.pdf HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+retry https://upload.wikimedia.org/wikipedia/commons/2/23/Manushullo_Manikyam_VBS_JVV.pdf HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+retry https://upload.wikimedia.org/wikipedia/commons/2/23/Manushullo_Manikyam_VBS_JVV.pdf HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+auth_8d329704 failed 0
+retry https://upload.wikimedia.org/wikipedia/commons/4/48/Naitikamargam_-_Fr.Jojayya.pdf HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+retry https://upload.wikimedia.org/wikipedia/commons/4/48/Naitikamargam_-_Fr.Jojayya.pdf HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+retry https://upload.wikimedia.org/wikipedia/commons/4/48/Naitikamargam_-_Fr.Jojayya.pdf HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+retry https://upload.wikimedia.org/wikipedia/commons/4/48/Naitikamargam_-_Fr.Jojayya.pdf HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+auth_1993b49a ok 343543
+auth_0dd59c13 ok 1700841
+retry https://upload.wikimedia.org/wikipedia/commons/f/f7/Nutna_Nibandana_kathalu.pdf HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+retry https://upload.wikimedia.org/wikipedia/commons/f/f7/Nutna_Nibandana_kathalu.pdf HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+retry https://upload.wikimedia.org/wikipedia/commons/f/f7/Nutna_Nibandana_kathalu.pdf HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+retry https://upload.wikimedia.org/wikipedia/commons/f/f7/Nutna_Nibandana_kathalu.pdf HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+auth_6b437663 ok 375646
+auth_10ad434d ok 457630
+retry https://upload.wikimedia.org/wikipedia/commons/6/68/Pratha_Nibandhana_Kathalu.pdf HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+retry https://upload.wikimedia.org/wikipedia/commons/6/68/Pratha_Nibandhana_Kathalu.pdf HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+retry https://upload.wikimedia.org/wikipedia/commons/6/68/Pratha_Nibandhana_Kathalu.pdf HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+retry https://upload.wikimedia.org/wikipedia/commons/6/68/Pratha_Nibandhana_Kathalu.pdf HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+auth_8d88c11d ok 176322
+auth_cf4226c7 ok 171863
+auth_52085289 ok 159066
+auth_159010ac ok 214704
+retry https://upload.wikimedia.org/wikipedia/commons/4/4d/Puneetha_Paul_bodhalu_2.pdf HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+retry https://upload.wikimedia.org/wikipedia/commons/4/4d/Puneetha_Paul_bodhalu_2.pdf HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+retry https://upload.wikimedia.org/wikipedia/commons/4/4d/Puneetha_Paul_bodhalu_2.pdf HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+retry https://upload.wikimedia.org/wikipedia/commons/4/4d/Puneetha_Paul_bodhalu_2.pdf HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+auth_abf9b778 ok 204914
+auth_e62243c6 ok 359954
+auth_7b5044fd ok 25799076
+auth_033519b0 ok 1964911
+auth_7a0d789c ok 1730491
+auth_003b6e54 ok 1805388
+auth_41b631a4 ok 2145068
+retry https://upload.wikimedia.org/wikipedia/commons/b/b8/%E0%B0%AC%E0%B1%88%E0%B0%AC%E0%B1%81%E0%B0%B2%E0 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+retry https://upload.wikimedia.org/wikipedia/commons/b/b8/%E0%B0%AC%E0%B1%88%E0%B0%AC%E0%B1%81%E0%B0%B2%E0 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+retry https://upload.wikimedia.org/wikipedia/commons/b/b8/%E0%B0%AC%E0%B1%88%E0%B0%AC%E0%B1%81%E0%B0%B2%E0 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+retry https://upload.wikimedia.org/wikipedia/commons/b/b8/%E0%B0%AC%E0%B1%88%E0%B0%AC%E0%B1%81%E0%B0%B2%E0 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+auth_a6781be4 ok 663933
+auth_93d90dd1 ok 1067492
+auth_273b9747 ok 5318747
+files 93
+files ok 93
+files with a Creative Commons notice 0
+lines anu 129652
+lines anu7 205639
+lines latin 38317
+lines other:shree-tel-0900 8043
+lines uni 16126
+lines unknown 64201
+pages 19607
+telugu words 1860081
+word counts: 1054305 words inside the books' lines, 35713617 words from 9 lexicon folders, 4247369 different words
+[all books] chapters with a translation credit 9
+[all books] line breaks inside paragraphs, word on both sides 148098
+[all books] line breaks joined into one word 1783
+[all books] line breaks not joined, one side not a known word 19140
+[all books] line-end hyphens: kept 43
+[all books] line-end hyphens: removed 9
+[all books] lines: contents or index page 1811
+[all books] lines: contents page 110
+[all books] lines: heading 5151
+[all books] lines: margin 28835
+[all books] lines: ornament 74858
+[all books] lines: repeated 8725
+[all books] lines: small print 1878
+[all books] lines: table 100
+[all books] lines: text 323579
+[all books] lines: unknown font 33916
+[all books] malformed words before 19695
+[all books] malformed words kept 5598
+[all books] paragraphs kept 50965
+[all books] verse words kept 70739
+[all books] words before 1624181
+[all books] words dropped: Sanskrit 3926
+[all books] words dropped: address, price or notice 7547
+[all books] words dropped: malformed 45042
+[all books] words dropped: not Telugu 27464
+[all books] words dropped: printed in several books 3790
+[all books] words dropped: short, not in running text 40616
+[all books] words dropped: translated chapter 9778
+[all books] words kept 1486018
+books dropped: malformed 9
+books dropped: no text layer 25
+books dropped: nothing kept 9
+books kept 50
+words in books dropped: malformed 199158
+words in books dropped: no text layer 0
+words in books dropped: nothing kept 0
+words in books kept 1286860
+line-end rule, tested on 20000 words from inside the books' lines cut in two, on 9830 pairs of
+neighbouring words from the lexicon text and on 20000 pairs from inside the books' lines:
+  cut words joined again: 86.5%
+  separate words wrongly joined (lexicon text): 0.30%
+  neighbouring words inside the books' lines that the rule would join: 0.34%
+line breaks inside paragraphs with a word on both sides (no hyphen): 148098; joined: 1783 (1.2%)
+line-end hyphens removed: 9; kept: 43
+estimated share of these line breaks that cut a word: 1.1%
+estimated words left broken in two: 211 = 0.01 per 100 words
+estimated wrong joins: 432 = 0.03 per 100 words
+
+file	words	sequences	in_corpus_%	top_corpus_files(share_%)
+auth_003b6e54	75931	75758	89.1	wikisource/ws_00652.txt (89.1); wikipedia/93452.txt (0.1); wikipedia/99124.txt (0.1)
+auth_00cac51c	29226	28794	70.9	wikisource/ws_00682.txt (70.0); wikipedia/309258.txt (0.6); wikipedia/210344.txt (0.5)
+auth_012371ae	352	348	43.1	wikisource/ws_00270.txt (41.7); wikisource/ws_00442.txt (37.9); wikisource/ws_00496.txt (37.9)
+auth_0fc3baaa	6670	6665	76.5	wikisource/ws_00265.txt (76.4); wikipedia/47032.txt (0.5); wikipedia/83038.txt (0.2)
+auth_10ad434d	11924	11911	70.6	wikisource/ws_00490.txt (70.5); wikisource/ws_00191.txt (0.1); wikisource/ws_00194.txt (0.1)
+auth_1993b49a	8591	8586	80.0	wikisource/ws_00458.txt (80.0)
+auth_273b9747	10844	10832	85.2	wikisource/ws_01025.txt (85.2); wikipedia/511315.txt (0.0); wikipedia/1181.txt (0.0)
+auth_39857221	35140	35102	63.0	wikisource/ws_00823.txt (62.1); wikisource/ws_00957.txt (2.7); wikisource/ws_00005.txt (0.3)
+auth_399db6a2	9061	9056	82.3	wikisource/ws_00421.txt (82.3); wikisource/ws_00401.txt (0.0); wikisource/ws_00458.txt (0.0)
+auth_4109ff57	14	10	0.0	
+auth_41b631a4	99184	99152	53.0	wikisource/ws_00654.txt (52.9); wikisource/ws_00652.txt (0.0); wikisource/ws_00651.txt (0.0)
+auth_4522c494	75079	74283	17.4	wikisource/ws_00955.txt (5.4); wikipedia/115545.txt (5.4); wikisource/ws_00957.txt (2.7)
+auth_4970170e	40704	40666	35.9	wikisource/ws_00956.txt (35.2); wikisource/ws_00957.txt (0.5); wikisource/ws_00823.txt (0.1)
+auth_52085289	3311	3307	23.2	wikisource/ws_00506.txt (22.9); wikisource/ws_00189.txt (0.2); wikisource/ws_00202.txt (0.1)
+auth_6b437663	10803	10784	81.8	wikisource/ws_00475.txt (81.8); wikisource/ws_00189.txt (0.1); wikisource/ws_00194.txt (0.1)
+auth_769c9df3	13064	13018	73.6	wikisource/ws_00438.txt (73.6); wikipedia/119741.txt (0.0)
+auth_79e93097	13273	13247	53.6	wikisource/ws_01116.txt (53.4); wikisource/ws_00005.txt (0.7); wikisource/ws_00958.txt (0.2)
+auth_7a0cdf00	10340	10325	57.7	wikisource/ws_00958.txt (56.4); wikisource/ws_00957.txt (1.9); wikisource/ws_00005.txt (1.5)
+auth_7a0d789c	55277	55028	53.9	wikisource/ws_00651.txt (53.9); wikiquote/6257.txt (0.0); wikipedia/1301.txt (0.0)
+auth_7acf296b	20358	20315	87.7	wikisource/ws_00450.txt (87.7); wikipedia/66757.txt (0.1); wikipedia/1257.txt (0.0)
+auth_8a725ee2	6808	6804	83.1	wikisource/ws_00108.txt (83.1)
+auth_8d88c11d	3739	3733	81.9	wikisource/ws_00507.txt (81.9); wikisource/ws_00189.txt (0.2); wikisource/ws_00192.txt (0.1)
+auth_93d90dd1	50372	50301	49.2	wikisource/ws_00190.txt (48.3); wikisource/ws_00941.txt (1.7); wikisource/ws_00191.txt (0.2)
+auth_a665da14	47139	46490	60.2	wikisource/ws_00957.txt (57.9); wikipedia/116413.txt (2.9); wikisource/ws_00823.txt (2.2)
+auth_a6781be4	59053	58980	58.2	wikisource/ws_00189.txt (58.0); wikisource/ws_00940.txt (0.3); wikisource/ws_00194.txt (0.1)
+auth_abf9b778	3861	3855	76.2	wikisource/ws_00509.txt (76.2); wikisource/ws_00490.txt (0.1); wikisource/ws_00197.txt (0.1)
+auth_c0537d7e	28709	28644	85.5	wikisource/ws_00080.txt (85.4); auchithyam/vol2_issue2_july2021_drvsimmanna.txt (1.5); wikipedia/174286.txt (0.2)
+auth_cf4226c7	3692	3688	79.8	wikisource/ws_00505.txt (79.7); wikisource/ws_00189.txt (0.2); wikisource/ws_00191.txt (0.1)
+auth_d730adcd	9989	9975	48.0	wikisource/ws_00988.txt (47.0); wikisource/ws_00005.txt (1.0); wikisource/ws_00958.txt (0.4)
+auth_e62243c6	9993	9973	81.7	wikisource/ws_00510.txt (76.2); wikisource/ws_00198.txt (40.3); wikisource/ws_00197.txt (0.0)
+tslc_03cd84ea	11015	10981	0.2	wikipedia/234803.txt (0.2); wikisource/ws_00853.txt (0.0); wikipedia/225583.txt (0.0)
+tslc_20da332d	19371	19343	88.4	wikisource/ws_00903.txt (88.4); wikipedia/80363.txt (0.7); wikipedia/140782.txt (0.2)
+tslc_22193938	16472	16449	1.8	wikipedia/160285.txt (0.4); wikipedia/292319.txt (0.4); wikipedia/348245.txt (0.2)
+tslc_33e0dba5	2667	2639	0.3	wikipedia/263183.txt (0.2); wikisource/ws_00903.txt (0.1); wikipedia/234555.txt (0.1)
+tslc_35a4f1e1	24099	24068	0.1	wikisource/ws_00903.txt (0.1); wikisource/ws_00853.txt (0.0); wikisource/ws_00580.txt (0.0)
+tslc_3ac9febb	19523	19496	0.3	wikipedia/260843.txt (0.1); auchithyam/dec_2023_december23_11.txt (0.1); wikipedia/225583.txt (0.0)
+tslc_3e6fbf57	75032	74844	0.0	wikisource/ws_00271.txt (0.0); wikisource/ws_00965.txt (0.0); wikipedia/162635.txt (0.0)
+tslc_41606636	30	20	10.0	wikisource/ws_00109.txt (10.0); wikisource/ws_00777.txt (5.0)
+tslc_45ded9e1	11379	11371	0.1	auchithyam/jan_2026_january26_04.txt (0.0); wikipedia/296489.txt (0.0); wikipedia/275157.txt (0.0)
+tslc_8573287a	27144	27103	1.5	auchithyam/feb_2025_february25_06.txt (0.6); wikipedia/119263.txt (0.6); wikisource/ws_00622.txt (0.1)
+tslc_8f192b05	1747	1725	3.2	wikipedia/292103.txt (1.7); wikisource/ws_00853.txt (0.9); wikisource/ws_00903.txt (0.7)
+tslc_9a491d43	39222	39006	5.0	wikisource/ws_00903.txt (2.1); auchithyam/feb_2025_february25_06.txt (1.2); wikipedia/106941.txt (0.5)
+tslc_b73b55ba	35895	35745	2.4	wikisource/ws_00853.txt (0.4); wikipedia/235116.txt (0.3); wikipedia/99298.txt (0.1)
+tslc_bb20e6e0	9584	9532	0.6	wikipedia/292153.txt (0.3); wikipedia/117043.txt (0.1); wikipedia/292770.txt (0.1)
+tslc_bf277f09	23660	23575	0.0	auchithyam/oct_2026_october26_07.txt (0.0)
+tslc_bf4ed0c9	10492	10436	0.5	wikipedia/98212.txt (0.2); wikipedia/341429.txt (0.1); wikipedia/99298.txt (0.0)
+tslc_c6298a4f	10689	10631	0.2	sahithivani/3351.txt (0.2); wikipedia/263682.txt (0.0); wikipedia/488982.txt (0.0)
+tslc_c741736e	13332	13025	0.1	auchithyam/mar_2024_march24_06.txt (0.1); wikipedia/152045.txt (0.0); wikipedia/183385.txt (0.0)
+tslc_c8ab280e	141827	141729	82.0	wikisource/ws_00853.txt (81.9); wikipedia/509356.txt (0.5); wikipedia/152608.txt (0.1)
+tslc_d25aae54	41179	35156	23.4	wikisource/ws_00854.txt (23.0); wikipedia/106094.txt (0.2); wikisource/ws_00149.txt (0.1)
+
+pair of new files	shared_%_of_smaller
+auth_4522c494 | auth_a665da14	6.9
+
+Sat Dec  5 17:42:26 EST 2026

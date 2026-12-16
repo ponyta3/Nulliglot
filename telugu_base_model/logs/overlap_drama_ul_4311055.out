@@ -1,0 +1,149 @@
+
+Lmod is automatically replacing "gnu9/9.3.0" with "gnu12/12.3.0".
+
+
+Inactive Modules:
+  1) hwloc/2.1.0     2) libfabric     3) ucx
+
+The following have been reloaded with a version change:
+  1) openmpi4/4.0.4 => openmpi4/4.1.6-a2
+
+file	words	sequences	in_corpus_%	top_corpus_files(share_%)
+andhranatakamila00ramasher	907	903	0.0	
+dli.ministry.27867	4194	4186	0.0	
+dli.ministry.28667	723	713	0.3	ocr_books/in.ernet.dli.2015.373444.txt (0.3)
+dli.ministry.29426	1497	1493	0.1	ocr_books/in.ernet.dli.2015.372357.txt (0.1); ocr_books/in.ernet.dli.2015.392434.txt (0.1); ocr_books/in.ernet.dli.2015.392468.txt (0.1)
+dli.ministry.30642	2568	2564	0.3	ocr_books/in.ernet.dli.2015.390678.txt (0.1); ocr_books/in.ernet.dli.2015.373444.txt (0.1); wikisource_unproofread/wsun_0214977.txt (0.1)
+dli.ministry.30740	543	539	0.2	ocr_books/in.ernet.dli.2015.492037.txt (0.2); wikisource_unproofread/wsun_0223918.txt (0.2)
+dli.ministry.30769	877	873	5.8	ocr_books/in.ernet.dli.2015.388717.txt (5.8)
+harischandramaha00virasher	68	64	0.0	
+in.ernet.dli.2015.328614	2024	2013	0.0	
+in.ernet.dli.2015.328669	19030	19020	18.5	ocr_books/in.ernet.dli.2015.372038.txt (10.4); ocr_books/in.ernet.dli.2015.328416.txt (4.7); ocr_books/in.ernet.dli.2015.371690.txt (2.2)
+in.ernet.dli.2015.328930	3531	3524	0.6	ocr_books/in.ernet.dli.2015.333775.txt (0.5); ocr_books/in.ernet.dli.2015.333585.txt (0.1)
+in.ernet.dli.2015.328931	6115	6111	0.0	ocr_books/in.ernet.dli.2015.333686.txt (0.0); ocr_books/in.ernet.dli.2015.333775.txt (0.0)
+in.ernet.dli.2015.329241	9705	9516	0.0	wikipedia/9424.txt (0.0); wikisource/ws_01118.txt (0.0)
+in.ernet.dli.2015.329401	9459	9445	5.0	wikisource/ws_00555.txt (4.9); ocr_books/in.ernet.dli.2015.373378.txt (0.0); ocr_books/in.ernet.dli.2015.328416.txt (0.0)
+in.ernet.dli.2015.329422	2804	2796	0.5	wikisource/ws_00417.txt (0.3); ocr_books/in.ernet.dli.2015.371797.txt (0.1); ocr_books/in.ernet.dli.2015.331251.txt (0.0)
+in.ernet.dli.2015.329601	8929	8925	48.2	ocr_books/in.ernet.dli.2015.371079.txt (47.8); wikisource_unproofread/wsun_0070744_1950.txt (0.1); wikisource_unproofread/wsun_0062013_Apoorva_Brahmacharya_Prahasanamu_Kanduku.txt (0.1)
+in.ernet.dli.2015.329698	2947	2943	5.9	ocr_books/in.ernet.dli.2015.371797.txt (5.8); wikisource_unproofread/wsun_0094024_Shrii_Venkata_Raamakrishna_Granthamala.txt (0.1); ocr_books/in.ernet.dli.2015.333503.txt (0.0)
+in.ernet.dli.2015.329822	8570	8500	26.0	wikisource_unproofread/wsun_0047304_Tirupati_Venkata_Kavula_Natakamulu.txt (16.1); ocr_books/in.ernet.dli.2015.333089.txt (13.4); wikisource/ws_00224.txt (0.1)
+in.ernet.dli.2015.329844	8774	8742	26.1	wikisource_unproofread/wsun_0047304_Tirupati_Venkata_Kavula_Natakamulu.txt (16.3); ocr_books/in.ernet.dli.2015.333089.txt (13.3); wikisource/ws_00224.txt (0.1)
+in.ernet.dli.2015.329855	3571	3523	1.4	ocr_books/in.ernet.dli.2015.333329.txt (0.5); ocr_books/in.ernet.dli.2015.373201.txt (0.4); wikisource_unproofread/wsun_0047304_Tirupati_Venkata_Kavula_Natakamulu.txt (0.2)
+in.ernet.dli.2015.330011	1753	1664	0.0	
+in.ernet.dli.2015.330057	11431	11408	80.5	ocr_books/in.ernet.dli.2015.373592.txt (80.5); wikisource/ws_00271.txt (0.0); ocr_books/in.ernet.dli.2015.328385.txt (0.0)
+in.ernet.dli.2015.330219	4114	4109	12.4	ocr_books/in.ernet.dli.2015.330529.txt (12.4)
+in.ernet.dli.2015.330242	7394	7389	0.0	ocr_books/in.ernet.dli.2015.331856.txt (0.0); ocr_books/in.ernet.dli.2015.371532.txt (0.0); ocr_books/in.ernet.dli.2015.330086.txt (0.0)
+in.ernet.dli.2015.330330	5362	5350	0.0	wikisource_unproofread/wsun_0047714_Andhra_Pandita_Bhishakkula_Bhasa_Bhesaja.txt (0.0)
+in.ernet.dli.2015.330373	53	49	0.0	
+in.ernet.dli.2015.330415	49	45	0.0	
+in.ernet.dli.2015.330825	8491	8487	0.1	ocr_books/in.ernet.dli.2015.333068.txt (0.0); ocr_books/in.ernet.dli.2015.492037.txt (0.0); wikisource/ws_00090.txt (0.0)
+in.ernet.dli.2015.330970	8251	8225	38.0	wikisource/ws_00204.txt (37.9); wikipedia/98557.txt (1.2); ocr_books/in.ernet.dli.2015.371352.txt (0.0)
+in.ernet.dli.2015.331002	4661	4657	0.5	ocr_books/in.ernet.dli.2015.371349.txt (0.5); ocr_books/in.ernet.dli.2015.330145.txt (0.4)
+in.ernet.dli.2015.331011	2404	2399	0.0	ocr_books/in.ernet.dli.2015.331345.txt (0.0)
+in.ernet.dli.2015.331309	12416	12412	3.7	ocr_books/in.ernet.dli.2015.372201.txt (3.7)
+in.ernet.dli.2015.331350	3011	3001	50.6	ocr_books/in.ernet.dli.2015.371849.txt (50.6)
+in.ernet.dli.2015.331352	5184	5180	50.9	ocr_books/in.ernet.dli.2015.371571.txt (50.9)
+in.ernet.dli.2015.331476	3017	3013	0.0	
+in.ernet.dli.2015.331480	5274	5263	0.0	ocr_books/in.ernet.dli.2015.329509.txt (0.0); ocr_books/in.ernet.dli.2015.329961.txt (0.0); ocr_books/in.ernet.dli.2015.330004.txt (0.0)
+in.ernet.dli.2015.331948	6278	6274	62.4	ocr_books/in.ernet.dli.2015.373607.txt (61.7); ocr_books/in.ernet.dli.2015.329964.txt (0.6); wikisource/ws_00637.txt (0.6)
+in.ernet.dli.2015.332227	712	698	0.0	
+in.ernet.dli.2015.332970	15513	15306	0.0	ocr_books/in.ernet.dli.2015.372176.txt (0.0); ocr_books/in.ernet.dli.2015.385110.txt (0.0); wikisource/ws_00619.txt (0.0)
+in.ernet.dli.2015.333078	3731	3727	0.3	ocr_books/in.ernet.dli.2015.330926.txt (0.2); wikisource_unproofread/wsun_0193444.txt (0.2); ocr_books/in.ernet.dli.2015.330457.txt (0.1)
+in.ernet.dli.2015.333104	2607	2603	0.6	ocr_books/in.ernet.dli.2015.330926.txt (0.3); wikisource_unproofread/wsun_0193444.txt (0.3); ocr_books/in.ernet.dli.2015.385515.txt (0.2)
+in.ernet.dli.2015.333112	4741	4737	0.1	ocr_books/in.ernet.dli.2015.333098.txt (0.1)
+in.ernet.dli.2015.333164	337	333	3.9	wikisource_unproofread/wsun_0047304_Tirupati_Venkata_Kavula_Natakamulu.txt (3.9)
+in.ernet.dli.2015.333185	6140	6135	14.2	ocr_books/in.ernet.dli.2015.329487.txt (9.0); ocr_books/in.ernet.dli.2015.371608.txt (8.3); ocr_books/in.ernet.dli.2015.332127.txt (0.0)
+in.ernet.dli.2015.333187	2668	2660	0.0	
+in.ernet.dli.2015.333197	4743	4735	0.3	wikisource/ws_00417.txt (0.3); wikisource/ws_00138.txt (0.0)
+in.ernet.dli.2015.333205	1631	1617	0.0	
+in.ernet.dli.2015.333210	1976	1971	0.0	
+in.ernet.dli.2015.333269	9369	9327	0.0	ocr_books/in.ernet.dli.2015.329076.txt (0.0); ocr_books/in.ernet.dli.2015.331022.txt (0.0); wikisource/ws_00138.txt (0.0)
+in.ernet.dli.2015.333316	4828	4824	8.8	ocr_books/in.ernet.dli.2015.388717.txt (8.8); ocr_books/in.ernet.dli.2015.332570.txt (0.0); ocr_books/in.ernet.dli.2015.371544.txt (0.0)
+in.ernet.dli.2015.333596	5947	5943	49.7	ocr_books/in.ernet.dli.2015.329148.txt (47.7); ocr_books/in.ernet.dli.2015.387064.txt (1.5); wikisource/ws_00041.txt (1.5)
+in.ernet.dli.2015.333923	4717	4713	49.9	wikisource/ws_00414.txt (42.2); wikisource/ws_00040.txt (41.6); ocr_books/in.ernet.dli.2015.371665.txt (28.4)
+in.ernet.dli.2015.370910	96	92	5.4	wikisource_unproofread/wsun_0196457_by.txt (5.4); ocr_books/in.ernet.dli.2015.333889.txt (1.1); ocr_books/in.ernet.dli.2015.371077.txt (1.1)
+in.ernet.dli.2015.371082	64910	64905	41.3	ocr_books/in.ernet.dli.2015.333775.txt (39.2); ocr_books/in.ernet.dli.2015.333585.txt (4.6); wikisource/ws_00993.txt (0.9)
+in.ernet.dli.2015.371166	13251	12844	70.8	wikisource_unproofread/wsun_0171993.txt (70.7); wikisource/ws_01054.txt (0.4); wikisource/ws_00222.txt (0.1)
+in.ernet.dli.2015.371274	3226	3220	0.1	ocr_books/in.ernet.dli.2015.329342.txt (0.0); ocr_books/in.ernet.dli.2015.331272.txt (0.0); ocr_books/in.ernet.dli.2015.373382.txt (0.0)
+in.ernet.dli.2015.371599	2203	2199	0.0	
+in.ernet.dli.2015.371603	1681	1677	0.0	
+in.ernet.dli.2015.371635	7328	7324	0.1	ocr_books/in.ernet.dli.2015.329487.txt (0.0); wikisource_unproofread/wsun_0121359.txt (0.0); ocr_books/in.ernet.dli.2015.332127.txt (0.0)
+in.ernet.dli.2015.371642	8982	8978	0.0	ocr_books/in.ernet.dli.2015.371653.txt (0.0); ocr_books/in.ernet.dli.2015.372056.txt (0.0)
+in.ernet.dli.2015.371778	5395	5391	0.0	
+in.ernet.dli.2015.371783	3886	3878	0.0	
+in.ernet.dli.2015.371815	7248	7244	0.0	
+in.ernet.dli.2015.371886	2299	2295	0.3	wikipedia/169622.txt (0.3)
+in.ernet.dli.2015.371890	2018	2014	0.3	ocr_books/in.ernet.dli.2015.392468.txt (0.2); ocr_books/in.ernet.dli.2015.372357.txt (0.1); ocr_books/in.ernet.dli.2015.392434.txt (0.1)
+in.ernet.dli.2015.371904	2513	2492	0.0	
+in.ernet.dli.2015.371914	1133	1128	2.0	wikisource_unproofread/wsun_0069690_Paarijathaparahanamu_Nandi.txt (1.0); wikisource/ws_00399.txt (0.6); wikisource_unproofread/wsun_0162532_2015_385293_Paarijaata_Paharanamu.txt (0.6)
+in.ernet.dli.2015.371922	5418	5414	0.0	wikisource/ws_00531.txt (0.0)
+in.ernet.dli.2015.371949	704	700	1.0	wikisource_unproofread/wsun_0214978.txt (0.6); ocr_books/in.ernet.dli.2015.373424.txt (0.4)
+in.ernet.dli.2015.371952	6124	6120	0.0	ocr_books/in.ernet.dli.2015.331297.txt (0.0); ocr_books/in.ernet.dli.2015.371487.txt (0.0); ocr_books/in.ernet.dli.2015.387750.txt (0.0)
+in.ernet.dli.2015.371972	744	734	0.0	
+in.ernet.dli.2015.372108	5290	5286	99.5	wikisource_unproofread/wsun_0170204.txt (99.5); ocr_books/in.ernet.dli.2015.371690.txt (0.0); ocr_books/in.ernet.dli.2015.333503.txt (0.0)
+in.ernet.dli.2015.372320	11663	11659	0.5	wikisource/ws_00417.txt (0.5); ocr_books/in.ernet.dli.2015.329409.txt (0.0); wikisource/ws_00313.txt (0.0)
+in.ernet.dli.2015.372829	30	26	0.0	
+in.ernet.dli.2015.372918	282	278	0.0	
+in.ernet.dli.2015.372945	1888	1884	96.4	wikisource_unproofread/wsun_0060800_Andhra_Natakamulu.txt (96.4); wikisource/ws_00310.txt (0.1); wikisource/ws_00449.txt (0.1)
+in.ernet.dli.2015.372964	1017	1013	99.0	wikisource_unproofread/wsun_0108780_Sankalpa_Suuryoodayamu.txt (99.0); wikisource/ws_00310.txt (0.2)
+in.ernet.dli.2015.372967	2386	2382	2.1	ocr_books/in.ernet.dli.2015.373382.txt (1.5); wikisource/ws_00656.txt (0.4); ocr_books/in.ernet.dli.2015.371352.txt (0.2)
+in.ernet.dli.2015.372983	57	53	0.0	
+in.ernet.dli.2015.373000	13653	13649	4.0	ocr_books/in.ernet.dli.2015.372201.txt (4.0)
+in.ernet.dli.2015.373384	4403	4398	0.2	wikisource/ws_01158.txt (0.1); ocr_books/in.ernet.dli.2015.492037.txt (0.1)
+in.ernet.dli.2015.373418	3223	3216	0.0	oldfont_books_ocr/tslc_0f49e401.txt (0.0)
+in.ernet.dli.2015.373422	8844	8837	0.3	ocr_books/in.ernet.dli.2015.371352.txt (0.2); wikisource/ws_00656.txt (0.2); ocr_books/in.ernet.dli.2015.329342.txt (0.0)
+in.ernet.dli.2015.373439	5035	5031	0.1	ocr_books/in.ernet.dli.2015.372438.txt (0.0); ocr_books/in.ernet.dli.2015.390550.txt (0.0); ocr_books/in.ernet.dli.2015.390690.txt (0.0)
+in.ernet.dli.2015.373547	54127	54097	1.1	ocr_books/in.ernet.dli.2015.372049.txt (0.7); ocr_books/in.ernet.dli.2015.333175.txt (0.3); wikisource_unproofread/wsun_0172523.txt (0.0)
+in.ernet.dli.2015.373585	14761	14507	0.0	ocr_books/in.ernet.dli.2015.372176.txt (0.0); ocr_books/in.ernet.dli.2015.385110.txt (0.0); wikisource/ws_00619.txt (0.0)
+in.ernet.dli.2015.385094	571	567	38.1	ocr_books/in.ernet.dli.2015.328773.txt (38.1)
+in.ernet.dli.2015.385634	113	109	0.0	
+in.ernet.dli.2015.385642	9946	9942	13.7	wikisource/ws_00390.txt (13.5); wikisource/ws_00357.txt (0.5); ocr_books/in.ernet.dli.2015.371808.txt (0.1)
+in.ernet.dli.2015.385726	1367	1359	0.0	
+in.ernet.dli.2015.386235	6717	6711	5.2	wikisource/ws_00041.txt (4.6); ocr_books/in.ernet.dli.2015.387064.txt (2.3); ocr_books/in.ernet.dli.2015.371773.txt (0.8)
+in.ernet.dli.2015.386419	2512	2508	16.4	ocr_books/in.ernet.dli.2015.372070.txt (14.0); ocr_books/in.ernet.dli.2015.373558.txt (4.0)
+in.ernet.dli.2015.386435	5234	5230	0.4	ocr_books/in.ernet.dli.2015.329342.txt (0.2); ocr_books/in.ernet.dli.2015.332086.txt (0.1); ocr_books/in.ernet.dli.2015.387464.txt (0.1)
+in.ernet.dli.2015.386610	2829	2797	17.0	wikisource/ws_00540.txt (15.8); wikisource_unproofread/wsun_0058782_Sangitarasataran022902mbp.txt (1.2); wikisource/ws_00431.txt (0.0)
+in.ernet.dli.2015.386659	3021	3017	0.0	
+in.ernet.dli.2015.387427	1053	1049	0.0	
+in.ernet.dli.2015.388053	1546	1542	0.1	wikibooks/3441.txt (0.1); ocr_books/in.ernet.dli.2015.331403.txt (0.1); ocr_books/in.ernet.dli.2015.333678.txt (0.1)
+in.ernet.dli.2015.388100	7628	7624	15.3	ocr_books/in.ernet.dli.2015.332570.txt (15.2); wikipedia/215340.txt (0.1); wikisource/ws_00555.txt (0.1)
+in.ernet.dli.2015.388756	611	607	8.9	wikisource/ws_00454.txt (8.1); ocr_books/in.ernet.dli.2015.372041.txt (0.8); ocr_books/in.ernet.dli.2015.333775.txt (0.2)
+in.ernet.dli.2015.388936	7258	7214	0.0	
+in.ernet.dli.2015.389360	1051	1047	0.0	
+in.ernet.dli.2015.390036	7501	7495	0.0	ocr_books/in.ernet.dli.2015.331022.txt (0.0); ocr_books/in.ernet.dli.2015.371544.txt (0.0); ocr_books/in.ernet.dli.2015.390774.txt (0.0)
+in.ernet.dli.2015.390357	5202	5198	75.8	wikisource_unproofread/wsun_0182553.txt (70.9); ocr_books/in.ernet.dli.2015.333172.txt (41.9)
+in.ernet.dli.2015.392129	10823	10751	5.2	wikisource/ws_00041.txt (4.8); ocr_books/in.ernet.dli.2015.387064.txt (1.6); ocr_books/in.ernet.dli.2015.330322.txt (0.8)
+in.ernet.dli.2015.392432	1588	1545	12.0	ocr_books/in.ernet.dli.2015.372216.txt (9.4); wikisource/ws_00374.txt (0.9); wikisource_unproofread/wsun_0069951_Prahladacharitra022311mbp.txt (0.8)
+in.ernet.dli.2015.392483	5551	5547	68.1	wikisource_unproofread/wsun_0190695.txt (68.0); wikisource/ws_00220.txt (0.1); auchithyam/vol3_issue5_may2022_may22_04.txt (0.1)
+in.ernet.dli.2015.394907	491	487	0.0	
+in.ernet.dli.2015.395254	4120	4102	0.1	ocr_books/in.ernet.dli.2015.388717.txt (0.0); ocr_books/in.ernet.dli.2015.492037.txt (0.0); wikipedia/243962.txt (0.0)
+in.ernet.dli.2015.395258	434	430	95.6	wikisource_unproofread/wsun_0069951_Prahladacharitra022311mbp.txt (95.6); wikisource_unproofread/wsun_0059497_2015_497384_kachchhapiishrutulu_kavitaa.txt (0.9); ocr_books/in.ernet.dli.2015.372057.txt (0.2)
+in.ernet.dli.2015.395307	1629	1625	0.0	
+in.ernet.dli.2015.491897	5212	5196	45.8	ocr_books/in.ernet.dli.2015.371849.txt (45.7); ocr_books/in.ernet.dli.2015.330920.txt (0.1); wikisource/ws_00902.txt (0.1)
+in.ernet.dli.2015.492101	5661	5655	0.0	
+in.ernet.dli.2015.497393	62116	62109	66.7	ocr_books/in.ernet.dli.2015.333775.txt (64.4); ocr_books/in.ernet.dli.2015.333585.txt (7.9); wikisource/ws_00993.txt (0.7)
+kusalavanatakamu00srinsher	1799	1794	0.0	
+lankadahananatak00srinsher	372	368	0.0	
+sriramavanavasan00shessher	995	991	0.7	ocr_books/in.ernet.dli.2015.330926.txt (0.7); wikisource_unproofread/wsun_0193444.txt (0.7); ocr_books/in.ernet.dli.2015.330457.txt (0.3)
+vyasavalivol201venksher	10811	10805	0.0	auchithyam/vol3_issue13_december2022_december22_05.txt (0.0); ocr_books/in.ernet.dli.2015.371336.txt (0.0); wikiquote/1880.txt (0.0)
+
+pair of new files	shared_%_of_smaller
+dli.ministry.27867 | dli.ministry.28667	5.5
+dli.ministry.27867 | dli.ministry.30740	7.6
+dli.ministry.28667 | dli.ministry.30740	7.6
+dli.ministry.29426 | in.ernet.dli.2015.371603	15.1
+dli.ministry.30642 | in.ernet.dli.2015.371599	22.1
+dli.ministry.30769 | in.ernet.dli.2015.333316	9.2
+in.ernet.dli.2015.328614 | in.ernet.dli.2015.333269	10.5
+in.ernet.dli.2015.329422 | in.ernet.dli.2015.333197	30.3
+in.ernet.dli.2015.329822 | in.ernet.dli.2015.329844	59.6
+in.ernet.dli.2015.331309 | in.ernet.dli.2015.373000	55.4
+in.ernet.dli.2015.331350 | in.ernet.dli.2015.491897	52.3
+in.ernet.dli.2015.332970 | in.ernet.dli.2015.373585	79.0
+in.ernet.dli.2015.333210 | in.ernet.dli.2015.371886	8.9
+in.ernet.dli.2015.333269 | in.ernet.dli.2015.388053	8.2
+in.ernet.dli.2015.371082 | in.ernet.dli.2015.497393	40.4
+in.ernet.dli.2015.371972 | in.ernet.dli.2015.388053	5.2
+in.ernet.dli.2015.373384 | in.ernet.dli.2015.373422	10.2
+in.ernet.dli.2015.386235 | in.ernet.dli.2015.392129	5.0
+
