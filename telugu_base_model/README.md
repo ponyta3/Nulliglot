@@ -831,3 +831,40 @@ Every OCR run used the **Hopper version, without the rule**:
 The laptop `cut_lines.py` is now the version that was used. The draft is kept, marked as never
 used, as `scripts/ocr/cut_lines.band_rule_never_used_2026-12-04.py`. Nothing in the corpus changes.
 
+## Corpus split and tokenizer, 17 December 2026
+
+Approved by the user on 17 December. Scripts: `make_split.py`, `train_tokenizer.py`,
+`eval_tokenizer.py`, run by `tokenizer.slurm` (Hopper job 4500666, 19 minutes,
+`logs/tokenizer_4500666.out`). They are the Tamil scripts with Telugu letters; the design is
+described at the top of `train_tokenizer.py`.
+
+- **Split** by whole document, fixed by a hash of the file path (98% / 1% / 1%; `data/splits/`,
+  counts in `tokenizer/SPLIT.tsv`): train 60,327 documents and 49,860,886 words; validation 622
+  documents and 787,468 words; test 646 documents and 593,971 words. The test part is not used
+  until the end.
+- **Tokenizer**: BPE over whole Unicode characters, trained only on the training part, with byte
+  fallback (any text encodes and decodes back exactly), NFC, and a word pattern that keeps vowel
+  signs and the virama inside the word. **Changed for Telugu:** the zero-width non-joiner and
+  joiner are kept and count as part of the word (లోక్‌సభ); Tamil removed them. 212 characters have
+  a token (the Telugu block, the two joiners, printable ASCII, the line break, and ° । ॥ – — ‘ ’ “ ” •
+  … ₹ ◆ ♦); they cover 99.994% of the training text. Token ids: 0 pad, 1 begin of text, 2 end of
+  text, 3 to 15 reserved, 16 to 271 bytes.
+- **Six sizes compared on the validation part** (`tokenizer/REPORT.tsv`, `SOURCES.tsv`,
+  `samples.txt`). All six decode all 622 validation documents back exactly.
+
+| Vocabulary | Tokens per Telugu word | Words that are one token | Telugu words in 1,024 tokens | Vocabulary seen in validation | Embedding table at width 768 (million parameters) |
+|---|---|---|---|---|---|
+| 8,000 | 2.32 | 30.7% | 391 | 97.2% | 6.1 |
+| 16,000 | 2.04 | 39.6% | 439 | 98.3% | 12.3 |
+| 24,000 | 1.90 | 44.8% | 467 | 98.2% | 18.4 |
+| 32,000 | 1.82 | 48.4% | 486 | 97.6% | 24.6 |
+| 48,000 | 1.71 | 53.3% | 512 | 94.7% | 36.9 |
+| 64,000 | 1.64 | 56.6% | 531 | 90.9% | 49.2 |
+
+- **Chosen: 32,000** (`tokenizer/bpe_32000/`), as for Tamil. Each extra 8,000 tokens shortens the
+  text by 10.8%, 6.0% and 3.9% up to 32,000, then by about 2.5% and 1.8%; above 32,000 more of the
+  vocabulary goes unused, and 64,000 doubles the embedding table for 8% shorter text. Telugu needs
+  more tokens per word than Tamil (1.82 against 1.58 at 32,000): more of its grammar is joined to
+  the word, and the OCR sources (2.0 to 2.2 tokens per word) hold old spellings. The base model is
+  not trained until the user approves it.
+

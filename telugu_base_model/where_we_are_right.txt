@@ -24,6 +24,10 @@ WHERE WE ARE RIGHT NOW
   Same checksum on Hopper (61,601 files, checked 16 Dec 2026); scripts and
   notes also on GitHub.
 - Condition 11 is now applied at 90% (the cleaners had used 80%).
+- Tokenizer done (17 Dec 2026, approved by you): Telugu-only BPE, vocabulary
+  32,000, in tokenizer/bpe_32000/. Split by document: train 49.86M words,
+  validation 0.79M, test 0.59M (data/splits/; test not used until the end).
+- The base model is NOT approved yet. Nothing is trained until you say so.
 - No tokenizer and no base model has been built. Nothing is built until you
   say so.
 - On GitHub since 16 Dec 2026 (ponyta3/Nulliglot, folder telugu_base_model):
@@ -188,8 +192,23 @@ HISTORY
   not try it. Laptop cut_lines.py replaced by the used version; the draft
   kept as cut_lines.band_rule_never_used_2026-12-04.py.
 
+17 Dec 2026
+- You approved the tokenizer. Corpus split by whole document (hash of the
+  path; 98/1/1): train 60,327 documents, 49,860,886 words; validation 622,
+  787,468; test 646, 593,971. Tokenizer: the Tamil design (BPE over whole
+  Unicode characters, byte fallback, NFC, word pattern that keeps vowel
+  signs inside the word) with one change for Telugu: the zero-width
+  non-joiner and joiner are kept and belong to the word (లోక్‌సభ). 212
+  characters have a token, 99.994% of the text. Six sizes trained on the
+  training part (Hopper job 4500666, 19 min) and compared on validation;
+  all decode every document back exactly. 32,000 chosen: 1.82 tokens per
+  Telugu word, 486 words in 1,024 tokens, 97.6% of the vocabulary used;
+  larger sizes shorten the text little and leave more tokens unused.
+  Laptop and Hopper copies have the same checksum.
+
 WHAT IS NEXT
-1. Your decision on the tokenizer and the model. Nothing is built before.
+1. Your decision on the base model (my proposal: compare about 120M with
+   about 251M parameters, as Tamil, on Hopper through Slurm).
 
 WHERE THE FILES ARE
 - Laptop: ~/Desktop/Research/CS 795/telugu_base_model/
