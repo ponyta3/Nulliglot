@@ -1,0 +1,2 @@
+survey/corpus_validation.md: 975 lines; details in survey/corpus_validation/
+../.venv/bin/python scripts/corpus_validate.py data/final  --detail-dir   12  257.72s user 6.95s system 530% cpu 49.915 total

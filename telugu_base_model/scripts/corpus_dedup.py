@@ -27,7 +27,9 @@ Method
      documents that share text with its document, or earlier in the same document. Units with
      fewer than 20 sequences are never dropped by this step.
   4. Post-filters, each listed in POSTFILTERS with its reason and counted in
-     postfilter_stats.tsv.
+     postfilter_stats.tsv: invisible characters, NFC, three repairs of old print and old fonts
+     (౯ for the final n, 0 for the anusvara, four letter sequences), and condition 11 (a paragraph
+     is kept only when 90% of its words are Telugu).
 Output
   <final_dir>/<source>/<doc>.txt   one file per document, paragraphs separated by an empty line
   <final_dir>/dedup_stats.tsv      per source: documents and words before, removed, after
@@ -39,7 +41,7 @@ Deterministic: files are read in sorted order and no Python hash() of a string i
 """
 import argparse, collections, csv, glob, hashlib, os, re, sys, unicodedata
 import numpy as np
-from textutil import TEW as KAW
+from textutil import TEW as KAW, is_telugu
 
 K, MIN_SHARED, MIN_SEQ, UNIT_WORDS, MAX_DOCS = 5, 10, 20, 60, 40
 EMPTY = np.zeros(0, np.uint64)
@@ -74,9 +76,56 @@ def invisible_characters(p, count):
     q = "\n".join(l for l in (re.sub(" {2,}", " ", l).strip() for l in q.split("\n")) if l)
     return q if re.search(r"\w", q) else ""
 
+def nfc(p, count):
+    """Unicode NFC. Found by corpus_validate.py of 16 Dec 2026 in 111 documents (order of the marks only)."""
+    q = unicodedata.normalize("NFC", p)
+    if q != p: count["paragraphs normalised"] += 1
+    return q
+
+# Old Telugu type writes the final n (nakara pollu) with a sign that looks like the digit nine; OCR,
+# and typists of old books, entered it as ౯ (సౌతాంప్ట౯ = సౌతాంప్టన్, కనురాగమున౯ = కనురాగమునన్).
+# Changed only straight after a Telugu letter or sign and when no digit follows (౧౯౫౦ is left alone).
+# A zero-width non-joiner is put in before a consonant, so that no conjunct is formed (నెపోలియన్‌యొక్క).
+_NINE = re.compile("(?<=[\u0c00-\u0c63])\u0c6f(?![\u0c66-\u0c6f0-9])")
+def final_n(p, count):
+    def sub(m):
+        count["౯ -> న్"] += 1
+        nxt = p[m.end():m.end() + 1]
+        return "న్\u200c" if nxt and "\u0c15" <= nxt <= "\u0c39" else "న్"
+    return _NINE.sub(sub, p)
+
+# The Telugu zero ౦ or the digit 0 typed for the anusvara ం (స౦ఘ౦ = సంఘం, పోతో0ది = పోతోంది).
+# Changed only straight after a Telugu letter or sign and when no digit, hyphen, slash or decimal
+# point follows (money written రు0-6-0 is left alone).
+_ZERO = re.compile("(?<=[\u0c00-\u0c63])[0\u0c66](?![\u0c66-\u0c6f0-9/-]|\\.[0-9\u0c66-\u0c6f])")
+def zero_anusvara(p, count):
+    q, n = _ZERO.subn("ం", p)
+    if n: count["0 or ౦ -> ం"] += n
+    return q
+
+# Letter sequences of old fonts that Telugu does not allow, where the meant letter is certain
+# (corpus_validate.py of 16 Dec 2026): విూద = మీద, మిూరు = మీరు, యెుక్క = యొక్క, హెూటలు = హోటలు.
+_FONT = (("విూ", "మీ"), ("ిూ", "ీ"), ("ెూ", "ో"), ("ెు", "ొ"))
+def font_repairs(p, count):
+    for a, b in _FONT:
+        if a in p: count[f"{a} -> {b}"] += p.count(a); p = p.replace(a, b)
+    return p
+
+def condition_11(p, count):
+    """Condition 11: a paragraph is kept only when at least 90% of its words are in Telugu script
+    (textutil.is_telugu, which also drops number tables). The cleaners had used 80%."""
+    if is_telugu(p, 0.9): return p
+    count["paragraphs under 90% Telugu words, dropped"] += 1
+    return ""
+
 POSTFILTERS = [
     ("invisible and private-use characters", None, invisible_characters,
      "not text; fixed once here for every source"),
+    ("Unicode NFC", None, nfc, "order of marks; one spelling of each letter for the tokenizer"),
+    ("old-print final n", None, final_n, "౯ after a letter is the old sign for the final n, not a digit"),
+    ("zero for anusvara", None, zero_anusvara, "0 or ౦ typed for ం"),
+    ("old-font letter sequences", None, font_repairs, "sequences Telugu does not allow; the meant letter is certain"),
+    ("condition 11 (90% Telugu words)", None, condition_11, "paragraph filter of the corpus conditions"),
 ]
 
 _wid = {}

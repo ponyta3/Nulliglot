@@ -765,3 +765,52 @@ share is just over one half; five of these were read and all are real repeats.
 `28d1d4f24fd50a36cd8a85dddf3bf1309814991a0c7f6c3374de4e339688a0f1`; log
 `logs/build_corpus_laptop_2026-12-16.log`). Next: validation of the final corpus.
 
+## Validation and the final corpus, 16 December 2026
+
+`scripts/corpus_validate.py` is the Hindi validation script with Telugu letters, signs and common
+words; the checks are the same (characters, other scripts, condition 11, leftover markup, letter
+sequences, repeated paragraphs, samples). It is now step 3 of `build_corpus.sh`. The first run
+found five things, each fixed as a post-filter in `corpus_dedup.py` (counts in
+`data/final/postfilter_stats.tsv`):
+
+| Problem | Fix | Count |
+|---|---|---:|
+| Condition 11 had been applied at 80% (cleaners run with `--min-telugu 0.8`) | paragraphs under 90% Telugu words dropped (`is_telugu(p, 0.9)`) | 19,234 paragraphs, 497,325 words |
+| ౯ typed or read for the old-print final n (సౌతాంప్ట౯) | changed to న్ after a letter when no digit follows | 23,840 |
+| 0 or ౦ typed for the anusvara (స౦ఘ౦) | changed to ం; money written రు0-6-0 left | 2,827 |
+| old-font letter sequences (విూద, మిూరు, యెుక్క, హెూటలు) | విూ to మీ, ిూ to ీ, ెూ to ో, ెు to ొ | 2,984 |
+| documents not in Unicode NFC (order of marks) | NFC | 1,372 paragraphs |
+
+Accepted as they are (judgments in `survey/corpus_validation_notes.md`, put at the top of the
+report): words in Latin letters 0.22% of all words (names, terms, abbreviations; none in the OCR
+sources), classical verse, lists and tables of contents with few common Telugu words, 4,439 other
+broken words (0.01%), 9 replacement characters. The glued-word and rare-form tests do not suit
+Telugu, which joins words by sandhi; they are kept for comparing sources.
+
+**Final Telugu corpus: 51,242,325 words in 61,595 documents** (`data/final/`; checksum of all files
+`a546ded7de76f89dc081753b5511955d1503de197a1d47972e2814ebd4a563f4`; log
+`logs/build_corpus_laptop_2026-12-16b.log`; report `survey/corpus_validation.md`).
+
+| source | documents | Telugu words |
+|---|---:|---:|
+| wikipedia | 52,786 | 20,129,909 |
+| wikisource | 809 | 11,880,969 |
+| ocr_books | 699 | 6,659,172 |
+| wikisource_unproofread | 320 | 3,002,967 |
+| wikisource_unproofread_pictures | 389 | 2,834,309 |
+| assembly_proceedings | 327 | 1,199,459 |
+| auchithyam | 576 | 1,140,444 |
+| factly | 3,515 | 973,938 |
+| assembly_debates | 218 | 913,706 |
+| rxr | 5 | 574,519 |
+| oldfont_books | 19 | 459,189 |
+| oldfont_books_ocr | 18 | 350,420 |
+| ocr_books_drama | 81 | 336,772 |
+| wikibooks | 335 | 244,308 |
+| ammanudi | 14 | 210,237 |
+| wikiquote | 1,173 | 166,863 |
+| sahithivani | 52 | 75,307 |
+| xm3600 | 1 | 50,134 |
+| blogs | 258 | 39,703 |
+| total | 61,595 | 51,242,325 |
+

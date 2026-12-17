@@ -25,6 +25,8 @@ __pycache__/
 # Telugu base model: downloaded text and weights stay out of git.
 /telugu_base_model/data/
 /telugu_base_model/models/
+# Telugu: glued-word list of the validation (116 MB; the test does not suit Telugu)
+/telugu_base_model/survey/corpus_validation/glued_words.tsv
 
 # Georgian base model: downloaded text and weights stay out of git.
 /georgian_base_model/data/

@@ -18,12 +18,10 @@ WHERE WE ARE RIGHT NOW
 - Sets 1 and 2 gave 506,856 new words, set 3 gave 572,080; 76,914 of these
   were taken out again on 12 Dec (translations, see HISTORY). Set 4 gave
   335,945, set 5 gave 383,198, set 6 gave 472,206, set 7 gave 323,612, set 8 gave 414,322.
-- Duplicates removed across all sources (16 Dec 2026): the final corpus in
-  data/final/ holds 51,732,830 words (51.73M) in 61,602 documents. 2,310,061
-  words (4.3%) were repeats; 279 more went with invisible characters.
-  Laptop only so far.
-- Not done yet: the corpus validation (a Telugu corpus_validate.py), and the
-  copy of data/final/ to Hopper.
+- FINAL CORPUS (16 Dec 2026), duplicates removed and validated:
+  51,242,325 words (51.24M) in 61,595 documents, data/final/ (checksum
+  a546ded7...). Validation report: survey/corpus_validation.md.
+- Condition 11 is now applied at 90% (the cleaners had used 80%).
 - No tokenizer and no base model has been built. Nothing is built until you
   say so.
 - On GitHub since 16 Dec 2026 (ponyta3/Nulliglot, folder telugu_base_model):
@@ -168,12 +166,22 @@ HISTORY
   just over one half) read: all real repeats.
   Result: data/final/, 61,602 documents, 51,732,830 words (SUMMARY.tsv;
   checksum 28d1d4f2...). Log: logs/build_corpus_laptop_2026-12-16.log.
+- Validation (scripts/corpus_validate.py, the Hindi checks with Telugu
+  letters). It found five things, all fixed as post-filters in
+  corpus_dedup.py and the corpus rebuilt (build_corpus.sh, 19 min):
+  condition 11 had been applied at 80% by the cleaners, now 90% (19,234
+  paragraphs, 497,325 words dropped); ౯ typed for the old-print final n
+  (23,840 changed to న్); 0 or ౦ typed for ం (2,827); old-font letter
+  sequences such as విూద for మీద (2,984); Unicode NFC (111 documents).
+  Accepted as they are: Latin words 0.22% (names, terms), classical verse
+  and lists with few common words, 4,439 remaining broken words (0.01%).
+  Judgments in survey/corpus_validation_notes.md.
+  FINAL: 51,242,325 words, 61,595 documents (checksum a546ded7...).
+  Log: logs/build_corpus_laptop_2026-12-16b.log.
 
 WHAT IS NEXT
-1. Validate the final corpus (write a Telugu corpus_validate.py from the
-   Hindi one) and fix what it finds.
-2. Copy data/final/ to Hopper and compare checksums.
-3. Your decision on the tokenizer and the model.
+1. Your decision on the tokenizer and the model. Nothing is built before.
+2. Open: which cut_lines.py version the OCR runs used (see below).
 
 WHERE THE FILES ARE
 - Laptop: ~/Desktop/Research/CS 795/telugu_base_model/
