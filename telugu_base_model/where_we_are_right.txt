@@ -18,8 +18,12 @@ WHERE WE ARE RIGHT NOW
 - Sets 1 and 2 gave 506,856 new words, set 3 gave 572,080; 76,914 of these
   were taken out again on 12 Dec (translations, see HISTORY). Set 4 gave
   335,945, set 5 gave 383,198, set 6 gave 472,206, set 7 gave 323,612, set 8 gave 414,322.
-- Not done yet: duplicate removal across all sources, the final corpus file,
-  the corpus validation.
+- Duplicates removed across all sources (16 Dec 2026): the final corpus in
+  data/final/ holds 51,732,830 words (51.73M) in 61,602 documents. 2,310,061
+  words (4.3%) were repeats; 279 more went with invisible characters.
+  Laptop only so far.
+- Not done yet: the corpus validation (a Telugu corpus_validate.py), and the
+  copy of data/final/ to Hopper.
 - No tokenizer and no base model has been built. Nothing is built until you
   say so.
 - On GitHub since 16 Dec 2026 (ponyta3/Nulliglot, folder telugu_base_model):
@@ -150,11 +154,25 @@ HISTORY
   replaced. The laptop now holds everything on Hopper except tools/.
 - Folder pushed to GitHub (ponyta3/Nulliglot, commit d9cba3c): 452 files,
   44 MB, without data/ and models/.
+- Duplicate removal across all sources (scripts/build_corpus.sh, laptop,
+  17 min). Method of Tamil, Georgian and Hindi (corpus_dedup.py adapted:
+  Telugu word count, Telugu virama). Typed text is kept before OCR; proofread
+  Wikisource first, OCR sources last (scripts/corpus_sources.tsv).
+  Removed: 54 exact copies of whole documents (114,267 words), 1,526 near
+  copies (289,268), repeated passages (1,781,921 from another document,
+  124,605 from the same one). Largest: two scans of one book in the book
+  pool (436,893), Wikipedia articles repeating each other (391,493), book
+  pool books also in proofread Wikisource (362,784), Wikisource scans also
+  proofread there (268,420), repeated RxR directions (147,469), repeated
+  Assembly debate volumes (16 exact copies). Five borderline cases (share
+  just over one half) read: all real repeats.
+  Result: data/final/, 61,602 documents, 51,732,830 words (SUMMARY.tsv;
+  checksum 28d1d4f2...). Log: logs/build_corpus_laptop_2026-12-16.log.
 
 WHAT IS NEXT
-1. Remove duplicates across all sources, build the final corpus, validate it.
-   Count words with scripts/count_words.py (Telugu-letter rule).
-2. Report the final word count to you.
+1. Validate the final corpus (write a Telugu corpus_validate.py from the
+   Hindi one) and fix what it finds.
+2. Copy data/final/ to Hopper and compare checksums.
 3. Your decision on the tokenizer and the model.
 
 WHERE THE FILES ARE

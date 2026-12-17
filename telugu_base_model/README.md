@@ -710,3 +710,58 @@ All cleaned text, 63,234 files, has the same combined checksum on the laptop and
 
 On GitHub since 16 December 2026: `ponyta3/Nulliglot`, folder `telugu_base_model/` (commit d9cba3c,
 452 files, 44 MB). `data/` and `models/` stay out of git, as for the other languages.
+
+## Duplicate removal across all sources, 16 December 2026
+
+`scripts/build_corpus.sh` (laptop, 17 minutes): `corpus_dedup.py` with `corpus_sources.tsv`, then
+`count_words.py`. The method is the one of Tamil, Georgian and Hindi: exact copies of a whole
+document first; then units of at least 60 words, each dropped when at least half of its 5-word
+sequences occur in a higher-ranked document that shares text with it, or earlier in the same
+document; sequences found in more than 40 documents are formula text and make no pair. Changed
+for Telugu: words are runs of Telugu letters, the joiner after the Telugu virama is kept, and the
+Hindi repairs are not used.
+
+Which copy is kept: typed text before OCR (as for Tamil). Ranks: proofread Wikisource; Ammanudi,
+Auchithyam, Sahithi Vani, the old-font books, Factly, the blog; Wikipedia, Wikibooks, Wikiquote;
+RxR, Crossmodal-3600; then the seven OCR sources at one rank. Every `.txt` in the 19 folders is
+taken: files left out earlier were moved out of `data/clean/` (checked against each folder's
+list table).
+
+Removed: 54 exact copies of a whole document (114,267 words), 1,526 near copies (289,268),
+passages repeated from another document (1,781,921) and from the same document (124,605). In all 2,310,061 words; the post-filter for invisible
+and private-use characters took 279 more (`postfilter_stats.tsv`). The
+largest groups: two scans of one book in the book pool (436,893 words), Wikipedia articles
+repeating each other (391,493), book-pool books also in proofread Wikisource (362,784), Wikisource
+scans of books also proofread there (268,420), repeated RxR directions (147,469), Assembly debate
+volumes held twice (16 exact copies, 90,161). Of the removed words, 565,534 are in passages whose
+share is just over one half; five of these were read and all are real repeats.
+
+| source | words before | words after | removed |
+|---|---:|---:|---:|
+| wikipedia | 21,028,274 | 20,457,251 | 571,023 |
+| wikisource | 12,063,154 | 11,974,806 | 88,348 |
+| ocr_books | 7,470,460 | 6,656,917 | 813,543 |
+| wikisource_unproofread | 3,392,942 | 3,001,569 | 391,373 |
+| wikisource_unproofread_pictures | 2,858,224 | 2,833,235 | 24,989 |
+| assembly_proceedings | 1,201,112 | 1,199,443 | 1,669 |
+| auchithyam | 1,159,034 | 1,152,192 | 6,842 |
+| factly | 1,038,848 | 1,022,841 | 16,007 |
+| assembly_debates | 1,032,465 | 913,650 | 118,815 |
+| rxr | 768,656 | 574,519 | 194,137 |
+| oldfont_books | 471,624 | 462,918 | 8,706 |
+| oldfont_books_ocr | 351,388 | 350,150 | 1,238 |
+| ocr_books_drama | 338,085 | 336,681 | 1,404 |
+| wikibooks | 266,899 | 249,196 | 17,703 |
+| ammanudi | 245,435 | 210,728 | 34,707 |
+| wikiquote | 184,824 | 169,043 | 15,781 |
+| sahithivani | 78,149 | 76,858 | 1,291 |
+| xm3600 | 50,134 | 50,134 | 0 |
+| blogs | 43,463 | 40,699 | 2,764 |
+| total | 54,043,170 | 51,732,830 | 2,310,340 |
+
+**Final corpus, before validation: 51,732,830 words in 61,602 documents** (`data/final/`, with
+`SUMMARY.tsv`, `dedup_stats.tsv`, `dedup_docs.tsv`, `dedup_removed.tsv`, `selection.tsv`,
+`postfilter_stats.tsv`; checksum of all files
+`28d1d4f24fd50a36cd8a85dddf3bf1309814991a0c7f6c3374de4e339688a0f1`; log
+`logs/build_corpus_laptop_2026-12-16.log`). Next: validation of the final corpus.
+

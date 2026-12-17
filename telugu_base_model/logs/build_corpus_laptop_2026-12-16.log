@@ -1,0 +1,118 @@
+=== 1. selection and duplicate removal  2026-12-16 18:04:03
+wikisource: 819 documents, 12063154 words; drop lists take 0 documents, 0 paragraphs, 0 words
+ammanudi: 14 documents, 245435 words; drop lists take 0 documents, 0 paragraphs, 0 words
+auchithyam: 577 documents, 1159034 words; drop lists take 0 documents, 0 paragraphs, 0 words
+sahithivani: 53 documents, 78149 words; drop lists take 0 documents, 0 paragraphs, 0 words
+oldfont_books: 19 documents, 471624 words; drop lists take 0 documents, 0 paragraphs, 0 words
+factly: 3517 documents, 1038848 words; drop lists take 0 documents, 0 paragraphs, 0 words
+blogs: 268 documents, 43463 words; drop lists take 0 documents, 0 paragraphs, 0 words
+wikipedia: 54177 documents, 21028274 words; drop lists take 0 documents, 0 paragraphs, 0 words
+wikibooks: 413 documents, 266899 words; drop lists take 0 documents, 0 paragraphs, 0 words
+wikiquote: 1234 documents, 184824 words; drop lists take 0 documents, 0 paragraphs, 0 words
+rxr: 5 documents, 768656 words; drop lists take 0 documents, 0 paragraphs, 0 words
+xm3600: 1 documents, 50134 words; drop lists take 0 documents, 0 paragraphs, 0 words
+wikisource_unproofread: 334 documents, 3392942 words; drop lists take 0 documents, 0 paragraphs, 0 words
+wikisource_unproofread_pictures: 389 documents, 2858224 words; drop lists take 0 documents, 0 paragraphs, 0 words
+ocr_books: 702 documents, 7470460 words; drop lists take 0 documents, 0 paragraphs, 0 words
+ocr_books_drama: 81 documents, 338085 words; drop lists take 0 documents, 0 paragraphs, 0 words
+oldfont_books_ocr: 18 documents, 351388 words; drop lists take 0 documents, 0 paragraphs, 0 words
+assembly_proceedings: 327 documents, 1201112 words; drop lists take 0 documents, 0 paragraphs, 0 words
+assembly_debates: 234 documents, 1032465 words; drop lists take 0 documents, 0 paragraphs, 0 words
+documents 63182 words 54043170
+exact copies of a whole document: 54
+document pairs that share text: 31221
+source	documents_before	words_before	documents_removed_exact_copy	words_removed_exact_copy	documents_removed_near_copy	words_removed_near_copy	documents_with_removed_passages	words_removed_passages_other_document	words_removed_passages_same_document	documents_after	words_after
+wikipedia	54177	21028274	35	3007	1351	221205	1735	317205	29330	52791	20457251
+wikisource	819	12063154	0	0	10	8160	97	74175	6013	809	11974806
+ocr_books	702	7470460	1	20948	2	357	200	780057	12181	699	6656917
+wikisource_unproofread	334	3392942	0	0	14	42746	68	343744	4883	320	3001569
+wikisource_unproofread_pictures	389	2858224	0	0	0	0	69	17239	7750	389	2833235
+assembly_proceedings	327	1201112	0	0	0	0	12	347	1322	327	1199443
+auchithyam	577	1159034	0	0	1	1060	42	3272	2510	576	1152192
+factly	3517	1038848	0	0	0	0	137	10207	5798	3517	1022841
+assembly_debates	234	1032465	16	90161	0	0	16	24101	4553	218	913650
+rxr	5	768656	0	0	0	0	5	147469	46668	5	574519
+oldfont_books	19	471624	0	0	0	0	6	8347	359	19	462918
+oldfont_books_ocr	18	351388	0	0	0	0	5	975	263	18	350150
+ocr_books_drama	81	338085	0	0	0	0	7	1138	266	81	336681
+wikibooks	413	266899	2	151	76	8942	36	6735	1875	335	249196
+ammanudi	14	245435	0	0	0	0	5	34453	254	14	210728
+wikiquote	1234	184824	0	0	61	4191	124	11009	580	1173	169043
+sahithivani	53	78149	0	0	1	1101	1	190	0	52	76858
+xm3600	1	50134	0	0	0	0	0	0	0	1	50134
+blogs	268	43463	0	0	10	1506	4	1258	0	258	40699
+TOTAL	63182	54043170	54	114267	1526	289268	2569	1781921	124605	61602	51732830
+
+words dropped, by (source of the dropped copy <- source of the kept copy):
+  ocr_books	<- ocr_books	436893
+  wikipedia	<- wikipedia	391493
+  ocr_books	<- wikisource	362784
+  wikisource_unproofread	<- wikisource	268420
+  rxr	<- rxr	147469
+  wikipedia	<- wikisource	135780
+  wikisource_unproofread	<- ocr_books	116056
+  assembly_debates	<- assembly_debates	114262
+  wikisource	<- wikisource	82335
+  ammanudi	<- wikisource	34453
+  wikiquote	<- wikipedia	12793
+  factly	<- factly	10207
+  wikisource_unproofread_pictures	<- wikisource_unproofread_pictures	9006
+  wikipedia	<- oldfont_books	8141
+  oldfont_books	<- wikisource	7349
+  wikibooks	<- wikibooks	7229
+  wikibooks	<- wikipedia	6981
+  wikisource_unproofread_pictures	<- wikisource	6657
+  wikipedia	<- auchithyam	5903
+  auchithyam	<- auchithyam	3327
+  blogs	<- blogs	2764
+  ocr_books	<- ocr_books_drama	1622
+  wikibooks	<- wikisource	1352
+  sahithivani	<- sahithivani	1101
+  wikiquote	<- wikiquote	1101
+  wikiquote	<- wikibooks	1036
+  wikisource_unproofread	<- wikisource_unproofread	1017
+  auchithyam	<- wikisource	1005
+  wikisource_unproofread_pictures	<- oldfont_books	917
+  wikisource_unproofread	<- wikisource_unproofread_pictures	763
+  oldfont_books	<- oldfont_books	726
+  ocr_books_drama	<- ocr_books	627
+  wikisource_unproofread_pictures	<- ocr_books	514
+  ocr_books_drama	<- ocr_books_drama	511
+  assembly_proceedings	<- assembly_proceedings	347
+  oldfont_books_ocr	<- wikipedia	324
+  oldfont_books_ocr	<- oldfont_books_ocr	316
+  oldfont_books	<- auchithyam	272
+  wikiquote	<- wikisource	270
+  wikibooks	<- blogs	266
+  oldfont_books_ocr	<- wikisource	198
+  wikisource_unproofread	<- wikipedia	197
+  sahithivani	<- wikisource	190
+  wikisource_unproofread_pictures	<- ammanudi	145
+  oldfont_books_ocr	<- oldfont_books	137
+  ocr_books	<- wikipedia	63
+  wikisource_unproofread	<- ocr_books_drama	37
+=== 2. word count  2026-12-16 18:21:16
+source	files	telugu_words	space_separated_tokens
+wikipedia	52791	20457251	20877142
+wikisource	809	11974806	12433608
+ocr_books	699	6656917	6798438
+wikisource_unproofread	320	3001569	3091264
+wikisource_unproofread_pictures	389	2833235	2904881
+assembly_proceedings	327	1199443	1227795
+auchithyam	576	1152192	1170195
+factly	3517	1022841	1040055
+assembly_debates	218	913650	928931
+rxr	5	574519	574456
+oldfont_books	19	462918	469712
+oldfont_books_ocr	18	350150	352636
+ocr_books_drama	81	336681	344175
+wikibooks	335	249196	257903
+ammanudi	14	210728	212551
+wikiquote	1173	169043	172583
+sahithivani	52	76858	77905
+xm3600	1	50134	50135
+blogs	258	40699	39509
+total	61602	51732830	53023874
+=== 3. checksum  2026-12-16 18:21:23
+data/final: 28d1d4f24fd50a36cd8a85dddf3bf1309814991a0c7f6c3374de4e339688a0f1
+bash scripts/build_corpus.sh  1031.58s user 8.77s system 99% cpu 17:21.75 total
