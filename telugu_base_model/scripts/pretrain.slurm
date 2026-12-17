@@ -2,7 +2,8 @@
 #SBATCH --job-name=te_pretrain
 #SBATCH --partition=gpuq
 #SBATCH --qos=gpu
-#SBATCH --gres=gpu:A100.80gb:1
+#SBATCH --gres=gpu:1
+#SBATCH --exclude=gpu[013-014,020-021]   # A100 80 GB or 40 GB; these four nodes only have small GPU slices
 #SBATCH --nodes=1
 #SBATCH --ntasks=1
 #SBATCH --cpus-per-task=8

@@ -912,3 +912,10 @@ scoring jobs 4501189, 4501191, 4501193; baseline scoring 4501194). Short runs fi
 cheaply; a 3-epoch schedule can favour a slightly higher rate than a 16-epoch one, which is kept
 in mind when the rate is carried to the full runs.
 
+GPU choice widened, 17 December 16:30: the queued jobs (4501023, 4501188 to 4501194) waited about
+1.5 hours for an 80 GB A100. With the user's approval they now take any A100, 80 GB or 40 GB
+(`--gres=gpu:1`, excluding gpu013, gpu014, gpu020 and gpu021, whose GPUs are split into small
+slices); changed in place with `scontrol update`, and in `pretrain.slurm` and
+`eval_by_source.slurm` for later runs. The 24-layer model fits on 40 GB: Tamil runs G and H ran
+on dgx001 (40 GB cards, 23.6 GB used). Results do not depend on the card.
+
