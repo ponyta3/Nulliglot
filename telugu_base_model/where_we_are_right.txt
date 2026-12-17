@@ -27,7 +27,11 @@ WHERE WE ARE RIGHT NOW
 - Tokenizer done (17 Dec 2026, approved by you): Telugu-only BPE, vocabulary
   32,000, in tokenizer/bpe_32000/. Split by document: train 49.86M words,
   validation 0.79M, test 0.59M (data/splits/; test not used until the end).
-- The base model is NOT approved yet. Nothing is trained until you say so.
+- Base model approved (17 Dec). Run a_24L_wd08_lr1e3_ep16 (251M parameters,
+  Tamil run G settings) queued on Hopper: jobs 4501022 (token files) and
+  4501023 (training, about 7 hours once it starts).
+- Known weaknesses recorded in README.md; the lopsided validation split is
+  handled by scripts/eval_by_source.py (loss per source and their average).
 - No tokenizer and no base model has been built. Nothing is built until you
   say so.
 - On GitHub since 16 Dec 2026 (ponyta3/Nulliglot, folder telugu_base_model):
@@ -207,8 +211,8 @@ HISTORY
   Laptop and Hopper copies have the same checksum.
 
 WHAT IS NEXT
-1. Your decision on the base model (my proposal: compare about 120M with
-   about 251M parameters, as Tamil, on Hopper through Slurm).
+1. Run a_24L_wd08_lr1e3_ep16 finishes; score it per source.
+2. Your go-ahead for a larger comparison run, or for tuning on Telugu.
 
 WHERE THE FILES ARE
 - Laptop: ~/Desktop/Research/CS 795/telugu_base_model/

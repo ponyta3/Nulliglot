@@ -868,3 +868,33 @@ described at the top of `train_tokenizer.py`.
   the word, and the OCR sources (2.0 to 2.2 tokens per word) hold old spellings. The base model is
   not trained until the user approves it.
 
+## Base model: first run and known weaknesses, 17 December 2026
+
+Approved by the user on 17 December. `prepare_tokens.py` (job 4501022) writes the token files;
+`pretrain.py` (job 4501023, starts when 4501022 succeeds) trains run `a_24L_wd08_lr1e3_ep16`:
+Tamil run G's settings (24 layers, width 768, 251M parameters, context 1,024, learning rate 1e-3,
+weight decay 0.8, 16 epochs, 65,536 tokens per step) on one A100. The scripts are the Tamil ones
+(only two comment lines differ); both were tried on the laptop first (40 documents per split; a
+model of 2 layers for 3 steps). A larger model (about 400 to 500M parameters) is proposed as the
+comparison run and waits for the user's go-ahead.
+
+Weaknesses of the plan, checked on 17 December:
+
+1. **The validation split is lopsided.** It is drawn by document, and two long books hold 41% of its
+   words (`wikisource/ws_00224`, 21%; `wikisource_unproofread_pictures/sets_3_wsun_0220736`, 20%);
+   one book holds 26% of the test split. The `val_loss` of `pretrain.py` is weighted by tokens and
+   leans on them. **Fixed** with `scripts/eval_by_source.py`: the loss of every source on its own and
+   their plain average (each source counted once). Models are compared on both numbers.
+2. **No leak between the splits.** Only 0.50% of the validation text and 0.63% of the test text
+   (13-word sequences) also occur in the training text; one validation document (Wikipedia
+   363735, 366 sequences) is above 20%.
+3. **The text is read 16 times** (the corpus is small), so the model can learn the text instead of
+   the language; this shows as a growing distance between training and validation loss. Dropout
+   is the usual remedy and is a candidate setting to try.
+4. **About 30% of the text is OCR** with about 1 wrong word in 30 (condition 5); the model learns
+   some of those errors.
+5. **The style is uneven:** Wikipedia is 40% of the text, and much of the rest is books printed
+   before 1965 in older spelling (ఁ, ఱ). Modern everyday Telugu is thin; only more text under the
+   conditions would change that.
+6. **The settings are Tamil's,** not tuned on Telugu.
+
