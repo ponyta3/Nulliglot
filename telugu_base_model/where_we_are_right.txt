@@ -21,6 +21,8 @@ WHERE WE ARE RIGHT NOW
 - FINAL CORPUS (16 Dec 2026), duplicates removed and validated:
   51,242,325 words (51.24M) in 61,595 documents, data/final/ (checksum
   a546ded7...). Validation report: survey/corpus_validation.md.
+  Same checksum on Hopper (61,601 files, checked 16 Dec 2026); scripts and
+  notes also on GitHub.
 - Condition 11 is now applied at 90% (the cleaners had used 80%).
 - No tokenizer and no base model has been built. Nothing is built until you
   say so.
