@@ -212,7 +212,8 @@ HISTORY
 
 WHAT IS NEXT
 1. Run a_24L_wd08_lr1e3_ep16 finishes; score it per source.
-2. Your go-ahead for a larger comparison run, or for tuning on Telugu.
+2. Tuning (approved 17 Dec): round 1 learning rate queued (3 short runs,
+   jobs 4501188/90/92); then model size, dropout, final run.
 
 WHERE THE FILES ARE
 - Laptop: ~/Desktop/Research/CS 795/telugu_base_model/

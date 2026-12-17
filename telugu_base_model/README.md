@@ -898,3 +898,17 @@ Weaknesses of the plan, checked on 17 December:
    conditions would change that.
 6. **The settings are Tamil's,** not tuned on Telugu.
 
+### Tuning on Telugu, round 1 (learning rate), queued 17 December
+
+Approved by the user ("yes start the tuning"). Plan: round 1 learning rate (short runs), round 2
+model size (about 400 to 500M parameters), round 3 dropout, round 4 the best combination as the
+final run; each winner chosen on the validation split, overall and per source
+(`eval_by_source.slurm` after every run); the test split only once, at the end. At most two GPUs at
+a time.
+
+Round 1: three runs of 24 layers, weight decay 0.8, 3 epochs, learning rate 5e-4, 1e-3 and 2e-3
+(`r1_24L_lr<rate>_ep3`, jobs 4501188, 4501190, 4501192, one after the other, beside the baseline;
+scoring jobs 4501189, 4501191, 4501193; baseline scoring 4501194). Short runs find a good rate
+cheaply; a 3-epoch schedule can favour a slightly higher rate than a 16-epoch one, which is kept
+in mind when the rate is carried to the full runs.
+
