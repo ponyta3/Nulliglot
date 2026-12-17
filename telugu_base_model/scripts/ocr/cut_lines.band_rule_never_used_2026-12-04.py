@@ -1,3 +1,6 @@
+# NOT USED. Laptop draft of 4 Dec 2026, 12:02, with the "one band height" rule (BAND). It was
+# written one minute after cut_lines.py was put on Hopper, never copied there and never tested.
+# Every OCR run used cut_lines.py (Hopper version, no BAND rule). Kept only as a record.
 """Cut a scanned book page into text lines. No trained model is used: only image arithmetic.
 
     python cut_lines.py <page image or folder of images> <out_dir> [--debug]
@@ -28,9 +31,12 @@ Steps
      because Telugu hangs its subscripts below the line, unless it sits right on top of
      the line below. A blob that joins two lines (touching letters) is cut at the emptiest row
      between them.
-  8. A line image is the rectangle around the line's own band plus fixed margins, in which
-     all ink that belongs to other lines is painted out. The paper is made white and the
-     image is reduced to height 64, the form the readers were trained on.
+  8. A line image is the rectangle around the line's own band (the rows that hold the body
+     of the letters) plus fixed margins above and below, in which all ink that belongs to
+     other lines is painted out. Lines in the page's ordinary type all get the same band
+     height, so that they reach the readers at one size. The paper is made white and the
+     image is reduced to height 64. Band and margins follow the line images the readers
+     were trained on (band about 26 of 64 rows, 0.65 band heights above, 0.85 below).
 """
 import argparse, glob, json, os
 import cv2
@@ -43,6 +49,7 @@ SAUVOLA_K = 0.2
 TOP, BOTTOM = 0.65, 0.85          # margins above and below a line's band, in band heights
 SIDE_L, SIDE_R = 0.05, 0.10       # margins left and right, in crop heights
 MASK, WHITEN = True, True         # paint out the ink of other lines; make the paper white
+BAND = True                       # one band height for the ordinary type of a page
 
 
 def binarise(g, win):
@@ -195,6 +202,16 @@ def columns(clean, c, vrules):
     return out
 
 
+def own_mask(sub, top, near, shared):
+    """Pixels of one line in a piece of the label image that starts at row `top`. `near` are the line's blobs;
+    of a blob shared with a neighbouring line (touching letters) only the rows r0..r1 are the line's."""
+    m = np.isin(sub, near)
+    for i, (r0, r1) in shared:
+        part = sub == i; part[max(0, r0 - top):max(0, r1 - top)] = False
+        m &= ~part
+    return m
+
+
 def cut_page(grey, debug=False):
     g = grey
     if g.ndim == 3: g = cv2.cvtColor(g, cv2.COLOR_RGB2GRAY)
@@ -255,7 +272,7 @@ def cut_page(grey, debug=False):
                 # a subscript hangs close under its line; only a mark that sits right on top of the line below belongs there
                 owner[i] = base + (k - 1 if up <= 1.6 * down + 0.15 * c else k)
     info["pitch"] = round(float(np.median(pitches)), 1) if pitches else 0
-    out = []
+    out = []; found = []
     members = [[] for _ in lines]
     for i in np.nonzero(owner >= 0)[0]: members[owner[i]].append(i)
     for i, parts in shared.items():
@@ -280,31 +297,38 @@ def cut_page(grey, debug=False):
         x0, x1 = int(X[near].min()), int((X[near] + Wd[near]).max())
         if x1 - x0 < 1.5 * c or AR[near].sum() < 0.6 * c * c: continue                # a stray mark, not a line of text
         # the line's own band, from its own ink only
-        bt, bb = L["band"]
         mine_shared = [(i, next((r0, r1) for l2, r0, r1 in parts if l2 == ln)) for i, parts in shared.items() if i in set(near.tolist())]
-        def own_mask(sub, top):
-            """Pixels of this line in a piece of the label image that starts at row `top`."""
-            m = np.isin(sub, near)
-            for i, (r0, r1) in mine_shared:                                    # of a shared blob only the rows of this line
-                part = sub == i; part[max(0, r0 - top):max(0, r1 - top)] = False
-                m &= ~part
-            return m
         y_lo, y_hi = max(0, L["lo"] - int(c)), min(H, L["hi"] + int(c))
-        mine = own_mask(lab[y_lo:y_hi, x0:x1], y_lo)
+        mine = own_mask(lab[y_lo:y_hi, x0:x1], y_lo, near, mine_shared)
         p = smooth(mine.sum(1).astype(np.float64), c / 3)
         if p.max() <= 0: continue
         pk = int(np.argmax(p)); t = pk
         while t > 0 and p[t - 1] >= 0.4 * p[pk]: t -= 1
         b = pk
         while b < len(p) - 1 and p[b + 1] >= 0.4 * p[pk]: b += 1
-        bt, bb = y_lo + t, y_lo + b + 1
-        bh = max(bb - bt, int(0.6 * c))
+        tall = Ht[near][Ht[near] >= 0.5 * c]
+        found.append(dict(col=L["col"], near=near, shared=mine_shared, x0=x0, x1=x1, prof=p, top=y_lo, t=t, b=b + 1,
+                          normal=len(tall) > 0 and float(np.median(tall)) <= 1.3 * c))
+    # One band height for the page's ordinary type. A line whose own band came out taller (many subscripts) or lower
+    # (a few letters only) would otherwise be shown to the readers at a different size.
+    usual = [f["b"] - f["t"] for f in found if f["normal"] and f["x1"] - f["x0"] > 8 * c]
+    usual = float(np.median(usual)) if len(usual) >= 3 else 0.0
+    for f in found:
+        t, b, p = f["t"], f["b"], f["prof"]
+        if BAND and usual and f["normal"] and abs((b - t) - usual) > 0.12 * usual:
+            n = int(round(usual)); cs = np.concatenate([[0.0], np.cumsum(p)])
+            lo, hi = (max(0, b - n), t) if b - t <= n else (t, b - n)          # the window holds the band, or lies inside it
+            lo, hi = max(0, min(lo, len(p) - n)), max(0, min(hi, len(p) - n))
+            if hi >= lo and len(p) >= n:
+                k = lo + int(np.argmax(cs[lo + n:hi + n + 1] - cs[lo:hi + 1])); t, b = k, k + n
+        bt, bb = f["top"] + t, f["top"] + b
+        bh = max(bb - bt, int(0.6 * c)); x0, x1, near = f["x0"], f["x1"], f["near"]
         cy0, cy1 = max(0, int(round(bt - TOP * bh))), min(H, int(round(bb + BOTTOM * bh)))
         ch = cy1 - cy0
         cx0, cx1 = max(0, int(x0 - SIDE_L * ch)), min(W, int(x1 + SIDE_R * ch))
         crop = g[cy0:cy1, cx0:cx1].astype(np.float32)
         ink = bw[cy0:cy1, cx0:cx1] > 0
-        own = own_mask(lab[cy0:cy1, cx0:cx1], cy0)
+        own = own_mask(lab[cy0:cy1, cx0:cx1], cy0, near, f["shared"])
         other = ink & ~own
         if not MASK: other[:] = False
         if other.any():
@@ -315,7 +339,7 @@ def cut_page(grey, debug=False):
         crop[other] = 255
         im = Image.fromarray(crop.astype(np.uint8), "L")
         im = im.resize((max(8, round(im.width * HEIGHT / im.height)), HEIGHT), Image.BILINEAR)
-        out.append(dict(image=im, box=(cx0, cy0, cx1, cy1), col=L["col"], band=(int(bt), int(bb))))
+        out.append(dict(image=im, box=(cx0, cy0, cx1, cy1), col=f["col"], band=(int(bt), int(bb))))
     info["lines"] = len(out)
     if debug:
         vis = cv2.cvtColor(g, cv2.COLOR_GRAY2BGR)

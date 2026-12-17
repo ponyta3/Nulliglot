@@ -814,3 +814,20 @@ Telugu, which joins words by sandhi; they are kept for comparing sources.
 | blogs | 258 | 39,703 |
 | total | 61,595 | 51,242,325 |
 
+## Which line cutter the OCR used, settled 16 December 2026
+
+The laptop and Hopper copies of `scripts/ocr/cut_lines.py` differed (noted at the backup of 10
+December). The laptop copy (4 December, 12:02:55) adds a "one band height" rule (`BAND`): every
+line of the page's ordinary type gets the same strip height. The Hopper copy (12:01:04) does not.
+
+Every OCR run used the **Hopper version, without the rule**:
+- the Hopper file has not changed since 4 December 12:01:04 (checksum `910356a1...`);
+- the OCR jobs run `cd scripts/ocr` on Hopper and `import cut_lines` from there;
+- the first line file of any OCR run was written at 12:05:11 (`smoke/`, the first book; its
+  reading is identical, byte for byte, to the one in the full run `pool4/`);
+- the laptop draft was never copied to Hopper (`hopper_activity.log`), and the settings test (job
+  4276187, margins, painting out, whitening) did not try it.
+
+The laptop `cut_lines.py` is now the version that was used. The draft is kept, marked as never
+used, as `scripts/ocr/cut_lines.band_rule_never_used_2026-12-04.py`. Nothing in the corpus changes.
+

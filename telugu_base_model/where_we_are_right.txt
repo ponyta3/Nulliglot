@@ -178,10 +178,16 @@ HISTORY
   Judgments in survey/corpus_validation_notes.md.
   FINAL: 51,242,325 words, 61,595 documents (checksum a546ded7...).
   Log: logs/build_corpus_laptop_2026-12-16b.log.
+- cut_lines.py question settled: the OCR runs used the Hopper version (no
+  "one band height" rule). Evidence: the Hopper file is unchanged since
+  4 Dec 12:01:04; the OCR jobs import it from scripts/ocr on Hopper; the
+  first line file of any OCR run was written at 12:05:11; the laptop draft
+  (12:02:55) was never uploaded, and the settings test (job 4276187) did
+  not try it. Laptop cut_lines.py replaced by the used version; the draft
+  kept as cut_lines.band_rule_never_used_2026-12-04.py.
 
 WHAT IS NEXT
 1. Your decision on the tokenizer and the model. Nothing is built before.
-2. Open: which cut_lines.py version the OCR runs used (see below).
 
 WHERE THE FILES ARE
 - Laptop: ~/Desktop/Research/CS 795/telugu_base_model/
@@ -212,8 +218,8 @@ BACKUP OF 10 DEC 2026 (HOPPER TO LAPTOP)
 - Two laptop files were replaced by the Hopper versions (data/raw/manifest.tsv,
   data/clean/wikisource/clean_stats.tsv). The old copies are in
   _laptop_files_replaced_2026-12-10/.
-- scripts/ocr/cut_lines.py differs between laptop and Hopper. The laptop
-  version (4 Dec, 12:02) has the "one band height" rule; the Hopper version
-  (4 Dec, 12:01) does not. The laptop file was kept, and the Hopper version is
-  saved beside it as cut_lines.hopper_2026-12-10.py. Which one the OCR runs
-  used is not checked yet.
+- cut_lines.py (settled 16 Dec 2026): every OCR run used the Hopper version
+  (4 Dec, 12:01:04, no "one band height" rule). The laptop draft with that
+  rule (12:02:55) was never copied to Hopper or tested; it is kept as
+  scripts/ocr/cut_lines.band_rule_never_used_2026-12-04.py, and
+  scripts/ocr/cut_lines.py on the laptop is now the version that was used.
