@@ -196,6 +196,10 @@ HISTORY
   are skipped); log logs/download_up_vidhansabha_resume_2026-12-17.log.
 - Hindi scripts, README, survey and this file committed and pushed to
   GitHub (commit e9e6094). Data, models and logs stay out of git.
+- The hand-check page (data/ocr/parliament_test/check.html) copied to
+  hand_check/parliament_test_lines.html and pushed (commit e0a6f80), so it
+  can be downloaded from GitHub. The saved result goes back to
+  data/ocr/parliament_test/ for build_test_set.py.
 
 WHAT IS NEXT
 1. A person checks the 320 test lines (check.html); then build_test_set.py.
