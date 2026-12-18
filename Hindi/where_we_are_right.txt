@@ -194,6 +194,12 @@ HISTORY
   connections wrote the same file); the logs mark 57 sitting days as
   incomplete. Restarted on the laptop with one connection (saved pages
   are skipped); log logs/download_up_vidhansabha_resume_2026-12-17.log.
+- The rerun ended the same day: nothing more could be fetched. All 1,426
+  sitting days are there: 1,397 complete, 29 with pages the site itself
+  does not have (it answers 404). 134,315 pages saved (90 GB). Apart from
+  the blank pages at the end of a day, 186 pages are missing; the worst
+  is 1961_1_219_6, where the site has none of its 94 pages. The download
+  is finished.
 - Hindi scripts, README, survey and this file committed and pushed to
   GitHub (commit e9e6094). Data, models and logs stay out of git.
 - The hand-check page (data/ocr/parliament_test/check.html) copied to
@@ -215,8 +221,7 @@ WHAT IS NEXT
 5. Your decision on the tokenizer and the model.
 
 NOT DONE
-- UP download: check that every sitting day is complete after the rerun,
-  then copy the scans to Hopper.
+- UP scans: not yet copied to Hopper (90 GB).
 
 WHERE THE FILES ARE
 - Laptop: ~/Desktop/Research/CS 795/Hindi/
