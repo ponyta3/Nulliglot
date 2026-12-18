@@ -50,11 +50,21 @@ corpus; it is recorded here because it was checked.
 
 | Source | Documents | Paragraphs | Hindi words | Words not in Devanagari |
 |---|---|---|---|---|
-| Hindi Wikipedia | 79,679 articles | 752,454 | 34,212,947 | 0.34% |
-| Hindi Wikisource | 239 books | 140,918 | 7,509,835 | 0.04% |
-| pmindia.gov.in speeches given in Hindi, 2014 to 2026 | 1,617 speeches | 50,965 | 3,541,213 | 1.86% |
-| Hindi Samay, 11 writers who died in 1965 or earlier | 181 works | 71,542 | 2,729,639 | 0.04% |
-| Total | 81,716 | 1,015,879 | 47,993,634 | 0.39% |
+| Hindi Wikipedia | 79,679 articles | 750,948 | 34,199,897 | 0.33% |
+| Hindi Wikisource | 234 books | 136,987 | 7,283,888 | 0.04% |
+| pmindia.gov.in speeches given in Hindi, 2014 to 2026 | 1,616 speeches | 39,214 | 1,856,806 | 0.12% |
+| Hindi Samay, 11 writers who died in 1965 or earlier | 182 works | 73,990 | 2,856,067 | 0.04% |
+| Total | 81,711 | 1,001,139 | 46,196,658 | 0.26% |
+
+Counts as of 11 December 2026, after the validation report of 10 December (`survey/validation.md`): three Wikisource
+items removed (a 2023 criminal judgment naming accused and witnesses, a university syllabus, a book whose typed text is
+uncorrected OCR), one long poem removed from Hindi Samay, and the small repairs of `scripts/corpus_fixes.py` applied
+(counts in `data/final/postfilter_stats.tsv`; the report on the repaired text is `survey/validation_after_fixes.md`).
+Then, by the user's decisions of 11 December: two Wikisource books with stretches of uncorrected OCR removed
+(कायाकल्प, आँधी; Hindi Samay's typed copy of कायाकल्प now stands in their place), the poem put back (verse is not
+excluded from Hindi Samay), and every pmindia paragraph with an English word in Latin letters dropped (names, acronyms
+and numbers may stay; word list `survey/exclusions/pmindia_latin_words.tsv`): 11,572 paragraphs, 1,683,950 words.
+Before all this: 47,993,634 words.
 
 The two sources worked on on 7 December 2026 (the second was taken out again the same day):
 

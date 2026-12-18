@@ -28,7 +28,7 @@ See `../README.md` for the counts after duplicate removal.
 | Hindi Wikisource (dump of 1 Dec 2026) | public domain (authors dead by 1965), a few books released by their authors | proofread and validated scan pages only (80,375 of 178,247 pages), grouped into books | raw OCR pages; 105 books with a translator or source notes (Gandhi's collected works alone are 45 volumes, about 8.5M words, translated from English and Gujarati and still a government copyright for volumes printed after 1965); 89 more books found by reading the list: unmarked translations, authors who died after 1965, editions of Braj and Awadhi verse; dictionaries |
 | pmindia.gov.in speeches, 2014 to 2026 (downloaded 7 Dec 2026) | site policy: "may be reproduced free of charge ... reproduced accurately ... source must be prominently acknowledged"; accepted by the user 7 Dec 2026; silent on commercial use | 1,681 of 2,250 speech pages: those with a form of address used before a Hindi-speaking audience | 499 speeches whose original language is not shown (summits, visits abroad); 45 with a note that all or part was in Gujarati; the embedded social-media posts; press releases (not downloaded) |
 | Hindi Wikipedia (dump of 1 Dec 2026) | CC BY-SA 4.0 from the authors | 83,226 of 176,320 articles | 14,668 made with the translation tool; 14,334 created by bots; 35,302 written from a shared sentence pattern (villages, stations); 1,212 with a translation, not-Hindi or copy notice; year, date and list pages; pages under 30 words; inside kept pages the reference sections, lists, tables, formulas and non-Hindi paragraphs |
-| Hindi Samay (hindisamay.com), downloaded 8 Dec 2026 | public domain: writers who died in 1965 or earlier, by the years on the site's writer pages (our own check; the site has no open licence) | 216 of 322 works by 11 Hindi writers, 4.55M words; 181 works and 2.73M words after duplicate removal (Wikisource holds many of the same texts) | works with a translator named; translations made by these writers and four damaged collected-works volumes (hand list `exclusions/hindisamay_flags.tsv`); works with impossible letter sequences in more than 0.3% of the words; verse; works under 100 words (about 50 are PDF only); 17 works the site fails to serve; all other writers (only 37 of 2,034 writer pages give a death year) |
+| Hindi Samay (hindisamay.com), downloaded 8 Dec 2026 | public domain: writers who died in 1965 or earlier, by the years on the site's writer pages (our own check; the site has no open licence) | 216 of 322 works by 11 Hindi writers, 4.55M words; 181 works and 2.73M words after duplicate removal (Wikisource holds many of the same texts) | works with a translator named; translations made by these writers and four damaged collected-works volumes (hand list `exclusions/hindisamay_flags.tsv`); works with impossible letter sequences in more than 0.3% of the words; works under 100 words (about 50 are PDF only); 17 works the site fails to serve; all other writers (only 37 of 2,034 writer pages give a death year) |
 
 ## Cleaned and counted, left out
 
@@ -78,3 +78,34 @@ Open Data Licence (it covers datasets on data.gov.in, not website prose, as far 
 - Wikisource books were judged by title, author and index data, not by reading each book.
 - Nobody has read a random sample of the final text in full; the checks are by script and
   by spot reading.
+
+## Search of 11 December 2026 (asked: about 20M more words not yet in the corpus)
+
+Checked from the laptop. Many state sites do not answer from this network (mpinfo.org,
+dprcg.gov.in, dipr.rajasthan.gov.in, himachalpr.gov.in, prharyana.gov.in, the Rajasthan,
+Jharkhand and Himachal Pradesh assembly sites); they stay unchecked.
+
+### Passes on licence, needs the Hindi-only reader: Uttar Pradesh Vidhan Sabha proceedings, 1947 to 1965
+
+| Point | Finding |
+|---|---|
+| Source | upvidhansabhaproceedings.gov.in, the Assembly's own digitised proceedings (1887 to 2025). One "book" of page pictures per sitting day. |
+| Licence basis | Public domain by age: a government work is protected for 60 years from publication, so proceedings printed in 1965 or earlier are free in 2026. Same basis as the Lok Sabha debates of 1952 to 1965. Later years are not taken. |
+| Size | 1,426 sitting days for 1947 to 1965 (list of the site, 11 Dec 2026). Sample of 3 sitting days a year: about 95 pages a day, about 135,600 pages in all. Two random pages of each sampled day read with the stock Hindi-only Tesseract model: about 500 Hindi words a page. Estimate: about 67M Hindi words before any filter (1947 to 1949 about 7M, 1950 to 1965 about 60M). The OCR filter will keep only a part of this. |
+| Language | Hindi in Devanagari, one column. Not Hindi and English side by side as in the Lok Sabha debates. Urdu or English speeches of the first years were not counted separately. |
+| Text | None. The site's search covers headings and speaker names typed by hand; the viewer's text file is empty for the sampled book. The pages must be read by OCR. |
+| Scans | Two sizes: 1891 x 2877 (about 230 dpi) and 5253 x 7992 (about 600 dpi). Clean print, far better than the Lok Sabha scans (about 144 dpi). |
+| Condition 5 | Fails with the stock Hindi-only Tesseract model: 17.9% of the words of three or more letters on the sampled pages are not in the word list of the cleaned corpus (words seen three times or more in Wikisource, Hindi Samay and 30,000 Wikipedia articles). The print uses the old letter forms (अ printed like श्र), the same cause as for the Lok Sabha pages. One page read at 600 dpi shows the same kind of errors. Nothing is taken until our own Hindi-only readers pass a hand-checked test on these pages. |
+| Privacy | Speeches and questions of members and ministers in their public role, as in the Lok Sabha debates. |
+| Download | `scripts/ocr/download_up_vidhansabha.py` (pages already saved are skipped). About 88 GB at the smaller size. Started on the laptop on 11 Dec 2026 into `data/raw/up_vidhansabha/` (two connections: 1965 back to 1957, and 1956 back to 1947); about one page every 3 to 4 seconds per connection, so about 3 days. |
+
+### Checked and failed on 11 December 2026
+
+| Source | Condition |
+|---|---|
+| Uttarakhand information department (uttarainformation.gov.in), press releases written in Hindi | 8: its policy allows reproduction only "after taking proper permission by sending a mail" (read on the site) |
+| Uttar Pradesh information department (information.up.gov.in) | 8: permission by mail and no commercial use (from a search result; the site answered with an error) |
+| Bihar Vidhan Sabha proceedings (vidhansabha.bihar.gov.in, 331 sitting days as PDF, 2016 to 2026) | 8: "All copyrights are reserved"; reuse without permission only for non-commercial research, private study, criticism, review and news reporting (read on the site) |
+| Madhya Pradesh Vidhan Sabha proceedings (mpvidhansabha.nic.in, daily HTML and PDF) | 8: no reuse policy on the site |
+| Open-access journals in Hindi | The journal directory DOAJ lists six journals with Hindi; three are CC BY (Dev Sanskriti, Yagya Research, Prachi Prajna, already known, under 1M words together), the other three are non-commercial |
+| LORELEI Hindi language pack (LDC2025T12, 26M words), EKA pre-training corpus, HindMonoCorp | 6, 8, 9: forum and social text, paid or non-commercial licences, web crawls |

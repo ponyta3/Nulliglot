@@ -1,0 +1,251 @@
+HINDI BASE MODEL: WHERE WE ARE
+Written on 10 December 2026. Details are in README.md and survey/sources.md.
+
+WHAT THIS PROJECT IS
+A Hindi-only base model, to be trained from scratch under the 14 corpus
+conditions (written out in README.md). Target: about 120M words.
+
+WHERE WE ARE RIGHT NOW
+- The corpus is 46,196,658 words (46.2M), which is 38% of the 120M target.
+- No tokenizer and no model has been built. Nothing is built until you say so.
+- The Parliament OCR route is started on Hopper but no Parliament text has been
+  taken yet. It is the only known way to add a large amount (about 13M words).
+- Running on Hopper on 10 Dec 2026: job 4318875 "hi_ws_pages" (2 days 5 hours
+  in). It fetches proofread Hindi Wikisource page pictures with their typed
+  text into data/ocr/wikisource_pages/. These are the training pages for our
+  own Hindi-only OCR readers.
+- The second job, 4318851 "hi_parl_dl" (Lok Sabha scans 1952 to 1965 into
+  data/raw/parliament/), is no longer in the queue.
+
+WHAT IS IN THE CORPUS
+- Hindi Wikipedia and Hindi Wikisource: 41.7M words together when first built.
+- pmindia.gov.in speeches (only speeches with a Hindi form of address, because
+  the site does not mark translations).
+- Hindi Samay: 11 public-domain writers (died in 1965 or earlier), 181 works,
+  2,729,639 words after duplicate removal.
+scripts/build_corpus.sh rebuilds everything.
+
+HISTORY
+7 Dec 2026
+- You started the project: folder "Hindi", under the 14 conditions.
+- The four sources you pasted (hiTenTen17, COSH, IndicCorp Hindi, Hindi Legal
+  Documents Corpus) fail the conditions and were not downloaded.
+- Wikipedia and Wikisource downloaded and cleaned: 41.7M words. Wikibooks and
+  Wikiversity were cleaned, counted and left out.
+- Pointed out to you: Hindi fails condition 13 (it has many NLP papers).
+- You accepted the pmindia.gov.in reuse wording, the Allahabad High Court
+  judgments and the Parliament debates of 1952 to 1965. Corpus: 47.3M words.
+- Evening: you dropped the Allahabad High Court orders because they name
+  accused persons, victims and witnesses. Corpus: 45.3M words.
+- Parliament debates were tested on 139 random records (1,151 pages) with the
+  stock Hindi-only Tesseract reader: about 13M Hindi words are there, but about
+  10% of the words come out wrong. That fails condition 5, so none was taken.
+8 Dec 2026
+- Hindi Samay added (2.73M words). Corpus: 48.0M words.
+- Alt News Hindi checked and left out: 4,872 of 5,189 posts are versions of
+  English posts (condition 4).
+- You approved the Parliament OCR route on Hopper and both download jobs.
+  Three fixes to the download scripts followed (slower Wikisource requests
+  after HTTP 429, a record without a name no longer stops the download).
+
+10 Dec 2026 (night)
+- Parliament download: the resubmitted job 4324185 ran through to 1965
+  (12,461 files, 27 GB). Whether 1952 and 1953 are complete is not checked.
+- Wikisource page pictures: from Hopper, Wikimedia refused most requests
+  (HTTP 429); 2,706 of 13,575 pictures in 2.3 days. The same requests are
+  served from the laptop, so the missing 10,869 pictures are now fetched on
+  the laptop (scripts/ocr/fetch_missing_pictures.py, started 23:13, about
+  4 seconds a picture, log in logs/fetch_missing_pictures_laptop.log). The
+  request header names the GitHub repo as contact.
+  Hopper job 4318875 was left running; it ends by its 3-day limit on 11 Dec.
+- Line cutting and pairing written and run on the laptop:
+  scripts/ocr/cut_lines.py (the Telugu cutter; one rule changed: a mark
+  between two lines goes to the nearer line), scripts/ocr/ocr_common.py,
+  scripts/ocr/make_lines.py (rules are in its first lines).
+  On the 2,770 pages fetched so far: 69,828 lines cut, 35,723 accepted for
+  training (1.98M letters, from 457 books). Another 7,719 lines differ from
+  the guide reading by 15% to 25% of letters; they are kept aside, to be
+  judged again by our own readers. Output: data/ocr/lines/wikisource/
+  (one file per book, laptop only).
+  Hand check of 14 accepted lines at the looser 25% limit: 12 right, 2 wrong
+  (both above 15%), which is why the limit is 15%.
+
+11 Dec 2026 (after midnight)
+- You said: go ahead with steps 1 to 10, in parallel where possible.
+- Parliament scans: 1952 (517 files) and 1953 (731 files) are there; all 14
+  years are complete (12,461 files).
+- Reader training set up on Hopper: scripts/ocr/prep_lines.py and
+  train_ocr.py (Hindi versions of the Telugu scripts; real lines only, no
+  rendered lines), train_ocr.slurm, prep_lines.slurm. The 35,723 lines were
+  copied to /scratch/pgopalan/Hindi/data/ocr/lines/.
+- Pilot training on those lines (jobs 4353557 reader A, 4353558 reader B,
+  20,000 steps each, runs a0_pilot and b0_pilot). At step 4,000 on 189 lines
+  of books not used in training: reader A 1.56% of letters and 8.3% of words
+  wrong, reader B 3.06% and 12.2%. The typed text itself has some mistakes,
+  so the true figures are somewhat lower. This is a pilot, not the result.
+- Parliament test lines: scripts/ocr/sample_parliament_lines.py drew 600
+  random pages (50,020 lines; 2,695 of them Hindi, 5.4%) and picked 320
+  Hindi lines from 135 pages, all years. The page to check them by hand is
+  data/ocr/parliament_test/check.html. A PERSON HAS TO CHECK THEM: under the
+  single-language rule no model may write the test text.
+  scripts/ocr/build_test_set.py turns the saved result into the test file.
+  About 8% of the Hindi lines are cut across both columns of the page and
+  will be lost at reading time; the cutter was not changed for this.
+- Corpus validation report done: survey/validation.md (judgments first),
+  survey/validation_notes.md, survey/validation/, scripts/corpus_validate.py.
+  Nothing in the corpus was changed. Main defects found:
+    1. Wikisource books marked proofread that hold uncorrected OCR:
+       ws_00179 (37,968 words) throughout; parts of ws_00089 and ws_00049.
+    2. ws_00013 (14,376 words): a 2020 criminal court judgment naming accused
+       and witnesses (the reason the Allahabad orders were dropped);
+       ws_00019 is a university syllabus.
+    3. English words in Latin letters in pmindia: 66,883 words (1.85%).
+    4. Smaller: unneeded joiner characters (110,634), 1,377 line-end hyphens
+       left in Wikisource, about 11,900 pipe characters used as danda,
+       252 Wikipedia articles with mostly non-Hindi text (37,029 words),
+       a long poem in Hindi Samay (hs_590), page debris in pmindia.
+  Not checkable by script: machine-translated Wikipedia articles.
+
+11 Dec 2026 (morning)
+- Laptop download finished at about 09:00: all 13,575 page pictures are
+  there (10,869 fetched overnight, none failed). Hopper job 4318875 ended at
+  its time limit.
+- Pilot readers finished (20,000 steps): reader A about 1.6% of letters and
+  8 to 9% of words wrong, reader B about 2.7% and 11%, on 189 lines of
+  unseen books; no gain after step 4,000. Cause not yet examined.
+- make_lines.py on the full set: 13,546 pages, 371,429 lines cut, 224,621
+  accepted (12.45M letters, 457 books); 46,361 more set aside (15% to 25%).
+  Copied to Hopper (9.4 GB).
+- prep_lines on Hopper (job 4357313): 215,178 training lines from 436
+  books, 9,443 validation lines from 21 books; 104 characters, 1,226
+  written syllables.
+- Full training submitted: job 4357314 reader A (run a1), job 4357315
+  reader B (run b1), 120,000 steps each, 24-hour limit. Results in
+  /scratch/pgopalan/Hindi/models/ocr/a1 and b1.
+
+11 Dec 2026 (afternoon and evening)
+- You asked whether the training on Hopper is pre-training: no. It trains
+  the two OCR readers only. No tokenizer and no base model exist.
+- You said: remove ws_00013 (court judgment with named persons), ws_00019
+  (syllabus) and ws_00179 (uncorrected OCR) from the corpus, and fix the
+  smaller defects of the validation report.
+- Done. Corpus: 47,922,518 words (before 47,993,634).
+    the three Wikisource items           -49,489 words
+    poem hs_590 (Hindi Samay)             -6,721 words
+    quoted verse that is not Hindi,
+      1,491 paragraphs in Wikipedia      -10,285 words
+    15 paragraphs with lost characters    -2,765 words
+    line-end hyphens joined (1,399), pmindia page debris (179 lines): the
+      rest of the difference
+  Changed without changing the count: 109,863 joiners removed; 8,409 pipes
+  and 505 Latin l or I and 57 Bengali marks turned into the danda; 2,912
+  doubled vowel signs; 2,445 quote marks; 600 reference numbers; औऱ 194
+  times; 20 paragraphs put into NFC.
+  Rules: scripts/corpus_fixes.py. Counts: data/final/postfilter_stats.tsv.
+  Report on the repaired text: survey/validation_after_fixes.md.
+- Not done on purpose: the 252 Wikipedia articles with few function words
+  were NOT dropped (most are Hindi articles with lists of names); ॅ after
+  a vowel sign is left (काॅलेज is कॉलेज but यहाॅ is यहाँ).
+- Open: ws_00089 and ws_00049 (partly uncorrected OCR); 26 more poems in
+  Hindi Samay (about 221,000 words; the source list says verse was left
+  out, the cleaner kept them); English words in pmindia (1.86%).
+- Hopper login from the laptop expired during a sleep at about 13:15; the
+  readers could not be checked after 12:24 (reader A then at step 30,000:
+  1.09% of letters, 5.8% of words wrong; reader B still in the queue).
+
+11 to 12 Dec 2026 (night)
+- You accepted my recommendations: ws_00089 (कायाकल्प) and ws_00049 (आँधी)
+  removed for uncorrected OCR; the poem hs_590 put back and the note
+  "verse left out" removed from survey/sources.md.
+- You decided to be strict on pmindia: every paragraph with an English
+  word in Latin letters is dropped, not the whole speech; brand names,
+  country names and the like, and numbers, may stay. Rule in
+  scripts/corpus_fixes.py; which Latin word is a name is in
+  survey/exclusions/pmindia_latin_words.tsv (made by rule by
+  scripts/pmindia_latin_words.py, can be corrected by hand). 11,572
+  paragraphs and 1,683,950 words dropped; pmindia is now 1,856,806 words.
+  Names built from English words (Digital India) count as English.
+- Hindi Samay's typed copy of कायाकल्प (no OCR markers) and two works of
+  Prasad now stand in the place of the removed Wikisource text.
+- Corpus: 46,196,658 words.
+    wikipedia 34,199,897 / wikisource 7,283,888 / hindisamay 2,856,067 /
+    pmindia 1,856,806
+- OCR readers finished: reader A (a1) best 1.08% letters, 5.7% words
+  wrong; reader B (b1) best 1.43% and 7.0%. Both together (agreement test,
+  job 4370312, with b1 at step 92,500) agree on 68% of validation lines;
+  on those 3.5% of words differ from the typed text, partly because the
+  typed text has mistakes. The Parliament test lines are not checked yet.
+
+16 Dec 2026
+- Agreement test with the final reader B (job 4376913, a1 step 55,000,
+  b1 step 107,500): both agree on 68.8% of 4,000 validation lines; on
+  those 0.63% of letters and 3.63% of words differ from the typed text
+  (77.7% of lines exact). Results: models/ocr/agree_a1_b1/.
+- Laptop and Hopper synced both ways (newer file wins, nothing deleted).
+  Hopper -> laptop: hopper/backup_from_hopper.sh Hindi (models, logs,
+  final index); laptop -> hopper: hopper/sync_to_hopper.sh Hindi (corpus,
+  clean text, repairs, survey, scans downloaded on the laptop). Replaced
+  files: _laptop_files_replaced_2026-12-10/ on the laptop,
+  _hopper_files_replaced_2026-12-16/ on Hopper.
+
+WHAT IS NEXT
+1. A person checks the 320 test lines (check.html); then build_test_set.py.
+2. Judge the set-aside lines (15% to 25%) again with our own readers.
+3. Accuracy test on the checked Parliament lines. Text is taken only if it
+   meets the bar of condition 5 (about 1 wrong word in 30 or better).
+4. If it passes: read all Parliament scans, keep lines both readers agree
+   on, clean, add to the corpus.
+5. Your decision on the tokenizer and the model.
+
+NOT DONE
+- Nothing is committed to GitHub yet.
+
+WHERE THE FILES ARE
+- Laptop: ~/Desktop/Research/CS 795/Hindi/
+- Hopper: /scratch/pgopalan/Hindi/
+- GitHub: Hindi/ in ponyta3/Nulliglot (scripts, README and survey only; data
+  stays out of git)
+
+BACKUP OF 10 DEC 2026 (HOPPER TO LAPTOP)
+- Everything in /scratch/pgopalan/Hindi/ was copied to this folder: 28,433
+  files, 30.5 GB.
+    data/raw/parliament/        27 GB   Lok Sabha scans 1952 to 1965
+                                        (12,461 files)
+    data/ocr/wikisource_pages/  1.3 GB  page pictures with typed text
+                                        (15,971 files so far)
+    logs/, scripts/, survey/
+- The corpus itself (data/clean/, data/final/, the other raw downloads) was
+  built on the laptop and was already here. Hopper does not hold it.
+- Job 4318875 "hi_ws_pages" was still writing page pictures when the copy was
+  made. Run one more copy after it ends to get the rest.
+- One laptop file was replaced by a newer one: the log of that job. The old
+  copy is in _laptop_files_replaced_2026-12-10/.
+- Top-up at 20:03 on 10 Dec: 312 more files (202 MB). The job was still
+  running, so one more copy is needed after it ends:
+      bash hopper/backup_from_hopper.sh Hindi
+
+NEW SOURCE FOUND ON 11 DEC 2026: UTTAR PRADESH VIDHAN SABHA PROCEEDINGS
+- You asked for about 20M more Hindi words that are not in the corpus.
+- Found: the proceedings of the Uttar Pradesh assembly, 1947 to 1965, on the
+  Assembly's own site (upvidhansabhaproceedings.gov.in). Public domain by age
+  (government work, 60 years from publication), the same basis as the Lok
+  Sabha debates of 1952 to 1965.
+- Size: 1,426 sitting days, about 135,600 pages, about 67M Hindi words before
+  any filter (estimate from a sample of 3 sitting days a year).
+- The pages are clean, one column, all Hindi. Much better than the Lok Sabha
+  scans.
+- There is no text, only page pictures. The stock Hindi-only reader gets
+  about 1 word in 6 wrong on them (old letter forms), so nothing counts as
+  corpus text yet. It needs our own Hindi-only readers and a hand-checked
+  test, the same route as for Parliament.
+- The download of the page pictures started on the laptop on 11 Dec 2026:
+  data/raw/up_vidhansabha/ (about 88 GB, about 3 days). Logs:
+  logs/download_up_vidhansabha.log and logs/download_up_vidhansabha_1947_1956.log.
+  If it stops (laptop off), start it again; saved pages are skipped:
+      python3 scripts/ocr/download_up_vidhansabha.py data/raw/up_vidhansabha
+- Other sources checked that day failed (state press sites that need
+  permission, Bihar and Madhya Pradesh assembly sites, journals). They are
+  listed at the end of survey/sources.md.
+- 11 Dec 2026, 21:18: a third download connection was added at your request
+  (1947 to 1951, then 1957 to 1960; log logs/download_up_vidhansabha_third.log).
+  With three connections the download should take about 2 days.

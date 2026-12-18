@@ -25,7 +25,8 @@ Method
      documents that share text with its document, or earlier in the same document. Units with
      fewer than 20 sequences are never dropped by this step.
   4. Post-filters, each listed in POSTFILTERS with its reason and counted in
-     postfilter_stats.tsv.
+     postfilter_stats.tsv. The repairs of corpus_fixes.py are among them; one of them (line-end
+     hyphens) uses the word counts of the whole selection, which are taken in step 1.
 Output
   <final_dir>/<source>/<doc>.txt   one file per document, paragraphs separated by an empty line
   <final_dir>/dedup_stats.tsv      per source: documents and words before, removed, after
@@ -38,6 +39,7 @@ Deterministic: files are read in sorted order and no Python hash() of a string i
 import argparse, collections, csv, glob, hashlib, os, re, sys, unicodedata
 import numpy as np
 from textutil import DEVW as KAW
+import corpus_fixes
 
 K, MIN_SHARED, MIN_SEQ, UNIT_WORDS, MAX_DOCS = 5, 10, 20, 60, 40
 EMPTY = np.zeros(0, np.uint64)
@@ -75,7 +77,7 @@ def invisible_characters(p, count):
 POSTFILTERS = [
     ("invisible and private-use characters", None, invisible_characters,
      "not text; fixed once here for every source"),
-]
+] + corpus_fixes.FILTERS          # repairs found by the validation report of 10 Dec 2026; rules in corpus_fixes.py
 
 _wid = {}
 def word_ids(words):
@@ -183,8 +185,10 @@ def main():
     assert max(names.values()) == 1, "two documents with the same name in one source"
 
     # ---- units and sequences
+    vocab = collections.Counter()
     for x in docs:
         pw = [KAW.findall(p) for p in x.paras]
+        for w in pw: vocab.update(w)
         x.units, cur, n = [], [], 0
         for i, w in enumerate(pw):
             cur.append(i); n += len(w)
@@ -198,6 +202,7 @@ def main():
         x.key = hashlib.blake2b(" ".join(w for p in pw for w in p).encode("utf-8"), digest_size=16).digest()
         b = before[x.src]; b["docs"] += 1; b["words"] += x.nw
     _wid.clear()
+    corpus_fixes.VOCAB.update(vocab); del vocab
     docs.sort(key=lambda x: x.rank)
     print("documents", len(docs), "words", sum(x.nw for x in docs), flush=True)
 
