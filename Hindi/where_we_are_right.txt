@@ -200,6 +200,10 @@ HISTORY
   hand_check/parliament_test_lines.html and pushed (commit e0a6f80), so it
   can be downloaded from GitHub. The saved result goes back to
   data/ocr/parliament_test/ for build_test_set.py.
+- At your request GitHub Pages was turned on for the repository (branch
+  main, root, with .nojekyll), so a friend can open the page directly:
+  https://ponyta3.github.io/Nulliglot/Hindi/hand_check/parliament_test_lines.html
+  Every file in the public repository is now viewable as a web page too.
 
 WHAT IS NEXT
 1. A person checks the 320 test lines (check.html); then build_test_set.py.
