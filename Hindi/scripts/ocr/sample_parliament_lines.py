@@ -10,6 +10,14 @@ counts as Hindi when Tesseract's stock Hindi model reads it with a mean word con
 printed Hindi lines are not kept out of the test) and its reading has at least 4 letters, 6 in 10 of them
 Devanagari (this keeps out page numbers and short English words, which get a high confidence too). From every page at most --per-page Hindi lines are
 taken at random, and --lines of them are kept.
+Strict rule (17 Dec 2026, after English and two-column lines were found in the first draw): a line is also
+kept only when (1) its page was cut as two columns and the line is at most half the page wide (a wider line
+runs across both columns, and a page cut as one column is where Hindi and English stand side by side in one
+picture), (2) its reading has no Latin letter, no digit 0-9 and no character outside Devanagari, spaces and
+plain punctuation, and (3) no word mixes letters with digits other than Devanagari digits followed by a suffix
+(२८वीं). The reading of an English line by the Hindi model is junk such as "8€0प्रिंण। (4) 0०*", which (2) and
+(3) catch. Lines with numbers in 0-9 are lost to this rule; the test is stricter than it needs to be.
+The page is in Hindi, for the person who checks it.
 Writes
   <out_dir>/candidates.parquet   image (PNG, height 64), file, page, line, conf, draft (Tesseract's reading)
   <out_dir>/check.html           one page to check the lines by hand: each line picture with its draft in a
@@ -32,6 +40,17 @@ from ocr_common import norm_label
 
 def hindi_draft(t):
     L = regex.findall(r"\p{L}", t); return len(L) >= 4 and sum(bool(regex.match(r"\p{Devanagari}", x)) for x in L) >= 0.6 * len(L)
+
+PUNCT = set(" .,;:!?()-–—'\"‘’“”।॥")
+
+def strict_hindi(t):
+    """True when the reading is Devanagari, spaces and plain punctuation only, and no word mixes digits and letters."""
+    for ch in t:
+        if not (regex.match(r"\p{Devanagari}", ch) or ch in PUNCT): return False
+    for w in t.split():
+        dig = regex.findall(r"[०-९]", w); let = regex.findall(r"[^\W\d_]|\p{M}", w)
+        if dig and let and not regex.fullmatch(r"[०-९]+[^\W\d_\p{P}][\p{L}\p{M}]*\p{P}*", w): return False
+    return True
 
 def read_conf(images, tess):
     """Tesseract's Hindi reading of every line image: (mean word confidence, text)."""
@@ -61,27 +80,29 @@ def do_page(job):
         print("page failed", f, pn, repr(e)[:150], flush=True); return f, pn, -1, []
     rows = []
     for k, (L, (conf, text)) in enumerate(zip(lines, res)):
-        if conf < 50 or not hindi_draft(text): continue
+        if conf < 50 or not hindi_draft(text) or not strict_hindi(text): continue
+        if info["columns"] != 2 or (L["box"][2] - L["box"][0]) / pix.width > 0.5: continue
         buf = io.BytesIO(); L["image"].save(buf, "PNG")
         rows.append(dict(image=buf.getvalue(), file=f, page=pn, line=k, conf=conf, draft=text,
                          width_share=(L["box"][2] - L["box"][0]) / pix.width, columns=info["columns"]))
     return f, pn, len(lines), rows
 
-PAGE = """<!doctype html><meta charset="utf-8"><title>Hindi Parliament test lines</title>
+PAGE = """<!doctype html><meta charset="utf-8"><title>संसद की पंक्तियों की जाँच</title>
 <style>body{font:16px sans-serif;max-width:1500px;margin:20px auto}div.l{margin:18px 0;padding:8px;border:1px solid #bbb}
 img{display:block;height:64px;max-width:100%%;image-rendering:auto}input[type=text]{width:98%%;font-size:22px;margin-top:6px}
 .done{background:#e9f7e9}button{font-size:18px;padding:8px 16px}#bar{position:sticky;top:0;background:#fff;padding:8px;border-bottom:1px solid #999}</style>
-<div id="bar"><b>%d lines.</b> Correct the text so that it says exactly what is printed (same spelling, same marks, even if
-the print has a mistake). Tick <i>skip</i> if the picture is not one clean Hindi line. Tick <i>checked</i> when a line is done.
-Work is kept in this browser. <button onclick="save()">Save test_lines_checked.tsv</button> <span id="n"></span></div>
+<div id="bar"><b>%d पंक्तियाँ।</b> हर चित्र के नीचे के खाने में वही लिखिए जो चित्र में छपा है: वही वर्तनी, वही चिह्न, छपाई में
+भूल हो तो भी वैसा ही। किसी यंत्र या ऐप से पढ़वाइए नहीं, स्वयं टाइप कीजिए। अगर चित्र में एक साफ़ हिंदी पंक्ति नहीं है (कटी हुई,
+दो पंक्तियाँ, दूसरी भाषा, खाली) तो <i>छोड़ें</i> पर निशान लगाइए। पंक्ति पूरी होने पर <i>जाँच हो गई</i> पर निशान लगाइए। आपका काम
+इसी ब्राउज़र में सहेजा रहता है। <button onclick="save()">फ़ाइल सहेजें</button> <span id="n"></span></div>
 %s
 <script>
-const K="hi_parl_test_v1"; let st=JSON.parse(localStorage.getItem(K)||"{}");
+const K="hi_parl_test_v2"; let st=JSON.parse(localStorage.getItem(K)||"{}");
 document.querySelectorAll("div.l").forEach(d=>{const id=d.dataset.id,t=d.querySelector("input[type=text]"),[s,c]=d.querySelectorAll("input[type=checkbox]");
  if(st[id]){t.value=st[id].t;s.checked=st[id].s;c.checked=st[id].c} const up=()=>{st[id]={t:t.value,s:s.checked,c:c.checked};
  localStorage.setItem(K,JSON.stringify(st));d.classList.toggle("done",c.checked||s.checked);count()}; t.oninput=up;s.onchange=up;c.onchange=up;
  d.classList.toggle("done",c.checked||s.checked)});
-function count(){document.getElementById("n").textContent=document.querySelectorAll("div.l.done").length+" done"} count();
+function count(){document.getElementById("n").textContent=document.querySelectorAll("div.l.done").length+" पूरी"} count();
 function save(){let o="id\\tstatus\\ttext\\n";document.querySelectorAll("div.l").forEach(d=>{const t=d.querySelector("input[type=text]"),[s,c]=d.querySelectorAll("input[type=checkbox]");
  o+=d.dataset.id+"\\t"+(s.checked?"skip":c.checked?"checked":"open")+"\\t"+t.value.replace(/\\s+/g," ").trim()+"\\n"});
  const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([o],{type:"text/tab-separated-values"}));a.download="test_lines_checked.tsv";a.click()}
@@ -114,8 +135,8 @@ def main():
     for i, r in enumerate(picked): r["id"] = f"t{i:04d}"; r["file"] = os.path.relpath(r["file"], a.src)
     pq.write_table(pa.Table.from_pylist(picked), f"{a.out}/candidates.parquet")
     body = "\n".join(f'<div class="l" data-id="{r["id"]}"><img src="data:image/png;base64,{base64.b64encode(r["image"]).decode()}">'
-                     f'<input type="text" value="{html.escape(r["draft"], quote=True)}"> <label><input type="checkbox"> skip</label> '
-                     f'<label><input type="checkbox"> checked</label> <small>{r["id"]} · {html.escape(r["file"][4:8])}</small></div>' for r in picked)
+                     f'<input type="text" value="{html.escape(r["draft"], quote=True)}"> <label><input type="checkbox"> छोड़ें</label> '
+                     f'<label><input type="checkbox"> जाँच हो गई</label> <small>{r["id"]} · {html.escape(r["file"][4:8])}</small></div>' for r in picked)
     open(f"{a.out}/check.html", "w", encoding="utf-8").write(PAGE % (len(picked), body))
     c["lines picked"] = len(picked); c["pages the picked lines come from"] = len({(r["file"], r["page"]) for r in picked})
     print(json.dumps(c), flush=True); print("years:", sorted(collections.Counter(r["file"][4:8] for r in picked).items()), flush=True)

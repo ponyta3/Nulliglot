@@ -211,6 +211,14 @@ HISTORY
   https://ponyta3.github.io/Nulliglot/Hindi/hand_check/parliament_test_lines.html
   Every file in the public repository is now viewable as a web page too.
 
+- You stopped the hand check: the page held English lines and lines across
+  both columns. Test lines drawn again with a strict Hindi-only rule (see
+  README, "Rules added for Hindi"): 1,500 random pages, 5,376 lines passed,
+  320 picked from 169 pages, all years. Checked by script: no Latin letter,
+  no 0-9 digit, no other symbol, all from two-column pages. The page is now
+  in Hindi and replaces the old one at the same link. Old draw kept in
+  data/ocr/parliament_test_v1/.
+
 WHAT IS NEXT
 1. A person checks the 320 test lines (check.html); then build_test_set.py.
 2. Judge the set-aside lines (15% to 25%) again with our own readers.

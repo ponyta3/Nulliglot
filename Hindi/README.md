@@ -143,6 +143,20 @@ could add more, and the decision each one needs, are in `survey/sources.md`.
   others) are left out as not modern standard Hindi, the same choice as for Old Georgian.
 - Text is stored in Unicode NFC, so letters with a nukta (क़ ज़ ड़ ढ़ फ़) have one spelling.
 
+- Hand-checked OCR test lines (17 Dec 2026). The first draw of 320 Parliament test lines
+  held English print and lines cut across both columns (about 23 lines with Latin letters or
+  junk readings of English, about 95 under 90% Hindi words in the first reading). It was
+  replaced by a strict draw (`scripts/ocr/sample_parliament_lines.py`, seed 12, 1,500 pages):
+  a line is taken only from a page cut as two columns, at most half the page wide, and its
+  first reading has only Devanagari, spaces and plain punctuation (no Latin letter, no digit
+  0-9, no other symbol) and no word that mixes digits and letters (२८वीं is allowed). All
+  320 new lines pass these checks by script; they come from 169 pages of all 14 years.
+  Lines with 0-9 numbers are lost to the rule, so the test is stricter than needed. The
+  lines were screened by rule only, not by any model looking at the pictures (condition 2).
+  The checking page is in Hindi. The first draw is kept in `data/ocr/parliament_test_v1/`.
+  Hindi words of English origin written in Devanagari (प्वाइंट आफ आर्डर, वाकआउट) are Hindi
+  text and stay; condition 6 is about text in Latin letters.
+
 ## Scripts
 
 | Script | What it does |
