@@ -6,7 +6,7 @@ A Hindi-only base model, to be trained from scratch under the 14 corpus
 conditions (written out in README.md). Target: about 120M words.
 
 WHERE WE ARE RIGHT NOW
-- The corpus is 46,196,658 words (46.2M), which is 38% of the 120M target.
+- The corpus is 44,635,835 words (44.6M), which is 37% of the 120M target.
 - No tokenizer and no model has been built. Nothing is built until you say so.
 - The Parliament OCR route is started on Hopper but no Parliament text has been
   taken yet. It is the only known way to add a large amount (about 13M words).
@@ -218,6 +218,18 @@ HISTORY
   no 0-9 digit, no other symbol, all from two-column pages. The page is now
   in Hindi and replaces the old one at the same link. Old draw kept in
   data/ocr/parliament_test_v1/.
+
+- You said: drop English words from the corpus. Every paragraph with an
+  English word in Latin letters is now dropped in all four sources (the
+  pmindia rule of 11 Dec; names and numbers may stay). Corpus 44,635,835
+  words (was 46,196,658): Wikipedia -1,329,606, Wikisource -155,988,
+  Hindi Samay -75,207. English words written in Hindi letters (कोरम)
+  stay; reason in README. Old build: data/final_before_latin_rule_2026-12-17/.
+  Hopper still has the old data/final; it needs a sync.
+- English print still showed in the test lines (read as Hindi-looking
+  junk). Third draw with a corpus word rule: 320 lines from 157 pages, no
+  repeated line (8 left out: some pages are in the archive twice), every
+  line at least half corpus words. Page replaced at the same link.
 
 WHAT IS NEXT
 1. A person checks the 320 test lines (check.html); then build_test_set.py.

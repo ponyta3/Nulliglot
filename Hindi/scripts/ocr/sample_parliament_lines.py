@@ -17,6 +17,11 @@ picture), (2) its reading has no Latin letter, no digit 0-9 and no character out
 plain punctuation, and (3) no word mixes letters with digits other than Devanagari digits followed by a suffix
 (२८वीं). The reading of an English line by the Hindi model is junk such as "8€0प्रिंण। (4) 0०*", which (2) and
 (3) catch. Lines with numbers in 0-9 are lost to this rule; the test is stricter than it needs to be.
+Word rule (17 Dec 2026, second redraw, after English print read by the Hindi model as Hindi-looking junk such
+as "एणांटए." was still found): with --vocab (a word list of the Hindi corpus, word<TAB>count, words seen 5
+times or more are used), a line is kept only when its reading has 3 words or more, at least half of its words
+are corpus words, and at least 70% are when Tesseract's confidence is under 62. A word list, not a model
+(condition 2). Some badly printed Hindi lines are lost to it too.
 The page is in Hindi, for the person who checks it.
 Writes
   <out_dir>/candidates.parquet   image (PNG, height 64), file, page, line, conf, draft (Tesseract's reading)
@@ -70,6 +75,17 @@ def read_conf(images, tess):
             words[int(c[1]) - 1].append((float(c[10]), c[11]))
     return [(float(np.mean([c for c, _ in w])) if w else -1.0, norm_label(" ".join(t for _, t in w))) for w in words]
 
+VOCAB = set()
+def corpus_words(t, conf):
+    w = [x for x in regex.findall(r"\p{Devanagari}+", t) if not regex.fullmatch(r"[०-९।॥]+", x)]
+    if len(w) < 3: return False
+    sh = sum(x in VOCAB for x in w) / len(w)
+    return sh >= 0.5 and (conf >= 62 or sh >= 0.7)
+
+def init(vocab):
+    global VOCAB
+    if vocab: VOCAB = {l.split("\t")[0] for l in open(vocab, encoding="utf-8") if int(l.rstrip().split("\t")[1]) >= 5}
+
 def do_page(job):
     f, pn, tess = job
     try:
@@ -81,6 +97,7 @@ def do_page(job):
     rows = []
     for k, (L, (conf, text)) in enumerate(zip(lines, res)):
         if conf < 50 or not hindi_draft(text) or not strict_hindi(text): continue
+        if VOCAB and not corpus_words(text, conf): continue
         if info["columns"] != 2 or (L["box"][2] - L["box"][0]) / pix.width > 0.5: continue
         buf = io.BytesIO(); L["image"].save(buf, "PNG")
         rows.append(dict(image=buf.getvalue(), file=f, page=pn, line=k, conf=conf, draft=text,
@@ -97,7 +114,7 @@ img{display:block;height:64px;max-width:100%%;image-rendering:auto}input[type=te
 इसी ब्राउज़र में सहेजा रहता है। <button onclick="save()">फ़ाइल सहेजें</button> <span id="n"></span></div>
 %s
 <script>
-const K="hi_parl_test_v2"; let st=JSON.parse(localStorage.getItem(K)||"{}");
+const K="hi_parl_test_v3"; let st=JSON.parse(localStorage.getItem(K)||"{}");
 document.querySelectorAll("div.l").forEach(d=>{const id=d.dataset.id,t=d.querySelector("input[type=text]"),[s,c]=d.querySelectorAll("input[type=checkbox]");
  if(st[id]){t.value=st[id].t;s.checked=st[id].s;c.checked=st[id].c} const up=()=>{st[id]={t:t.value,s:s.checked,c:c.checked};
  localStorage.setItem(K,JSON.stringify(st));d.classList.toggle("done",c.checked||s.checked);count()}; t.oninput=up;s.onchange=up;c.onchange=up;
@@ -113,6 +130,7 @@ def main():
     ap.add_argument("src"); ap.add_argument("tessdata"); ap.add_argument("out")
     ap.add_argument("--pages", type=int, default=600); ap.add_argument("--per-page", type=int, default=3)
     ap.add_argument("--lines", type=int, default=320); ap.add_argument("--workers", type=int, default=8); ap.add_argument("--seed", type=int, default=11)
+    ap.add_argument("--vocab", default="")
     a = ap.parse_args()
     os.makedirs(a.out, exist_ok=True); rng = random.Random(a.seed)
     files = sorted(glob.glob(f"{a.src}/pdf/*/*.pdf")); jobs = []
@@ -120,7 +138,7 @@ def main():
         try: jobs.append((f, rng.randrange(len(pymupdf.open(f))), a.tessdata))
         except Exception: pass
     import multiprocessing as mp
-    with mp.Pool(a.workers) as pool: res = pool.map(do_page, jobs, chunksize=4)
+    with mp.Pool(a.workers, initializer=init, initargs=(a.vocab,)) as pool: res = pool.map(do_page, jobs, chunksize=4)
     picked = []; c = collections.Counter()
     with open(f"{a.out}/sample.tsv", "w", encoding="utf-8") as o:
         o.write("file\tpage\tlines\thindi_lines\n")
@@ -131,7 +149,11 @@ def main():
     allrows = [r for _, _, _, rows in res for r in rows]
     c["hindi lines wider than 0.6 of the page"] = sum(r["width_share"] > 0.6 for r in allrows)
     c["hindi lines on pages cut as one column"] = sum(r["columns"] == 1 for r in allrows)
-    rng.shuffle(picked); picked = picked[:a.lines]
+    rng.shuffle(picked)
+    seen = set(); uniq = []          # the archive holds some pages twice, under two records: one copy of a line
+    for r in picked:
+        if r["draft"] not in seen: seen.add(r["draft"]); uniq.append(r)
+    c["repeated lines left out"] = len(picked) - len(uniq); picked = uniq[:a.lines]
     for i, r in enumerate(picked): r["id"] = f"t{i:04d}"; r["file"] = os.path.relpath(r["file"], a.src)
     pq.write_table(pa.Table.from_pylist(picked), f"{a.out}/candidates.parquet")
     body = "\n".join(f'<div class="l" data-id="{r["id"]}"><img src="data:image/png;base64,{base64.b64encode(r["image"]).decode()}">'

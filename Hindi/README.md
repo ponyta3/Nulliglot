@@ -44,17 +44,31 @@ Hindi does not meet condition 13: it is one of the most studied languages in NLP
 condition is about the choice of language, not about any text, so it does not change the
 corpus; it is recorded here because it was checked.
 
-## The corpus on 8 December 2026
+## The corpus on 17 December 2026
 
-48.0 million Hindi words (a word is a run of Devanagari letters), after duplicate removal.
+44.6 million Hindi words (a word is a run of Devanagari letters), after duplicate removal.
 
 | Source | Documents | Paragraphs | Hindi words | Words not in Devanagari |
 |---|---|---|---|---|
-| Hindi Wikipedia | 79,679 articles | 750,948 | 34,199,897 | 0.33% |
-| Hindi Wikisource | 234 books | 136,987 | 7,283,888 | 0.04% |
-| pmindia.gov.in speeches given in Hindi, 2014 to 2026 | 1,616 speeches | 39,214 | 1,856,806 | 0.12% |
-| Hindi Samay, 11 writers who died in 1965 or earlier | 182 works | 73,990 | 2,856,067 | 0.04% |
-| Total | 81,711 | 1,001,139 | 46,196,658 | 0.26% |
+| Hindi Wikipedia | 79,671 articles | 738,061 | 32,870,291 | 0.21% |
+| Hindi Wikisource | 233 books | 136,283 | 7,127,900 | 0.01% |
+| pmindia.gov.in speeches given in Hindi, 2014 to 2026 | 1,616 speeches | 39,213 | 1,856,784 | 0.12% |
+| Hindi Samay, 11 writers who died in 1965 or earlier | 182 works | 73,622 | 2,780,860 | 0.00% |
+| Total | 81,702 | 987,179 | 44,635,835 | 0.16% |
+
+17 December 2026, user's decision ("drop those English words from the corpus"): the pmindia rule of 11 December is
+applied to every source. A paragraph with an English word in Latin letters is dropped; paragraphs whose only Latin
+words are names, acronyms or numbers stay (condition 3). The Latin words of all four sources are sorted into English
+words and names by `scripts/latin_words.py` (form and the macOS Webster word list, no model) into
+`survey/exclusions/latin_words.tsv`, which replaces `pmindia_latin_words.tsv`. Dropped: Wikipedia 12,887 paragraphs
+(1,329,606 words), Wikisource 704 (155,988), Hindi Samay 368 (75,207), pmindia 1 more paragraph. Before: 46,196,658
+words; the earlier build is kept on the laptop in `data/final_before_latin_rule_2026-12-17/`.
+Not dropped, on purpose: English words written in Devanagari (कोरम, क्लासेज, फ़िल्म). They are how Hindi is written,
+condition 6 is about text in Latin letters, cutting single words out of sentences would corrupt them (condition 5),
+and telling them apart from other Hindi words would need English knowledge or a multilingual model (condition 2).
+
+The table before 17 December: 46,196,658 words (Wikipedia 34,199,897; Wikisource 7,283,888; pmindia 1,856,806;
+Hindi Samay 2,856,067).
 
 Counts as of 11 December 2026, after the validation report of 10 December (`survey/validation.md`): three Wikisource
 items removed (a 2023 criminal judgment naming accused and witnesses, a university syllabus, a book whose typed text is
@@ -63,7 +77,7 @@ uncorrected OCR), one long poem removed from Hindi Samay, and the small repairs 
 Then, by the user's decisions of 11 December: two Wikisource books with stretches of uncorrected OCR removed
 (कायाकल्प, आँधी; Hindi Samay's typed copy of कायाकल्प now stands in their place), the poem put back (verse is not
 excluded from Hindi Samay), and every pmindia paragraph with an English word in Latin letters dropped (names, acronyms
-and numbers may stay; word list `survey/exclusions/pmindia_latin_words.tsv`): 11,572 paragraphs, 1,683,950 words.
+and numbers may stay; word list then `survey/exclusions/pmindia_latin_words.tsv`, since 17 December `latin_words.tsv`): 11,572 paragraphs, 1,683,950 words.
 Before all this: 47,993,634 words.
 
 The two sources worked on on 7 December 2026 (the second was taken out again the same day):
@@ -154,6 +168,12 @@ could add more, and the decision each one needs, are in `survey/sources.md`.
   Lines with 0-9 numbers are lost to the rule, so the test is stricter than needed. The
   lines were screened by rule only, not by any model looking at the pictures (condition 2).
   The checking page is in Hindi. The first draw is kept in `data/ocr/parliament_test_v1/`.
+  Second redraw the same day: English print was still read by the Hindi model as
+  Hindi-looking junk ("एणांटए.", "छाह्ट ०प."). Added word rule (`--vocab`): a line needs
+  3 words or more, at least half of them words of the Hindi corpus (seen 5 times or more in
+  `data/ocr/vocab/hindi_corpus_words.tsv`, made from the corpus of 17 December), and at
+  least 70% when Tesseract's confidence is under 62. The second draw is kept in
+  `data/ocr/parliament_test_v2/`.
   Hindi words of English origin written in Devanagari (प्वाइंट आफ आर्डर, वाकआउट) are Hindi
   text and stay; condition 6 is about text in Latin letters.
 
@@ -170,6 +190,7 @@ could add more, and the decision each one needs, are in `survey/sources.md`.
 | `download_allahabad.py`, `ocr_allahabad.py`, `clean_allahabad.py` | Not used in the corpus (source left out). Allahabad High Court orders in Hindi: selection from the metadata, PDFs, Hindi-only OCR, cleaning |
 | `download_hindisamay.py`, `clean_hindisamay.py` | Hindi Samay: writer pages, selection by death year, the works; translations, damaged and short works left out |
 | `download_altnews.py`, `altnews_twins.py` | Not used in the corpus (source left out). Alt News posts in Hindi and English, and the test for Hindi posts that have an English twin |
+| `latin_words.py` | sorts the Latin-letter words of the corpus into English words and names, for the English-paragraph rule in `corpus_fixes.py` |
 | `corpus_dedup.py`, `corpus_sources.tsv` | selection of sources and removal of repeated text |
 | `corpus_summary.py` | counts per source |
 | `textutil.py`, `wikitext.py` | shared: word counting, the script and language rules, markup removal |

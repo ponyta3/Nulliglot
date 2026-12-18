@@ -1,11 +1,12 @@
-"""Sort the Latin-letter words of the pmindia speeches into English words and names.
+"""Sort the Latin-letter words of the corpus into English words and names.
 
-    python pmindia_latin_words.py <clean_dir>/pmindia <english word list> <out.tsv>
+    python latin_words.py <english word list> <out.tsv> <clean_dir>/<source> [<clean_dir>/<source> ...]
 
-User's decision of 11 Dec 2026: a pmindia paragraph with an English word is left out of the corpus; brand names,
-country names and the like, and numbers, may stay. No model is used: a word is sorted by its form and by a plain
+User's decision of 11 Dec 2026 for pmindia, extended to every source on 17 Dec 2026: a paragraph with an
+English word in Latin letters is left out of the corpus; brand names, country names and the like, and
+numbers, may stay (condition 3). No model is used: a word is sorted by its form and by a plain
 word list (the Webster list that ships with macOS, /usr/share/dict/web2; only its lower-case entries are used).
-Writes <out.tsv> (survey/exclusions/pmindia_latin_words.tsv): word, count, class, rule. corpus_fixes.py reads this
+Writes <out.tsv> (survey/exclusions/latin_words.tsv): word, count, class, rule. corpus_fixes.py reads this
 file, so the list can be read and corrected by hand; a word that is not in the file counts as English.
 
   name     one letter, or a fragment of one or two letters next to a hyphen or apostrophe in the source (e, s);
@@ -21,7 +22,7 @@ this is the strict reading the user asked for.
 import collections, glob, re, sys
 from textutil import NUMERAL, OTHERW
 
-src, words, out = sys.argv[1:4]
+words, out, srcs = sys.argv[1], sys.argv[2], sys.argv[3:]
 low = {w for w in open(words, encoding="utf-8").read().split() if w.islower()}
 def in_dict(l):
     c = [l]
@@ -29,7 +30,7 @@ def in_dict(l):
         if l.endswith(suf): c.append(l[:len(l) - len(suf)] + rep)
     return any(len(x) > 1 and x in low for x in c)
 cnt = collections.Counter()
-for f in sorted(glob.glob(f"{src}/*.txt")):
+for f in sorted(f for src in srcs for f in glob.glob(f"{src}/**/*.txt", recursive=True)):
     cnt.update(t for t in OTHERW.findall(NUMERAL.sub("", open(f, encoding="utf-8").read())) if re.search("[A-Za-z]", t))
 # everyday words that the 1934 word list does not have, or has only with a capital
 EXTRA = set("""app apps online startup startups healthcare lifestyle fintech internet selfie cyber hackathon lockdown mindset
@@ -45,7 +46,7 @@ def sort(t):
     if t[0].islower(): return "english", "lower-case word"
     if in_dict(t.lower()): return "english", "dictionary word"
     if t.lower() in EXTRA: return "english", "modern word missing from the dictionary"
-    if cnt[t.lower()] >= 3 and cnt[t.lower()] >= 0.25 * cnt[t]: return "english", "its lower-case form is used in the speeches"
+    if cnt[t.lower()] >= 3 and cnt[t.lower()] >= 0.25 * cnt[t]: return "english", "its lower-case form is used in the corpus"
     return "name", "capitalised, not a dictionary word"
 with open(out, "w", encoding="utf-8") as o:
     o.write("word\tcount\tclass\trule\n")

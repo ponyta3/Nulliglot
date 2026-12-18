@@ -25,10 +25,11 @@ as it is and listed under "left alone" below.
                       character U+FFFD (a character lost in the source) is dropped.
   pmindia_debris      the site's heading "लोकप्रिय समाचार" and the press officers' initials
                       (डीएस/एसएच/एनएस, three parts or more) as a paragraph of their own are dropped; the typing error औऱ -> और.
-  pmindia_english     pmindia only; user's decision of 11 Dec 2026. A paragraph with an English word in Latin
-                      letters is dropped; the rest of the speech stays. Brand names, country names and the
-                      like (India, Google, GST) and numbers may stay. Which Latin word is a name is read from
-                      survey/exclusions/pmindia_latin_words.tsv (made by pmindia_latin_words.py by rule, and
+  latin_english       every source; user's decision of 11 Dec 2026 for pmindia, extended to all sources on
+                      17 Dec 2026. A paragraph with an English word in Latin letters is dropped; the rest of the
+                      document stays. Brand names, country names and the like (India, Google, GST) and numbers
+                      may stay (condition 3). Which Latin word is a name is read from
+                      survey/exclusions/latin_words.tsv (made by latin_words.py by rule over all sources, and
                       correctable by hand); a Latin word that is not in that list counts as English.
   verse_not_hindi     Wikipedia only. A paragraph that carries a verse mark (॥, ।। or ||), has 5 words
                       or more and almost no Hindi function words (under 8%) is a quoted verse in Sanskrit
@@ -36,7 +37,7 @@ as it is and listed under "left alone" below.
 
 Left alone (not certain enough for a rule): ॅ after a vowel sign (काॅलेज is कॉलेज, but यहाॅ is यहाँ); two
 different vowel signs in a row (हैा); verse quoted in the same paragraph as its Hindi meaning; lists of
-names; English words in Latin letters outside pmindia.
+names.
 """
 import csv, os, re, unicodedata
 from textutil import DEVW, HINDI_WORDS, NUMERAL, OTHERW
@@ -130,11 +131,11 @@ def pmindia_debris(p, count):
 
 _LATIN = re.compile("[A-Za-z]")
 _NAMES = None
-def pmindia_english(p, count):
+def latin_english(p, count):
     global _NAMES
     if not _LATIN.search(p): return p
     if _NAMES is None:
-        f = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "survey", "exclusions", "pmindia_latin_words.tsv")
+        f = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "survey", "exclusions", "latin_words.tsv")
         _NAMES = {r["word"] for r in csv.DictReader(open(f, encoding="utf-8"), delimiter="\t", quoting=csv.QUOTE_NONE) if r["class"] == "name"}
     lat = [t for t in OTHERW.findall(NUMERAL.sub("", p)) if _LATIN.search(t)]
     if any(t not in _NAMES for t in lat):
@@ -161,6 +162,6 @@ FILTERS = [
     ("template leftovers", ("wikisource",), markup_wikisource, "debris of broken templates"),
     ("link and reference leftovers", ("wikipedia",), markup_wikipedia, "debris of links and footnotes; lost characters"),
     ("quote marks and reference numbers", ("hindisamay",), markup_hindisamay, "two apostrophes typed as a double quote; footnote numbers"),
-    ("English words in pmindia", ("pmindia",), pmindia_english, "user's decision of 11 Dec 2026: no English words; names and numbers may stay"),
+    ("English words in Latin letters", None, latin_english, "user's decisions of 11 and 17 Dec 2026: no English words; names and numbers may stay"),
     ("page debris and a typing error", ("pmindia",), pmindia_debris, "site heading, press officers' initials, औऱ"),
 ]
