@@ -188,6 +188,15 @@ HISTORY
   files: _laptop_files_replaced_2026-12-10/ on the laptop,
   _hopper_files_replaced_2026-12-16/ on Hopper.
 
+17 Dec 2026
+- UP Vidhan Sabha download had stopped: 134,317 page files (90 GB),
+  1,445 sitting days on disk; one connection crashed on 13 Dec (two
+  connections wrote the same file); the logs mark 57 sitting days as
+  incomplete. Restarted on the laptop with one connection (saved pages
+  are skipped); log logs/download_up_vidhansabha_resume_2026-12-17.log.
+- Hindi scripts, README, survey and this file committed and pushed to
+  GitHub (commit e9e6094). Data, models and logs stay out of git.
+
 WHAT IS NEXT
 1. A person checks the 320 test lines (check.html); then build_test_set.py.
 2. Judge the set-aside lines (15% to 25%) again with our own readers.
@@ -198,7 +207,8 @@ WHAT IS NEXT
 5. Your decision on the tokenizer and the model.
 
 NOT DONE
-- Nothing is committed to GitHub yet.
+- UP download: check that every sitting day is complete after the rerun,
+  then copy the scans to Hopper.
 
 WHERE THE FILES ARE
 - Laptop: ~/Desktop/Research/CS 795/Hindi/
