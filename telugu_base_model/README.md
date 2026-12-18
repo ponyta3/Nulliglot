@@ -919,3 +919,12 @@ slices); changed in place with `scontrol update`, and in `pretrain.slurm` and
 `eval_by_source.slurm` for later runs. The 24-layer model fits on 40 GB: Tamil runs G and H ran
 on dgx001 (40 GB cards, 23.6 GB used). Results do not depend on the card.
 
+Time limits lowered, 17 December 20:55 (user's approval): after 6 hours in the queue (every A100
+in use; our jobs 144th and 151st of 224 by priority, fair share of the account 0.13), the limits
+were cut from 36 hours to what the jobs need, so Slurm can fit them into gaps (backfill): round 1
+runs 3 hours (about 1.5 hours of training each), baseline 12 hours (about 8). Slurm then gave
+start times for the first time: round 1's first run 17 Dec 22:00, baseline 18 Dec 03:48. A run that
+reaches its limit continues from its last checkpoint when submitted again. Training on the laptop
+was measured and not chosen: the M5 Max (40-core GPU) trains the 251M model at about 4,800 tokens
+per second against about 66,000 on an A100, so the baseline would take about 4 days.
+
