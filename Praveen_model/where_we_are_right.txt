@@ -34,5 +34,6 @@ Open questions for the user:
    source repository has no licence file; the user said on 2026-12-25 that there is no
    licence issue and the copy can go on GitHub, so it is in all four places. Not yet
    adapted or run.
-4. Brand names: keep a paragraph with one or two Latin-letter words, drop it above that?
+4. Settled (2026-12-25): brand-name rule: a paragraph with one or two Latin-letter
+   words is kept (treated as brand names); with more than two it is dropped.
 5. FLORES: remove matches from both dev and devtest?
