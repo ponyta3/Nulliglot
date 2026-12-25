@@ -10,3 +10,6 @@ Next: start the Tamil data work under those conditions.
 
 Models in this folder:
 - Tamil_model_new/ (created 2026-12-25; see its own where_we_are_right.txt)
+- Malayalam_model_new/ (created 2026-12-25)
+- Hindi_model_new/ (created 2026-12-25)
+- Urdu_model_new/ (created 2026-12-25)

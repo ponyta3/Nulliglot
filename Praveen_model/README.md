@@ -17,3 +17,5 @@ Language folders: `Tamil_model_new/`, `Malayalam_model_new/`, `Hindi_model_new/`
 - 2026-12-25: folder created in all four places. No data, tokenizer or model yet.
 - 2026-12-25: `Tamil_model_new/` added. From now on "Tamil" means that folder.
 - 2026-12-25: `CLAUDE.md` added with the corpus conditions for the new approach (the user's text).
+- 2026-12-25: `Malayalam_model_new/`, `Hindi_model_new/` and `Urdu_model_new/` added.
+- 2026-12-25: decided by the user: `CLAUDE.md` in this folder is the only rulebook for work inside `Praveen_model/` (the 14 conditions in the top-level file apply to the older folders only); condition 12 means machine-translated text and English words are filtered out, brand names and numbers are allowed, and the filter is the same for every language.
