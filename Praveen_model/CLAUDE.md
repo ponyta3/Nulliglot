@@ -17,7 +17,7 @@ to one language only are kept in that language's README, not here.
 7. Set vocab_size = 262144 and tie_word_embeddings = True
 8. Train 100M Gemma tokens per language, one pass over the data (no repeated epochs)
 9. The first four models are Tamil, Malayalam, Hindi and Urdu.
-10. Before training, remove any text not in the model’s own language (90% script check plus lang ID, use sth like Anjishnu’s run_mixed_language_audit.py to filter such text) and any FLORES test sentences, then train every language on exactly 100M randomly sampled Gemma tokens with same settings
+10. Before training, remove any text not in the model’s own language (90% script check plus lang ID, use sth like run_mixed_language_audit.py to filter such text) and any FLORES test sentences, then train every language on exactly 100M randomly sampled Gemma tokens with same settings
 11. checkpoint after every 500 steps
 12. Dont not use Machine Translated words filter it out or english words [except brand name] and numbers are allowed . you can filter that out. but be consistent, you’ll have to filter for all languages in the same way
 

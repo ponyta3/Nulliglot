@@ -18,11 +18,20 @@ Decided so far (2026-12-25): rulebook is CLAUDE.md in this folder; machine trans
 dropped at document level; English, wrong script and wrong language dropped at paragraph
 level; architecture approved (12 layers, hidden 512, context 512).
 
+Naming rule (user, 2026-12-25): refer to that script by its file name only, never by
+its author's name.
+
 Open questions for the user:
 1. Training values: 8,192 tokens per step, 12,207 steps, peak learning rate 4e-4,
    warm-up 600 steps, AdamW, weight decay 0.1. Proposed, not yet approved.
 2. Learning-rate test: three full runs on Tamil (2e-4, 4e-4, 8e-4) before the four
    real runs, or skip it. The user will answer later; ask again before any training.
-3. Language-ID tool: Anjishnu's run_mixed_language_audit.py (not in hand) or GlotLID.
+3. Settled (2026-12-25): the language-ID tool is fastText lid.176, the method of
+   run_mixed_language_audit.py. An unchanged copy of that script and its config is in
+   external/mixed_language_audit/ (from github.com/iamshnoo/bli, commit 5e4aeabacc).
+   It only audits (does not remove text) and covers none of our four languages, so our
+   own filter script in scripts/ re-implements the method for every paragraph. The
+   source repository has no licence, so the copy stays off GitHub (laptop and Hopper
+   only). Not yet adapted or run.
 4. Brand names: keep a paragraph with one or two Latin-letter words, drop it above that?
 5. FLORES: remove matches from both dev and devtest?
