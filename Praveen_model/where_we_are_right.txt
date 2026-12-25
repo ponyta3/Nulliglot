@@ -1,0 +1,7 @@
+Praveen_model: where we are right now
+Last updated: 2026-12-25
+
+Status: folder created on the laptop, GitHub, Hopper home and Hopper scratch.
+Nothing else exists yet: no data, no tokenizer, no model.
+
+Next: write down the new approach (language, data rules, model plan) in README.md.
