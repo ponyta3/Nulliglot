@@ -31,7 +31,8 @@ Open questions for the user:
    external/mixed_language_audit/ (from github.com/iamshnoo/bli, commit 5e4aeabacc).
    It only audits (does not remove text) and covers none of our four languages, so our
    own filter script in scripts/ re-implements the method for every paragraph. The
-   source repository has no licence, so the copy stays off GitHub (laptop and Hopper
-   only). Not yet adapted or run.
+   source repository has no licence file; the user said on 2026-12-25 that there is no
+   licence issue and the copy can go on GitHub, so it is in all four places. Not yet
+   adapted or run.
 4. Brand names: keep a paragraph with one or two Latin-letter words, drop it above that?
 5. FLORES: remove matches from both dev and devtest?
