@@ -1,0 +1,14 @@
+# Sites whose own pages say they are machine translated (seen in the 5% draws of 2026-12-25,
+# <language>/data/survey/marker_examples.jsonl). One site per line, then a tab and the evidence.
+ktastro.com	"This page is translated through computer program using google translate."
+jove.com	"Please note that all translations are automatically generated."
+alibaba.com	Hindi notice: product and supplier information is translated automatically by a language tool
+skype.com	Hindi notice: the article was translated by automatic translation software (machine translation)
+support.office.com	same Microsoft machine-translation notice
+support.microsoft.com	same Microsoft machine-translation notice
+cfos.de	Hindi notice: some texts are produced by machine translation
+platformexecutive.com	Hindi notice: automatic translation through Google AI cloud translation
+epustakalay.com	labels its book excerpts "machine translated" (the excerpts are raw scan text)
+gtranslate.io	a machine-translation service; its pages are its own output
+lingvanex.com	a machine-translation service; its pages are its own output
+transposh.org	a machine-translation plug-in; its pages are its own output

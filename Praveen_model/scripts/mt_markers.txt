@@ -1,0 +1,10 @@
+# Machine-translation markers (step 1 of filter_corpus.py). One regular expression per line,
+# matched without regard to case anywhere in the document text. A document that matches is
+# dropped whole. The same list is used for every language.
+# Only statements that the page itself is machine translated are listed. Plain mentions such as
+# "Google Translate" are not, because pages that merely talk about translation tools use them
+# (checked on a 5% draw of each language, 2026-12-25; see <language>/data/survey/).
+this (?:page|article|post|content|text|site|website|document) (?:is|was|has been) (?:machine|automatically|auto)[- ]?translated
+translated through (?:a )?computer program
+translations? (?:is|are) automatically generated
+machine[- ]translated

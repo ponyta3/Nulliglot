@@ -14,3 +14,4 @@ The approach and corpus conditions are in `../CLAUDE.md`.
 ## History
 
 - 2026-12-25: folder created in all four places. No data, tokenizer or model yet.
+- 2026-12-25: FineWeb-2 `mal_Mlym` downloaded (checksums verified) and filtered with the shared pipeline (`../scripts/`, described in `../README.md`). Train: 3,322,526 documents in the split, 0.2 of them drawn at random (663,227), 652,954 kept, 8,274 dropped as machine translated, 91.6% of the text kept, 162,582,618 words. Test (whole split): 34,054 of 34,542 documents kept, 8,475,426 words. Counts and examples of dropped text are in `stats/`. Token counting waits for access to the Gemma 3 tokenizer.

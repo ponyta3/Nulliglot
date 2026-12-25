@@ -12,6 +12,50 @@ Language folders: `Tamil_model_new/`, `Malayalam_model_new/`, `Hindi_model_new/`
 - Hopper home: `/home/pgopalan/Praveen_model/`
 - Hopper scratch: `/scratch/pgopalan/Praveen_model/`
 
+## Data pipeline (built 2026-12-25)
+
+All four languages run the same code in `scripts/`; only the row of `scripts/languages.tsv` differs.
+
+1. `download_fineweb2.slurm`: FineWeb-2 train and test files of `tam_Taml`, `mal_Mlym`, `hin_Deva` and `urd_Arab` (55 GB, 18 files). Every file matches the SHA-256 that Hugging Face publishes (`<language>/stats/fineweb2_sha256.txt`).
+2. `setup_tools.slurm`: Python environment, fastText `lid.176.bin`, FLORES-200, and the Gemma 3 tokenizer (see "Blocked" below).
+3. `explore_sources.py`, `site_keys.py`, `build_mt_domains.py`: survey of the sites, used to build the machine-translation list.
+4. `filter_corpus.py`: the filter. Steps, in order:
+   1. Machine translation, whole document: dropped when its site is in `mt_domains.txt` or its text matches `mt_markers.txt`.
+   2. Script check, per paragraph: kept when at least 90% of its words are written only in the language's script (digits and punctuation are not counted).
+   3. English words, per paragraph: one or two Latin-letter words are allowed (brand names); more than two and the paragraph is dropped.
+   4. Language ID, per paragraph: fastText `lid.176` with the thresholds of `run_mixed_language_audit.py` (30 characters, 12 letters, confidence 0.5). A paragraph is kept only when every judged piece of it is the target language. Paragraphs too short to judge are kept only inside a document that is mostly the target language.
+   5. FLORES-200: sentences matching `dev` or `devtest` are removed (letters and digits compared, spacing and punctuation ignored).
+
+### Decisions made while building it (mine, under the conditions)
+
+- **Random sample.** Every document gets a number from a hash of seed 1 and its id. Only documents below a set share are filtered, and the kept ones are later taken in order of that number until the token budget is full. This is a uniform random sample of the filtered train split, without filtering all 35.8M documents. The shares were set so that each language has over 160M kept words, more than enough for 100M Gemma tokens plus the held-out slice.
+- **Machine-translated sites, rule A.** A site with 20 or more documents in at least 3 of the 4 languages is taken as automatically translated, unless it is in `mt_allow.txt` (121 publishers that write or hand-translate each language: Indian news groups, broadcasters, governments, Wikimedia, religious publishers). 658 sites are listed; most are Spanish, Portuguese or German sites machine-translated into every language.
+- **Machine-translated sites, rule B.** 12 sites whose own pages say they are machine translated (`mt_evidence_hosts.txt`).
+- **Markers.** Only statements that the page itself is machine translated are used. A plain mention of "Google Translate" is not, because pages that only talk about the tool use it.
+- **Unsure language.** A paragraph the language-ID model labels with low confidence is dropped, not kept.
+
+### Known limits
+
+- A machine-translated site that exists in only one or two of the four languages is not caught by rule A.
+- A genuine multi-language site that I did not recognise is dropped by rule A. The loss is small.
+- fastText labels some short Urdu headlines as Persian or Arabic; about 2% of Urdu paragraphs and 0.3% of Urdu documents are lost this way. Hindi loses about 0.2% of paragraphs. Tamil and Malayalam lose almost nothing.
+- No FLORES sentence was found in any train draw or test split. The removal code was tested on real FLORES sentences with changed spacing and punctuation and removes them.
+
+### Result of the filter (2026-12-25)
+
+| Language | Train documents in FineWeb-2 | Share drawn | Drawn | Kept | Machine-translated sites | Text kept | Words kept (train draw) | Words kept (whole test split) |
+|---|---|---|---|---|---|---|---|---|
+| Tamil | 5,528,854 | 0.11 | 610,219 | 595,197 | 12,461 | 89.4% | 161,215,268 | 10,934,828 |
+| Malayalam | 3,322,526 | 0.2 | 663,227 | 652,954 | 8,274 | 91.6% | 162,582,618 | 8,475,426 |
+| Hindi | 22,095,985 | 0.02 | 441,726 | 430,784 | 3,308 | 84.6% | 174,097,673 | 21,891,303 |
+| Urdu | 4,809,542 | 0.07 | 336,737 | 326,864 | 7,739 | 89.8% | 161,149,253 | 23,257,763 |
+
+Filtered text is on Hopper only: `/scratch/pgopalan/Praveen_model/<language>/data/filtered/{train,test}/` (3.5 GB in total). Counts and examples of dropped text are in `<language>/stats/` in all places.
+
+### Blocked
+
+- **Gemma 3 tokenizer.** `google/gemma-3-1b-pt` is a gated model and the Hugging Face account on Hopper has not accepted its licence, so the tokenizer download is refused. Until the licence is accepted on the website, tokens cannot be counted and the 100M-token sample cannot be cut.
+
 ## History
 
 - 2026-12-25: folder created in all four places. No data, tokenizer or model yet.
@@ -24,3 +68,5 @@ Language folders: `Tamil_model_new/`, `Malayalam_model_new/`, `Hindi_model_new/`
 - 2026-12-25: language-ID tool settled: fastText `lid.176`, the method of `run_mixed_language_audit.py`. An unchanged copy of that script is in `external/mixed_language_audit/` (laptop and Hopper only; its source repository has no licence, so it is kept out of git). Our own filter in `scripts/` re-implements the method. By the user's instruction the script is referred to by file name only; the author's name was removed from condition 10 in `CLAUDE.md`.
 - 2026-12-25: the user said there is no licence issue with `run_mixed_language_audit.py` and it can go on GitHub; `external/mixed_language_audit/` is now in git too (this replaces the earlier note that it is kept out of git).
 - 2026-12-25: decided by the user: brand-name rule: a paragraph with one or two Latin-letter words is kept (treated as brand names); with more than two it is dropped. Same for every language.
+- 2026-12-25: decided by the user: sentences matching FLORES-200 `dev` or `devtest` are removed from the training text (condition 10 requires the test part; `dev` is added for safety).
+- 2026-12-25: FineWeb-2 downloaded and verified; filter built, tested on a 1% pilot and run on a random draw of each train split and on the whole test splits (see "Data pipeline").

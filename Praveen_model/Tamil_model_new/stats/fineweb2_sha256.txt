@@ -1,0 +1,3 @@
+bba0eb727be01a334ae38f1cee3275ce55fb7c9c7d1e4a20b0b8bad5509c96d1  data/tam_Taml/test/000_00000.parquet
+6f3ffaf159af7d80a0a5b248a772dd7beffce266c682b509be7baead0cd676cd  data/tam_Taml/train/000_00000.parquet
+2a660abecaa2a7ebfb2a85a78e3f7f9065561516ec2cb20f0ba7d1811ee7c75d  data/tam_Taml/train/001_00000.parquet

@@ -14,3 +14,4 @@ The approach and corpus conditions are in `../CLAUDE.md`.
 ## History
 
 - 2026-12-25: folder created in all four places. No data, tokenizer or model yet.
+- 2026-12-25: FineWeb-2 `urd_Arab` downloaded (checksums verified) and filtered with the shared pipeline (`../scripts/`, described in `../README.md`). Train: 4,809,542 documents in the split, 0.07 of them drawn at random (336,737), 326,864 kept, 7,739 dropped as machine translated, 89.8% of the text kept, 161,149,253 words. Test (whole split): 47,636 of 49,136 documents kept, 23,257,763 words. Counts and examples of dropped text are in `stats/`. Token counting waits for access to the Gemma 3 tokenizer.
