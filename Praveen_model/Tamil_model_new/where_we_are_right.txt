@@ -13,5 +13,5 @@ Tokens (Gemma 3 tokenizer): training exactly 100,000,000 tokens (41,773,557 word
 153,960 documents); held-out slice 1,069,039 tokens; test 26,161,134 tokens.
 Token files: /scratch/pgopalan/Praveen_model/Tamil_model_new/data/tokens/gemma-3-1b-pt/ (Hopper only).
 
-Next: training, only after the user approves the training values
-(see ../where_we_are_right.txt). No model has been built.
+Running (2026-12-25): three one-pass training runs to choose the learning rate (2e-4, 4e-4,
+8e-4), Hopper jobs 5238943 to 5238945. The best one becomes the Tamil model.

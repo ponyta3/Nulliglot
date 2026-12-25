@@ -27,6 +27,14 @@ to one language only are kept in that language's README, not here.
 - 12 layers, hidden size 512, 8 attention heads, MLP size 2048, context length 512 tokens, dropout 0
 - About 185M parameters: 134M in the tied embedding table, 50M in the layers
 
+## Training values (approved by the user, 2026-12-25; same for every language)
+
+- One pass over exactly 100,000,000 tokens: 16 windows of 512 tokens per step (8,192 tokens), 12,207 steps
+- AdamW (betas 0.9 and 0.95), weight decay 0.1 on the weight matrices, gradient clipping 1.0, no dropout
+- Linear warm-up for 600 steps, then a cosine fall to zero; bfloat16 mixed precision; seed 1
+- A model is saved after every 500 steps and after the last step; loss is measured on the held-out slice (about 1M tokens, never trained on)
+- Peak learning rate: chosen by three Tamil runs (2e-4, 4e-4, 8e-4), each one pass from an untrained model; the run with the lowest held-out loss is the Tamil model and its rate is used for the other languages. Not yet chosen.
+
 
 ## How to work
 
