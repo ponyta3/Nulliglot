@@ -25,7 +25,8 @@ NOT BLOCKED ON DATA ANY MORE. The data side is finished.
 
 RUNNING NOW (2026-12-25)
 - Tamil learning-rate test, approved by the user: three one-pass runs (2e-4, 4e-4, 8e-4),
-  Hopper jobs 5238943, 5238944, 5238945, after a 20-step test job 5238942. The run with the
+  Hopper jobs 5238943, 5238944, 5238945, waiting in the GPU queue (long queue on
+  25 Dec). The script passed a CPU check first (job 5239005). The run with the
   lowest held-out loss becomes the Tamil model. Models go to
   /scratch/pgopalan/Praveen_model/Tamil_model_new/models/lr<rate>/.
 
