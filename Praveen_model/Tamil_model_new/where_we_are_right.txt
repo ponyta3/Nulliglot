@@ -4,4 +4,6 @@ Last updated: 2026-12-25
 Status: folder created on the laptop, GitHub, Hopper home and Hopper scratch.
 Nothing else exists yet: no data, no tokenizer, no model.
 
-Next: write down the new approach (data rules, model plan) in README.md.
+The conditions for the new approach are in ../CLAUDE.md (added 2026-12-25).
+
+Next: start the data work under those conditions.

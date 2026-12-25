@@ -4,7 +4,9 @@ Last updated: 2026-12-25
 Status: folder created on the laptop, GitHub, Hopper home and Hopper scratch.
 Nothing else exists yet: no data, no tokenizer, no model.
 
-Next: write down the new approach (language, data rules, model plan) in README.md.
+The new approach is written in CLAUDE.md in this folder (added 2026-12-25).
+
+Next: start the Tamil data work under those conditions.
 
 Models in this folder:
 - Tamil_model_new/ (created 2026-12-25; see its own where_we_are_right.txt)

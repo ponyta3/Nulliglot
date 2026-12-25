@@ -5,7 +5,7 @@ The Tamil model built with the new approach. Folder created 2026-12-25.
 From 2026-12-25, "Tamil" means this folder. The earlier Tamil work is in `tamil_base_model/` at
 the top of the repository and is not changed from here.
 
-The approach, data rules and model plan are not written down yet; they are added here once decided.
+The approach and corpus conditions are in `../CLAUDE.md`.
 
 ## Locations
 
