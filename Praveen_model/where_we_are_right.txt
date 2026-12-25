@@ -13,3 +13,16 @@ Models in this folder:
 - Malayalam_model_new/ (created 2026-12-25)
 - Hindi_model_new/ (created 2026-12-25)
 - Urdu_model_new/ (created 2026-12-25)
+
+Decided so far (2026-12-25): rulebook is CLAUDE.md in this folder; machine translation
+dropped at document level; English, wrong script and wrong language dropped at paragraph
+level; architecture approved (12 layers, hidden 512, context 512).
+
+Open questions for the user:
+1. Training values: 8,192 tokens per step, 12,207 steps, peak learning rate 4e-4,
+   warm-up 600 steps, AdamW, weight decay 0.1. Proposed, not yet approved.
+2. Learning-rate test: three full runs on Tamil (2e-4, 4e-4, 8e-4) before the four
+   real runs, or skip it. The user will answer later; ask again before any training.
+3. Language-ID tool: Anjishnu's run_mixed_language_audit.py (not in hand) or GlotLID.
+4. Brand names: keep a paragraph with one or two Latin-letter words, drop it above that?
+5. FLORES: remove matches from both dev and devtest?

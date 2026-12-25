@@ -21,6 +21,12 @@ to one language only are kept in that language's README, not here.
 11. checkpoint after every 500 steps
 12. Dont not use Machine Translated words filter it out or english words [except brand name] and numbers are allowed . you can filter that out. but be consistent, you’ll have to filter for all languages in the same way
 
+## Model architecture (approved by the user, 2026-12-25; same for every language)
+
+- Decoder-only causal language model, Llama-style (RMSNorm, rotary positions, SiLU-gated MLP, no biases)
+- 12 layers, hidden size 512, 8 attention heads, MLP size 2048, context length 512 tokens, dropout 0
+- About 185M parameters: 134M in the tied embedding table, 50M in the layers
+
 
 ## How to work
 
