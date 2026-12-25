@@ -14,3 +14,4 @@ The approach, language and data rules are not written down yet; they are added h
 ## History
 
 - 2026-12-25: folder created in all four places. No data, tokenizer or model yet.
+- 2026-12-25: `Tamil_model_new/` added. From now on "Tamil" means that folder.
