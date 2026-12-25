@@ -52,9 +52,20 @@ All four languages run the same code in `scripts/`; only the row of `scripts/lan
 
 Filtered text is on Hopper only: `/scratch/pgopalan/Praveen_model/<language>/data/filtered/{train,test}/` (3.5 GB in total). Counts and examples of dropped text are in `<language>/stats/` in all places.
 
-### Blocked
+### Tokens (2026-12-25)
 
-- **Gemma 3 tokenizer.** `google/gemma-3-1b-pt` is a gated model and the Hugging Face account on Hopper has not accepted its licence, so the tokenizer download is refused. Until the licence is accepted on the website, tokens cannot be counted and the 100M-token sample cannot be cut.
+`prepare_tokens.py` tokenizes with the Gemma 3 tokenizer (`google/gemma-3-1b-pt`, files only; the licence was accepted on the Hugging Face account on 2026-12-25). Each document is stored as `<bos>`, its tokens, `<eos>`. Documents are taken in the random order: first the held-out slice (about 1M tokens, whole documents, never trained on), then exactly 100,000,000 training tokens (the last document is cut short). The whole filtered test split is tokenized for the final evaluation. No document is shared between the three sets.
+
+| Language | Training tokens | Training documents | Training words | Tokens per word | Held-out tokens | Test tokens |
+|---|---|---|---|---|---|---|
+| Tamil | 100,000,000 | 153,960 | 41,773,557 | 2.39 | 1,069,039 | 26,161,134 |
+| Malayalam | 100,000,000 | 118,281 | 29,501,050 | 3.39 | 1,000,620 | 28,691,763 |
+| Hindi | 100,000,000 | 184,371 | 74,678,826 | 1.34 | 1,000,295 | 29,310,624 |
+| Urdu | 100,000,000 | 138,472 | 67,934,307 | 1.47 | 1,000,269 | 34,267,784 |
+
+The same 100M tokens hold very different amounts of text: about 75M words of Hindi but only about 30M words of Malayalam, because the Gemma tokenizer splits Malayalam and Tamil words into more pieces.
+
+Token files are on Hopper only: `/scratch/pgopalan/Praveen_model/<language>/data/tokens/gemma-3-1b-pt/`. `meta.json` (counts and checksums) is copied to `<language>/stats/tokens_meta.json`.
 
 ## History
 
@@ -70,3 +81,4 @@ Filtered text is on Hopper only: `/scratch/pgopalan/Praveen_model/<language>/dat
 - 2026-12-25: decided by the user: brand-name rule: a paragraph with one or two Latin-letter words is kept (treated as brand names); with more than two it is dropped. Same for every language.
 - 2026-12-25: decided by the user: sentences matching FLORES-200 `dev` or `devtest` are removed from the training text (condition 10 requires the test part; `dev` is added for safety).
 - 2026-12-25: FineWeb-2 downloaded and verified; filter built, tested on a 1% pilot and run on a random draw of each train split and on the whole test splits (see "Data pipeline").
+- 2026-12-25: Gemma 3 licence accepted by the user; tokenizer downloaded; exactly 100,000,000 training tokens cut for each language, plus the held-out slice and the test tokens (see "Tokens").

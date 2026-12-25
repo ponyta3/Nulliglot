@@ -18,3 +18,4 @@ The approach and corpus conditions are in `../CLAUDE.md`.
 
 - 2026-12-25: folder created in all four places. No data, tokenizer or model yet.
 - 2026-12-25: FineWeb-2 `tam_Taml` downloaded (checksums verified) and filtered with the shared pipeline (`../scripts/`, described in `../README.md`). Train: 5,528,854 documents in the split, 0.11 of them drawn at random (610,219), 595,197 kept, 12,461 dropped as machine translated, 89.4% of the text kept, 161,215,268 words. Test (whole split): 40,078 of 41,100 documents kept, 10,934,828 words. Counts and examples of dropped text are in `stats/`. Token counting waits for access to the Gemma 3 tokenizer.
+- 2026-12-25: tokenized with the Gemma 3 tokenizer. Training: exactly 100,000,000 tokens from 153,960 documents (41,773,557 words, 2.39 tokens per word). Held-out slice: 1,069,039 tokens from 1,564 documents. Test: 26,161,134 tokens from 40,078 documents. Details in `stats/tokens_meta.json`.

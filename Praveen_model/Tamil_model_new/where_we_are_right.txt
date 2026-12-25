@@ -1,7 +1,7 @@
 Tamil_model_new: where we are right now
 Last updated: 2026-12-25
 
-Status: FineWeb-2 tam_Taml downloaded and filtered. No tokens, no model yet.
+Status: FineWeb-2 tam_Taml downloaded and filtered. Tokens cut. No model yet.
 
 - Train: 610,219 documents drawn at random (0.11 of 5,528,854), 595,197 kept,
   161,215,268 words.
@@ -9,8 +9,9 @@ Status: FineWeb-2 tam_Taml downloaded and filtered. No tokens, no model yet.
 - Filtered text: /scratch/pgopalan/Praveen_model/Tamil_model_new/data/filtered/ (Hopper only).
 - Counts and examples of dropped text: stats/ in this folder.
 
-Blocked: the Gemma 3 tokenizer cannot be downloaded until the licence of
-google/gemma-3-1b-pt is accepted on the Hugging Face account used on Hopper.
+Tokens (Gemma 3 tokenizer): training exactly 100,000,000 tokens (41,773,557 words,
+153,960 documents); held-out slice 1,069,039 tokens; test 26,161,134 tokens.
+Token files: /scratch/pgopalan/Praveen_model/Tamil_model_new/data/tokens/gemma-3-1b-pt/ (Hopper only).
 
-Next: tokenize, cut the held-out slice and exactly 100M Gemma tokens. Training only after
-the user approves the training values (see ../where_we_are_right.txt).
+Next: training, only after the user approves the training values
+(see ../where_we_are_right.txt). No model has been built.

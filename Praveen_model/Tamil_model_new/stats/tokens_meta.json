@@ -1,0 +1,52 @@
+{
+  "language": "Tamil_model_new",
+  "tokenizer": "google/gemma-3-1b-pt",
+  "tokenizer_sha256": "7d4046bf0505a327dd5a0abbb427ecd4fc82f99c2ceaa170bc61ecde12809b0c",
+  "vocab_size": 262144,
+  "bos": 2,
+  "eos": 1,
+  "pad": 0,
+  "dtype": "uint32",
+  "train_tokens_wanted": 100000000,
+  "val_tokens_wanted": 1000000,
+  "splits": {
+    "val": {
+      "tokens": 1069039,
+      "documents": 1564,
+      "chars": 4014695,
+      "words": 446659,
+      "sha256": "e06521ded7ec29eab0cdb8ffb71be7c3d15a052f52c9925fcfcd7377aa669dcd",
+      "tokens_per_word": 2.3934
+    },
+    "train": {
+      "tokens": 100000000,
+      "documents": 153960,
+      "chars": 376931543,
+      "words": 41773557,
+      "sha256": "1a28ebcff1f5bef06fe83a0900c7dc9c03f8fbb0bb6e84af78180af4f7eb4683",
+      "tokens_per_word": 2.3939
+    },
+    "test": {
+      "tokens": 26161134,
+      "documents": 40078,
+      "chars": 98617478,
+      "words": 10934828,
+      "sha256": "cf1d35b8879e6a93f8a1c8d34da201d210c283c7902c214c8484007a7de66666",
+      "documents_left_out_reserved_token": 0,
+      "tokens_per_word": 2.3925
+    }
+  },
+  "train_sampling": {
+    "order": "ascending key (hash of seed and document id), a uniform random order",
+    "filtered_documents_available": 595197,
+    "documents_read": 155524,
+    "documents_left_out_reserved_token": 0,
+    "last_document_cut": {
+      "id": "<urn:uuid:02c9c294-adec-4e33-b383-c550190e7ca5>",
+      "tokens_of_document": 1113,
+      "tokens_used": 688
+    },
+    "share_of_split_drawn_by_filter": 0.11,
+    "last_key_used": 0.028722091176345457
+  }
+}

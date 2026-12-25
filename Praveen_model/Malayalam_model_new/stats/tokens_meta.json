@@ -1,0 +1,52 @@
+{
+  "language": "Malayalam_model_new",
+  "tokenizer": "google/gemma-3-1b-pt",
+  "tokenizer_sha256": "7d4046bf0505a327dd5a0abbb427ecd4fc82f99c2ceaa170bc61ecde12809b0c",
+  "vocab_size": 262144,
+  "bos": 2,
+  "eos": 1,
+  "pad": 0,
+  "dtype": "uint32",
+  "train_tokens_wanted": 100000000,
+  "val_tokens_wanted": 1000000,
+  "splits": {
+    "val": {
+      "tokens": 1000620,
+      "documents": 1194,
+      "chars": 2950664,
+      "words": 299349,
+      "sha256": "f531c7cc58058808167bca87249bc13f8a8a5c48973570d4d292c701eecf033f",
+      "tokens_per_word": 3.3427
+    },
+    "train": {
+      "tokens": 100000000,
+      "documents": 118281,
+      "chars": 292289431,
+      "words": 29501050,
+      "sha256": "500f661ea867c5146dc83827ed02b4ac04b6e991a2b6abe5a3771404105f24be",
+      "tokens_per_word": 3.3897
+    },
+    "test": {
+      "tokens": 28691763,
+      "documents": 34054,
+      "chars": 83881577,
+      "words": 8475426,
+      "sha256": "53490e91ce53323dd678ecfa9608fc57bb09cd7ceaac5f405783c0dd8685894d",
+      "documents_left_out_reserved_token": 0,
+      "tokens_per_word": 3.3853
+    }
+  },
+  "train_sampling": {
+    "order": "ascending key (hash of seed and document id), a uniform random order",
+    "filtered_documents_available": 652954,
+    "documents_read": 119475,
+    "documents_left_out_reserved_token": 0,
+    "last_document_cut": {
+      "id": "<urn:uuid:e48ce8b9-9c6e-43c2-bb63-33ae1dbb956b>",
+      "tokens_of_document": 3402,
+      "tokens_used": 1893
+    },
+    "share_of_split_drawn_by_filter": 0.2,
+    "last_key_used": 0.036743771586373083
+  }
+}

@@ -16,14 +16,16 @@ DONE
   162,582,618, Hindi 174,097,673, Urdu 161,149,253.
   Whole test splits filtered too.
 
-BLOCKED (needs the user)
-- Gemma 3 tokenizer: the Hugging Face account used on Hopper must accept the licence of
-  google/gemma-3-1b-pt on the website. Until then no token counts and no 100M-token sample.
+- Gemma 3 tokenizer downloaded (licence accepted by the user on 2026-12-25).
+- Tokens cut for every language: exactly 100,000,000 training tokens, a held-out slice of
+  about 1M tokens, and the whole filtered test split (README.md, "Tokens").
+  Training words behind the 100M tokens: Tamil 41,773,557, Malayalam 29,501,050, Hindi 74,678,826, Urdu 67,934,307.
 
-NEXT (after the tokenizer is reachable)
-1. Tokenize the filtered train text in random order; cut the held-out slice and exactly
-   100M Gemma tokens per language.
-2. Training, only after the user approves the training values.
+NOT BLOCKED ON DATA ANY MORE. The data side is finished.
+
+NEXT (needs the user)
+- Training has not started and will not start without the user's approval. Before it, ask
+  the two open questions below.
 
 DECIDED BY THE USER (2026-12-25)
 - CLAUDE.md in this folder is the only rulebook here.

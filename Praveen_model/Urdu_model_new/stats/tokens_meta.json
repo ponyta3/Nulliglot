@@ -1,0 +1,52 @@
+{
+  "language": "Urdu_model_new",
+  "tokenizer": "google/gemma-3-1b-pt",
+  "tokenizer_sha256": "7d4046bf0505a327dd5a0abbb427ecd4fc82f99c2ceaa170bc61ecde12809b0c",
+  "vocab_size": 262144,
+  "bos": 2,
+  "eos": 1,
+  "pad": 0,
+  "dtype": "uint32",
+  "train_tokens_wanted": 100000000,
+  "val_tokens_wanted": 1000000,
+  "splits": {
+    "val": {
+      "tokens": 1000269,
+      "documents": 1329,
+      "chars": 3178426,
+      "words": 675755,
+      "sha256": "f9760c6c72857692f8966f352ad5c141d3239c8147ed1ab508184618c4957f08",
+      "tokens_per_word": 1.4802
+    },
+    "train": {
+      "tokens": 100000000,
+      "documents": 138472,
+      "chars": 319158895,
+      "words": 67934307,
+      "sha256": "da714061041b95cd54657718d8ccf5670bd64dafcd0d09f5b4f5d50ce5029b0c",
+      "tokens_per_word": 1.472
+    },
+    "test": {
+      "tokens": 34267784,
+      "documents": 47636,
+      "chars": 109296012,
+      "words": 23257763,
+      "sha256": "79b07b68cbf47a39031438db3e9dbd71ffacd6f1c34ad0daa159891b2bcb36d5",
+      "documents_left_out_reserved_token": 0,
+      "tokens_per_word": 1.4734
+    }
+  },
+  "train_sampling": {
+    "order": "ascending key (hash of seed and document id), a uniform random order",
+    "filtered_documents_available": 326864,
+    "documents_read": 139801,
+    "documents_left_out_reserved_token": 0,
+    "last_document_cut": {
+      "id": "<urn:uuid:57021b40-1e3a-4899-b94d-97af23bcc0d6>",
+      "tokens_of_document": 2138,
+      "tokens_used": 1832
+    },
+    "share_of_split_drawn_by_filter": 0.07,
+    "last_key_used": 0.02994493608549384
+  }
+}
