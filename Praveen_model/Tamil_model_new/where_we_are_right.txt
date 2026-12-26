@@ -27,4 +27,5 @@ instruction.
 FOURTH RUN FINISHED (2026-12-26): lr1.6e-3 (Hopper job 5244708) completed with held-out loss
 3.1725, worse than lr8e-4 (3.1085). The four results by rate: 2e-4 3.2309, 4e-4 3.1374,
 8e-4 3.1085, 1.6e-3 3.1725. lr8e-4 stays the Tamil model; the peak learning rate is 8e-4
-(written into CLAUDE.md). The models/lr1.6e-3 folder (22 GB) is still on Hopper scratch.
+(written into CLAUDE.md). The models/lr1.6e-3 folder was deleted from Hopper scratch on 26 Dec
+at the user's instruction; only models/lr8e-4 remains.
