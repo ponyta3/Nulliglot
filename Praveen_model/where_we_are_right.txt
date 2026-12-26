@@ -30,7 +30,8 @@ TAMIL LEARNING-RATE TEST: FINISHED (2026-12-25)
 - The Tamil model is the lr8e-4 run:
   /scratch/pgopalan/Praveen_model/Tamil_model_new/models/lr8e-4/final
 - Small result files: Tamil_model_new/stats/lr_test/ (all four places).
-- The lr2e-4 and lr4e-4 folders (22 GB each) are still on Hopper scratch.
+- The lr2e-4 and lr4e-4 model folders were deleted from Hopper scratch on 25 Dec at the
+  user's instruction; their result files are kept.
 
 NEXT
 - Wait for the user's decisions below.
@@ -50,7 +51,6 @@ DECIDED BY THE USER (2026-12-25)
 
 OPEN QUESTIONS FOR THE USER
 - Go ahead with Malayalam, Hindi and Urdu at the chosen rate?
-- Delete the two losing Tamil runs (lr2e-4, lr4e-4; 22 GB each on Hopper scratch)?
 
 RUNNING NOW (2026-12-25): a fourth Tamil run at learning rate 1.6e-3, approved by the user
 (Hopper job 5244708, run lr1.6e-3). If it beats lr8e-4 (3.1085) it becomes the Tamil model;

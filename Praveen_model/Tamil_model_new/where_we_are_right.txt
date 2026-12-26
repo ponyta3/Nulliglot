@@ -21,7 +21,8 @@ Model: /scratch/pgopalan/Praveen_model/Tamil_model_new/models/lr8e-4/final (Hopp
 Result files of the three runs: stats/lr_test/.
 
 Open: whether to test a rate above 8e-4; the test-split measurement is not done yet; the two
-other runs are still on Hopper scratch until the user says to delete them.
+losing run folders (lr2e-4, lr4e-4) were deleted from Hopper scratch on 25 Dec at the user's
+instruction.
 
 RUNNING NOW (2026-12-25): a fourth Tamil run at learning rate 1.6e-3, approved by the user
 (Hopper job 5244708, run lr1.6e-3). If it beats lr8e-4 (3.1085) it becomes the Tamil model;
