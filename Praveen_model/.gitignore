@@ -1,0 +1,3 @@
+# Model folders: weights (*.safetensors, ignored at the top of the repository) and the 33 MB
+# tokenizer file stay out of git; the small configuration and result files are kept.
+*/models/*/final/tokenizer.json

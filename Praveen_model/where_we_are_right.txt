@@ -63,3 +63,7 @@ split (26,161,134 tokens, 40,078 documents; Hopper job 5258317): loss 3.0587, pe
 (3.1085), so the numbers agree. Result file: Tamil_model_new/stats/test_eval.json.
 THE TAMIL BASE MODEL IS COMPLETE: data, tokens, training, learning-rate choice and test
 measurement are all done.
+
+COPIES OF THE TAMIL MODEL (2026-12-26): models/lr8e-4/final (738 MB) is now in three places with
+matching checksums: Hopper scratch, Hopper home and the laptop. The saved models for every
+500 steps (checkpoints/, about 21 GB) are on Hopper scratch only. Weights are not in git.

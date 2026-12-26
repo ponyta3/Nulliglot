@@ -17,7 +17,7 @@ Model (2026-12-25): three one-pass runs were trained to choose the learning rate
 5238943 to 5238945, all completed). Held-out loss: lr2e-4 3.2309, lr4e-4 3.1374, lr8e-4 3.1085.
 The lr8e-4 run is the Tamil model: 184,562,176 parameters, 12,207 steps, perplexity 22.39 on
 the held-out slice.
-Model: /scratch/pgopalan/Praveen_model/Tamil_model_new/models/lr8e-4/final (Hopper only).
+Model: models/lr8e-4/final (Hopper scratch, Hopper home and laptop).
 Result files of the three runs: stats/lr_test/.
 
 The two losing run folders (lr2e-4, lr4e-4) were deleted from Hopper scratch on 25 Dec at the
@@ -35,3 +35,7 @@ split (26,161,134 tokens, 40,078 documents; Hopper job 5258317): loss 3.0587, pe
 (3.1085), so the numbers agree. Result file: Tamil_model_new/stats/test_eval.json.
 THE TAMIL BASE MODEL IS COMPLETE: data, tokens, training, learning-rate choice and test
 measurement are all done.
+
+COPIES OF THE TAMIL MODEL (2026-12-26): models/lr8e-4/final (738 MB) is now in three places with
+matching checksums: Hopper scratch, Hopper home and the laptop. The saved models for every
+500 steps (checkpoints/, about 21 GB) are on Hopper scratch only. Weights are not in git.
