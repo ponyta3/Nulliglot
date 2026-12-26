@@ -55,3 +55,6 @@ OPEN QUESTIONS FOR THE USER
 RUNNING NOW (2026-12-25): a fourth Tamil run at learning rate 1.6e-3, approved by the user
 (Hopper job 5244708, run lr1.6e-3). If it beats lr8e-4 (3.1085) it becomes the Tamil model;
 if not, lr8e-4 stays.
+Queue (checked 25 Dec, 22:47): the job is waiting for an A100 in the CS department share
+(all 8 cards busy, 19 jobs ahead). My rough estimate for its start is 26 Dec between 04:00
+and 10:00; it then needs about 40 minutes. The user is fine with waiting.
