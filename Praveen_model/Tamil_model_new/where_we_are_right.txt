@@ -1,7 +1,7 @@
 Tamil_model_new: where we are right now
 Last updated: 2026-12-26
 
-Status: FineWeb-2 tam_Taml downloaded and filtered. Tokens cut. Tamil model trained (lr8e-4 run).
+Status: FineWeb-2 tam_Taml downloaded and filtered. Tokens cut. Tamil model trained (lr8e-4 run) and measured on the test split. Complete.
 
 - Train: 610,219 documents drawn at random (0.11 of 5,528,854), 595,197 kept,
   161,215,268 words.
@@ -20,12 +20,18 @@ the held-out slice.
 Model: /scratch/pgopalan/Praveen_model/Tamil_model_new/models/lr8e-4/final (Hopper only).
 Result files of the three runs: stats/lr_test/.
 
-Open: the test-split measurement is not done yet; the two
-losing run folders (lr2e-4, lr4e-4) were deleted from Hopper scratch on 25 Dec at the user's
-instruction.
+The two losing run folders (lr2e-4, lr4e-4) were deleted from Hopper scratch on 25 Dec at the
+user's instruction.
 
 FOURTH RUN FINISHED (2026-12-26): lr1.6e-3 (Hopper job 5244708) completed with held-out loss
 3.1725, worse than lr8e-4 (3.1085). The four results by rate: 2e-4 3.2309, 4e-4 3.1374,
 8e-4 3.1085, 1.6e-3 3.1725. lr8e-4 stays the Tamil model; the peak learning rate is 8e-4
 (written into CLAUDE.md). The models/lr1.6e-3 folder was deleted from Hopper scratch on 26 Dec
 at the user's instruction; only models/lr8e-4 remains.
+
+TEST SPLIT MEASURED (2026-12-26): the lr8e-4 Tamil model on the whole filtered FineWeb-2 test
+split (26,161,134 tokens, 40,078 documents; Hopper job 5258317): loss 3.0587, perplexity 21.30,
+1.171 bits per character. The same script reproduces the held-out loss of the training run
+(3.1085), so the numbers agree. Result file: Tamil_model_new/stats/test_eval.json.
+THE TAMIL BASE MODEL IS COMPLETE: data, tokens, training, learning-rate choice and test
+measurement are all done.
