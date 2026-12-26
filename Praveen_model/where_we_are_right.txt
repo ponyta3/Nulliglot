@@ -49,7 +49,9 @@ DECIDED BY THE USER (2026-12-25)
 - Training values approved (in CLAUDE.md); learning rate chosen by three Tamil runs.
 
 OPEN QUESTIONS FOR THE USER
-- 8e-4 was the highest rate tested and it won. Test one higher rate (for example 1.6e-3) on
-  Tamil before fixing the rate, or keep 8e-4?
 - Go ahead with Malayalam, Hindi and Urdu at the chosen rate?
 - Delete the two losing Tamil runs (lr2e-4, lr4e-4; 22 GB each on Hopper scratch)?
+
+RUNNING NOW (2026-12-25): a fourth Tamil run at learning rate 1.6e-3, approved by the user
+(Hopper job 5244708, run lr1.6e-3). If it beats lr8e-4 (3.1085) it becomes the Tamil model;
+if not, lr8e-4 stays.

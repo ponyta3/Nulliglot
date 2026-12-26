@@ -29,3 +29,4 @@ The approach and corpus conditions are in `../CLAUDE.md`.
 | `lr8e-4` | 8e-4 | 3.1085 | 22.39 | 3.0067 | 5238945 |
 
   The `lr8e-4` run has the lowest held-out loss and is the Tamil model: `/scratch/pgopalan/Praveen_model/Tamil_model_new/models/lr8e-4/final` (184,562,176 parameters; a saved model for every 500 steps is in `checkpoints/`). The best step was the last one in every run. 8e-4 is the highest rate tested, so a higher rate might do better; this is left to the user. The small result files of all three runs are in `stats/lr_test/`. Not yet measured on the FineWeb-2 test split.
+- 2026-12-25: the user approved one more Tamil run at a peak learning rate of 1.6e-3, because 8e-4 was the highest rate tested and it won. Hopper job 5244708 (`lr1.6e-3`), `contrib-gpuq` with `cs_dept`, same settings otherwise. If it beats `lr8e-4` (3.1085) it becomes the Tamil model; if not, `lr8e-4` stays.
