@@ -1,5 +1,5 @@
 Tamil_model_new: where we are right now
-Last updated: 2026-12-25
+Last updated: 2026-12-26
 
 Status: FineWeb-2 tam_Taml downloaded and filtered. Tokens cut. Tamil model trained (lr8e-4 run).
 
@@ -20,13 +20,11 @@ the held-out slice.
 Model: /scratch/pgopalan/Praveen_model/Tamil_model_new/models/lr8e-4/final (Hopper only).
 Result files of the three runs: stats/lr_test/.
 
-Open: whether to test a rate above 8e-4; the test-split measurement is not done yet; the two
+Open: the test-split measurement is not done yet; the two
 losing run folders (lr2e-4, lr4e-4) were deleted from Hopper scratch on 25 Dec at the user's
 instruction.
 
-RUNNING NOW (2026-12-25): a fourth Tamil run at learning rate 1.6e-3, approved by the user
-(Hopper job 5244708, run lr1.6e-3). If it beats lr8e-4 (3.1085) it becomes the Tamil model;
-if not, lr8e-4 stays.
-Queue (checked 25 Dec, 22:47): the job is waiting for an A100 in the CS department share
-(all 8 cards busy, 19 jobs ahead). My rough estimate for its start is 26 Dec between 04:00
-and 10:00; it then needs about 40 minutes. The user is fine with waiting.
+FOURTH RUN FINISHED (2026-12-26): lr1.6e-3 (Hopper job 5244708) completed with held-out loss
+3.1725, worse than lr8e-4 (3.1085). The four results by rate: 2e-4 3.2309, 4e-4 3.1374,
+8e-4 3.1085, 1.6e-3 3.1725. lr8e-4 stays the Tamil model; the peak learning rate is 8e-4
+(written into CLAUDE.md). The models/lr1.6e-3 folder (22 GB) is still on Hopper scratch.
