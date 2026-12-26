@@ -1,0 +1,50 @@
+{
+ "settings": {
+  "tokens_dir": "/scratch/pgopalan/Praveen_model/Tamil_model_new/data/tokens/gemma-3-1b-pt",
+  "tokenizer_dir": "/scratch/pgopalan/Praveen_model/tokenizer/gemma-3-1b-pt",
+  "out_dir": "/scratch/pgopalan/Praveen_model/Tamil_model_new/models/lr2e-4",
+  "layers": 12,
+  "hidden": 512,
+  "heads": 8,
+  "intermediate": 2048,
+  "context": 512,
+  "dropout": 0.0,
+  "epochs": 1,
+  "batch_size": 8,
+  "grad_accum": 2,
+  "lr": 0.0002,
+  "min_lr_ratio": 0.0,
+  "warmup_steps": 600,
+  "weight_decay": 0.1,
+  "beta2": 0.95,
+  "clip": 1.0,
+  "max_steps": 0,
+  "eval_every": 500,
+  "ckpt_every": 500,
+  "log_every": 50,
+  "eval_batch": 8,
+  "seed": 1,
+  "device": "auto",
+  "no_compile": false
+ },
+ "parameters": 184562176,
+ "vocab_size": 262144,
+ "device": "cuda",
+ "gpu": "NVIDIA A100-SXM4-80GB",
+ "train_tokens": 100000000,
+ "val_tokens": 1069039,
+ "windows_per_step": 16,
+ "tokens_per_step": 8192,
+ "steps_per_epoch": [
+  12207
+ ],
+ "total_steps": 12207,
+ "warmup_steps": 600,
+ "tokenizer_sha256": "7d4046bf0505a327dd5a0abbb427ecd4fc82f99c2ceaa170bc61ecde12809b0c",
+ "versions": {
+  "torch": "2.15.0+cu132",
+  "transformers": "5.22.2",
+  "numpy": "2.4.6",
+  "python": "3.11.7"
+ }
+}

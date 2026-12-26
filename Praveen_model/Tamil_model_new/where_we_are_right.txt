@@ -1,7 +1,7 @@
 Tamil_model_new: where we are right now
 Last updated: 2026-12-25
 
-Status: FineWeb-2 tam_Taml downloaded and filtered. Tokens cut. No model yet.
+Status: FineWeb-2 tam_Taml downloaded and filtered. Tokens cut. Tamil model trained (lr8e-4 run).
 
 - Train: 610,219 documents drawn at random (0.11 of 5,528,854), 595,197 kept,
   161,215,268 words.
@@ -13,5 +13,12 @@ Tokens (Gemma 3 tokenizer): training exactly 100,000,000 tokens (41,773,557 word
 153,960 documents); held-out slice 1,069,039 tokens; test 26,161,134 tokens.
 Token files: /scratch/pgopalan/Praveen_model/Tamil_model_new/data/tokens/gemma-3-1b-pt/ (Hopper only).
 
-Running (2026-12-25): three one-pass training runs to choose the learning rate (2e-4, 4e-4,
-8e-4), Hopper jobs 5238943 to 5238945. The best one becomes the Tamil model.
+Model (2026-12-25): three one-pass runs were trained to choose the learning rate (Hopper jobs
+5238943 to 5238945, all completed). Held-out loss: lr2e-4 3.2309, lr4e-4 3.1374, lr8e-4 3.1085.
+The lr8e-4 run is the Tamil model: 184,562,176 parameters, 12,207 steps, perplexity 22.39 on
+the held-out slice.
+Model: /scratch/pgopalan/Praveen_model/Tamil_model_new/models/lr8e-4/final (Hopper only).
+Result files of the three runs: stats/lr_test/.
+
+Open: whether to test a rate above 8e-4; the test-split measurement is not done yet; the two
+other runs are still on Hopper scratch until the user says to delete them.

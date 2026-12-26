@@ -20,3 +20,12 @@ The approach and corpus conditions are in `../CLAUDE.md`.
 - 2026-12-25: FineWeb-2 `tam_Taml` downloaded (checksums verified) and filtered with the shared pipeline (`../scripts/`, described in `../README.md`). Train: 5,528,854 documents in the split, 0.11 of them drawn at random (610,219), 595,197 kept, 12,461 dropped as machine translated, 89.4% of the text kept, 161,215,268 words. Test (whole split): 40,078 of 41,100 documents kept, 10,934,828 words. Counts and examples of dropped text are in `stats/`. Token counting waits for access to the Gemma 3 tokenizer.
 - 2026-12-25: tokenized with the Gemma 3 tokenizer. Training: exactly 100,000,000 tokens from 153,960 documents (41,773,557 words, 2.39 tokens per word). Held-out slice: 1,069,039 tokens from 1,564 documents. Test: 26,161,134 tokens from 40,078 documents. Details in `stats/tokens_meta.json`.
 - 2026-12-25: training approved by the user. Three one-pass runs queued on Hopper to choose the learning rate (`lr2e-4`, `lr4e-4`, `lr8e-4`; jobs 5238943 to 5238945).
+- 2026-12-25: the three runs finished (all COMPLETED; 12,207 steps, about 38 minutes each on one A100 80 GB, 18.1 GB of GPU memory). Results on the held-out slice (1,069,039 tokens, never trained on):
+
+| Run | Peak learning rate | Held-out loss | Perplexity | Training loss | Hopper job |
+|---|---|---|---|---|---|
+| `lr2e-4` | 2e-4 | 3.2309 | 25.30 | 3.1297 | 5238943 |
+| `lr4e-4` | 4e-4 | 3.1374 | 23.04 | 3.0361 | 5238944 |
+| `lr8e-4` | 8e-4 | 3.1085 | 22.39 | 3.0067 | 5238945 |
+
+  The `lr8e-4` run has the lowest held-out loss and is the Tamil model: `/scratch/pgopalan/Praveen_model/Tamil_model_new/models/lr8e-4/final` (184,562,176 parameters; a saved model for every 500 steps is in `checkpoints/`). The best step was the last one in every run. 8e-4 is the highest rate tested, so a higher rate might do better; this is left to the user. The small result files of all three runs are in `stats/lr_test/`. Not yet measured on the FineWeb-2 test split.

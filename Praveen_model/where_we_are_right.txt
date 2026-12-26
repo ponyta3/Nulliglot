@@ -23,17 +23,19 @@ DONE
 
 NOT BLOCKED ON DATA ANY MORE. The data side is finished.
 
-RUNNING NOW (2026-12-25)
-- Tamil learning-rate test, approved by the user: three one-pass runs (2e-4, 4e-4, 8e-4),
-  Hopper jobs 5238943, 5238944, 5238945, waiting in the contrib-gpuq partition with the
-  cs_dept quality of service (moved there on 25 Dec with the user's approval). The script passed a CPU check first (job 5239005). The run with the
-  lowest held-out loss becomes the Tamil model. Models go to
-  /scratch/pgopalan/Praveen_model/Tamil_model_new/models/lr<rate>/.
+TAMIL LEARNING-RATE TEST: FINISHED (2026-12-25)
+- Three one-pass runs, Hopper jobs 5238943, 5238944, 5238945, all COMPLETED (12,207 steps,
+  about 38 minutes each, 18.1 GB of GPU memory).
+- Held-out loss: lr2e-4 3.2309, lr4e-4 3.1374, lr8e-4 3.1085 (lower is better).
+- The Tamil model is the lr8e-4 run:
+  /scratch/pgopalan/Praveen_model/Tamil_model_new/models/lr8e-4/final
+- Small result files: Tamil_model_new/stats/lr_test/ (all four places).
+- The lr2e-4 and lr4e-4 folders (22 GB each) are still on Hopper scratch.
 
 NEXT
-- When the three runs finish: compare them, record the winner, write the learning rate into
-  CLAUDE.md, delete the 20-step test folder.
+- Wait for the user's decisions below.
 - Malayalam, Hindi and Urdu are NOT started. The user decides after seeing Tamil.
+- The Tamil model has not been measured on the FineWeb-2 test split yet.
 
 DECIDED BY THE USER (2026-12-25)
 - CLAUDE.md in this folder is the only rulebook here.
@@ -47,4 +49,7 @@ DECIDED BY THE USER (2026-12-25)
 - Training values approved (in CLAUDE.md); learning rate chosen by three Tamil runs.
 
 OPEN QUESTIONS FOR THE USER
-- After the Tamil result: go ahead with Malayalam, Hindi and Urdu at the winning rate?
+- 8e-4 was the highest rate tested and it won. Test one higher rate (for example 1.6e-3) on
+  Tamil before fixing the rate, or keep 8e-4?
+- Go ahead with Malayalam, Hindi and Urdu at the chosen rate?
+- Delete the two losing Tamil runs (lr2e-4, lr4e-4; 22 GB each on Hopper scratch)?

@@ -33,7 +33,7 @@ to one language only are kept in that language's README, not here.
 - AdamW (betas 0.9 and 0.95), weight decay 0.1 on the weight matrices, gradient clipping 1.0, no dropout
 - Linear warm-up for 600 steps, then a cosine fall to zero; bfloat16 mixed precision; seed 1
 - A model is saved after every 500 steps and after the last step; loss is measured on the held-out slice (about 1M tokens, never trained on)
-- Peak learning rate: chosen by three Tamil runs (2e-4, 4e-4, 8e-4), each one pass from an untrained model; the run with the lowest held-out loss is the Tamil model and its rate is used for the other languages. Not yet chosen.
+- Peak learning rate: chosen by three Tamil runs (2e-4, 4e-4, 8e-4), each one pass from an untrained model; the run with the lowest held-out loss is the Tamil model and its rate is used for the other languages. Result (2026-12-25): 8e-4 had the lowest held-out loss (3.1085, against 3.1374 for 4e-4 and 3.2309 for 2e-4), so the `lr8e-4` run is the Tamil model. 8e-4 is the highest rate tested; whether to test a higher rate before the other languages is an open question for the user.
 
 
 ## How to work
