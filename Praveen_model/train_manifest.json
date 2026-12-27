@@ -1,0 +1,145 @@
+{
+  "schema_version": "1.0",
+  "description": "Manifest of the monolingual base models of Praveen_model. Every model is built the same way: FineWeb-2 only, the Gemma 3 tokenizer, exactly 100,000,000 training tokens, one pass.",
+  "model_architecture": {
+    "family": "LlamaForCausalLM",
+    "parameter_count": 184562176,
+    "parameter_note": "about 134M in the tied embedding table and 50M in the layers",
+    "hidden_size": 512,
+    "intermediate_size": 2048,
+    "num_hidden_layers": 12,
+    "num_attention_heads": 8,
+    "num_key_value_heads": 8,
+    "head_dim": 64,
+    "max_position_embeddings": 512,
+    "vocab_size": 262144,
+    "activation": "SiLU",
+    "normalization": "RMSNorm",
+    "positions": "rotary",
+    "tie_word_embeddings": true,
+    "dropout": 0.0,
+    "dtype": "float32"
+  },
+  "tokenizer": {
+    "hf_id": "google/gemma-3-1b-pt",
+    "use": "tokenizer only; no Gemma weights are loaded",
+    "tokenizer_json_sha256": "7d4046bf0505a327dd5a0abbb427ecd4fc82f99c2ceaa170bc61ecde12809b0c",
+    "bos_token_id": 2,
+    "eos_token_id": 1,
+    "pad_token_id": 0,
+    "document_format": "<bos> document tokens <eos>"
+  },
+  "data": {
+    "source_hf_id": "HuggingFaceFW/fineweb-2",
+    "train_split": "train",
+    "evaluation_split": "test (never trained on)",
+    "filter": {
+      "script": "scripts/filter_corpus.py",
+      "random_draw": "documents drawn by a seeded hash of the document id (seed 1)",
+      "machine_translation": "documents from listed machine-translation sites or carrying a self-statement of machine translation are dropped",
+      "script_check": "a paragraph is kept when at least 90% of its words are in the language's script; at most 2 Latin-letter words (brand names) are allowed; digits are allowed",
+      "language_id": {
+        "model": "fastText lid.176.bin",
+        "method_of": "run_mixed_language_audit.py",
+        "chunk_chars": 500,
+        "min_segment_chars": 30,
+        "min_alpha": 12,
+        "min_confidence": 0.5
+      },
+      "flores": "sentences of FLORES-200 dev and devtest are removed (2009 sentences per language)"
+    },
+    "token_files": {
+      "script": "scripts/prepare_tokens.py",
+      "order": "filtered documents in random (hash) order",
+      "validation": "the first whole documents, at least 1,000,000 tokens, never trained on",
+      "train": "the next documents, cut at exactly 100,000,000 tokens",
+      "test": "the whole filtered test split"
+    }
+  },
+  "optimization": {
+    "passes_over_data": 1,
+    "micro_batch_size": 8,
+    "gradient_accumulation_steps": 2,
+    "sequence_length": 512,
+    "tokens_per_step": 8192,
+    "steps": 12207,
+    "optimizer": "AdamW",
+    "betas": [
+      0.9,
+      0.95
+    ],
+    "learning_rate": 0.0008,
+    "schedule": "linear warm-up, then cosine to zero",
+    "warmup_steps": 600,
+    "minimum_learning_rate": 0.0,
+    "weight_decay": 0.1,
+    "weight_decay_applies_to": "weight matrices",
+    "gradient_clip": 1.0,
+    "precision": "bfloat16 mixed precision",
+    "checkpoint_interval_steps": 500,
+    "validation_interval_steps": 500,
+    "seed": 1,
+    "script": "scripts/pretrain.py",
+    "hardware_per_run": "1 x NVIDIA A100 80GB"
+  },
+  "notes": [
+    "The tokenizer and vocabulary come from google/gemma-3-1b-pt; no pretrained weights are loaded and every model is trained from an untrained state.",
+    "The peak learning rate was chosen on Tamil: four one-pass runs (2e-4, 4e-4, 8e-4, 1.6e-3) gave validation losses 3.2309, 3.1374, 3.1085, 3.1725; 8e-4 is used.",
+    "The test split of FineWeb-2 is used only for the final measurement."
+  ],
+  "run_count": 1,
+  "published_model_count": 0,
+  "runs": [
+    {
+      "run_id": "tamil_lr8e-4",
+      "language": "Tamil",
+      "language_code": "ta",
+      "script": "Tamil",
+      "training_type": "monolingual",
+      "dataset_refs": [
+        "HuggingFaceFW/fineweb-2:tam_Taml"
+      ],
+      "project_folder": "Tamil_model_new",
+      "train_split_documents": 5528854,
+      "share_of_train_split_drawn": 0.11,
+      "training_tokens": 100000000,
+      "training_documents": 153960,
+      "training_words": 41773557,
+      "validation_tokens": 1069039,
+      "validation_documents": 1564,
+      "test_tokens": 26161134,
+      "test_documents": 40078,
+      "token_file_sha256": {
+        "train": "1a28ebcff1f5bef06fe83a0900c7dc9c03f8fbb0bb6e84af78180af4f7eb4683",
+        "val": "e06521ded7ec29eab0cdb8ffb71be7c3d15a052f52c9925fcfcd7377aa669dcd",
+        "test": "cf1d35b8879e6a93f8a1c8d34da201d210c283c7902c214c8484007a7de66666"
+      },
+      "steps": 12207,
+      "warmup_steps": 600,
+      "tokens_per_step": 8192,
+      "learning_rate": 0.0008,
+      "seed": 1,
+      "initialization": "from_scratch",
+      "tokenizer_hf_id": "google/gemma-3-1b-pt",
+      "pretrained_weight_hf_id": null,
+      "results": {
+        "training_hours": 0.615,
+        "slurm_job": "5238945",
+        "validation_loss": 3.1085,
+        "validation_perplexity": 22.39,
+        "test_loss": 3.0587,
+        "test_perplexity": 21.3,
+        "test_bits_per_char": 1.1706
+      },
+      "model_safetensors_sha256": "4236e000765b7e2306ac0cb079c42dd407addf52908ca91257c8559eafe90798",
+      "versions": {
+        "torch": "2.15.0+cu132",
+        "transformers": "5.22.2",
+        "numpy": "2.4.6",
+        "python": "3.11.7"
+      },
+      "export_path": "Tamil_model_new/models/lr8e-4/final",
+      "published_model_hf_id": null
+    }
+  ]
+}
