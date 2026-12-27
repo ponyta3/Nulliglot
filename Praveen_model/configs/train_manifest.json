@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "description": "Complete manifest for the monolingual base models of Praveen_model.",
+  "data_manifest": "configs/data_manifest.json",
+  "model_architecture": {
+    "family": "LlamaForCausalLM",
+    "reported_parameter_count": "184,562,176 parameters with the 262,144-token vocabulary and tied embeddings (about 134M in the embedding table, 50M in the layers)",
+    "hidden_size": 512,
+    "intermediate_size": 2048,
+    "num_hidden_layers": 12,
+    "num_attention_heads": 8,
+    "num_key_value_heads": 8,
+    "head_dim": 64,
+    "max_position_embeddings": 512,
+    "vocab_size": 262144,
+    "activation": "SiLU",
+    "normalization": "RMSNorm",
+    "tie_word_embeddings": true,
+    "dtype": "float32"
+  },
+  "optimization": {
+    "micro_batch_size": 8,
+    "gradient_accumulation_steps": 2,
+    "sequence_length": 512,
+    "tokens_per_step": 8192,
+    "learning_rate": 0.0008,
+    "minimum_learning_rate": 0.0,
+    "weight_decay": 0.1,
+    "gradient_clip": 1.0,
+    "checkpoint_interval_steps": 500,
+    "validation": "every 500 steps on a held-out slice of about 1M tokens that is never trained on",
+    "hardware_per_run": "1 x NVIDIA A100 80GB"
+  },
+  "notes": [
+    "The tokenizer vocabulary comes from google/gemma-3-1b-pt; no pretrained Gemma weights are loaded.",
+    "Each model is trained for one pass over exactly 100,000,000 Gemma tokens; 12,207 steps of 8,192 tokens use 99,999,744 of them.",
+    "Optimizer: AdamW with betas 0.9 and 0.95; weight decay on the weight matrices only; linear warm-up, then a cosine fall to zero; bfloat16 mixed precision; no dropout.",
+    "The learning rate was chosen on Tamil: four one-pass runs (2e-4, 4e-4, 8e-4, 1.6e-3) gave validation losses 3.2309, 3.1374, 3.1085 and 3.1725.",
+    "The results block of each run is an addition to the layout; the FineWeb-2 test split is used only for that final measurement."
+  ],
+  "run_count": 1,
+  "published_model_count": 0,
+  "runs": [
+    {
+      "run_id": "tamil_lr8e-4",
+      "training_type": "monolingual",
+      "dataset_refs": [
+        "fineweb2_tam_Taml"
+      ],
+      "dataset_paths": [
+        "Tamil_model_new/data/tokens/gemma-3-1b-pt/train.bin"
+      ],
+      "steps": 12207,
+      "warmup_steps": 600,
+      "tokens_per_step": 8192,
+      "approximate_training_tokens": 100000000,
+      "seed": 1,
+      "initialization": "from_scratch",
+      "tokenizer_hf_id": "google/gemma-3-1b-pt",
+      "pretrained_weight_hf_id": null,
+      "huggingface_export_path": "Tamil_model_new/models/lr8e-4/final",
+      "published_model_hf_id": null,
+      "results": {
+        "training_hours": 0.615,
+        "slurm_job": "5238945",
+        "validation_loss": 3.1085,
+        "validation_perplexity": 22.39,
+        "test_loss": 3.0587,
+        "test_perplexity": 21.3,
+        "test_bits_per_char": 1.1706,
+        "model_safetensors_sha256": "4236e000765b7e2306ac0cb079c42dd407addf52908ca91257c8559eafe90798",
+        "versions": {
+          "torch": "2.15.0+cu132",
+          "transformers": "5.22.2",
+          "numpy": "2.4.6",
+          "python": "3.11.7"
+        }
+      }
+    }
+  ]
+}
