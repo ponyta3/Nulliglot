@@ -67,3 +67,7 @@ measurement are all done.
 COPIES OF THE TAMIL MODEL (2026-12-26): models/lr8e-4/final (738 MB) is now in three places with
 matching checksums: Hopper scratch, Hopper home and the laptop. The saved models for every
 500 steps (checkpoints/, about 21 GB) are on Hopper scratch only. Weights are not in git.
+
+PUBLISHED (2026-12-26): the Tamil base model is public on Hugging Face under CC BY 4.0:
+https://huggingface.co/pgopalan/tamil-base-fineweb2-100m (final model, config, tokenizer files,
+manifests, model card, curves). Manifests: configs/train_manifest.json, configs/data_manifest.json.
