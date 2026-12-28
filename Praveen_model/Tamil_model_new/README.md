@@ -97,3 +97,5 @@ https://huggingface.co/pgopalan/tamil-base-fineweb2-100m (the repository had bee
 the card states that the tokenizer comes from `google/gemma-3-1b-pt` and no Gemma weights are
 loaded. Checks: weights and tokenizer SHA-256 on the Hub equal the local files; the repository
 reads without login. Card text: `hf_model_card.md`.
+
+- 2026-12-28: the Hugging Face repository was renamed to `pgopalan/Tamil_base_model_100m` on the user's instruction (the old name redirects). The user confirmed the licence CC BY 4.0 and keeping the manifests in both the model repository and git.

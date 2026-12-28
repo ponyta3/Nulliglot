@@ -14,7 +14,7 @@ tags:
 - fineweb-2
 ---
 
-# tamil-base-fineweb2-100m
+# Tamil_base_model_100m
 
 A Tamil-only base language model, trained from scratch on 100 million tokens of Tamil web text from FineWeb-2. It is a base model: it continues Tamil text. It has had no instruction tuning and does not follow instructions or answer questions.
 
@@ -81,8 +81,8 @@ The FLORES sentences were removed from the training text. On other languages the
 ```python
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
-tok = AutoTokenizer.from_pretrained("pgopalan/tamil-base-fineweb2-100m")
-model = AutoModelForCausalLM.from_pretrained("pgopalan/tamil-base-fineweb2-100m")
+tok = AutoTokenizer.from_pretrained("pgopalan/Tamil_base_model_100m")
+model = AutoModelForCausalLM.from_pretrained("pgopalan/Tamil_base_model_100m")
 
 inputs = tok("தமிழ்நாட்டின் தலைநகரம்", return_tensors="pt")
 out = model.generate(**inputs, max_new_tokens=60, do_sample=True, temperature=0.8, top_p=0.9)

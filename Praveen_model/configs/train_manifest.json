@@ -59,7 +59,7 @@
       "tokenizer_hf_id": "google/gemma-3-1b-pt",
       "pretrained_weight_hf_id": null,
       "huggingface_export_path": "Tamil_model_new/models/lr8e-4/final",
-      "published_model_hf_id": "pgopalan/tamil-base-fineweb2-100m",
+      "published_model_hf_id": "pgopalan/Tamil_base_model_100m",
       "results": {
         "training_hours": 0.615,
         "slurm_job": "5238945",

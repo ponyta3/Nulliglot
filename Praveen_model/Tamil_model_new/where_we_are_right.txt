@@ -83,3 +83,9 @@ card: CC BY 4.0 for weights and config. Weights and tokenizer checksums on the H
 local files; the repository reads without login. configs/train_manifest.json now has
 published_model_hf_id set and published_model_count 1. The earlier note that the repository is
 private is out of date.
+
+HUGGING FACE, RENAMED (2026-12-28): on the user's instruction the repository is now
+https://huggingface.co/pgopalan/Tamil_base_model_100m (public, licence CC BY 4.0). The old name
+tamil-base-fineweb2-100m redirects to it. The user confirmed: licence CC BY 4.0, and the
+manifests stay both in the model repository and in git. The card and
+configs/train_manifest.json carry the new name.
