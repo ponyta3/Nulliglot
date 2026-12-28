@@ -99,3 +99,5 @@ loaded. Checks: weights and tokenizer SHA-256 on the Hub equal the local files; 
 reads without login. Card text: `hf_model_card.md`.
 
 - 2026-12-28: the Hugging Face repository was renamed to `pgopalan/Tamil_base_model_100m` on the user's instruction (the old name redirects). The user confirmed the licence CC BY 4.0 and keeping the manifests in both the model repository and git.
+
+- 2026-12-28: review page for the advisor: `tamil_base_model_flow.html`, one HTML file with a clickable flow chart of the eight steps (source, filtering, tokens, model, training, validation and test, FLORES+ checks, release). Built by `scripts/build_flow_chart.py` from the run's `log.tsv` and `eval.tsv`; needs no internet.

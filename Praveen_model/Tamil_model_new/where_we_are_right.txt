@@ -89,3 +89,8 @@ https://huggingface.co/pgopalan/Tamil_base_model_100m (public, licence CC BY 4.0
 tamil-base-fineweb2-100m redirects to it. The user confirmed: licence CC BY 4.0, and the
 manifests stay both in the model repository and in git. The card and
 configs/train_manifest.json carry the new name.
+
+FLOW CHART (2026-12-28): a single-file review page for the advisor,
+Tamil_model_new/tamil_base_model_flow.html (clickable flow chart of the eight steps, numbers,
+curves drawn from log.tsv and eval.tsv, FLORES+ and Goldfish results). Built by
+scripts/build_flow_chart.py. Needs no internet. Not sent to anyone; the user sends it.
