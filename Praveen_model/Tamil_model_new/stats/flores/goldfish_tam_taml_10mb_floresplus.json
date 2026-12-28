@@ -1,0 +1,30 @@
+{
+ "model_dir": "goldfish-models/tam_taml_10mb",
+ "parameters": 39087104,
+ "context": 512,
+ "start_token_ids": [
+  50000
+ ],
+ "start_tokens": [
+  "[CLS]"
+ ],
+ "method": "each sentence by itself after the start token; every sentence token predicted once; no end token scored",
+ "texts": {
+  "tam_Taml": {
+   "file": "flores_plus/devtest/tam_Taml.jsonl",
+   "sha256": "e67d804f9a6a2e2602f183e36d6392b27eb6165e5540e6cef5867f8cc330afbc",
+   "sentences": 1012,
+   "chars": 154133,
+   "utf8_bytes": 421641,
+   "words": 16775,
+   "tokens": 26794,
+   "tokens_per_char": 0.17383688113512355,
+   "loss": 7.136018556436959,
+   "perplexity": 1256.416067916472,
+   "bits_per_char": 1.78966782865834,
+   "bits_per_byte": 0.6542221260138267,
+   "bits_per_word": 16.44392676212196,
+   "seconds": 2.4
+  }
+ }
+}

@@ -60,3 +60,11 @@ Result files: Tamil_model_new/stats/flores/.
 NOT DONE: the same on FLORES+ devtest. FLORES+ (openlanguagedata/flores_plus) is gated on
 Hugging Face; the user has to accept its terms on the account first. FLORES-200 devtest is the
 set whose sentences were removed from the training text.
+
+FLORES+ DONE (2026-12-28): the user accepted the FLORES+ terms; the same three checks were
+repeated on FLORES+ devtest (openlanguagedata/flores_plus, revision 678db6d4). The Tamil
+FLORES+ sentences (997 dev, 1,012 devtest) are identical to the FLORES-200 ones that were
+removed from the training text, so no FLORES+ sentence is in the training text and the Tamil
+numbers are the same: Tamil model 1.467; Goldfish 5mb 1.881, 10mb 1.790, 100mb 1.435,
+1000mb 1.280; Tamil model on Hindi 4.950, Malayalam 6.179, Urdu 6.062, English 3.421.
+Result files: Tamil_model_new/stats/flores/*_floresplus.json. All three checks are complete.

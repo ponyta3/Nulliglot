@@ -71,3 +71,17 @@ per language.
   account has not accepted its terms. FLORES-200 devtest is the set whose sentences were
   removed from the training text (condition 10).
 - Result files: `stats/flores/`.
+
+### 2026-12-28: the same checks on FLORES+ devtest
+
+The user accepted the FLORES+ terms on Hugging Face, and the three checks were repeated on
+FLORES+ devtest (`openlanguagedata/flores_plus`, revision `678db6d4`), again on the laptop CPU.
+
+- Leak check: all 997 dev and 1,012 devtest Tamil sentences of FLORES+ are identical to the
+  FLORES-200 sentences that `filter_corpus.py` removed from the training text (compared on
+  letters, marks and digits). So no FLORES+ Tamil sentence is in the training text.
+- Bits per character, Tamil sentences: Tamil model 1.467; Goldfish 5mb 1.881, 10mb 1.790,
+  100mb 1.435, 1000mb 1.280. Identical to the FLORES-200 numbers, as the sentences are the same.
+- Tamil model on other languages: Hindi 4.950, Malayalam 6.179, Urdu 6.062, English 3.421
+  (Hindi and Urdu were slightly corrected in FLORES+, which moves the last digit).
+- Result files: `stats/flores/*_floresplus.json` and `stats/flores/summary_floresplus.json`.
