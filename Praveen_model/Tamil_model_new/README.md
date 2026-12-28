@@ -87,3 +87,13 @@ FLORES+ devtest (`openlanguagedata/flores_plus`, revision `678db6d4`), again on 
 - Result files: `stats/flores/*_floresplus.json` and `stats/flores/summary_floresplus.json`.
 
 - 2026-12-28: the FLORES+ devtest results (Tamil model, Goldfish, other languages) were added to the `results` block of `configs/train_manifest.json`.
+
+### 2026-12-28: Tamil model public on Hugging Face
+
+On the user's instruction the Tamil model was made public at
+https://huggingface.co/pgopalan/tamil-base-fineweb2-100m (the repository had been private since
+26 Dec). The card gained the FLORES+ and Goldfish results; the manifests were refreshed
+(`published_model_hf_id` set, `published_model_count` 1). The tokenizer files are included and
+the card states that the tokenizer comes from `google/gemma-3-1b-pt` and no Gemma weights are
+loaded. Checks: weights and tokenizer SHA-256 on the Hub equal the local files; the repository
+reads without login. Card text: `hf_model_card.md`.

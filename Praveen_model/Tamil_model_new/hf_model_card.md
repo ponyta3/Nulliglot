@@ -52,6 +52,24 @@ A Tamil-only base language model, trained from scratch on 100 million tokens of 
 
 Loss is the mean cross-entropy per Gemma token; perplexity is per Gemma token, so it cannot be compared directly with models that use another tokenizer. The test split was used only for this final measurement. The numbers are in `eval_results.json`.
 
+### FLORES+ devtest
+
+Bits per character on the 1,012 Tamil sentences of FLORES+ devtest (`openlanguagedata/flores_plus`), each sentence scored by itself after the start token. Bits per character does not depend on the tokenizer, so models can be compared. The [Goldfish](https://huggingface.co/goldfish-models) Tamil models were measured on the same sentences with the same script.
+
+| Model | Text | Bits per character |
+|---|---|---|
+| This model | Tamil | 1.467 |
+| goldfish-models/tam_taml_5mb | Tamil | 1.881 |
+| goldfish-models/tam_taml_10mb | Tamil | 1.790 |
+| goldfish-models/tam_taml_100mb | Tamil | 1.435 |
+| goldfish-models/tam_taml_1000mb | Tamil | 1.280 |
+| This model | English | 3.421 |
+| This model | Hindi | 4.950 |
+| This model | Urdu | 6.062 |
+| This model | Malayalam | 6.179 |
+
+The FLORES sentences were removed from the training text. On other languages the model is far worse, as expected for a Tamil-only model. The numbers are in `configs/train_manifest.json`.
+
 ![Training loss](assets/tamil_training_loss.png)
 
 ![Validation loss](assets/tamil_validation_loss.png)

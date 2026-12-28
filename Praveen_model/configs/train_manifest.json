@@ -39,7 +39,7 @@
     "The results block of each run is an addition to the layout; the FineWeb-2 test split is used only for that final measurement."
   ],
   "run_count": 1,
-  "published_model_count": 0,
+  "published_model_count": 1,
   "runs": [
     {
       "run_id": "tamil_lr8e-4",
@@ -59,7 +59,7 @@
       "tokenizer_hf_id": "google/gemma-3-1b-pt",
       "pretrained_weight_hf_id": null,
       "huggingface_export_path": "Tamil_model_new/models/lr8e-4/final",
-      "published_model_hf_id": null,
+      "published_model_hf_id": "pgopalan/tamil-base-fineweb2-100m",
       "results": {
         "training_hours": 0.615,
         "slurm_job": "5238945",

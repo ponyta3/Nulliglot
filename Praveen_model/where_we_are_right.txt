@@ -99,3 +99,15 @@ Result files: Tamil_model_new/stats/flores/*_floresplus.json. All three checks a
 
 MANIFEST (2026-12-28): the FLORES+ devtest results (Tamil model, Goldfish models on the same
 sentences, other languages) were added to the results block of configs/train_manifest.json.
+
+HUGGING FACE, PUBLIC (2026-12-28): on the user's instruction ("upload the models to huggingface,
+with its config ... and make it public") the Tamil model is now PUBLIC at
+https://huggingface.co/pgopalan/tamil-base-fineweb2-100m (the repository that was private since
+26 Dec). Contents: model.safetensors, config.json, generation_config.json, tokenizer.json and
+tokenizer_config.json (Google's files; the card says the tokenizer comes from
+google/gemma-3-1b-pt and no Gemma weights are loaded), README model card with the FLORES+ and
+Goldfish results, configs/ manifests, eval_results.json, three curve pictures. Licence on the
+card: CC BY 4.0 for weights and config. Weights and tokenizer checksums on the Hub equal the
+local files; the repository reads without login. configs/train_manifest.json now has
+published_model_hf_id set and published_model_count 1. The earlier note that the repository is
+private is out of date.
