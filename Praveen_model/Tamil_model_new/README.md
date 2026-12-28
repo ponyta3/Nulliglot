@@ -85,3 +85,5 @@ FLORES+ devtest (`openlanguagedata/flores_plus`, revision `678db6d4`), again on 
 - Tamil model on other languages: Hindi 4.950, Malayalam 6.179, Urdu 6.062, English 3.421
   (Hindi and Urdu were slightly corrected in FLORES+, which moves the last digit).
 - Result files: `stats/flores/*_floresplus.json` and `stats/flores/summary_floresplus.json`.
+
+- 2026-12-28: the FLORES+ devtest results (Tamil model, Goldfish, other languages) were added to the `results` block of `configs/train_manifest.json`.

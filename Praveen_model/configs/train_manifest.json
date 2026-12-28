@@ -74,6 +74,28 @@
           "transformers": "5.22.2",
           "numpy": "2.4.6",
           "python": "3.11.7"
+        },
+        "flores_plus_devtest": {
+          "dataset": "openlanguagedata/flores_plus",
+          "revision": "678db6d442be1fba659c835c24dffb50e079ce38",
+          "sentences_per_language": 1012,
+          "measured": "2026-12-28",
+          "script": "scripts/eval_flores.py",
+          "method": "each sentence by itself after the start token; total bits / characters",
+          "bits_per_char": 1.4671,
+          "goldfish_bits_per_char_same_sentences": {
+            "5mb": 1.8807,
+            "10mb": 1.7897,
+            "100mb": 1.435,
+            "1000mb": 1.2796
+          },
+          "other_language_bits_per_char": {
+            "hin_Deva": 4.9501,
+            "mal_Mlym": 6.1785,
+            "urd_Arab": 6.062,
+            "eng_Latn": 3.4205
+          },
+          "result_files": "Tamil_model_new/stats/flores/"
         }
       }
     }

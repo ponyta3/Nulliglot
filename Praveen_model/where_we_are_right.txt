@@ -96,3 +96,6 @@ removed from the training text, so no FLORES+ sentence is in the training text a
 numbers are the same: Tamil model 1.467; Goldfish 5mb 1.881, 10mb 1.790, 100mb 1.435,
 1000mb 1.280; Tamil model on Hindi 4.950, Malayalam 6.179, Urdu 6.062, English 3.421.
 Result files: Tamil_model_new/stats/flores/*_floresplus.json. All three checks are complete.
+
+MANIFEST (2026-12-28): the FLORES+ devtest results (Tamil model, Goldfish models on the same
+sentences, other languages) were added to the results block of configs/train_manifest.json.
