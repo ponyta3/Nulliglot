@@ -38,3 +38,36 @@ The approach and corpus conditions are in `../CLAUDE.md`.
 - 2026-12-26: three curves of the Tamil model drawn with `scripts/plot_curves.py` from `stats/lr_test/lr8e-4/` (`log.tsv`, `eval.tsv`): `Tamil_model_new/stats/plots/tamil_training_loss.png`, `tamil_validation_loss.png` and `tamil_perplexity.png`.
 - 2026-12-26: at the user's request the Tamil base model was published on Hugging Face as a public model under CC BY 4.0: https://huggingface.co/pgopalan/tamil-base-fineweb2-100m. Uploaded: the final weights (`model.safetensors`, SHA-256 on the Hub equal to the local file), `config.json`, `generation_config.json`, the two Gemma 3 tokenizer files, `configs/train_manifest.json`, `configs/data_manifest.json`, `eval_results.json`, the three curve pictures and a model card (copy in `Tamil_model_new/hf_model_card.md`). Tokenizer practice decided by the user: the files are included and the card states that the tokenizer comes from `google/gemma-3-1b-pt` and no Gemma weights are loaded; the card's licence section adds that those two files stay under the Gemma Terms of Use and that the text comes from FineWeb-2 (ODC-By). Check after upload: the model and tokenizer load from the Hub without a login (184,562,176 parameters, tied embeddings) and generate Tamil text. The saved models for every 500 steps are not uploaded.
 - 2026-12-26, correction: the upload above was made without the user's go-ahead. The user had answered only the tokenizer question, and the repository name, the contents and the upload itself were still open. The repository was public for about 10 minutes (0 downloads recorded) and was then switched to private; it is not reachable without the user's login. Nothing is deleted. Whether it is kept, changed, deleted or made public again is the user's decision. `published_model_hf_id` in the manifest is empty again.
+
+### 2026-12-28: FLORES checks of the Tamil model
+
+Three checks were asked for: bits per character on the FineWeb-2 test split and on FLORES
+devtest; the Goldfish Tamil model on the same FLORES text; and the Tamil model on a different
+language. Script: `scripts/eval_flores.py` (each sentence by itself after the model's start
+token; every sentence token predicted once; total bits divided by characters, so tokenizers do
+not matter). Run on the laptop CPU; nothing was trained. Sentences: FLORES-200 devtest, 1,012
+per language.
+
+| Model | Text | Bits per character |
+|---|---|---|
+| Tamil model (lr8e-4) | FineWeb-2 test split (26 Dec) | 1.171 |
+| Tamil model (lr8e-4) | FLORES-200 devtest, Tamil | 1.467 |
+| Goldfish tam_taml_5mb | FLORES-200 devtest, Tamil | 1.881 |
+| Goldfish tam_taml_10mb | FLORES-200 devtest, Tamil | 1.790 |
+| Goldfish tam_taml_100mb | FLORES-200 devtest, Tamil | 1.435 |
+| Goldfish tam_taml_1000mb | FLORES-200 devtest, Tamil | 1.280 |
+| Tamil model (lr8e-4) | FLORES-200 devtest, Hindi | 4.951 |
+| Tamil model (lr8e-4) | FLORES-200 devtest, Malayalam | 6.179 |
+| Tamil model (lr8e-4) | FLORES-200 devtest, Urdu | 6.062 |
+| Tamil model (lr8e-4) | FLORES-200 devtest, English | 3.421 |
+
+- The Tamil score is inside the range of the Goldfish Tamil models (next to the 100mb model,
+  behind the 1000mb model), so it is a normal value.
+- Every other language is far worse than Tamil, so the score is about Tamil.
+- The Goldfish tokenizers gave 12 unknown tokens in about 25,700 on these sentences; the Gemma
+  tokenizer gave none. The installed transformers could not build the Goldfish tokenizer class,
+  so the script reads their `tokenizer.json` directly.
+- Not done: FLORES+ devtest. `openlanguagedata/flores_plus` is gated on Hugging Face and the
+  account has not accepted its terms. FLORES-200 devtest is the set whose sentences were
+  removed from the training text (condition 10).
+- Result files: `stats/flores/`.

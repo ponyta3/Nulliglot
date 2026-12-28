@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-28",
+ "where": "laptop, CPU",
+ "script": "scripts/eval_flores.py",
+ "sentences": "FLORES-200 devtest, 1012 sentences per language (flores200_dataset.tar.gz sha256 b8b0b76783024b85797e5cc75064eb83fc5288b41e9654dabc7be6ae944011f6). FLORES+ is gated on Hugging Face and was not readable with the account on this date.",
+ "bits_per_char": {
+  "goldfish-models/tam_taml_1000mb on tam_Taml": 1.2796,
+  "goldfish-models/tam_taml_100mb on tam_Taml": 1.435,
+  "goldfish-models/tam_taml_10mb on tam_Taml": 1.7897,
+  "goldfish-models/tam_taml_5mb on tam_Taml": 1.8807,
+  "Tamil_model_new/models/lr8e-4/final on tam_Taml": 1.4671,
+  "Tamil_model_new/models/lr8e-4/final on hin_Deva": 4.9506,
+  "Tamil_model_new/models/lr8e-4/final on mal_Mlym": 6.1785,
+  "Tamil_model_new/models/lr8e-4/final on urd_Arab": 6.062,
+  "Tamil_model_new/models/lr8e-4/final on eng_Latn": 3.4205
+ },
+ "goldfish_revisions": {
+  "tam_taml_5mb": "3582736dac",
+  "tam_taml_10mb": "9d5f1988b1",
+  "tam_taml_100mb": "759b36e72a",
+  "tam_taml_1000mb": "84de3b4fed"
+ }
+}

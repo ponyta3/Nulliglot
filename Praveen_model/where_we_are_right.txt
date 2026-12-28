@@ -74,3 +74,17 @@ It was public for about 10 minutes and is now PRIVATE. Nothing else is to be don
 the user decides: keep private, change, delete, or publish. Do not upload or publish anything
 without an explicit instruction for that exact step.
 Manifests: configs/train_manifest.json, configs/data_manifest.json.
+
+FLORES CHECKS (2026-12-28, run on the laptop with scripts/eval_flores.py; nothing trained):
+bits per character on FLORES-200 devtest (1,012 sentences per language, each sentence scored
+by itself after the start token).
+  1. Tamil model on Tamil: 1.467 (FineWeb-2 test split was 1.171; FLORES is a different kind
+     of text, so a higher number is expected).
+  2. Goldfish Tamil models on the same Tamil sentences: 5mb 1.881, 10mb 1.790, 100mb 1.435,
+     1000mb 1.280. Our 1.467 lies inside this range, next to the 100mb model.
+  3. Tamil model on other languages: Hindi 4.951, Malayalam 6.179, Urdu 6.062, English 3.421.
+     All far worse than Tamil, so the model learned Tamil specifically.
+Result files: Tamil_model_new/stats/flores/.
+NOT DONE: the same on FLORES+ devtest. FLORES+ (openlanguagedata/flores_plus) is gated on
+Hugging Face; the user has to accept its terms on the account first. FLORES-200 devtest is the
+set whose sentences were removed from the training text.
