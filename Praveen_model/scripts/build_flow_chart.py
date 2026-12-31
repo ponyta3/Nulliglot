@@ -283,7 +283,7 @@ html:not(.js) .step+.step{margin-top:34px}
 <tr><th>Where</th><th>What</th></tr>
 <tr><td>Hugging Face</td><td><a href="https://huggingface.co/pgopalan/Tamil_base_model_100m">pgopalan/Tamil_base_model_100m</a>: weights, <code>config.json</code>, tokenizer files, model card, manifests, curves</td></tr>
 <tr><td>GitHub</td><td><a href="https://github.com/ponyta3/Nulliglot/tree/main/Praveen_model">ponyta3/Nulliglot, folder Praveen_model</a>: scripts, statistics, manifests, history</td></tr>
-<tr><td>Manifests</td><td><code>configs/train_manifest.json</code> and <code>configs/data_manifest.json</code>, in the same layout as the reference models' manifests, with a results block added</td></tr>
+<tr><td>Manifests</td><td><code>configs/train_manifest.json</code> and <code>configs/data_manifest.json</code>: architecture, training values, data sources, and the results of the Tamil run</td></tr>
 </table></div>
 <h3>Licence</h3>
 <ul>
