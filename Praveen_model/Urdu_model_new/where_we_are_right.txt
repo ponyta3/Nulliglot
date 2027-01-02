@@ -1,7 +1,7 @@
 Urdu_model_new: where we are right now
-Last updated: 2026-12-25
+Last updated: 2027-01-01
 
-Status: FineWeb-2 urd_Arab downloaded and filtered. Tokens cut. No model yet.
+Status: FineWeb-2 urd_Arab downloaded and filtered. Tokens cut. Model trained (lr8e-4 run) and measured on the test split and on FLORES+. Complete.
 
 - Train: 336,737 documents drawn at random (0.07 of 4,809,542), 326,864 kept,
   161,149,253 words.
@@ -13,5 +13,14 @@ Tokens (Gemma 3 tokenizer): training exactly 100,000,000 tokens (67,934,307 word
 138,472 documents); held-out slice 1,000,269 tokens; test 34,267,784 tokens.
 Token files: /scratch/pgopalan/Praveen_model/Urdu_model_new/data/tokens/gemma-3-1b-pt/ (Hopper only).
 
-Next: training, only after the user approves the training values
-(see ../where_we_are_right.txt). No model has been built.
+MODEL (2027-01-01): trained on Hopper with the Tamil command and settings (peak learning rate
+8e-4, run lr8e-4, job 5636172, COMPLETED, 12,207 steps, 0.622 hours). 184,562,176 parameters.
+Held-out slice: loss 2.9495, perplexity 19.10.
+Test split (job 5668465; 34,267,784 tokens, 47,636 documents): loss 2.9602,
+perplexity 19.30, 1.339 bits per character.
+FLORES+ devtest, bits per character: this model 1.732; Goldfish 5mb 2.200, 10mb 2.094, 100mb 1.711, 1000mb 1.538;
+this model on other languages: tam_Taml 4.814, hin_Deva 5.075, mal_Mlym 6.341, eng_Latn 3.359.
+Model: models/lr8e-4/final on Hopper scratch, Hopper home and the laptop (same checksums).
+Result files: stats/lr_test/lr8e-4/, stats/test_eval.json, stats/flores/, stats/plots/.
+Manifest: run urdu_lr8e-4 in configs/train_manifest.json.
+NOT on Hugging Face. Nothing is uploaded without the user's instruction for that step.

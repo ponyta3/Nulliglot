@@ -1,0 +1,94 @@
+{
+ "model_dir": "Malayalam_model_new/models/lr8e-4/final",
+ "parameters": 184562176,
+ "context": 512,
+ "start_token_ids": [
+  2
+ ],
+ "start_tokens": [
+  "<bos>"
+ ],
+ "method": "each sentence by itself after the start token; every sentence token predicted once; no end token scored",
+ "texts": {
+  "mal_Mlym": {
+   "file": "flores_plus/devtest/mal_Mlym.jsonl",
+   "sha256": "1b212eb011711d682d377c1a0075cdd1b82b866645f29a689afce18b5f9fca3e",
+   "sentences": 1012,
+   "chars": 149336,
+   "utf8_bytes": 411753,
+   "words": 14930,
+   "tokens": 50113,
+   "tokens_per_char": 0.3355721326404886,
+   "loss": 3.3455030449543406,
+   "perplexity": 28.374845900128406,
+   "bits_per_char": 1.619652539946364,
+   "bits_per_byte": 0.587421176543778,
+   "bits_per_word": 16.200430790718702,
+   "seconds": 20.5
+  },
+  "tam_Taml": {
+   "file": "flores_plus/devtest/tam_Taml.jsonl",
+   "sha256": "e67d804f9a6a2e2602f183e36d6392b27eb6165e5540e6cef5867f8cc330afbc",
+   "sentences": 1012,
+   "chars": 154133,
+   "utf8_bytes": 421641,
+   "words": 16775,
+   "tokens": 39830,
+   "tokens_per_char": 0.258413188609837,
+   "loss": 12.542148638549774,
+   "perplexity": 279889.07376990427,
+   "bits_per_char": 4.675856315375833,
+   "bits_per_byte": 1.7092829242360754,
+   "bits_per_word": 42.96296640583149,
+   "seconds": 16.7
+  },
+  "hin_Deva": {
+   "file": "flores_plus/devtest/hin_Deva.jsonl",
+   "sha256": "71cdcc7eee9c23827403bb53e73466f9508d2335488e8cd7daabe90a8fb0c33a",
+   "sentences": 1012,
+   "chars": 131058,
+   "utf8_bytes": 337073,
+   "words": 25643,
+   "tokens": 35521,
+   "tokens_per_char": 0.27103267255718844,
+   "loss": 12.609122838426565,
+   "perplexity": 299276.39950504794,
+   "bits_per_char": 4.930387596383046,
+   "bits_per_byte": 1.9169934631571472,
+   "bits_per_word": 25.198562477353242,
+   "seconds": 15.2
+  },
+  "urd_Arab": {
+   "file": "flores_plus/devtest/urd_Arab.jsonl",
+   "sha256": "e92fa887b8758a98c30cd1796637318056b6fc8f900b8d56f5f0419a973722cf",
+   "sentences": 1012,
+   "chars": 129919,
+   "utf8_bytes": 231700,
+   "words": 27653,
+   "tokens": 41163,
+   "tokens_per_char": 0.3168358746603653,
+   "loss": 13.034345543935087,
+   "perplexity": 457872.272837759,
+   "bits_per_char": 5.95796735074645,
+   "bits_per_byte": 3.3407559786000345,
+   "bits_per_word": 27.991652270698587,
+   "seconds": 15.1
+  },
+  "eng_Latn": {
+   "file": "flores_plus/devtest/eng_Latn.jsonl",
+   "sha256": "afa116a2ffb7de95aa320c11c229301d76a8108cba3125744c10304ffaa128bd",
+   "sentences": 1012,
+   "chars": 131966,
+   "utf8_bytes": 132096,
+   "words": 21901,
+   "tokens": 27114,
+   "tokens_per_char": 0.20546201294272767,
+   "loss": 11.874041481971952,
+   "perplexity": 143492.99274897616,
+   "bits_per_char": 3.519691824585612,
+   "bits_per_byte": 3.5162279805843086,
+   "bits_per_word": 21.208148090190626,
+   "seconds": 11.7
+  }
+ }
+}

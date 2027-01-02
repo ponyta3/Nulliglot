@@ -1,0 +1,34 @@
+{
+ "model_dir": "/scratch/pgopalan/Praveen_model/Hindi_model_new/models/lr8e-4/final",
+ "tokens_dir": "/scratch/pgopalan/Praveen_model/Hindi_model_new/data/tokens/gemma-3-1b-pt",
+ "parameters": 184562176,
+ "context": 512,
+ "tokenizer_sha256": "7d4046bf0505a327dd5a0abbb427ecd4fc82f99c2ceaa170bc61ecde12809b0c",
+ "method": "back-to-back windows of the context length",
+ "splits": {
+  "val": {
+   "tokens_in_split": 1000295,
+   "tokens_predicted": 1000294,
+   "whole_split": true,
+   "documents": 1794,
+   "loss": 3.376645774199026,
+   "perplexity": 29.272419953237048,
+   "seconds": 15.5,
+   "bits_per_char": 1.2907721386530864,
+   "bits_per_word": 6.511415349888908,
+   "word_perplexity": 91.22866813135336
+  },
+  "test": {
+   "tokens_in_split": 29310624,
+   "tokens_predicted": 29310623,
+   "whole_split": true,
+   "documents": 53935,
+   "loss": 3.384404403450321,
+   "perplexity": 29.500417136033303,
+   "seconds": 402.8,
+   "bits_per_char": 1.293386377771417,
+   "bits_per_word": 6.5374778100683715,
+   "word_perplexity": 92.89170126087852
+  }
+ }
+}

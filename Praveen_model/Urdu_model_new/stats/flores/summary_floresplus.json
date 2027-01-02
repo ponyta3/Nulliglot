@@ -1,0 +1,18 @@
+{
+ "date": "2027-01-01",
+ "where": "laptop, CPU",
+ "script": "scripts/eval_flores.py",
+ "sentences": "FLORES+ devtest, 1012 sentences per language (openlanguagedata/flores_plus, revision 678db6d442be1fba659c835c24dffb50e079ce38)",
+ "leak_check": "All 1012 devtest Urdu sentences of FLORES+ and 995 of the 997 dev sentences are identical (letters, marks and digits compared) to the FLORES-200 sentences that filter_corpus.py removed from the training text. Two dev sentences were reworded in FLORES+; dev is not used for scoring.",
+ "bits_per_char": {
+  "goldfish-models/urd_arab_1000mb on urd_Arab": 1.5376,
+  "goldfish-models/urd_arab_100mb on urd_Arab": 1.7106,
+  "goldfish-models/urd_arab_10mb on urd_Arab": 2.0939,
+  "goldfish-models/urd_arab_5mb on urd_Arab": 2.2005,
+  "Urdu_model_new/models/lr8e-4/final on urd_Arab": 1.7321,
+  "Urdu_model_new/models/lr8e-4/final on tam_Taml": 4.8138,
+  "Urdu_model_new/models/lr8e-4/final on hin_Deva": 5.0753,
+  "Urdu_model_new/models/lr8e-4/final on mal_Mlym": 6.3408,
+  "Urdu_model_new/models/lr8e-4/final on eng_Latn": 3.3587
+ }
+}

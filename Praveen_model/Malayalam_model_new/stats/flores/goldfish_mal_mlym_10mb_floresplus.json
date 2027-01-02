@@ -1,0 +1,30 @@
+{
+ "model_dir": "goldfish-models/mal_mlym_10mb",
+ "parameters": 39087104,
+ "context": 512,
+ "start_token_ids": [
+  50000
+ ],
+ "start_tokens": [
+  "[CLS]"
+ ],
+ "method": "each sentence by itself after the start token; every sentence token predicted once; no end token scored",
+ "texts": {
+  "mal_Mlym": {
+   "file": "flores_plus/devtest/mal_Mlym.jsonl",
+   "sha256": "1b212eb011711d682d377c1a0075cdd1b82b866645f29a689afce18b5f9fca3e",
+   "sentences": 1012,
+   "chars": 149336,
+   "utf8_bytes": 411753,
+   "words": 14930,
+   "tokens": 26913,
+   "tokens_per_char": 0.18021776396850056,
+   "loss": 7.294211787098126,
+   "perplexity": 1471.756386216378,
+   "bits_per_char": 1.8964897716550968,
+   "bits_per_byte": 0.6878254597777929,
+   "bits_per_word": 18.969470632276327,
+   "seconds": 2.3
+  }
+ }
+}

@@ -1,7 +1,7 @@
 Malayalam_model_new: where we are right now
-Last updated: 2026-12-25
+Last updated: 2027-01-01
 
-Status: FineWeb-2 mal_Mlym downloaded and filtered. Tokens cut. No model yet.
+Status: FineWeb-2 mal_Mlym downloaded and filtered. Tokens cut. Model trained (lr8e-4 run) and measured on the test split and on FLORES+. Complete.
 
 - Train: 663,227 documents drawn at random (0.2 of 3,322,526), 652,954 kept,
   162,582,618 words.
@@ -13,5 +13,14 @@ Tokens (Gemma 3 tokenizer): training exactly 100,000,000 tokens (29,501,050 word
 118,281 documents); held-out slice 1,000,620 tokens; test 28,691,763 tokens.
 Token files: /scratch/pgopalan/Praveen_model/Malayalam_model_new/data/tokens/gemma-3-1b-pt/ (Hopper only).
 
-Next: training, only after the user approves the training values
-(see ../where_we_are_right.txt). No model has been built.
+MODEL (2027-01-01): trained on Hopper with the Tamil command and settings (peak learning rate
+8e-4, run lr8e-4, job 5636169, COMPLETED, 12,207 steps, 0.622 hours). 184,562,176 parameters.
+Held-out slice: loss 2.4704, perplexity 11.83.
+Test split (job 5668463; 28,691,763 tokens, 34,054 documents): loss 2.4705,
+perplexity 11.83, 1.219 bits per character.
+FLORES+ devtest, bits per character: this model 1.620; Goldfish 5mb 2.003, 10mb 1.896, 100mb 1.524, 1000mb 1.335;
+this model on other languages: tam_Taml 4.676, hin_Deva 4.930, urd_Arab 5.958, eng_Latn 3.520.
+Model: models/lr8e-4/final on Hopper scratch, Hopper home and the laptop (same checksums).
+Result files: stats/lr_test/lr8e-4/, stats/test_eval.json, stats/flores/, stats/plots/.
+Manifest: run malayalam_lr8e-4 in configs/train_manifest.json.
+NOT on Hugging Face. Nothing is uploaded without the user's instruction for that step.

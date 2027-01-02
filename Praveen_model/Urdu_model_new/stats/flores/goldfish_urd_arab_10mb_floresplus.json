@@ -1,0 +1,30 @@
+{
+ "model_dir": "goldfish-models/urd_arab_10mb",
+ "parameters": 39087104,
+ "context": 512,
+ "start_token_ids": [
+  50000
+ ],
+ "start_tokens": [
+  "[CLS]"
+ ],
+ "method": "each sentence by itself after the start token; every sentence token predicted once; no end token scored",
+ "texts": {
+  "urd_Arab": {
+   "file": "flores_plus/devtest/urd_Arab.jsonl",
+   "sha256": "e92fa887b8758a98c30cd1796637318056b6fc8f900b8d56f5f0419a973722cf",
+   "sentences": 1012,
+   "chars": 129919,
+   "utf8_bytes": 231700,
+   "words": 27653,
+   "tokens": 32410,
+   "tokens_per_char": 0.24946312702530038,
+   "loss": 5.817896148107258,
+   "perplexity": 336.2638595661684,
+   "bits_per_char": 2.0938562638931053,
+   "bits_per_byte": 1.1740686747895053,
+   "bits_per_word": 9.83733092064978,
+   "seconds": 2.7
+  }
+ }
+}

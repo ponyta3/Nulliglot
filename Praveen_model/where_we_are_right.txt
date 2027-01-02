@@ -1,5 +1,5 @@
 Praveen_model: where we are right now
-Last updated: 2026-12-26
+Last updated: 2027-01-01
 
 WHAT THIS IS
 Four base models (Tamil, Malayalam, Hindi, Urdu) built the same way under the conditions in
@@ -122,3 +122,27 @@ FLOW CHART (2026-12-28): a single-file review page for the advisor,
 Tamil_model_new/tamil_base_model_flow.html (clickable flow chart of the eight steps, numbers,
 curves drawn from log.tsv and eval.tsv, FLORES+ and Goldfish results). Built by
 scripts/build_flow_chart.py. Needs no internet. Not sent to anyone; the user sends it.
+
+TRAINING STARTED (2027-01-01): the user approved Malayalam, Hindi and Urdu ("follow the tamil
+method and corpus"). Submitted on Hopper with the Tamil command and settings (peak learning
+rate 8e-4, run name lr8e-4, scripts/pretrain.slurm, same pretrain.py checksum as the Tamil run):
+Malayalam job 5636169, Hindi job 5636170, Urdu job 5636172. Each trains one pass over its
+100,000,000 tokens. Models go to <language folder>/models/lr8e-4/ on Hopper scratch.
+Still to do after they finish: test-split measurement, FLORES+ checks, copies, status files.
+Nothing is uploaded to Hugging Face without a separate instruction.
+
+ALL FOUR MODELS COMPLETE (2027-01-01): Malayalam, Hindi and Urdu trained, measured and copied
+the same way as Tamil (run lr8e-4, 12,207 steps, about 37 minutes each).
+  Malayalam  jobs 5636169/5668463  held-out 2.4704  test 2.4705  ppl 11.83  bits/char 1.219  FLORES+ 1.620 (Goldfish 10mb 1.896, 100mb 1.524)
+  Hindi      jobs 5636170/5668464  held-out 3.3766  test 3.3844  ppl 29.50  bits/char 1.293  FLORES+ 1.652 (Goldfish 10mb 1.994, 100mb 1.580)
+  Urdu       jobs 5636172/5668465  held-out 2.9495  test 2.9602  ppl 19.30  bits/char 1.339  FLORES+ 1.732 (Goldfish 10mb 2.094, 100mb 1.711)
+  Tamil      (for reference)       held-out 3.1085  test 3.0587  ppl 21.30  bits/char 1.171  FLORES+ 1.467 (Goldfish 10mb 1.790, 100mb 1.435)
+Loss and perplexity are per Gemma token and are not comparable between languages (the 100M
+tokens are 29.5M Malayalam words but 74.7M Hindi words); bits per character is comparable.
+Every model is far worse on the other languages' FLORES+ sentences than on its own.
+Final models: Hopper scratch, Hopper home, laptop (same checksums). configs/train_manifest.json
+has four runs. Only Tamil is on Hugging Face.
+OPEN QUESTIONS FOR THE USER
+- Upload Malayalam, Hindi and Urdu to Hugging Face like Tamil (names, public or private)?
+- Delete or keep the checkpoints/ folders (about 21 GB each) on Hopper scratch?
+The older "OPEN QUESTIONS" and "NEXT" blocks above are out of date.

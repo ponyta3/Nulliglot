@@ -36,9 +36,10 @@
     "Each model is trained for one pass over exactly 100,000,000 Gemma tokens; 12,207 steps of 8,192 tokens use 99,999,744 of them.",
     "Optimizer: AdamW with betas 0.9 and 0.95; weight decay on the weight matrices only; linear warm-up, then a cosine fall to zero; bfloat16 mixed precision; no dropout.",
     "The learning rate was chosen on Tamil: four one-pass runs (2e-4, 4e-4, 8e-4, 1.6e-3) gave validation losses 3.2309, 3.1374, 3.1085 and 3.1725.",
-    "The results block of each run is an addition to the layout; the FineWeb-2 test split is used only for that final measurement."
+    "The results block of each run is an addition to the layout; the FineWeb-2 test split is used only for that final measurement.",
+    "Malayalam, Hindi and Urdu were trained on 2027-01-01 with the Tamil command and the learning rate chosen on Tamil (8e-4); no rate search was repeated for them."
   ],
-  "run_count": 1,
+  "run_count": 4,
   "published_model_count": 1,
   "runs": [
     {
@@ -96,6 +97,180 @@
             "eng_Latn": 3.4205
           },
           "result_files": "Tamil_model_new/stats/flores/"
+        }
+      }
+    },
+    {
+      "run_id": "malayalam_lr8e-4",
+      "training_type": "monolingual",
+      "dataset_refs": [
+        "fineweb2_mal_Mlym"
+      ],
+      "dataset_paths": [
+        "Malayalam_model_new/data/tokens/gemma-3-1b-pt/train.bin"
+      ],
+      "steps": 12207,
+      "warmup_steps": 600,
+      "tokens_per_step": 8192,
+      "approximate_training_tokens": 100000000,
+      "seed": 1,
+      "initialization": "from_scratch",
+      "tokenizer_hf_id": "google/gemma-3-1b-pt",
+      "pretrained_weight_hf_id": null,
+      "huggingface_export_path": "Malayalam_model_new/models/lr8e-4/final",
+      "published_model_hf_id": null,
+      "results": {
+        "training_hours": 0.622,
+        "slurm_job": "5636169",
+        "validation_loss": 2.4704,
+        "validation_perplexity": 11.83,
+        "test_loss": 2.4705,
+        "test_perplexity": 11.83,
+        "test_bits_per_char": 1.2191,
+        "model_safetensors_sha256": "f973b2725acd1b7d367f1908fb7d4c26fbb7d06b31aeb0fc7bf32e2b6cd29984",
+        "versions": {
+          "torch": "2.15.0+cu132",
+          "transformers": "5.22.2",
+          "numpy": "2.4.6",
+          "python": "3.11.7"
+        },
+        "flores_plus_devtest": {
+          "dataset": "openlanguagedata/flores_plus",
+          "revision": "678db6d442be1fba659c835c24dffb50e079ce38",
+          "sentences_per_language": 1012,
+          "measured": "2027-01-01",
+          "script": "scripts/eval_flores.py",
+          "method": "each sentence by itself after the start token; total bits / characters",
+          "bits_per_char": 1.6197,
+          "goldfish_bits_per_char_same_sentences": {
+            "5mb": 2.0029,
+            "10mb": 1.8965,
+            "100mb": 1.5241,
+            "1000mb": 1.3345
+          },
+          "other_language_bits_per_char": {
+            "tam_Taml": 4.6759,
+            "hin_Deva": 4.9304,
+            "urd_Arab": 5.958,
+            "eng_Latn": 3.5197
+          },
+          "result_files": "Malayalam_model_new/stats/flores/"
+        }
+      }
+    },
+    {
+      "run_id": "hindi_lr8e-4",
+      "training_type": "monolingual",
+      "dataset_refs": [
+        "fineweb2_hin_Deva"
+      ],
+      "dataset_paths": [
+        "Hindi_model_new/data/tokens/gemma-3-1b-pt/train.bin"
+      ],
+      "steps": 12207,
+      "warmup_steps": 600,
+      "tokens_per_step": 8192,
+      "approximate_training_tokens": 100000000,
+      "seed": 1,
+      "initialization": "from_scratch",
+      "tokenizer_hf_id": "google/gemma-3-1b-pt",
+      "pretrained_weight_hf_id": null,
+      "huggingface_export_path": "Hindi_model_new/models/lr8e-4/final",
+      "published_model_hf_id": null,
+      "results": {
+        "training_hours": 0.617,
+        "slurm_job": "5636170",
+        "validation_loss": 3.3766,
+        "validation_perplexity": 29.27,
+        "test_loss": 3.3844,
+        "test_perplexity": 29.5,
+        "test_bits_per_char": 1.2934,
+        "model_safetensors_sha256": "fc87a209a876a1d85d580dcf812960063f08284dfbaab03153d7331a61888d86",
+        "versions": {
+          "torch": "2.15.0+cu132",
+          "transformers": "5.22.2",
+          "numpy": "2.4.6",
+          "python": "3.11.7"
+        },
+        "flores_plus_devtest": {
+          "dataset": "openlanguagedata/flores_plus",
+          "revision": "678db6d442be1fba659c835c24dffb50e079ce38",
+          "sentences_per_language": 1012,
+          "measured": "2027-01-01",
+          "script": "scripts/eval_flores.py",
+          "method": "each sentence by itself after the start token; total bits / characters",
+          "bits_per_char": 1.6515,
+          "goldfish_bits_per_char_same_sentences": {
+            "5mb": 2.1118,
+            "10mb": 1.9942,
+            "100mb": 1.5802,
+            "1000mb": 1.4079
+          },
+          "other_language_bits_per_char": {
+            "tam_Taml": 4.801,
+            "mal_Mlym": 6.4212,
+            "urd_Arab": 6.2992,
+            "eng_Latn": 3.4398
+          },
+          "result_files": "Hindi_model_new/stats/flores/"
+        }
+      }
+    },
+    {
+      "run_id": "urdu_lr8e-4",
+      "training_type": "monolingual",
+      "dataset_refs": [
+        "fineweb2_urd_Arab"
+      ],
+      "dataset_paths": [
+        "Urdu_model_new/data/tokens/gemma-3-1b-pt/train.bin"
+      ],
+      "steps": 12207,
+      "warmup_steps": 600,
+      "tokens_per_step": 8192,
+      "approximate_training_tokens": 100000000,
+      "seed": 1,
+      "initialization": "from_scratch",
+      "tokenizer_hf_id": "google/gemma-3-1b-pt",
+      "pretrained_weight_hf_id": null,
+      "huggingface_export_path": "Urdu_model_new/models/lr8e-4/final",
+      "published_model_hf_id": null,
+      "results": {
+        "training_hours": 0.622,
+        "slurm_job": "5636172",
+        "validation_loss": 2.9495,
+        "validation_perplexity": 19.1,
+        "test_loss": 2.9602,
+        "test_perplexity": 19.3,
+        "test_bits_per_char": 1.339,
+        "model_safetensors_sha256": "1c407ff92d7c0838834ab276626c914427d246a6189928ad7d0a8bcb5821a517",
+        "versions": {
+          "torch": "2.15.0+cu132",
+          "transformers": "5.22.2",
+          "numpy": "2.4.6",
+          "python": "3.11.7"
+        },
+        "flores_plus_devtest": {
+          "dataset": "openlanguagedata/flores_plus",
+          "revision": "678db6d442be1fba659c835c24dffb50e079ce38",
+          "sentences_per_language": 1012,
+          "measured": "2027-01-01",
+          "script": "scripts/eval_flores.py",
+          "method": "each sentence by itself after the start token; total bits / characters",
+          "bits_per_char": 1.7321,
+          "goldfish_bits_per_char_same_sentences": {
+            "5mb": 2.2005,
+            "10mb": 2.0939,
+            "100mb": 1.7106,
+            "1000mb": 1.5376
+          },
+          "other_language_bits_per_char": {
+            "tam_Taml": 4.8138,
+            "hin_Deva": 5.0753,
+            "mal_Mlym": 6.3408,
+            "eng_Latn": 3.3587
+          },
+          "result_files": "Urdu_model_new/stats/flores/"
         }
       }
     }

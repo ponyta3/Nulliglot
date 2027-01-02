@@ -1,0 +1,18 @@
+{
+ "date": "2027-01-01",
+ "where": "laptop, CPU",
+ "script": "scripts/eval_flores.py",
+ "sentences": "FLORES+ devtest, 1012 sentences per language (openlanguagedata/flores_plus, revision 678db6d442be1fba659c835c24dffb50e079ce38)",
+ "leak_check": "All 997 dev and 1012 devtest Malayalam sentences of FLORES+ are identical (letters, marks and digits compared) to the FLORES-200 sentences that filter_corpus.py removed from the training text.",
+ "bits_per_char": {
+  "goldfish-models/mal_mlym_1000mb on mal_Mlym": 1.3345,
+  "goldfish-models/mal_mlym_100mb on mal_Mlym": 1.5241,
+  "goldfish-models/mal_mlym_10mb on mal_Mlym": 1.8965,
+  "goldfish-models/mal_mlym_5mb on mal_Mlym": 2.0029,
+  "Malayalam_model_new/models/lr8e-4/final on mal_Mlym": 1.6197,
+  "Malayalam_model_new/models/lr8e-4/final on tam_Taml": 4.6759,
+  "Malayalam_model_new/models/lr8e-4/final on hin_Deva": 4.9304,
+  "Malayalam_model_new/models/lr8e-4/final on urd_Arab": 5.958,
+  "Malayalam_model_new/models/lr8e-4/final on eng_Latn": 3.5197
+ }
+}

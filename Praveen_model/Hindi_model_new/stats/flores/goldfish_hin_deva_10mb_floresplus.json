@@ -1,0 +1,30 @@
+{
+ "model_dir": "goldfish-models/hin_deva_10mb",
+ "parameters": 39087104,
+ "context": 512,
+ "start_token_ids": [
+  50000
+ ],
+ "start_tokens": [
+  "[CLS]"
+ ],
+ "method": "each sentence by itself after the start token; every sentence token predicted once; no end token scored",
+ "texts": {
+  "hin_Deva": {
+   "file": "flores_plus/devtest/hin_Deva.jsonl",
+   "sha256": "71cdcc7eee9c23827403bb53e73466f9508d2335488e8cd7daabe90a8fb0c33a",
+   "sentences": 1012,
+   "chars": 131058,
+   "utf8_bytes": 337073,
+   "words": 25643,
+   "tokens": 32185,
+   "tokens_per_char": 0.2455782935799417,
+   "loss": 5.628592011394089,
+   "perplexity": 278.2700406312612,
+   "bits_per_char": 1.9941796781157224,
+   "bits_per_byte": 0.775360827638198,
+   "bits_per_word": 10.191990026693068,
+   "seconds": 2.7
+  }
+ }
+}
