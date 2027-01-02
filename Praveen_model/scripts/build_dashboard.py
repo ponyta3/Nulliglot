@@ -79,7 +79,7 @@ for l in LANGS:
         "sample": sample(f"{run}/samples.txt"),
         "flores": {"own": ours[l["code"]]["bits_per_char"], "gold": gold, "other": {c: v["bits_per_char"] for c, v in ours.items()}},
         "leak": LEAK.get(l["name"], LEAK_SAME),
-        "hf": m.get("published_model_hf_id"), "sha": m["results"]["model_safetensors_sha256"],
+        "hf": m.get("published_model_hf_id"), "hfName": f"pgopalan/{l['name']}_base_model_100m", "sha": m["results"]["model_safetensors_sha256"],
     }
 
 HTML = r"""<!DOCTYPE html>
@@ -141,6 +141,11 @@ th,td{text-align:left;padding:6px 10px;border-bottom:1px solid var(--line);verti
 th{font-size:.75rem;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);font-weight:600;white-space:nowrap}
 td.r,th.r{text-align:right}
 td.r{white-space:nowrap}
+table.wrap{table-layout:fixed}
+table.wrap th:first-child{width:26%}
+table.wrap td.r{white-space:normal}
+table.wrap td.r code{white-space:nowrap;overflow-wrap:normal}
+td:first-child{min-width:170px}
 tr.hi td,td.hi{background:var(--accent-soft);font-weight:600}
 .rule{font-size:.82rem;color:var(--muted);max-width:46ch;line-height:1.35}
 code{font:.88em ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:0 4px;overflow-wrap:anywhere}
@@ -219,9 +224,9 @@ const who=()=>multi()?'all four models':'the '+sel+' model';
 
 // A table with one row per item and one value column per model shown.
 // row = [label, rule or '', L => value | [value, highlight], {hi:true} for a highlighted row]
-function tbl(rows,first){
+function tbl(rows,first,wrap){
  const names=S();
- let h=`<div class="tablebox"><table><tr><th>${first||'Item'}</th>`+(multi()?names.map(x=>`<th class="r">${dot(x)} ${x}</th>`).join(''):'<th class="r">Value</th>')+'</tr>';
+ let h=`<div class="tablebox"><table${wrap?' class="wrap"':''}><tr><th>${first||'Item'}</th>`+(multi()?names.map(x=>`<th class="r">${dot(x)} ${x}</th>`).join(''):'<th class="r">Value</th>')+'</tr>';
  for(const [lab,rule,fn,o] of rows){
   h+=`<tr${o&&o.hi?' class="hi"':''}><td>${lab}${rule?`<div class="rule">${rule}</div>`:''}</td>`;
   for(const x of names){let v=fn(D.L[x]),hi=false;if(Array.isArray(v)){hi=v[1];v=v[0]}h+=`<td class="r${hi?' hi':''}">${v}</td>`}
@@ -385,11 +390,12 @@ const STEPS=[
 {t:'Release',d:()=>'Hugging Face, GitHub, copies',
  body:()=>`<p class="lead">Where ${who()} and ${multi()?'their':'its'} records are kept. Only the Tamil model is on Hugging Face so far.</p>
  ${tbl([
-  ['Hugging Face','',L=>L.hf?`<a href="https://huggingface.co/${L.hf}">${L.hf}</a>`:'Not uploaded'],
+  ['Hugging Face name','Language name + <code>_base_model_100m</code>, under the account <code>pgopalan</code>',L=>{const nm=L.hfName.split('/')[1].replace('_','_<wbr>');return L.hf?`<a href="https://huggingface.co/${L.hf}">${nm}</a>`:nm}],
+  ['Hugging Face status','',L=>L.hf?'Public':'Not uploaded yet'],
   ['Weights, SHA-256','<code>model.safetensors</code>, 738 MB',L=>`<code>${L.sha.slice(0,8)}…${L.sha.slice(-4)}</code>`],
   ['Copies of the final model','Same checksum in the three places',L=>'Hopper scratch, Hopper home, laptop'],
   ['Saved models of every 500 steps','About 21 GB for each model',L=>'Hopper scratch only'],
-  ['Manifest run','<code>configs/train_manifest.json</code>',L=>`<code>${L.name.toLowerCase()}_lr8e-4</code>`]])}
+  ['Manifest run','<code>configs/train_manifest.json</code>',L=>`<code>${L.name.toLowerCase()}_lr8e-4</code>`]],'Item',true)}
  <h3>Shared records</h3><ul>
  <li>GitHub: <a href="https://github.com/ponyta3/Nulliglot/tree/main/Praveen_model">ponyta3/Nulliglot, folder Praveen_model</a>: scripts, statistics, manifests, history. Weights are not in git.</li>
  <li><code>configs/train_manifest.json</code> and <code>configs/data_manifest.json</code>: architecture, training values, data sources, and the results of the four runs.</li>
@@ -398,7 +404,7 @@ const STEPS=[
  <li>Tamil model on Hugging Face: weights and configuration under CC BY 4.0.</li>
  <li>Tokenizer files: Google's, copied unchanged from <code>google/gemma-3-1b-pt</code>, under the Gemma Terms of Use. No Gemma weights are loaded.</li>
  <li>Training text: FineWeb-2, ODC-By 1.0.</li></ul>
- <h3>Not done</h3><ul><li>Malayalam, Hindi and Urdu are not uploaded to Hugging Face and have no model card yet.</li></ul>`}
+ <h3>Not done</h3><ul><li>Malayalam, Hindi and Urdu are not uploaded to Hugging Face and have no model card yet. Their names are decided (shown above); the upload waits for a separate instruction.</li></ul>`}
 ];
 
 function topBox(){

@@ -164,3 +164,6 @@ HUGGING FACE NAMES, FINAL (2027-01-02, user: "capitalised to match Tamil"):
 pgopalan/Malayalam_base_model_100m, pgopalan/Hindi_base_model_100m, pgopalan/Urdu_base_model_100m
 (Tamil is pgopalan/Tamil_base_model_100m). The lower-case names in the block above are
 replaced by these. STILL DO NOT UPLOAD until a separate explicit instruction.
+
+DASHBOARD UPDATED (2027-01-02): the release step now shows the four Hugging Face names and
+their status (Tamil public; Malayalam, Hindi, Urdu not uploaded yet). Nothing was uploaded.
