@@ -153,3 +153,9 @@ together; the flow chart of the eight steps chooses the step; "Compare this step
 four" jumps from one model to the comparison. Built by scripts/build_dashboard.py from the
 result files (rerun after any change). The Tamil-only page is unchanged. Not sent to anyone;
 the user sends it.
+
+HUGGING FACE NAMES (2027-01-02, decided by the user): language name + _base_model_100m, for
+example hindi_base_model_100m; so malayalam_base_model_100m, hindi_base_model_100m,
+urdu_base_model_100m under pgopalan/. Tamil is already pgopalan/Tamil_base_model_100m.
+DO NOT UPLOAD NOW (user, 2027-01-02). Upload only on a separate explicit instruction.
+Open: capital first letter (like Tamil) or lower case (like the example)?
