@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Base models dashboard: Tamil, Malayalam, Hindi, Urdu</title>
+<style>
+:root{--bg:#f7f7f4;--surface:#ffffff;--text:#1c1c1a;--muted:#5e5e58;--line:#d9d9d2;--accent:#1f5fbf;--accent-soft:#e6eefb;--bar:#a4a49d;--grid:#e9e9e3;
+--c0:#1f5fbf;--c1:#b4530b;--c2:#0b7a6b;--c3:#8a3fa8}
+@media (prefers-color-scheme:dark){:root{--bg:#151514;--surface:#1e1e1d;--text:#ececea;--muted:#a5a59f;--line:#3a3a37;--accent:#74aaff;--accent-soft:#1d2a40;--bar:#6f6f69;--grid:#2c2c2a;
+--c0:#74aaff;--c1:#f0a35e;--c2:#4fc9b5;--c3:#cf9cf0}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans","Noto Sans Tamil","Noto Sans Malayalam","Noto Sans Devanagari","Noto Nastaliq Urdu",sans-serif}
+.wrap{max-width:1240px;margin:0 auto;padding:28px 20px 60px}
+h1{font-size:1.7rem;line-height:1.2;margin:0 0 6px;text-wrap:balance}
+.sub{color:var(--muted);margin:0 0 18px;max-width:78ch}
+.switch{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px;align-items:center}
+.switch .lbl{font-size:.75rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-right:4px}
+.switch button{font:inherit;font-weight:600;color:var(--text);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 16px;cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.switch button:hover{border-color:var(--accent)}
+.switch button:focus-visible,.flow button:focus-visible,.nav button:focus-visible,.link:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.switch button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--surface)}
+.dot{width:10px;height:10px;border-radius:50%;display:inline-block;flex:none}
+.switch button[aria-pressed="true"] .dot{outline:2px solid var(--surface)}
+.switch .all{margin-left:8px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-bottom:26px}
+.tile{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.tile .k{font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.tile .v{font-size:1.55rem;font-weight:650;font-variant-numeric:tabular-nums;line-height:1.25}
+.tile .n{font-size:.82rem;color:var(--muted)}
+.summary{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin-bottom:26px}
+.layout{display:grid;grid-template-columns:290px minmax(0,1fr);gap:26px;align-items:start}
+.flow{list-style:none;margin:0;padding:0;position:sticky;top:16px}
+.flow li{position:relative;padding-bottom:22px}
+.flow li:not(:last-child)::after{content:"";position:absolute;left:26px;bottom:3px;height:16px;border-left:2px solid var(--line)}
+.flow li:not(:last-child)::before{content:"";position:absolute;left:21px;bottom:1px;border:6px solid transparent;border-top-color:var(--line);border-bottom:0}
+.flow button{display:grid;grid-template-columns:28px 1fr;gap:10px;width:100%;text-align:left;font:inherit;color:inherit;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px 12px;cursor:pointer}
+.flow button:hover{border-color:var(--accent)}
+.flow button[aria-selected="true"]{border-color:var(--accent);background:var(--accent-soft);box-shadow:inset 3px 0 0 var(--accent)}
+.flow .num{width:28px;height:28px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;font-size:.85rem;font-weight:600;background:var(--bg)}
+.flow button[aria-selected="true"] .num{background:var(--accent);border-color:var(--accent);color:var(--surface)}
+.flow .t{font-weight:600;line-height:1.25}
+.flow .d{font-size:.83rem;color:var(--muted);line-height:1.3;margin-top:2px}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:22px 24px;min-width:0}
+.head{display:flex;justify-content:space-between;gap:12px;align-items:baseline;flex-wrap:wrap}
+.panel h2{margin:0 0 4px;font-size:1.3rem}
+.panel h3{font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:22px 0 8px}
+.lead{margin:0 0 6px;max-width:76ch}
+.panel p,.panel li{max-width:76ch}
+.panel ul{padding-left:1.2em;margin:6px 0}
+.panel li{margin:3px 0}
+.link{font:inherit;font-size:.88rem;color:var(--accent);background:none;border:1px solid var(--line);border-radius:8px;padding:4px 10px;cursor:pointer;white-space:nowrap}
+.link:hover{border-color:var(--accent)}
+.tablebox{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:.93rem}
+th,td{text-align:left;padding:6px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.75rem;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);font-weight:600;white-space:nowrap}
+td.r,th.r{text-align:right}
+td.r{white-space:nowrap}
+tr.hi td,td.hi{background:var(--accent-soft);font-weight:600}
+.rule{font-size:.82rem;color:var(--muted);max-width:46ch;line-height:1.35}
+code{font:.88em ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:0 4px;overflow-wrap:anywhere}
+.cond{display:inline-block;font-size:.78rem;border:1px solid var(--line);border-radius:999px;padding:1px 9px;margin:0 6px 6px 0;color:var(--muted)}
+.files{font-size:.88rem;color:var(--muted)}
+.chart{margin:8px 0 18px}
+.chart .cap{font-weight:600;font-size:.95rem}
+.chart .note{font-size:.8rem;color:var(--muted)}
+.chart svg{display:block;width:100%;height:auto;overflow:visible}
+.legend{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:.85rem;margin:2px 0 4px}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.tip{position:fixed;pointer-events:none;background:var(--text);color:var(--bg);font-size:.8rem;padding:5px 9px;border-radius:6px;display:none;z-index:5;font-variant-numeric:tabular-nums;line-height:1.45}
+.bars{display:grid;grid-template-columns:max-content minmax(60px,1fr) max-content;gap:6px 10px;align-items:center;font-size:.92rem;font-variant-numeric:tabular-nums;margin:8px 0 6px}
+.bars .track{height:16px}
+.bars .fill{height:100%;background:var(--bar);border-radius:0 4px 4px 0}
+.bars .lab.ours-l{font-weight:600}
+.sample{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px 12px;font-size:.95rem;line-height:1.8;margin:6px 0 12px}
+.sample b{font-weight:600;color:var(--accent)}
+.sname{font-weight:600;font-size:.9rem;display:flex;align-items:center;gap:7px;margin-top:10px}
+details{margin-top:28px;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px 16px}
+summary{cursor:pointer;font-weight:600}
+details ol{max-width:80ch}
+a{color:var(--accent)}
+.nav{display:flex;justify-content:space-between;gap:10px;margin-top:22px;border-top:1px solid var(--line);padding-top:14px}
+.nav button{font:inherit;color:var(--accent);background:none;border:1px solid var(--line);border-radius:8px;padding:6px 12px;cursor:pointer}
+.nav button:disabled{visibility:hidden}
+@media (max-width:860px){.layout{grid-template-columns:1fr}.flow{position:static}.panel{padding:18px 16px}.switch .all{margin-left:0}}
+@media print{.flow,.nav,.switch{display:none}.layout{display:block}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Base models dashboard: Tamil, Malayalam, Hindi, Urdu</h1>
+<p class="sub">Four single-language models, each trained from an untrained state on 100 million tokens of FineWeb-2 text, all built the same way. Choose a model, or all four together, then click a box in the flow chart to see what was done at that step, the numbers, and the files behind them. Status as of 1 January 2027.</p>
+
+<div class="switch" id="switch" role="group" aria-label="Model shown"></div>
+<div id="top"></div>
+
+<div class="layout">
+<ol class="flow" id="flow" role="tablist" aria-label="Steps of the build"></ol>
+<div class="panel" id="panel">
+ <div id="body"></div>
+ <div class="nav"><button id="prev">&larr; Previous step</button><button id="next">Next step &rarr;</button></div>
+</div>
+</div>
+
+<details>
+<summary>The 12 corpus conditions every model follows</summary>
+<ol>
+<li>Every model is built the same way; any change to the specification is asked first.</li>
+<li>Base models only, no instruction tuning.</li>
+<li>FineWeb-2 for every language; no other data source.</li>
+<li>Train on FineWeb-2's train split; the test split is kept for evaluation.</li>
+<li>Native script for each language.</li>
+<li>Gemma 3 tokenizer (<code>google/gemma-3-1b-pt</code>, tokenizer only, no weights); no tokenizer is trained.</li>
+<li>Vocabulary size 262,144 and tied word embeddings.</li>
+<li>100M Gemma tokens per language, one pass over the data.</li>
+<li>The first four models are Tamil, Malayalam, Hindi and Urdu.</li>
+<li>Before training, remove text not in the model's language (90% script check plus language ID, in the manner of <code>run_mixed_language_audit.py</code>) and any FLORES test sentences; then train on exactly 100M randomly sampled Gemma tokens with the same settings.</li>
+<li>A checkpoint after every 500 steps.</li>
+<li>No machine-translated text; English words are filtered except brand names; numbers are allowed; the same filter for all languages.</li>
+</ol>
+</details>
+</div>
+<div class="tip" id="tip"></div>
+
+<script>
+const D = {"status":"1 January 2027","order":["Tamil","Malayalam","Hindi","Urdu"],"codeName":{"tam_Taml":"Tamil","mal_Mlym":"Malayalam","hin_Deva":"Hindi","urd_Arab":"Urdu","eng_Latn":"English"},"L":{"Tamil":{"name":"Tamil","code":"tam_Taml","html":"ta","dir":"ltr","job":"5238945","evaljob":"5258317","trained":"25 December 2026","folder":"Tamil_model_new","script":"ta","fraction":0.11,"mtSites":668,"floresSents":2009,"ft":{"chars_in":1626893381,"chars_kept":1454478510,"docs_drawn":610219,"docs_dropped_language_unsure":270,"docs_dropped_mt_domain":12459,"docs_dropped_mt_marker":2,"docs_dropped_nothing_left":2291,"docs_in_split":5528854,"docs_kept":595197,"paragraphs_dropped_language_other":4,"paragraphs_dropped_language_unsure":30,"paragraphs_dropped_latin":46155,"paragraphs_dropped_no_words":69649,"paragraphs_dropped_script":720831,"paragraphs_in":7790954,"paragraphs_kept":6953992,"paragraphs_kept_too_short_to_judge":875779,"words_kept":161215268},"fe":{"chars_in":110485134,"chars_kept":98617478,"docs_drawn":41100,"docs_dropped_language_unsure":20,"docs_dropped_mt_domain":851,"docs_dropped_nothing_left":151,"docs_in_split":41100,"docs_kept":40078,"paragraphs_dropped_language_other":1,"paragraphs_dropped_language_unsure":2,"paragraphs_dropped_latin":3113,"paragraphs_dropped_no_words":4850,"paragraphs_dropped_script":48456,"paragraphs_in":526806,"paragraphs_kept":470363,"paragraphs_kept_too_short_to_judge":60188,"words_kept":10934828},"tok":{"train":{"tokens":100000000,"documents":153960,"words":41773557,"chars":376931543},"val":{"tokens":1069039,"documents":1564,"words":446659,"chars":4014695},"test":{"tokens":26161134,"documents":40078,"words":10934828,"chars":98617478}},"tpw":2.3939,"params":184562176,"gpu":"NVIDIA A100-SXM4-80GB","lrate":0.0008,"seed":1,"steps":12207,"hours":0.615,"trainLoss":3.0066695488416233,"tps":63045,"lr":[["2e-4",3.230946731119912,25.303601341569962],["4e-4",3.1374210842682713,23.04436069668549],["8e-4",3.1084685013133595,22.38673288142332],["1.6e-3",3.1725496343130897,23.868262183143866]],"train":[[500,4.9333],[550,4.8554],[600,4.7717],[650,4.721],[700,4.6763],[750,4.5851],[800,4.5423],[850,4.5022],[900,4.4371],[950,4.3984],[1000,4.3676],[1050,4.3503],[1100,4.2861],[1150,4.264],[1200,4.2474],[1250,4.2533],[1300,4.2198],[1350,4.1836],[1400,4.179],[1450,4.1511],[1500,4.1033],[1550,4.1238],[1600,4.0966],[1650,4.0758],[1700,4.0746],[1750,4.0579],[1800,4.0221],[1850,3.9938],[1900,3.9837],[1950,3.9661],[2000,3.892],[2050,3.9537],[2100,3.9098],[2150,3.9078],[2200,3.8941],[2250,3.8927],[2300,3.8727],[2350,3.8326],[2400,3.8285],[2450,3.8211],[2500,3.7822],[2550,3.7689],[2600,3.7393],[2650,3.7483],[2700,3.7653],[2750,3.7314],[2800,3.7528],[2850,3.7057],[2900,3.7266],[2950,3.7167],[3000,3.7019],[3050,3.6976],[3100,3.6692],[3150,3.6487],[3200,3.6553],[3250,3.63],[3300,3.6353],[3350,3.5984],[3400,3.6191],[3450,3.5924],[3500,3.5736],[3550,3.597],[3600,3.5623],[3650,3.5759],[3700,3.5726],[3750,3.5836],[3800,3.5789],[3850,3.5127],[3900,3.543],[3950,3.5809],[4000,3.5211],[4050,3.5419],[4100,3.5233],[4150,3.5093],[4200,3.4962],[4250,3.4982],[4300,3.5179],[4350,3.4846],[4400,3.4837],[4450,3.4792],[4500,3.474],[4550,3.4465],[4600,3.4575],[4650,3.472],[4700,3.4643],[4750,3.4781],[4800,3.4435],[4850,3.4467],[4900,3.4275],[4950,3.4345],[5000,3.4372],[5050,3.4259],[5100,3.4154],[5150,3.418],[5200,3.3468],[5250,3.4158],[5300,3.3928],[5350,3.3754],[5400,3.3836],[5450,3.3873],[5500,3.3754],[5550,3.3977],[5600,3.42],[5650,3.3866],[5700,3.3574],[5750,3.372],[5800,3.3433],[5850,3.3492],[5900,3.3497],[5950,3.3232],[6000,3.3475],[6050,3.3346],[6100,3.3358],[6150,3.3257],[6200,3.3329],[6250,3.2825],[6300,3.2949],[6350,3.3225],[6400,3.3248],[6450,3.268],[6500,3.2724],[6550,3.3162],[6600,3.3208],[6650,3.2789],[6700,3.2889],[6750,3.2924],[6800,3.3089],[6850,3.2842],[6900,3.2539],[6950,3.294],[7000,3.2742],[7050,3.2624],[7100,3.2437],[7150,3.2584],[7200,3.2649],[7250,3.2691],[7300,3.2548],[7350,3.2158],[7400,3.2217],[7450,3.2084],[7500,3.2082],[7550,3.2345],[7600,3.2416],[7650,3.202],[7700,3.2037],[7750,3.2142],[7800,3.2086],[7850,3.186],[7900,3.217],[7950,3.2224],[8000,3.1843],[8050,3.2013],[8100,3.1792],[8150,3.1988],[8200,3.1694],[8250,3.2071],[8300,3.1865],[8350,3.156],[8400,3.1686],[8450,3.1592],[8500,3.1946],[8550,3.1844],[8600,3.1125],[8650,3.1182],[8700,3.1526],[8750,3.1743],[8800,3.1608],[8850,3.1335],[8900,3.1524],[8950,3.1335],[9000,3.1595],[9050,3.1165],[9100,3.1049],[9150,3.1124],[9200,3.1558],[9250,3.0899],[9300,3.1175],[9350,3.0888],[9400,3.1395],[9450,3.1485],[9500,3.1185],[9550,3.1327],[9600,3.1279],[9650,3.0801],[9700,3.0772],[9750,3.0767],[9800,3.0976],[9850,3.1162],[9900,3.1065],[9950,3.098],[10000,3.0799],[10050,3.074],[10100,3.1179],[10150,3.0766],[10200,3.0581],[10250,3.0761],[10300,3.0883],[10350,3.0935],[10400,3.0734],[10450,3.0822],[10500,3.0647],[10550,3.0877],[10600,3.0724],[10650,3.082],[10700,3.079],[10750,3.0783],[10800,3.0489],[10850,3.0776],[10900,3.0515],[10950,3.0619],[11000,3.0506],[11050,3.0522],[11100,3.0804],[11150,3.0764],[11200,3.06],[11250,3.0544],[11300,3.0538],[11350,3.0548],[11400,3.0504],[11450,3.0656],[11500,3.0523],[11550,3.0932],[11600,3.0585],[11650,3.0266],[11700,3.0547],[11750,3.0764],[11800,3.0311],[11850,3.0414],[11900,3.059],[11950,3.0468],[12000,3.0484],[12050,3.0435],[12100,3.0596],[12150,3.0712],[12200,3.0795],[12207,2.9888]],"val":[[500,4.9164,136.507],[1000,4.3903,80.6655],[1500,4.1471,63.253],[2000,3.9802,53.527],[2500,3.8287,46.0026],[3000,3.7222,41.3537],[3500,3.6385,38.0336],[4000,3.5759,35.7271],[4500,3.519,33.7496],[5000,3.4713,32.1773],[5500,3.4238,30.6851],[6000,3.3815,29.4144],[6500,3.3383,28.1714],[7000,3.3063,27.284],[7500,3.2679,26.2573],[8000,3.2375,25.4711],[8500,3.2067,24.6967],[9000,3.1801,24.05],[9500,3.1583,23.5303],[10000,3.139,23.0799],[10500,3.1251,22.7626],[11000,3.1153,22.5411],[11500,3.11,22.4208],[12000,3.1085,22.3883],[12207,3.1085,22.3867]],"startLoss":12.5737,"res":{"val":{"tokens_in_split":1069039,"documents":1564,"loss":3.1084676202459596,"perplexity":22.386713157211478,"bits_per_char":1.1941571204781292},"test":{"tokens_in_split":26161134,"documents":40078,"loss":3.0587293591343077,"perplexity":21.3004747060129,"bits_per_char":1.1706262203370303}},"sample":["பங்களாதேஷ் கிரிக்கெட் வீரர் சாகதத் ஹோசைன்","இந்த வருட ஐபிஎல் கிரிக்கெட் போட்டிக்கான அணியில் அமைய வேண்டும் என நிபந்தனை விதித்துள்ளது. சமீபத்தில் நடப்பு ஐபிஎல் கிரிக்கெட் போட்டிக்கான அணிக்கான அணியில் சாகதத்தின் அடிப்படையில் சாகதத்தை அமைத்தார் சாகதத் ஹோசைன். அப்போது 500 மீட்டர் ஓட்டம் நிறைவடைந்த பிறகு, சாகதத்தின் போது அவர் 310 மீட்டர் ஓட்டத்தை தொடர்ந்தார். பங்களாதேஷ் …"],"flores":{"own":1.4671180145599167,"gold":{"5mb":1.8807499903054838,"10mb":1.78966782865834,"100mb":1.4350348289791715,"1000mb":1.2796456552385984},"other":{"tam_Taml":1.4671180145599167,"hin_Deva":4.950092759156153,"mal_Mlym":6.17850485746749,"urd_Arab":6.062010656751864,"eng_Latn":3.420503598192039}},"leak":"All 997 dev and 1,012 devtest FLORES+ sentences are identical to the FLORES-200 ones that the filter searched for in the training text.","hf":"pgopalan/Tamil_base_model_100m","sha":"4236e000765b7e2306ac0cb079c42dd407addf52908ca91257c8559eafe90798"},"Malayalam":{"name":"Malayalam","code":"mal_Mlym","html":"ml","dir":"ltr","job":"5636169","evaljob":"5668463","trained":"1 January 2027","folder":"Malayalam_model_new","script":"ml","fraction":0.2,"mtSites":668,"floresSents":2009,"ft":{"chars_in":1759183137,"chars_kept":1610738007,"docs_drawn":663227,"docs_dropped_language_unsure":204,"docs_dropped_mt_domain":8271,"docs_dropped_mt_marker":3,"docs_dropped_nothing_left":1795,"docs_in_split":3322526,"docs_kept":652954,"paragraphs_dropped_language_other":1,"paragraphs_dropped_language_unsure":34,"paragraphs_dropped_latin":35224,"paragraphs_dropped_no_words":69619,"paragraphs_dropped_script":979577,"paragraphs_in":7129076,"paragraphs_kept":6044407,"paragraphs_kept_too_short_to_judge":597168,"words_kept":162582618},"fe":{"chars_in":91209570,"chars_kept":83881577,"docs_drawn":34542,"docs_dropped_language_unsure":8,"docs_dropped_mt_domain":385,"docs_dropped_nothing_left":95,"docs_in_split":34542,"docs_kept":34054,"paragraphs_dropped_language_unsure":3,"paragraphs_dropped_latin":1777,"paragraphs_dropped_no_words":3584,"paragraphs_dropped_script":50107,"paragraphs_in":370182,"paragraphs_kept":314703,"paragraphs_kept_too_short_to_judge":30980,"words_kept":8475426},"tok":{"train":{"tokens":100000000,"documents":118281,"words":29501050,"chars":292289431},"val":{"tokens":1000620,"documents":1194,"words":299349,"chars":2950664},"test":{"tokens":28691763,"documents":34054,"words":8475426,"chars":83881577}},"tpw":3.3897,"params":184562176,"gpu":"NVIDIA A100-SXM4-80GB","lrate":0.0008,"seed":1,"steps":12207,"hours":0.622,"trainLoss":2.3968387016883264,"tps":63030,"lr":[["8e-4",2.4704421725464143,11.82767556898804]],"train":[[500,4.0162],[550,3.9785],[600,3.9132],[650,3.894],[700,3.8239],[750,3.7796],[800,3.743],[850,3.7282],[900,3.6704],[950,3.6319],[1000,3.6209],[1050,3.586],[1100,3.5769],[1150,3.5201],[1200,3.5246],[1250,3.4799],[1300,3.4556],[1350,3.463],[1400,3.4383],[1450,3.4265],[1500,3.4036],[1550,3.4019],[1600,3.3923],[1650,3.3933],[1700,3.3493],[1750,3.3144],[1800,3.3012],[1850,3.2797],[1900,3.2874],[1950,3.2421],[2000,3.2392],[2050,3.273],[2100,3.2443],[2150,3.2062],[2200,3.2133],[2250,3.2159],[2300,3.2057],[2350,3.1643],[2400,3.1799],[2450,3.1449],[2500,3.1448],[2550,3.1251],[2600,3.1069],[2650,3.1097],[2700,3.08],[2750,3.0925],[2800,3.0765],[2850,3.086],[2900,3.0599],[2950,3.0678],[3000,3.0397],[3050,3.0445],[3100,3.0449],[3150,3.0214],[3200,3.0085],[3250,2.998],[3300,3.0008],[3350,2.9985],[3400,2.987],[3450,2.9654],[3500,2.9945],[3550,2.9576],[3600,2.9498],[3650,2.9708],[3700,2.9398],[3750,2.9306],[3800,2.9519],[3850,2.925],[3900,2.9226],[3950,2.9067],[4000,2.9184],[4050,2.881],[4100,2.8906],[4150,2.9037],[4200,2.8716],[4250,2.8642],[4300,2.8603],[4350,2.8789],[4400,2.8463],[4450,2.841],[4500,2.8499],[4550,2.8286],[4600,2.8436],[4650,2.8325],[4700,2.8062],[4750,2.8225],[4800,2.8225],[4850,2.8294],[4900,2.7872],[4950,2.7888],[5000,2.7947],[5050,2.7767],[5100,2.7755],[5150,2.7683],[5200,2.7855],[5250,2.7573],[5300,2.7734],[5350,2.7616],[5400,2.7451],[5450,2.7376],[5500,2.7559],[5550,2.7382],[5600,2.7518],[5650,2.7424],[5700,2.7657],[5750,2.7595],[5800,2.7152],[5850,2.7585],[5900,2.7145],[5950,2.7286],[6000,2.7078],[6050,2.7016],[6100,2.7255],[6150,2.696],[6200,2.6983],[6250,2.6599],[6300,2.6955],[6350,2.673],[6400,2.6849],[6450,2.6704],[6500,2.6752],[6550,2.6825],[6600,2.6691],[6650,2.656],[6700,2.6454],[6750,2.6605],[6800,2.6573],[6850,2.6347],[6900,2.6496],[6950,2.6399],[7000,2.6133],[7050,2.6251],[7100,2.6181],[7150,2.6571],[7200,2.6338],[7250,2.6144],[7300,2.6193],[7350,2.6069],[7400,2.6261],[7450,2.5943],[7500,2.6264],[7550,2.6329],[7600,2.5901],[7650,2.6281],[7700,2.5828],[7750,2.6138],[7800,2.602],[7850,2.5895],[7900,2.573],[7950,2.5836],[8000,2.5873],[8050,2.5636],[8100,2.5907],[8150,2.5967],[8200,2.557],[8250,2.5567],[8300,2.5648],[8350,2.5554],[8400,2.536],[8450,2.5496],[8500,2.5538],[8550,2.5473],[8600,2.5564],[8650,2.5465],[8700,2.5499],[8750,2.5592],[8800,2.5303],[8850,2.5559],[8900,2.541],[8950,2.5464],[9000,2.5481],[9050,2.5261],[9100,2.5102],[9150,2.5349],[9200,2.5163],[9250,2.5083],[9300,2.5179],[9350,2.5033],[9400,2.5134],[9450,2.4872],[9500,2.4907],[9550,2.5079],[9600,2.4928],[9650,2.5062],[9700,2.4866],[9750,2.4959],[9800,2.4797],[9850,2.4881],[9900,2.4766],[9950,2.4793],[10000,2.4735],[10050,2.5112],[10100,2.5169],[10150,2.5025],[10200,2.5127],[10250,2.4713],[10300,2.5023],[10350,2.5019],[10400,2.4829],[10450,2.4663],[10500,2.467],[10550,2.4956],[10600,2.4875],[10650,2.4851],[10700,2.4307],[10750,2.4695],[10800,2.4646],[10850,2.4897],[10900,2.4771],[10950,2.465],[11000,2.4895],[11050,2.4622],[11100,2.4724],[11150,2.4741],[11200,2.466],[11250,2.4485],[11300,2.4844],[11350,2.4694],[11400,2.4509],[11450,2.453],[11500,2.4574],[11550,2.4862],[11600,2.4667],[11650,2.4754],[11700,2.4508],[11750,2.4524],[11800,2.4713],[11850,2.4584],[11900,2.4411],[11950,2.4656],[12000,2.4752],[12050,2.4564],[12100,2.4595],[12150,2.4683],[12200,2.4851],[12207,2.4389]],"val":[[500,3.9901,54.0597],[1000,3.6006,36.622],[1500,3.3926,29.7432],[2000,3.2504,25.8008],[2500,3.139,23.0813],[3000,3.0415,20.9375],[3500,2.9656,19.407],[4000,2.9033,18.2343],[4500,2.8468,17.2317],[5000,2.797,16.3946],[5500,2.7579,15.7664],[6000,2.7158,15.1174],[6500,2.6805,14.5922],[7000,2.6464,14.1029],[7500,2.6148,13.6649],[8000,2.5853,13.2673],[8500,2.5593,12.9263],[9000,2.5348,12.6142],[9500,2.5153,12.3701],[10000,2.4977,12.1539],[10500,2.485,12.0015],[11000,2.4765,11.8999],[11500,2.4718,11.844],[12000,2.4705,11.8286],[12207,2.4704,11.8277]],"startLoss":12.5726,"res":{"val":{"tokens_in_split":1000620,"documents":1194,"loss":2.4704425171512194,"perplexity":11.827679644862577,"bits_per_char":1.2086436623093944},"test":{"tokens_in_split":28691763,"documents":34054,"loss":2.47046194421747,"perplexity":11.827909424210588,"bits_per_char":1.2191112533282757}},"sample":["17 മാസങ്ങൾ നീണ്ട സഞ്ചാരം; ലോകം ഉറ്റുനോക്കിയ കാ","ട്ടാക്കടയിൽ 10 വർഷങ്ങൾക്ക് ശേഷം, കേരളത്തിന്റെ മണ്ണില് അസ്പൃശ്യമായ മണ്ണില് വിരിഞ്ഞത് കാണാം കോട്ടയം: മണ്ണിലെ മണ്ണിൽ വിരിഞ്ഞത് തീറ്റകൊണ്ടുള്ള കാഴ്ചകള്. ചെങ്ങന്നൂരിലെ മലനിരകളിലൂടെ ഒഴുകുന്ന കാട്ടാക്കടയുടെ ചരിത്രത്തിലെ ആദ്യത്തെ ആവാസകേന്ദ്രമാണ് കോട്ടയം. രണ്ടാം ലോകമഹായുദ്ധത്തിന്റെ ആരംഭം മുതല് പതിനേഴാം നൂറ്റാണ്ടോടെ പൂര്ത്തീകരിച്ചിരുന്ന …"],"flores":{"own":1.619652539946364,"gold":{"5mb":2.002934035231569,"10mb":1.8964897716550968,"100mb":1.5241328941389052,"1000mb":1.3345042191333085},"other":{"mal_Mlym":1.619652539946364,"tam_Taml":4.675856315375833,"hin_Deva":4.930387596383046,"urd_Arab":5.95796735074645,"eng_Latn":3.519691824585612}},"leak":"All 997 dev and 1,012 devtest FLORES+ sentences are identical to the FLORES-200 ones that the filter searched for in the training text.","hf":null,"sha":"f973b2725acd1b7d367f1908fb7d4c26fbb7d06b31aeb0fc7bf32e2b6cd29984"},"Hindi":{"name":"Hindi","code":"hin_Deva","html":"hi","dir":"ltr","job":"5636170","evaljob":"5668464","trained":"1 January 2027","folder":"Hindi_model_new","script":"hi","fraction":0.02,"mtSites":668,"floresSents":2009,"ft":{"chars_in":1039415444,"chars_kept":879741431,"docs_drawn":441726,"docs_dropped_language_other":65,"docs_dropped_language_unsure":748,"docs_dropped_mt_domain":3308,"docs_dropped_nothing_left":6821,"docs_in_split":22095985,"docs_kept":430784,"paragraphs_dropped_language_other":5508,"paragraphs_dropped_language_unsure":3257,"paragraphs_dropped_latin":140772,"paragraphs_dropped_no_words":38728,"paragraphs_dropped_script":729241,"paragraphs_in":5061866,"paragraphs_kept":4142778,"paragraphs_kept_too_short_to_judge":637104,"words_kept":174097673},"fe":{"chars_in":130246139,"chars_kept":110650545,"docs_drawn":55242,"docs_dropped_language_other":9,"docs_dropped_language_unsure":91,"docs_dropped_mt_domain":387,"docs_dropped_nothing_left":820,"docs_in_split":55242,"docs_kept":53935,"paragraphs_dropped_language_other":528,"paragraphs_dropped_language_unsure":306,"paragraphs_dropped_latin":16934,"paragraphs_dropped_no_words":5199,"paragraphs_dropped_script":89105,"paragraphs_in":626537,"paragraphs_kept":514190,"paragraphs_kept_too_short_to_judge":78095,"words_kept":21891303},"tok":{"train":{"tokens":100000000,"documents":184371,"words":74678826,"chars":377379073},"val":{"tokens":1000295,"documents":1794,"words":748363,"chars":3775184},"test":{"tokens":29310624,"documents":53935,"words":21891303,"chars":110650545}},"tpw":1.3391,"params":184562176,"gpu":"NVIDIA A100-SXM4-80GB","lrate":0.0008,"seed":1,"steps":12207,"hours":0.617,"trainLoss":3.2918380884023812,"tps":63110,"lr":[["8e-4",3.376646045603608,29.272427897907026]],"train":[[500,5.2747],[550,5.1837],[600,5.1249],[650,5.0681],[700,4.9732],[750,4.9096],[800,4.8699],[850,4.7947],[900,4.7783],[950,4.739],[1000,4.7197],[1050,4.6681],[1100,4.6228],[1150,4.6199],[1200,4.565],[1250,4.5376],[1300,4.5246],[1350,4.4987],[1400,4.4538],[1450,4.4456],[1500,4.4191],[1550,4.419],[1600,4.3886],[1650,4.3612],[1700,4.369],[1750,4.3186],[1800,4.3325],[1850,4.2973],[1900,4.2816],[1950,4.2394],[2000,4.2673],[2050,4.2474],[2100,4.1882],[2150,4.1833],[2200,4.1894],[2250,4.178],[2300,4.1235],[2350,4.1324],[2400,4.1056],[2450,4.0981],[2500,4.0829],[2550,4.0661],[2600,4.0564],[2650,4.0644],[2700,4.0665],[2750,4.0485],[2800,4.0389],[2850,3.9981],[2900,4.0017],[2950,4.0156],[3000,3.9791],[3050,3.9957],[3100,3.9469],[3150,3.9389],[3200,3.9837],[3250,3.9433],[3300,3.9392],[3350,3.9585],[3400,3.9354],[3450,3.9122],[3500,3.8916],[3550,3.8977],[3600,3.8749],[3650,3.8738],[3700,3.9181],[3750,3.8686],[3800,3.8756],[3850,3.8677],[3900,3.8349],[3950,3.8447],[4000,3.8376],[4050,3.8114],[4100,3.8212],[4150,3.8073],[4200,3.8048],[4250,3.8111],[4300,3.8241],[4350,3.8059],[4400,3.7797],[4450,3.7996],[4500,3.7938],[4550,3.7834],[4600,3.7703],[4650,3.7926],[4700,3.7929],[4750,3.7719],[4800,3.7733],[4850,3.7732],[4900,3.7682],[4950,3.7485],[5000,3.7437],[5050,3.7473],[5100,3.7325],[5150,3.6834],[5200,3.7222],[5250,3.7051],[5300,3.7123],[5350,3.707],[5400,3.7073],[5450,3.7056],[5500,3.6751],[5550,3.6729],[5600,3.7144],[5650,3.6595],[5700,3.6355],[5750,3.6908],[5800,3.6586],[5850,3.6454],[5900,3.6185],[5950,3.6391],[6000,3.6622],[6050,3.6285],[6100,3.6664],[6150,3.6614],[6200,3.6481],[6250,3.6607],[6300,3.6188],[6350,3.6224],[6400,3.596],[6450,3.6033],[6500,3.6058],[6550,3.6052],[6600,3.6068],[6650,3.5973],[6700,3.5935],[6750,3.5923],[6800,3.629],[6850,3.567],[6900,3.5635],[6950,3.5638],[7000,3.5641],[7050,3.5534],[7100,3.5684],[7150,3.5598],[7200,3.557],[7250,3.5621],[7300,3.5653],[7350,3.566],[7400,3.5312],[7450,3.5108],[7500,3.527],[7550,3.5576],[7600,3.5538],[7650,3.5277],[7700,3.537],[7750,3.5002],[7800,3.5253],[7850,3.5134],[7900,3.5161],[7950,3.4916],[8000,3.5203],[8050,3.4996],[8100,3.5071],[8150,3.5188],[8200,3.4993],[8250,3.4891],[8300,3.4764],[8350,3.4547],[8400,3.4613],[8450,3.4622],[8500,3.4868],[8550,3.5098],[8600,3.4691],[8650,3.4698],[8700,3.4804],[8750,3.4579],[8800,3.4551],[8850,3.4761],[8900,3.4319],[8950,3.4419],[9000,3.4503],[9050,3.4429],[9100,3.4415],[9150,3.4351],[9200,3.4866],[9250,3.4507],[9300,3.4444],[9350,3.4413],[9400,3.4341],[9450,3.4454],[9500,3.4422],[9550,3.4346],[9600,3.4018],[9650,3.4498],[9700,3.427],[9750,3.4108],[9800,3.4596],[9850,3.4005],[9900,3.4144],[9950,3.3973],[10000,3.4114],[10050,3.4268],[10100,3.4041],[10150,3.4146],[10200,3.4108],[10250,3.3924],[10300,3.3759],[10350,3.3952],[10400,3.4189],[10450,3.3994],[10500,3.3727],[10550,3.3814],[10600,3.3792],[10650,3.4127],[10700,3.3891],[10750,3.405],[10800,3.3869],[10850,3.3831],[10900,3.3626],[10950,3.3927],[11000,3.395],[11050,3.3906],[11100,3.3643],[11150,3.387],[11200,3.376],[11250,3.3908],[11300,3.3466],[11350,3.3789],[11400,3.3734],[11450,3.3758],[11500,3.3727],[11550,3.3805],[11600,3.3796],[11650,3.3706],[11700,3.3887],[11750,3.3729],[11800,3.4008],[11850,3.37],[11900,3.3821],[11950,3.3726],[12000,3.3614],[12050,3.4076],[12100,3.4106],[12150,3.3744],[12200,3.3736],[12207,3.4188]],"val":[[500,5.2173,184.4406],[1000,4.6888,108.7173],[1500,4.4301,83.9371],[2000,4.2375,69.2367],[2500,4.0867,59.5453],[3000,3.9795,53.4891],[3500,3.8991,49.3589],[4000,3.8377,46.4201],[4500,3.7812,43.8666],[5000,3.7342,41.8525],[5500,3.6904,40.0611],[6000,3.6498,38.4657],[6500,3.6094,36.9437],[7000,3.5687,35.4698],[7500,3.5382,34.4053],[8000,3.5073,33.3567],[8500,3.476,32.3306],[9000,3.4505,31.5156],[9500,3.4267,30.7755],[10000,3.4077,30.1947],[10500,3.3935,29.7688],[11000,3.3833,29.4693],[11500,3.3782,29.3191],[12000,3.3767,29.2739],[12207,3.3766,29.2724]],"startLoss":12.5754,"res":{"val":{"tokens_in_split":1000295,"documents":1794,"loss":3.376645774199026,"perplexity":29.272419953237048,"bits_per_char":1.2907721386530864},"test":{"tokens_in_split":29310624,"documents":53935,"loss":3.384404403450321,"perplexity":29.500417136033303,"bits_per_char":1.293386377771417}},"sample":["खराब लाइफस्टाइल की वजह से अब कई बीमारियां लोगों को अपनी चपेट में","ले लेती हैं. यानी, कई बार ये खबर होती है कि आखिर कब लोग अपनी जान की परवाह करते हैं. लेकिन, अब तो सब कुछ सही चल रहा है. ऐसे में अगर आपकी जान पर की गई हो तो आप भी अपनी जान की परवाह नहीं कर सकते."],"flores":{"own":1.6515432324386534,"gold":{"5mb":2.1118482517233526,"10mb":1.9941796781157224,"100mb":1.5802175635292421,"1000mb":1.4079068880717809},"other":{"hin_Deva":1.6515432324386534,"tam_Taml":4.800952874320464,"mal_Mlym":6.421171090272936,"urd_Arab":6.2992101087069,"eng_Latn":3.4398152118648886}},"leak":"All 997 dev and 1,012 devtest FLORES+ sentences are identical to the FLORES-200 ones that the filter searched for in the training text.","hf":null,"sha":"fc87a209a876a1d85d580dcf812960063f08284dfbaab03153d7331a61888d86"},"Urdu":{"name":"Urdu","code":"urd_Arab","html":"ur","dir":"rtl","job":"5636172","evaljob":"5668465","trained":"1 January 2027","folder":"Urdu_model_new","script":"ur","fraction":0.07,"mtSites":668,"floresSents":2009,"ft":{"chars_in":843008881,"chars_kept":756986196,"docs_drawn":336737,"docs_dropped_language_other":807,"docs_dropped_language_unsure":209,"docs_dropped_mt_domain":7739,"docs_dropped_nothing_left":1118,"docs_in_split":4809542,"docs_kept":326864,"paragraphs_dropped_language_other":41987,"paragraphs_dropped_language_unsure":29777,"paragraphs_dropped_latin":39827,"paragraphs_dropped_no_words":25182,"paragraphs_dropped_script":133971,"paragraphs_in":3391924,"paragraphs_kept":3117085,"paragraphs_kept_too_short_to_judge":347447,"words_kept":161149253},"fe":{"chars_in":121875686,"chars_kept":109296012,"docs_drawn":49136,"docs_dropped_language_other":127,"docs_dropped_language_unsure":34,"docs_dropped_mt_domain":1176,"docs_dropped_nothing_left":163,"docs_in_split":49136,"docs_kept":47636,"paragraphs_dropped_language_other":5934,"paragraphs_dropped_language_unsure":4015,"paragraphs_dropped_latin":5812,"paragraphs_dropped_no_words":3759,"paragraphs_dropped_script":20599,"paragraphs_in":495200,"paragraphs_kept":454517,"paragraphs_kept_too_short_to_judge":51056,"words_kept":23257763},"tok":{"train":{"tokens":100000000,"documents":138472,"words":67934307,"chars":319158895},"val":{"tokens":1000269,"documents":1329,"words":675755,"chars":3178426},"test":{"tokens":34267784,"documents":47636,"words":23257763,"chars":109296012}},"tpw":1.472,"params":184562176,"gpu":"NVIDIA A100-SXM4-80GB","lrate":0.0008,"seed":1,"steps":12207,"hours":0.622,"trainLoss":2.892088083120493,"tps":63046,"lr":[["8e-4",2.9495048710734584,19.09649615942279]],"train":[[500,4.6176],[550,4.5547],[600,4.4901],[650,4.4392],[700,4.3974],[750,4.3568],[800,4.2832],[850,4.247],[900,4.2145],[950,4.1895],[1000,4.1571],[1050,4.1233],[1100,4.0914],[1150,4.0382],[1200,4.0331],[1250,4.0001],[1300,3.9981],[1350,3.9835],[1400,3.9352],[1450,3.935],[1500,3.9317],[1550,3.9059],[1600,3.86],[1650,3.8399],[1700,3.8658],[1750,3.826],[1800,3.8278],[1850,3.7987],[1900,3.807],[1950,3.7703],[2000,3.7491],[2050,3.7954],[2100,3.7505],[2150,3.7317],[2200,3.7493],[2250,3.7209],[2300,3.7093],[2350,3.6717],[2400,3.6789],[2450,3.6447],[2500,3.6325],[2550,3.6418],[2600,3.6105],[2650,3.6033],[2700,3.5967],[2750,3.5737],[2800,3.5611],[2850,3.57],[2900,3.5895],[2950,3.5619],[3000,3.5311],[3050,3.5314],[3100,3.4984],[3150,3.5076],[3200,3.4965],[3250,3.4724],[3300,3.5165],[3350,3.4882],[3400,3.484],[3450,3.4583],[3500,3.4592],[3550,3.4515],[3600,3.4554],[3650,3.4458],[3700,3.4475],[3750,3.3972],[3800,3.4103],[3850,3.4272],[3900,3.4055],[3950,3.3885],[4000,3.4278],[4050,3.3987],[4100,3.3481],[4150,3.3983],[4200,3.3874],[4250,3.3675],[4300,3.3574],[4350,3.3497],[4400,3.3633],[4450,3.3424],[4500,3.3376],[4550,3.3471],[4600,3.3159],[4650,3.3297],[4700,3.3217],[4750,3.3067],[4800,3.3252],[4850,3.3187],[4900,3.2976],[4950,3.3043],[5000,3.31],[5050,3.285],[5100,3.2606],[5150,3.2674],[5200,3.2746],[5250,3.26],[5300,3.2677],[5350,3.2571],[5400,3.2625],[5450,3.2462],[5500,3.2325],[5550,3.2848],[5600,3.2698],[5650,3.2507],[5700,3.2201],[5750,3.2459],[5800,3.2342],[5850,3.2399],[5900,3.2323],[5950,3.2438],[6000,3.1903],[6050,3.2327],[6100,3.2115],[6150,3.1885],[6200,3.2029],[6250,3.1991],[6300,3.2016],[6350,3.1636],[6400,3.215],[6450,3.1936],[6500,3.1885],[6550,3.1522],[6600,3.1714],[6650,3.1826],[6700,3.173],[6750,3.1705],[6800,3.1611],[6850,3.1445],[6900,3.1623],[6950,3.1462],[7000,3.1161],[7050,3.1235],[7100,3.1393],[7150,3.1582],[7200,3.1155],[7250,3.1363],[7300,3.1065],[7350,3.1537],[7400,3.0882],[7450,3.1263],[7500,3.115],[7550,3.1261],[7600,3.1042],[7650,3.0989],[7700,3.0564],[7750,3.0944],[7800,3.0813],[7850,3.1095],[7900,3.0794],[7950,3.0749],[8000,3.0876],[8050,3.0719],[8100,3.1172],[8150,3.0682],[8200,3.061],[8250,3.0767],[8300,3.0392],[8350,3.0316],[8400,3.0471],[8450,3.061],[8500,3.0639],[8550,3.0488],[8600,3.0339],[8650,3.0352],[8700,3.0665],[8750,3.0262],[8800,3.0255],[8850,3.0467],[8900,3.0191],[8950,3.0444],[9000,3.0261],[9050,3.0217],[9100,3.0317],[9150,3.0204],[9200,3.01],[9250,3.0006],[9300,2.9811],[9350,3.0245],[9400,3.0245],[9450,2.9917],[9500,3.0064],[9550,3.0116],[9600,2.9893],[9650,2.994],[9700,2.9732],[9750,2.9636],[9800,2.987],[9850,3.0169],[9900,2.9798],[9950,2.967],[10000,3.0138],[10050,2.9779],[10100,2.9894],[10150,2.9669],[10200,2.9904],[10250,2.9849],[10300,2.9987],[10350,2.9837],[10400,2.9739],[10450,2.9937],[10500,2.9806],[10550,2.9618],[10600,2.9716],[10650,2.9696],[10700,2.9565],[10750,2.9728],[10800,2.9904],[10850,2.9759],[10900,3.0096],[10950,2.9423],[11000,2.9557],[11050,2.9529],[11100,2.9431],[11150,2.9492],[11200,2.9566],[11250,2.9717],[11300,2.96],[11350,2.9399],[11400,2.9412],[11450,2.937],[11500,2.9556],[11550,3.001],[11600,2.9603],[11650,2.9587],[11700,2.9533],[11750,2.9596],[11800,2.9565],[11850,2.9572],[11900,2.9319],[11950,2.9324],[12000,2.9338],[12050,2.9708],[12100,2.9795],[12150,2.9558],[12200,2.9625],[12207,3.0048]],"val":[[500,4.5952,99.0068],[1000,4.1372,62.6262],[1500,3.9081,49.8036],[2000,3.7671,43.2533],[2500,3.6403,38.1025],[3000,3.5378,34.3925],[3500,3.4582,31.7588],[4000,3.3924,29.7373],[4500,3.3407,28.2403],[5000,3.2949,26.9744],[5500,3.2502,25.7961],[6000,3.2095,24.7664],[6500,3.1708,23.8258],[7000,3.1345,22.9769],[7500,3.1023,22.248],[8000,3.0728,21.602],[8500,3.0433,20.9751],[9000,3.0176,20.4421],[9500,2.9957,19.9996],[10000,2.9783,19.6551],[10500,2.9651,19.3959],[11000,2.9562,19.2248],[11500,2.951,19.1245],[12000,2.9496,19.0975],[12207,2.9495,19.0965]],"startLoss":12.5796,"res":{"val":{"tokens_in_split":1000269,"documents":1329,"loss":2.9495050364344153,"perplexity":19.09649931723793,"bits_per_char":1.339146071818706},"test":{"tokens_in_split":34267784,"documents":47636,"loss":2.9602395376404083,"perplexity":19.30259489980817,"bits_per_char":1.3390077363266542}},"sample":["چارسدہ( ڈیلی پاکستان آن لائن) وزیر اعظم شاہد خ","اقان عباسی نے کہا ہے کہ وزیر اعظم عمران خان کا کورونا وائرس سے متعلق بھی ان کا وائرس ٹیسٹ مثبت آیا ہے۔ پاکستان تحریک انصاف کے رہنما اسد عمر نے کہا ہے کہ کورونا کے معاملے پر اپوزیشن کے اقدامات کے باعث وزیر اعظم کے وژن کا مشاہدہ کرتے ہوئے وزیر اعظم عمران خان کی جانب سے کورونا وائرس سے متعلق جاری ایک بیان میں کہا گیا ہے کہ یہ …"],"flores":{"own":1.7320685327981156,"gold":{"5mb":2.200465919173466,"10mb":2.0938562638931053,"100mb":1.710635756359026,"1000mb":1.5375892020390032},"other":{"urd_Arab":1.7320685327981156,"tam_Taml":4.813764341153079,"hin_Deva":5.07527554949865,"mal_Mlym":6.34084703967716,"eng_Latn":3.358681189738894}},"leak":"All 1,012 devtest FLORES+ sentences and 995 of the 997 dev sentences are identical to the FLORES-200 ones that the filter searched for in the training text. Two dev sentences were reworded in FLORES+; dev is not used for scoring.","hf":null,"sha":"1c407ff92d7c0838834ab276626c914427d246a6189928ad7d0a8bcb5821a517"}}};
+const ORDER=D.order, $=id=>document.getElementById(id);
+const n=v=>v.toLocaleString('en-US'), f=(v,d)=>v.toFixed(d), M=v=>(v/1e6).toFixed(1)+'M';
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const col=name=>`var(--c${ORDER.indexOf(name)})`, dot=name=>`<span class="dot" style="background:${col(name)}"></span>`;
+let sel='all', cur=0;
+const S=()=>sel==='all'?ORDER:[sel], multi=()=>sel==='all';
+const who=()=>multi()?'all four models':'the '+sel+' model';
+
+// A table with one row per item and one value column per model shown.
+// row = [label, rule or '', L => value | [value, highlight], {hi:true} for a highlighted row]
+function tbl(rows,first){
+ const names=S();
+ let h=`<div class="tablebox"><table><tr><th>${first||'Item'}</th>`+(multi()?names.map(x=>`<th class="r">${dot(x)} ${x}</th>`).join(''):'<th class="r">Value</th>')+'</tr>';
+ for(const [lab,rule,fn,o] of rows){
+  h+=`<tr${o&&o.hi?' class="hi"':''}><td>${lab}${rule?`<div class="rule">${rule}</div>`:''}</td>`;
+  for(const x of names){let v=fn(D.L[x]),hi=false;if(Array.isArray(v)){hi=v[1];v=v[0]}h+=`<td class="r${hi?' hi':''}">${v}</td>`}
+  h+='</tr>'}
+ return h+'</table></div>'}
+const plain=(head,rows)=>'<div class="tablebox"><table><tr>'+head.map(x=>`<th>${x}</th>`).join('')+'</tr>'+rows.map(r=>`<tr${r.hi?' class="hi"':''}>`+r.c.map(x=>`<td>${x}</td>`).join('')+'</tr>').join('')+'</table></div>';
+const conds=a=>a.map(x=>`<span class="cond">${x}</span>`).join('');
+const files=a=>`<p class="files">Files: ${a.map(x=>`<code>${x}</code>`).join(', ')}</p>`;
+const perLang=p=>multi()?`&lt;language&gt;_model_new/${p}`:`${sel}_model_new/${p}`;
+const pct=(a,b)=>(a/b*100).toFixed(1)+'%';
+
+const STEPS=[
+{t:'Source text',d:()=>multi()?'FineWeb-2, four languages':`FineWeb-2, ${sel}, ${M(D.L[sel].ft.docs_in_split)} documents`,
+ body:()=>`<p class="lead">All text comes from FineWeb-2, one language configuration for each model. No other data source is used.</p>
+ ${conds(['Condition 3: FineWeb-2 only','Condition 4: train split for training','Condition 5: native script'])}
+ ${tbl([
+  ['Dataset configuration','<code>HuggingFaceFW/fineweb-2</code>, licence ODC-By 1.0',L=>`<code>${L.code}</code>`],
+  ['Train split, documents','',L=>n(L.ft.docs_in_split)],
+  ['Share of the train split drawn at random','Only 100M tokens are needed, so a random part is drawn (by a hash of each document id) and filtered',L=>(L.fraction*100).toFixed(0)+'%'],
+  ['Documents drawn','',L=>n(L.ft.docs_drawn)],
+  ['Test split, documents','Kept for evaluation and never trained on',L=>n(L.fe.docs_in_split)]])}
+ <h3>Notes</h3><ul>
+ <li>The draw is sized so that every language has about four times the text that training uses. Hindi has by far the largest train split, so its share is the smallest.</li>
+ <li>The SHA-256 of every downloaded file is recorded, so the exact input can be checked later.</li>
+ <li>The download and all heavy work ran as Slurm jobs on the Hopper cluster.</li></ul>
+ ${files(['scripts/download_fineweb2.slurm','scripts/languages.tsv',perLang('stats/fineweb2_sha256.txt')])}`},
+
+{t:'Filtering',d:()=>'Machine translation, script, language ID, FLORES',
+ body:()=>`<p class="lead">Each document passes the same filters, in this order. The same code and settings are used for every language; only the script name, the language-ID label and the FLORES code differ.</p>
+ ${conds(['Condition 10: script check, language ID, FLORES removal','Condition 12: no machine-translated text, English words limited'])}
+ <h3>Removed from the train draw</h3>
+ ${tbl([
+  ['Machine translation, documents',`Documents from a list of ${D.L[ORDER[0]].mtSites} machine-translation sites, or that state they are machine translated`,L=>n(L.ft.docs_dropped_mt_domain+(L.ft.docs_dropped_mt_marker||0))],
+  ['Script, 90% rule, paragraphs','A paragraph is kept when at least 90% of its words are in the language\'s script',L=>n(L.ft.paragraphs_dropped_script)],
+  ['English words, paragraphs','At most two Latin-letter words in a paragraph (room for a brand name); digits are allowed',L=>n(L.ft.paragraphs_dropped_latin)],
+  ['No words, paragraphs','Paragraphs with no words at all (symbols, numbers only)',L=>n(L.ft.paragraphs_dropped_no_words)],
+  ['Language ID, paragraphs','fastText <code>lid.176</code>, following <code>run_mixed_language_audit.py</code> and its settings (500-character pieces, confidence at least 0.5)',L=>n((L.ft.paragraphs_dropped_language_other||0)+(L.ft.paragraphs_dropped_language_unsure||0))],
+  ['Language ID, whole documents','',L=>n((L.ft.docs_dropped_language_other||0)+(L.ft.docs_dropped_language_unsure||0))],
+  ['Nothing left, documents','Documents with no paragraph left after the filters above',L=>n(L.ft.docs_dropped_nothing_left)],
+  ['FLORES sentences',`Any sentence equal to one of the ${n(D.L[ORDER[0]].floresSents)} FLORES dev and devtest sentences of the language is cut out`,L=>'none found']],'Filter')}
+ <h3>Result</h3>
+ ${tbl([
+  ['Train: documents drawn','',L=>n(L.ft.docs_drawn)],
+  ['Train: documents kept','',L=>n(L.ft.docs_kept)],
+  ['Train: paragraphs kept','',L=>`${n(L.ft.paragraphs_kept)} of ${n(L.ft.paragraphs_in)}`],
+  ['Train: share of the characters kept','',L=>pct(L.ft.chars_kept,L.ft.chars_in)],
+  ['Train: words kept','',L=>n(L.ft.words_kept),{hi:true}],
+  ['Test: documents kept','The whole test split goes through exactly the same filters',L=>`${n(L.fe.docs_kept)} of ${n(L.fe.docs_in_split)}`],
+  ['Test: words kept','',L=>n(L.fe.words_kept)]])}
+ <h3>Notes</h3><ul>
+ <li>Urdu and Hindi lose more paragraphs to language ID than Tamil and Malayalam, because other languages are written in the Arabic and Devanagari scripts; the Tamil and Malayalam scripts are used almost only for those languages.</li>
+ <li>Examples of dropped text are kept for inspection.</li></ul>
+ ${files(['scripts/filter_corpus.py','scripts/mt_domains.txt','scripts/mt_markers.txt','external/mixed_language_audit/',perLang('stats/filter_train_stats.json'),perLang('stats/filter_test_stats.json'),perLang('stats/filter_train_dropped_samples.jsonl')])}`},
+
+{t:'Tokens and sampling',d:()=>'Gemma 3 tokenizer, exactly 100M tokens',
+ body:()=>`<p class="lead">The filtered text is turned into token ids with the Gemma 3 tokenizer, and exactly 100,000,000 tokens of randomly ordered documents become the training text of each model.</p>
+ ${conds(['Condition 6: Gemma 3 tokenizer, no weights','Condition 8: 100M tokens','Condition 10: random sample, exact count'])}
+ ${tbl([
+  ['Training: tokens','One pass',L=>n(L.tok.train.tokens),{hi:true}],
+  ['Training: documents','',L=>n(L.tok.train.documents)],
+  ['Training: words','',L=>n(L.tok.train.words)],
+  ['Training: characters','',L=>n(L.tok.train.chars)],
+  ['Gemma tokens per word','',L=>f(L.tpw,2)],
+  ['Validation: tokens','Held out from the train split; never trained on',L=>n(L.tok.val.tokens)],
+  ['Validation: documents','',L=>n(L.tok.val.documents)],
+  ['Test: tokens','FineWeb-2\'s own test split; final measurement only',L=>n(L.tok.test.tokens)],
+  ['Test: documents','',L=>n(L.tok.test.documents)]],'Part')}
+ <h3>How</h3><ul>
+ <li>Tokenizer: <code>google/gemma-3-1b-pt</code>, tokenizer files only. No tokenizer was trained and no Gemma weights are used. Vocabulary 262,144. The same tokenizer file (same SHA-256) is used for all four languages.</li>
+ <li>Each document is stored as a start token, its tokens, and an end token.</li>
+ <li>Documents are taken in a uniform random order. The first ones form the validation slice (whole documents, so the slice is a little over 1M tokens); the following ones are the training text, and the last document is cut short so that the count is exactly 100,000,000.</li>
+ <li>The same 100M tokens hold very different amounts of text: the tokenizer needs ${f(D.L.Malayalam.tpw,2)} tokens for a Malayalam word but ${f(D.L.Hindi.tpw,2)} for a Hindi word. This is why loss per token cannot be compared between the languages.</li>
+ <li>No document is shared between training, validation and test. The SHA-256 of each token file is recorded.</li></ul>
+ ${files(['scripts/prepare_tokens.py',perLang('stats/tokens_meta.json'),'configs/data_manifest.json'])}`},
+
+{t:'Model',d:()=>'Llama-style decoder, 184.6M parameters',
+ body:()=>`<p class="lead">A small decoder-only language model, started from random weights. The architecture is fixed and is the same for all four languages: the <code>config.json</code> files of the four models are identical (same SHA-256).</p>
+ ${conds(['Condition 2: base model only','Condition 7: vocabulary 262,144, tied embeddings'])}
+ ${plain(['Item','Value, same for every model'],[
+  {c:['Type','Llama-style causal language model (<code>LlamaForCausalLM</code>): RMSNorm, rotary positions, SiLU-gated MLP, no biases']},
+  {c:['Layers','12']},{c:['Hidden size','512']},{c:['Attention heads','8']},{c:['MLP size','2,048']},{c:['Context length','512 tokens']},
+  {c:['Vocabulary','262,144, input and output embeddings tied']},{c:['Dropout','0']},
+  {c:['Parameters',n(D.L[ORDER[0]].params)+' (about 134M in the embedding table, 50M in the layers)'],hi:true}])}
+ <h3>Note</h3><ul><li>Most of the parameters sit in the embedding table, because the Gemma vocabulary is large. The part that does the language modelling is about 50M parameters.</li></ul>
+ ${files(['scripts/pretrain.py','configs/train_manifest.json',perLang('models/lr8e-4/final/config.json')])}`},
+
+{t:'Training',d:()=>'12,207 steps, learning rate 8e-4, curves',
+ body:()=>{const T=D.L.Tamil;return `<p class="lead">One pass over the 100M tokens: 12,207 steps of 8,192 tokens. The peak learning rate was chosen once, on Tamil, and the same rate and the same command were used for the other three models.</p>
+ ${conds(['Condition 1: every model built the same way','Condition 8: one pass, no repeated epochs','Condition 11: checkpoint every 500 steps'])}
+ ${tbl([
+  ['Peak learning rate','',L=>L.lrate.toExponential().replace('e-','e-')],
+  ['Steps','',L=>n(L.steps)],
+  ['Training time, minutes','',L=>Math.round(L.hours*60)],
+  ['Tokens per second','Average after the first 1,000 steps',L=>n(L.tps)],
+  ['Training loss at the end','Mean of the last steps, per Gemma token',L=>f(L.trainLoss,4)],
+  ['Validation loss at the last step','',L=>f(L.res.val.loss,4),{hi:true}],
+  ['Trained on','',L=>L.trained],
+  ['Hopper job','',L=>L.job]])}
+ <h3>Learning-rate choice (Tamil runs)</h3>
+ ${plain(['Peak learning rate','Validation loss','Perplexity','Outcome'],T.lr.map(r=>({c:[r[0],f(r[1],4),f(r[2],2),r[0]==='8e-4'?'Chosen: this run is the Tamil model, and 8e-4 is used for Malayalam, Hindi and Urdu':''],hi:r[0]==='8e-4'})))}
+ <p>The loss is worse on both sides of 8e-4, so the best rate lies inside the tested range. Each run started from an untrained model and made one full pass. The validation slice was used for this choice; the test split was not. No rate search was repeated for the other three languages.</p>
+ <h3>Curves${multi()?' of the four runs':' of the '+sel+' run'}</h3>
+ <div class="chart"><div class="cap">Training loss</div><div id="c1"></div><div class="note">One point every 50 steps. The first 500 steps (loss falling from ${f(T.startLoss,1)}) are not drawn.</div></div>
+ <div class="chart"><div class="cap">Validation loss</div><div id="c2"></div><div class="note">Measured every 500 steps on the held-out slice. In every run the lowest value is at the last step.</div></div>
+ <div class="chart"><div class="cap">Validation perplexity</div><div id="c3"></div><div class="note">exp(validation loss), per Gemma token.</div></div>
+ ${multi()?'<p>The four curves have the same shape. Their heights differ because a token carries a different amount of text in each language; see bits per character in step 6 for a fair comparison.</p>':''}
+ <h3>Training values, same for every model</h3>
+ ${plain(['Item','Value'],[
+  {c:['Step size','16 windows of 512 tokens = 8,192 tokens']},
+  {c:['Optimizer','AdamW, betas 0.9 and 0.95, weight decay 0.1 on the weight matrices']},
+  {c:['Schedule','Linear warm-up for 600 steps, then a cosine fall to zero']},
+  {c:['Other','Gradient clipping 1.0, bfloat16 mixed precision, seed 1']},
+  {c:['Hardware','One NVIDIA A100 80GB for each run']},
+  {c:['Saved models','Every 500 steps and after the last step (25 in all)']}])}
+ ${files(['scripts/pretrain.py','scripts/pretrain.slurm',perLang('stats/lr_test/lr8e-4/')+' (log.tsv, eval.tsv, run.json)'])}`}},
+
+{t:'Validation and test',d:()=>multi()?'Loss, perplexity, bits per character':`Loss ${f(D.L[sel].res.val.loss,4)} and ${f(D.L[sel].res.test.loss,4)}`,
+ body:()=>`<p class="lead">Each finished model was measured once on its held-out validation slice and once on its whole filtered FineWeb-2 test split.</p>
+ ${conds(['Condition 4: test split kept for evaluation'])}
+ ${tbl([
+  ['Validation: tokens','',L=>n(L.res.val.tokens_in_split)],
+  ['Validation: loss','',L=>f(L.res.val.loss,4)],
+  ['Validation: perplexity','',L=>f(L.res.val.perplexity,2)],
+  ['Validation: bits per character','',L=>f(L.res.val.bits_per_char,3)],
+  ['Test: tokens','',L=>n(L.res.test.tokens_in_split)],
+  ['Test: documents','',L=>n(L.res.test.documents)],
+  ['Test: loss','Per Gemma token',L=>f(L.res.test.loss,4)],
+  ['Test: perplexity','Per Gemma token',L=>f(L.res.test.perplexity,2)],
+  ['Test: bits per character','Does not depend on the tokenizer',L=>f(L.res.test.bits_per_char,3),{hi:true}],
+  ['Hopper job','',L=>L.evaljob]],'Measured')}
+ ${multi()?'<h3>Test split, bits per character (lower is better)</h3><div class="bars" id="b0"></div>':''}
+ <h3>Notes</h3><ul>
+ <li>Loss and perplexity are per Gemma token, so they cannot be compared between the languages or with models that use another tokenizer. Bits per character can.</li>
+ <li>For every model the evaluation script gives the same validation loss as the training run, which shows that the script and the saved model agree.</li>
+ <li>The test split was used only for this final measurement, not for any choice.</li></ul>
+ <h3>What the model${multi()?'s write':' writes'}</h3>
+ <p>The opening in colour was given; the rest was generated (temperature 0.8, top-p 0.9) at the last step. The content is made up, as expected from a small base model. Nobody on the project has checked the Malayalam, Hindi or Urdu text for fluency.</p>
+ ${S().map(x=>{const L=D.L[x];return (multi()?`<div class="sname">${dot(x)} ${x}</div>`:'')+`<div class="sample" lang="${L.html}" dir="${L.dir}"><b>${esc(L.sample[0])}</b>${esc(L.sample[1])}</div>`}).join('')}
+ ${files(['scripts/eval_test.py',perLang('stats/test_eval.json'),perLang('stats/lr_test/lr8e-4/samples.txt')])}`},
+
+{t:'FLORES+ checks',d:()=>'Goldfish comparison, other languages',
+ body:()=>{const one=multi()?null:D.L[sel];return `<p class="lead">Checks on the 1,012 sentences of FLORES+ devtest for each language, in bits per character (lower is better). Bits per character does not depend on the tokenizer, so different models can be compared.</p>
+ <h3>Is the score in a normal range? Our model against the Goldfish models of the same language</h3>
+ ${one?'<div class="bars" id="b1"></div>':tbl([
+  ['Goldfish 5mb','',L=>f(L.flores.gold['5mb'],3)],
+  ['Goldfish 10mb','',L=>f(L.flores.gold['10mb'],3)],
+  ['Our model','100M Gemma tokens of filtered FineWeb-2',L=>f(L.flores.own,3),{hi:true}],
+  ['Goldfish 100mb','',L=>f(L.flores.gold['100mb'],3)],
+  ['Goldfish 1000mb','',L=>f(L.flores.gold['1000mb'],3)]],'Model, scored on its own language')}
+ <p>${one?`The ${sel} model (${f(one.flores.own,3)}) sits`:'Every one of our models sits'} between the public Goldfish 10mb and 100mb models of the same language, close to the 100mb one and behind the 1000mb one.</p>
+ <h3>Is the score about the language? Our model${multi()?'s':''} on every language's sentences</h3>
+ ${one?'<div class="bars" id="b2"></div>':tbl(Object.keys(D.codeName).map(c=>[D.codeName[c]+' sentences','',L=>[f(L.flores.other[c],3),c===L.code]]),'Scored on')}
+ <p>${multi()?'Each model is best by a wide margin on its own language (highlighted) and far worse on the other four':'Every other language is far worse than '+sel}, so ${multi()?'each model':'the model'} learned its language specifically.</p>
+ <h3>Notes</h3><ul>
+ <li>FLORES is a different kind of text from web pages, so a higher number here than on the FineWeb-2 test split is expected.</li>
+ ${S().map(x=>`<li>No leak, ${x}: ${D.L[x].leak}</li>`).join('')}
+ <li>Method: each sentence is scored by itself after the model's start token; total bits are divided by the characters of all sentences. All models were measured with the same script on the same sentence files.</li>
+ <li>These measurements ran on a laptop CPU. Nothing was trained.</li></ul>
+ ${files(['scripts/eval_flores.py',perLang('stats/flores/'),'configs/train_manifest.json (results block)'])}`}},
+
+{t:'Release',d:()=>'Hugging Face, GitHub, copies',
+ body:()=>`<p class="lead">Where ${who()} and ${multi()?'their':'its'} records are kept. Only the Tamil model is on Hugging Face so far.</p>
+ ${tbl([
+  ['Hugging Face','',L=>L.hf?`<a href="https://huggingface.co/${L.hf}">${L.hf}</a>`:'Not uploaded'],
+  ['Weights, SHA-256','<code>model.safetensors</code>, 738 MB',L=>`<code>${L.sha.slice(0,8)}…${L.sha.slice(-4)}</code>`],
+  ['Copies of the final model','Same checksum in the three places',L=>'Hopper scratch, Hopper home, laptop'],
+  ['Saved models of every 500 steps','About 21 GB for each model',L=>'Hopper scratch only'],
+  ['Manifest run','<code>configs/train_manifest.json</code>',L=>`<code>${L.name.toLowerCase()}_lr8e-4</code>`]])}
+ <h3>Shared records</h3><ul>
+ <li>GitHub: <a href="https://github.com/ponyta3/Nulliglot/tree/main/Praveen_model">ponyta3/Nulliglot, folder Praveen_model</a>: scripts, statistics, manifests, history. Weights are not in git.</li>
+ <li><code>configs/train_manifest.json</code> and <code>configs/data_manifest.json</code>: architecture, training values, data sources, and the results of the four runs.</li>
+ <li>The laptop, GitHub and both Hopper folders are compared by checksum after every step.</li></ul>
+ <h3>Licence</h3><ul>
+ <li>Tamil model on Hugging Face: weights and configuration under CC BY 4.0.</li>
+ <li>Tokenizer files: Google's, copied unchanged from <code>google/gemma-3-1b-pt</code>, under the Gemma Terms of Use. No Gemma weights are loaded.</li>
+ <li>Training text: FineWeb-2, ODC-By 1.0.</li></ul>
+ <h3>Not done</h3><ul><li>Malayalam, Hindi and Urdu are not uploaded to Hugging Face and have no model card yet.</li></ul>`}
+];
+
+function topBox(){
+ if(!multi()){const L=D.L[sel],g=Object.values(L.flores.gold);
+  $('top').innerHTML=`<div class="tiles">
+  <div class="tile"><div class="k">Parameters</div><div class="v">${M(L.params)}</div><div class="n">12 layers, hidden size 512</div></div>
+  <div class="tile"><div class="k">Training text</div><div class="v">100M tokens</div><div class="n">${M(L.tok.train.words)} ${sel} words, one pass</div></div>
+  <div class="tile"><div class="k">Validation loss</div><div class="v">${f(L.res.val.loss,4)}</div><div class="n">perplexity ${f(L.res.val.perplexity,2)}</div></div>
+  <div class="tile"><div class="k">FineWeb-2 test</div><div class="v">${f(L.res.test.bits_per_char,3)}</div><div class="n">bits per character</div></div>
+  <div class="tile"><div class="k">FLORES+ devtest</div><div class="v">${f(L.flores.own,3)}</div><div class="n">bits per character; Goldfish ${f(Math.min(...g),3)} to ${f(Math.max(...g),3)}</div></div></div>`;return}
+ $('top').innerHTML='<div class="summary">'+tbl([
+  ['Training words in the 100M tokens','',L=>M(L.tok.train.words)],
+  ['Validation loss','',L=>f(L.res.val.loss,4)],
+  ['Test loss','',L=>f(L.res.test.loss,4)],
+  ['Test perplexity','',L=>f(L.res.test.perplexity,2)],
+  ['Test, bits per character','',L=>f(L.res.test.bits_per_char,3)],
+  ['FLORES+ devtest, bits per character','',L=>f(L.flores.own,3)],
+  ['Goldfish 100mb on the same sentences','',L=>f(L.flores.gold['100mb'],3)]],'Key numbers')+'</div>'}
+
+const tip=$('tip'), NS='http://www.w3.org/2000/svg';
+function el(t,a,x){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(x!=null)e.textContent=x;return e}
+// series = [{name, pts:[[step,value]]}]
+function line(id,series,name,dec){
+ const box=$(id);box.textContent='';
+ if(series.length>1){const lg=document.createElement('div');lg.className='legend';lg.innerHTML=series.map(s=>`<span>${dot(s.name)}${s.name}</span>`).join('');box.append(lg)}
+ const W=720,H=series.length>1?290:250,m={l:52,r:series.length>1?104:60,t:10,b:30},ys=series.flatMap(s=>s.pts.map(p=>p[1]));
+ const x0=0,x1=12207;let lo=Math.min(...ys),hi=Math.max(...ys);const pad=(hi-lo)*.08;lo-=pad;hi+=pad;
+ const X=v=>m.l+(v-x0)/(x1-x0)*(W-m.l-m.r),Y=v=>H-m.b-(v-lo)/(hi-lo)*(H-m.t-m.b);
+ const s=el('svg',{viewBox:`0 0 ${W} ${H}`,role:'img','aria-label':name+' by training step'});
+ const st=(hi-lo)/4;for(let i=0;i<=4;i++){const v=lo+st*i;s.append(el('line',{x1:m.l,x2:W-m.r,y1:Y(v),y2:Y(v),stroke:'var(--grid)'}),el('text',{x:m.l-8,y:Y(v)+4,'text-anchor':'end','font-size':12,fill:'var(--muted)'},v.toFixed(dec)))}
+ for(const v of [0,2000,4000,6000,8000,10000,12000])s.append(el('text',{x:X(v),y:H-8,'text-anchor':'middle','font-size':12,fill:'var(--muted)'},v.toLocaleString('en-US')));
+ s.append(el('text',{x:X(12000)+26,y:H-8,'text-anchor':'start','font-size':12,fill:'var(--muted)'},'step'));
+ for(const q of series)s.append(el('path',{d:q.pts.map((p,i)=>(i?'L':'M')+X(p[0]).toFixed(1)+' '+Y(p[1]).toFixed(1)).join(''),fill:'none',stroke:col(q.name),'stroke-width':2,'stroke-linejoin':'round'}));
+ // end labels, pushed apart so they do not overlap
+ const ends=series.map(q=>{const p=q.pts[q.pts.length-1];return {q,p,y:Y(p[1])}}).sort((a,b)=>a.y-b.y);
+ for(let i=1;i<ends.length;i++)if(ends[i].y-ends[i-1].y<14)ends[i].y=ends[i-1].y+14;
+ for(const e of ends){s.append(el('circle',{cx:X(e.p[0]),cy:Y(e.p[1]),r:4,fill:col(e.q.name),stroke:'var(--surface)','stroke-width':2}),
+  el('text',{x:X(e.p[0])+8,y:e.y+4,'font-size':12.5,'font-weight':600,fill:'var(--text)'},e.p[1].toFixed(dec)+(series.length>1?' '+e.q.name:'')))}
+ const cross=el('line',{y1:m.t,y2:H-m.b,stroke:'var(--muted)','stroke-dasharray':'3 3',visibility:'hidden'});s.append(cross);
+ const dots=series.map(q=>{const c=el('circle',{r:4.5,fill:col(q.name),stroke:'var(--surface)','stroke-width':2,visibility:'hidden'});s.append(c);return c});
+ const hit=el('rect',{x:m.l,y:m.t,width:W-m.l-m.r,height:H-m.t-m.b,fill:'transparent'});s.append(hit);
+ hit.addEventListener('pointermove',e=>{const r=s.getBoundingClientRect(),vx=x0+((e.clientX-r.left)/r.width*W-m.l)/(W-m.l-m.r)*(x1-x0);
+  const near=series.map(q=>{let b=q.pts[0];for(const p of q.pts)if(Math.abs(p[0]-vx)<Math.abs(b[0]-vx))b=p;return b});
+  cross.setAttribute('x1',X(near[0][0]));cross.setAttribute('x2',X(near[0][0]));cross.setAttribute('visibility','visible');
+  near.forEach((b,i)=>{dots[i].setAttribute('cx',X(b[0]));dots[i].setAttribute('cy',Y(b[1]));dots[i].setAttribute('visibility','visible')});
+  tip.innerHTML=`<b>step ${near[0][0].toLocaleString('en-US')}</b>, ${name.toLowerCase()}<br>`+series.map((q,i)=>`${series.length>1?dot(q.name)+' '+q.name+' ':''}${near[i][1].toFixed(dec)}`).join('<br>');tip.style.display='block';
+  tip.style.left=Math.min(e.clientX+14,window.innerWidth-tip.offsetWidth-8)+'px';tip.style.top=Math.max(4,e.clientY-tip.offsetHeight-10)+'px'});
+ hit.addEventListener('pointerleave',()=>{cross.setAttribute('visibility','hidden');dots.forEach(c=>c.setAttribute('visibility','hidden'));tip.style.display='none'});
+ box.append(s)}
+// rows = [label, value, bold?, colour?]
+function bars(id,rows,max){const b=$(id);if(!b)return;for(const [lab,v,ours,c] of rows){const l=document.createElement('div');l.className='lab'+(ours?' ours-l':'');l.textContent=lab;
+ const t=document.createElement('div');t.className='track';const fl=document.createElement('div');fl.className='fill';if(c)fl.style.background=c;fl.style.width=(v/max*100)+'%';t.append(fl);
+ const x=document.createElement('div');x.textContent=v.toFixed(3);if(ours)x.style.fontWeight=600;b.append(l,t,x)}}
+
+function after(){
+ if(cur===4){const ss=S().map(x=>D.L[x]);
+  line('c1',ss.map(L=>({name:L.name,pts:L.train})),'Training loss',2);
+  line('c2',ss.map(L=>({name:L.name,pts:L.val.map(p=>[p[0],p[1]])})),'Validation loss',2);
+  line('c3',ss.map(L=>({name:L.name,pts:L.val.map(p=>[p[0],p[2]])})),'Validation perplexity',1)}
+ if(cur===5&&multi())bars('b0',ORDER.map(x=>[x,D.L[x].res.test.bits_per_char,0,col(x)]),1.5);
+ if(cur===6&&!multi()){const L=D.L[sel],g=L.flores.gold,c=col(sel);
+  bars('b1',[['Goldfish '+sel+' 5mb',g['5mb']],['Goldfish '+sel+' 10mb',g['10mb']],['Our '+sel+' model',L.flores.own,1,c],['Goldfish '+sel+' 100mb',g['100mb']],['Goldfish '+sel+' 1000mb',g['1000mb']]].sort((a,b)=>b[1]-a[1]),2.4);
+  bars('b2',Object.keys(D.codeName).map(k=>[D.codeName[k],L.flores.other[k],k===L.code?1:0,k===L.code?c:null]).sort((a,b)=>a[1]-b[1]),6.6)}}
+
+function render(scroll){
+ document.querySelectorAll('#switch button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===sel));
+ topBox();
+ $('flow').innerHTML=STEPS.map((s,i)=>`<li><button role="tab" data-s="${i}" aria-selected="${i===cur}"><span class="num">${i+1}</span><span><span class="t">${s.t}</span><br><span class="d">${s.d()}</span></span></button></li>`).join('');
+ const st=STEPS[cur];
+ $('body').innerHTML=`<div class="head"><h2>${cur+1}. ${st.t}${multi()?': all four models':': '+sel}</h2>`+
+  (multi()?'':`<button class="link" id="cmp">Compare this step across all four</button>`)+'</div>'+st.body();
+ const c=$('cmp');if(c)c.onclick=()=>{sel='all';render()};
+ $('prev').disabled=cur===0;$('next').disabled=cur===STEPS.length-1;
+ after();
+ if(scroll&&window.matchMedia('(max-width:860px)').matches)$('panel').scrollIntoView({behavior:'smooth'});
+ history.replaceState(null,'','#'+sel+'-step'+(cur+1))}
+
+$('switch').innerHTML='<span class="lbl">Model</span>'+ORDER.map(x=>`<button data-m="${x}">${dot(x)}${x}</button>`).join('')+'<button class="all" data-m="all">All four together</button>';
+$('switch').addEventListener('click',e=>{const b=e.target.closest('button');if(b){sel=b.dataset.m;render()}});
+$('flow').addEventListener('click',e=>{const b=e.target.closest('button');if(b){cur=+b.dataset.s;render(true)}});
+$('prev').onclick=()=>{cur--;render(true)};$('next').onclick=()=>{cur++;render(true)};
+document.addEventListener('keydown',e=>{if(e.target.closest&&e.target.closest('.flow')){const d=e.key==='ArrowDown'?1:e.key==='ArrowUp'?-1:0;
+ if(d&&cur+d>=0&&cur+d<STEPS.length){cur+=d;render();document.querySelector(`.flow button[data-s="${cur}"]`).focus();e.preventDefault()}}});
+const h=location.hash.match(/^#(\w+)-step(\d)$/);
+if(h){if(h[1]==='all'||D.L[h[1]])sel=h[1];const i=+h[2];if(i>=1&&i<=STEPS.length)cur=i-1}
+render();
+</script>
+</body>
+</html>

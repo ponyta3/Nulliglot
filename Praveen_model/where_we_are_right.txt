@@ -146,3 +146,10 @@ OPEN QUESTIONS FOR THE USER
 - Upload Malayalam, Hindi and Urdu to Hugging Face like Tamil (names, public or private)?
 - Delete or keep the checkpoints/ folders (about 21 GB each) on Hopper scratch?
 The older "OPEN QUESTIONS" and "NEXT" blocks above are out of date.
+
+DASHBOARD (2027-01-02): base_models_dashboard.html in this folder, one HTML file for all four
+models (needs no internet). Switch at the top: Tamil, Malayalam, Hindi, Urdu, or all four
+together; the flow chart of the eight steps chooses the step; "Compare this step across all
+four" jumps from one model to the comparison. Built by scripts/build_dashboard.py from the
+result files (rerun after any change). The Tamil-only page is unchanged. Not sent to anyone;
+the user sends it.
