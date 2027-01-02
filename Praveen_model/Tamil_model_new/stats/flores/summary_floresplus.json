@@ -14,5 +14,17 @@
   "Tamil_model_new/models/lr8e-4/final on mal_Mlym": 6.1785,
   "Tamil_model_new/models/lr8e-4/final on urd_Arab": 6.062,
   "Tamil_model_new/models/lr8e-4/final on eng_Latn": 3.4205
- }
+ },
+ "bits_per_sentence": {
+  "goldfish-models/tam_taml_1000mb on tam_Taml": 194.9,
+  "goldfish-models/tam_taml_100mb on tam_Taml": 218.56,
+  "goldfish-models/tam_taml_10mb on tam_Taml": 272.58,
+  "goldfish-models/tam_taml_5mb on tam_Taml": 286.45,
+  "Tamil_model_new/models/lr8e-4/final on tam_Taml": 223.45,
+  "Tamil_model_new/models/lr8e-4/final on hin_Deva": 641.06,
+  "Tamil_model_new/models/lr8e-4/final on mal_Mlym": 911.73,
+  "Tamil_model_new/models/lr8e-4/final on urd_Arab": 778.23,
+  "Tamil_model_new/models/lr8e-4/final on eng_Latn": 446.04
+ },
+ "bits_per_sentence_note": "total bits / 1012 sentences; derived on 2027-01-02 from bits_per_char x chars of the same measurement"
 }

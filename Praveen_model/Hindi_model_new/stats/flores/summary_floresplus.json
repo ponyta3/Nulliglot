@@ -14,5 +14,17 @@
   "Hindi_model_new/models/lr8e-4/final on mal_Mlym": 6.4212,
   "Hindi_model_new/models/lr8e-4/final on urd_Arab": 6.2992,
   "Hindi_model_new/models/lr8e-4/final on eng_Latn": 3.4398
- }
+ },
+ "bits_per_sentence": {
+  "goldfish-models/hin_deva_1000mb on hin_Deva": 182.33,
+  "goldfish-models/hin_deva_100mb on hin_Deva": 204.64,
+  "goldfish-models/hin_deva_10mb on hin_Deva": 258.25,
+  "goldfish-models/hin_deva_5mb on hin_Deva": 273.49,
+  "Hindi_model_new/models/lr8e-4/final on hin_Deva": 213.88,
+  "Hindi_model_new/models/lr8e-4/final on tam_Taml": 731.21,
+  "Hindi_model_new/models/lr8e-4/final on mal_Mlym": 947.54,
+  "Hindi_model_new/models/lr8e-4/final on urd_Arab": 808.68,
+  "Hindi_model_new/models/lr8e-4/final on eng_Latn": 448.56
+ },
+ "bits_per_sentence_note": "total bits / 1012 sentences; derived on 2027-01-02 from bits_per_char x chars of the same measurement"
 }

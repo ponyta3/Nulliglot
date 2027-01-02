@@ -24,6 +24,8 @@ Numbers written for each text:
   bits_per_byte     the same over UTF-8 bytes (a Tamil letter is 3 bytes, a Latin letter 1), for
                     comparing across scripts
   loss, perplexity  per token of this model's tokenizer; not comparable between tokenizers
+  bits_per_sentence total loss in bits / number of sentences. FLORES holds the same sentences in
+                    every language, so this compares languages on the same content
   tokens_per_char   how finely the tokenizer cuts the text
 """
 import argparse, hashlib, json, math, os, time
@@ -113,6 +115,7 @@ def main():
              "bits_per_char": tot / (chars * math.log(2)),
              "bits_per_byte": tot / (nbytes * math.log(2)),
              "bits_per_word": tot / (words * math.log(2)),
+             "bits_per_sentence": tot / (len(sents) * math.log(2)),
              "seconds": round(time.time() - t0, 1)}
         out["texts"][name] = r
         print(f"{name}: " + json.dumps(r), flush=True)

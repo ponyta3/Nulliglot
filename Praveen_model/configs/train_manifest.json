@@ -96,7 +96,20 @@
             "urd_Arab": 6.062,
             "eng_Latn": 3.4205
           },
-          "result_files": "Tamil_model_new/stats/flores/"
+          "result_files": "Tamil_model_new/stats/flores/",
+          "bits_per_sentence": 223.45,
+          "goldfish_bits_per_sentence_same_sentences": {
+            "5mb": 286.45,
+            "10mb": 272.58,
+            "100mb": 218.56,
+            "1000mb": 194.9
+          },
+          "other_language_bits_per_sentence": {
+            "hin_Deva": 641.06,
+            "mal_Mlym": 911.73,
+            "urd_Arab": 778.23,
+            "eng_Latn": 446.04
+          }
         }
       }
     },
@@ -154,7 +167,20 @@
             "urd_Arab": 5.958,
             "eng_Latn": 3.5197
           },
-          "result_files": "Malayalam_model_new/stats/flores/"
+          "result_files": "Malayalam_model_new/stats/flores/",
+          "bits_per_sentence": 239.0,
+          "goldfish_bits_per_sentence_same_sentences": {
+            "5mb": 295.56,
+            "10mb": 279.86,
+            "100mb": 224.91,
+            "1000mb": 196.93
+          },
+          "other_language_bits_per_sentence": {
+            "tam_Taml": 712.16,
+            "hin_Deva": 638.5,
+            "urd_Arab": 764.87,
+            "eng_Latn": 458.97
+          }
         }
       }
     },
@@ -212,7 +238,20 @@
             "urd_Arab": 6.2992,
             "eng_Latn": 3.4398
           },
-          "result_files": "Hindi_model_new/stats/flores/"
+          "result_files": "Hindi_model_new/stats/flores/",
+          "bits_per_sentence": 213.88,
+          "goldfish_bits_per_sentence_same_sentences": {
+            "5mb": 273.49,
+            "10mb": 258.25,
+            "100mb": 204.64,
+            "1000mb": 182.33
+          },
+          "other_language_bits_per_sentence": {
+            "tam_Taml": 731.21,
+            "mal_Mlym": 947.54,
+            "urd_Arab": 808.68,
+            "eng_Latn": 448.56
+          }
         }
       }
     },
@@ -270,7 +309,20 @@
             "mal_Mlym": 6.3408,
             "eng_Latn": 3.3587
           },
-          "result_files": "Urdu_model_new/stats/flores/"
+          "result_files": "Urdu_model_new/stats/flores/",
+          "bits_per_sentence": 222.36,
+          "goldfish_bits_per_sentence_same_sentences": {
+            "5mb": 282.49,
+            "10mb": 268.81,
+            "100mb": 219.61,
+            "1000mb": 197.39
+          },
+          "other_language_bits_per_sentence": {
+            "tam_Taml": 733.16,
+            "hin_Deva": 657.27,
+            "mal_Mlym": 935.69,
+            "eng_Latn": 437.98
+          }
         }
       }
     }

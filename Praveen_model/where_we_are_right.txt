@@ -167,3 +167,8 @@ replaced by these. STILL DO NOT UPLOAD until a separate explicit instruction.
 
 DASHBOARD UPDATED (2027-01-02): the release step now shows the four Hugging Face names and
 their status (Tamil public; Malayalam, Hindi, Urdu not uploaded yet). Nothing was uploaded.
+
+BITS PER SENTENCE (2027-01-02): added for all four models on FLORES+ devtest (total bits / 1,012
+sentences; derived from the stored results by scripts/add_bits_per_sentence.py, nothing measured
+again). Ours (Goldfish 100mb): Tamil 223.4 (218.6), Malayalam 239.0 (224.9), Hindi 213.9 (204.6),
+Urdu 222.4 (219.6). In the flores result files, the manifest and the dashboard (key numbers, step 7).

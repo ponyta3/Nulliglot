@@ -24,7 +24,8 @@
    "bits_per_char": 1.5802175635292421,
    "bits_per_byte": 0.6144074234394786,
    "bits_per_word": 8.076284110323106,
-   "seconds": 6.5
+   "seconds": 6.5,
+   "bits_per_sentence": 204.6444203962603
   }
  }
 }

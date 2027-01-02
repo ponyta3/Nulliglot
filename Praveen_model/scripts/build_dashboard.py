@@ -52,7 +52,9 @@ for l in LANGS:
     te = load(f"{d}/stats/test_eval.json")["splits"]
     best, done, rj = load(f"{run}/best.json"), load(f"{run}/done.json"), load(f"{run}/run.json")
     ours = load(f"{d}/stats/flores/ours_floresplus.json")["texts"]
-    gold = {s: load(f"{d}/stats/flores/goldfish_{l['gold']}_{s}_floresplus.json")["texts"][l["code"]]["bits_per_char"] for s in ("5mb", "10mb", "100mb", "1000mb")}
+    gtexts = {s: load(f"{d}/stats/flores/goldfish_{l['gold']}_{s}_floresplus.json")["texts"][l["code"]] for s in ("5mb", "10mb", "100mb", "1000mb")}
+    gold = {s: t["bits_per_char"] for s, t in gtexts.items()}
+    sent = lambda t: t["bits_per_char"] * t["chars"] / t["sentences"]      # total bits / sentences
     log = list(csv.DictReader(open(f"{run}/log.tsv"), delimiter="\t"))
     ev = list(csv.DictReader(open(f"{run}/eval.tsv"), delimiter="\t"))
     m = manifest[f"{l['name'].lower()}_lr8e-4"]
@@ -77,7 +79,9 @@ for l in LANGS:
         "startLoss": float(ev[0]["val_loss"]),
         "res": {s: {k: te[s][k] for k in ("tokens_in_split", "documents", "loss", "perplexity", "bits_per_char")} for s in ("val", "test")},
         "sample": sample(f"{run}/samples.txt"),
-        "flores": {"own": ours[l["code"]]["bits_per_char"], "gold": gold, "other": {c: v["bits_per_char"] for c, v in ours.items()}},
+        "flores": {"own": ours[l["code"]]["bits_per_char"], "gold": gold, "other": {c: v["bits_per_char"] for c, v in ours.items()},
+                   "ownS": sent(ours[l["code"]]), "goldS": {s: sent(t) for s, t in gtexts.items()}, "otherS": {c: sent(v) for c, v in ours.items()},
+                   "chars": ours[l["code"]]["chars"], "sentences": ours[l["code"]]["sentences"]},
         "leak": LEAK.get(l["name"], LEAK_SAME),
         "hf": m.get("published_model_hf_id"), "hfName": f"pgopalan/{l['name']}_base_model_100m", "sha": m["results"]["model_safetensors_sha256"],
     }
@@ -367,7 +371,7 @@ const STEPS=[
  ${S().map(x=>{const L=D.L[x];return (multi()?`<div class="sname">${dot(x)} ${x}</div>`:'')+`<div class="sample" lang="${L.html}" dir="${L.dir}"><b>${esc(L.sample[0])}</b>${esc(L.sample[1])}</div>`}).join('')}
  ${files(['scripts/eval_test.py',perLang('stats/test_eval.json'),perLang('stats/lr_test/lr8e-4/samples.txt')])}`},
 
-{t:'FLORES+ checks',d:()=>'Goldfish comparison, other languages',
+{t:'FLORES+ checks',d:()=>'Goldfish comparison, other languages, bits per sentence',
  body:()=>{const one=multi()?null:D.L[sel];return `<p class="lead">Checks on the 1,012 sentences of FLORES+ devtest for each language, in bits per character (lower is better). Bits per character does not depend on the tokenizer, so different models can be compared.</p>
  <h3>Is the score in a normal range? Our model against the Goldfish models of the same language</h3>
  ${one?'<div class="bars" id="b1"></div>':tbl([
@@ -380,6 +384,17 @@ const STEPS=[
  <h3>Is the score about the language? Our model${multi()?'s':''} on every language's sentences</h3>
  ${one?'<div class="bars" id="b2"></div>':tbl(Object.keys(D.codeName).map(c=>[D.codeName[c]+' sentences','',L=>[f(L.flores.other[c],3),c===L.code]]),'Scored on')}
  <p>${multi()?'Each model is best by a wide margin on its own language (highlighted) and far worse on the other four':'Every other language is far worse than '+sel}, so ${multi()?'each model':'the model'} learned its language specifically.</p>
+ <h3>Bits per sentence</h3>
+ <p>Total bits of all sentences divided by the 1,012 sentences (lower is better). FLORES+ holds the same 1,012 sentences in every language, so this number compares the languages on the same content, whatever the script or the length of the words.</p>
+ ${tbl([
+  ['Goldfish 5mb','',L=>f(L.flores.goldS['5mb'],1)],
+  ['Goldfish 10mb','',L=>f(L.flores.goldS['10mb'],1)],
+  ['Our model','',L=>f(L.flores.ownS,1),{hi:true}],
+  ['Goldfish 100mb','',L=>f(L.flores.goldS['100mb'],1)],
+  ['Goldfish 1000mb','',L=>f(L.flores.goldS['1000mb'],1)],
+  ['Characters per sentence, average','Why bits per sentence and bits per character rank the languages differently',L=>f(L.flores.chars/L.flores.sentences,1)]],'Model, scored on its own language')}
+ ${tbl(Object.keys(D.codeName).map(c=>[D.codeName[c]+' sentences','',L=>[f(L.flores.otherS[c],1),c===L.code]]),'Our model'+(multi()?'s':'')+', scored on')}
+ <p>Against Goldfish the order is the same as in bits per character, because every model of a language is scored on the same sentences. Bits per sentence is the loss of a whole sentence, so it is not defined for the FineWeb-2 test split, which is stored as documents and not as sentences.</p>
  <h3>Notes</h3><ul>
  <li>FLORES is a different kind of text from web pages, so a higher number here than on the FineWeb-2 test split is expected.</li>
  ${S().map(x=>`<li>No leak, ${x}: ${D.L[x].leak}</li>`).join('')}
@@ -414,7 +429,8 @@ function topBox(){
   <div class="tile"><div class="k">Training text</div><div class="v">100M tokens</div><div class="n">${M(L.tok.train.words)} ${sel} words, one pass</div></div>
   <div class="tile"><div class="k">Validation loss</div><div class="v">${f(L.res.val.loss,4)}</div><div class="n">perplexity ${f(L.res.val.perplexity,2)}</div></div>
   <div class="tile"><div class="k">FineWeb-2 test</div><div class="v">${f(L.res.test.bits_per_char,3)}</div><div class="n">bits per character</div></div>
-  <div class="tile"><div class="k">FLORES+ devtest</div><div class="v">${f(L.flores.own,3)}</div><div class="n">bits per character; Goldfish ${f(Math.min(...g),3)} to ${f(Math.max(...g),3)}</div></div></div>`;return}
+  <div class="tile"><div class="k">FLORES+ devtest</div><div class="v">${f(L.flores.own,3)}</div><div class="n">bits per character; Goldfish ${f(Math.min(...g),3)} to ${f(Math.max(...g),3)}</div></div>
+  <div class="tile"><div class="k">FLORES+ per sentence</div><div class="v">${f(L.flores.ownS,1)}</div><div class="n">bits per sentence; Goldfish 100mb ${f(L.flores.goldS['100mb'],1)}</div></div></div>`;return}
  $('top').innerHTML='<div class="summary">'+tbl([
   ['Training words in the 100M tokens','',L=>M(L.tok.train.words)],
   ['Validation loss','',L=>f(L.res.val.loss,4)],
@@ -422,7 +438,9 @@ function topBox(){
   ['Test perplexity','',L=>f(L.res.test.perplexity,2)],
   ['Test, bits per character','',L=>f(L.res.test.bits_per_char,3)],
   ['FLORES+ devtest, bits per character','',L=>f(L.flores.own,3)],
-  ['Goldfish 100mb on the same sentences','',L=>f(L.flores.gold['100mb'],3)]],'Key numbers')+'</div>'}
+  ['Goldfish 100mb on the same sentences','',L=>f(L.flores.gold['100mb'],3)],
+  ['FLORES+ devtest, bits per sentence','',L=>f(L.flores.ownS,1)],
+  ['Goldfish 100mb, bits per sentence','',L=>f(L.flores.goldS['100mb'],1)]],'Key numbers')+'</div>'}
 
 const tip=$('tip'), NS='http://www.w3.org/2000/svg';
 function el(t,a,x){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(x!=null)e.textContent=x;return e}

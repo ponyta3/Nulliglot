@@ -24,7 +24,8 @@
    "bits_per_char": 1.619652539946364,
    "bits_per_byte": 0.587421176543778,
    "bits_per_word": 16.200430790718702,
-   "seconds": 20.5
+   "seconds": 20.5,
+   "bits_per_sentence": 239.00437915556344
   },
   "tam_Taml": {
    "file": "flores_plus/devtest/tam_Taml.jsonl",
@@ -40,7 +41,8 @@
    "bits_per_char": 4.675856315375833,
    "bits_per_byte": 1.7092829242360754,
    "bits_per_word": 42.96296640583149,
-   "seconds": 16.7
+   "seconds": 16.7,
+   "bits_per_sentence": 712.157867053185
   },
   "hin_Deva": {
    "file": "flores_plus/devtest/hin_Deva.jsonl",
@@ -56,7 +58,8 @@
    "bits_per_char": 4.930387596383046,
    "bits_per_byte": 1.9169934631571472,
    "bits_per_word": 25.198562477353242,
-   "seconds": 15.2
+   "seconds": 15.2,
+   "bits_per_sentence": 638.5046814296138
   },
   "urd_Arab": {
    "file": "flores_plus/devtest/urd_Arab.jsonl",
@@ -72,7 +75,8 @@
    "bits_per_char": 5.95796735074645,
    "bits_per_byte": 3.3407559786000345,
    "bits_per_word": 27.991652270698587,
-   "seconds": 15.1
+   "seconds": 15.1,
+   "bits_per_sentence": 764.8746642703834
   },
   "eng_Latn": {
    "file": "flores_plus/devtest/eng_Latn.jsonl",
@@ -88,7 +92,8 @@
    "bits_per_char": 3.519691824585612,
    "bits_per_byte": 3.5162279805843086,
    "bits_per_word": 21.208148090190626,
-   "seconds": 11.7
+   "seconds": 11.7,
+   "bits_per_sentence": 458.97198747358186
   }
  }
 }
